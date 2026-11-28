@@ -43,7 +43,7 @@
   .bracket { position: absolute; width: 40px; height: 40px; border: 3px solid var(--blue); }
   /* criteria */
   .grid { position: absolute; left: 56px; right: 56px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
-  .crit { background: #fff; border: 1px solid #E7E9F0; border-radius: 22px; padding: 26px 24px 28px; box-shadow: 0 6px 20px rgba(20,30,80,.06); min-height: 300px; position: relative; }
+  .crit { background: #fff; border: 1px solid #E7E9F0; border-radius: 22px; padding: 26px 24px 28px; box-shadow: 0 6px 20px rgba(20,30,80,.06); min-height: 250px; position: relative; }
   .num { position: absolute; right: 20px; top: 18px; font-weight: 700; font-size: 15px; color: #B7BFD9; }
   .ico { width: 52px; height: 52px; border-radius: 16px; background: var(--blue-soft); display: flex; align-items: center; justify-content: center; }
   .ico svg { width: 28px; height: 28px; stroke: var(--blue); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
@@ -72,7 +72,8 @@
 const q = new URLSearchParams(location.search);
 const v = q.get('v') || 'cover';
 const st = document.getElementById('stage');
-const size = { cover: [1600, 1040], criteria: [1600, 900], diagram: [1600, 1000] }[v];
+const size = { cover: [1600, 1040], criteria: [1600, 800], diagram: [1600, 980] }[v];
+const ic=(n,s=22,c='#143DFF')=>`<span class="lu" style="width:${s}px;height:${s}px;background:${c};--u:url(https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/${n}.svg);vertical-align:-4px;margin-right:8px"></span>`;
 st.style.width = size[0] + 'px'; st.style.height = size[1] + 'px';
 const H = (html) => { st.insertAdjacentHTML('beforeend', html); };
 const ICON = {
@@ -157,32 +158,32 @@ if (v === 'diagram') {
        <h1 style="font-size:42px;margin-top:12px">What the wellness app controls, and what stays fixed</h1>
      </div>`);
   // app frame
-  H(`<div class="box app-frame" style="left:56px;top:178px;width:860px;height:712px"></div>`);
+  H(`<div class="box app-frame" style="left:56px;top:178px;width:860px;height:644px"></div>`);
   H(`<div class="tag" style="left:88px;top:204px;color:var(--mute)">The wellness app's own experience · white-label</div>`);
   const T = [
-    ['Onboarding and scan entry point', 'Where and when the scan appears'],
-    ['Consent and instructions wording', 'In the app\'s own voice'],
-    ['Progress and loading screens', 'Branded by the app'],
-    ['Error handling and post-scan messages', 'What a member sees next'],
+    ['Onboarding and scan entry point', 'Where and when the scan appears', 'log-in'],
+    ['Consent and instructions wording', 'In the app\'s own voice', 'file-text'],
+    ['Progress and loading screens', 'Branded by the app', 'loader'],
+    ['Error handling and post-scan messages', 'What a member sees next', 'message-circle-warning'],
   ];
   T.forEach((t, i) => {
     const x = 88 + (i % 2) * 404, y = 250 + Math.floor(i / 2) * 104;
-    H(`<div class="tile" style="left:${x}px;top:${y}px;width:388px;height:90px">${t[0]}<small>${t[1]}</small></div>`);
+    H(`<div class="tile" style="left:${x}px;top:${y}px;width:388px;height:90px">${ic(t[2])}${t[0]}<small style="margin-left:30px">${t[1]}</small></div>`);
   });
-  H(`<div class="box core" style="left:88px;top:470px;width:796px;height:250px;padding:28px 30px">
-       <span class="lock"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>Fixed by design</span>
+  H(`<div class="box core" style="left:88px;top:470px;width:796px;height:206px;padding:26px 30px">
+       <span class="lock">${ic('lock',14,'#fff')}Fixed by design</span>
        <div style="font-weight:700;font-size:30px;letter-spacing:-0.01em;margin-top:16px">SDK photo capture layer</div>
-       <div class="tile2" style="margin-top:10px">Two photos, front and side. Real-Time Pose Validation gives pose and framing guidance during capture.<br>Pose and tilt validation runs here, so this layer stays protected.</div>
+       <div class="tile2" style="margin-top:10px">Two photos, front and side, with Real-Time Pose Validation guiding pose and framing.<br>Pose and tilt validation runs here, which is why this layer stays protected.</div>
      </div>`);
-  H(`<div class="tile" style="left:88px;top:742px;width:796px;height:116px;background:#fff;border:2px solid var(--blue-soft)">Which metrics to display, hide or consume server-side
-       <small>The app decides what members see. The API can be configured to return only the metrics a product needs.</small></div>`);
+  H(`<div class="tile" style="left:88px;top:698px;width:796px;height:92px;background:#fff;border:2px solid var(--blue-soft)">${ic('sliders-horizontal')}Which metrics to display, hide or consume server-side
+       <small style="margin-left:30px">The app decides what members see. The API can be configured to return only the metrics a product needs.</small></div>`);
   // right column: API → backend, optional admin panel
-  H(`<div class="box node" style="left:1040px;top:300px;width:500px;height:150px"><h4>FitXpress REST API</h4><p>Web and mobile SDKs, including supported iOS and Android integrations. Returns the selected outputs.</p></div>`);
-  H(`<div class="box node" style="left:1040px;top:520px;width:500px;height:150px"><h4>The app's backend</h4><p>Results land in the app's own systems for coaching, analytics and the member record.</p></div>`);
-  H(`<div class="box node dashed" style="left:1040px;top:740px;width:500px;height:178px"><h4>FitXpress Admin Panel <span style="font-weight:500;color:var(--mute);font-size:16px">· optional</span></h4><p>Monitoring and exporting results for teams that do not want to build their own dashboard. Shows the photo-deletion date and failed-scan messages. It does not replace integration.</p></div>`);
+  H(`<div class="box node" style="left:1040px;top:300px;width:500px;height:150px"><h4>${ic('code-xml')}FitXpress REST API</h4><p>Web and mobile SDKs, including supported iOS and Android integrations. Returns the selected outputs.</p></div>`);
+  H(`<div class="box node" style="left:1040px;top:520px;width:500px;height:150px"><h4>${ic('server')}The app's backend</h4><p>Results land in the app's own systems for coaching, analytics and the member record.</p></div>`);
+  H(`<div class="box node dashed" style="left:1040px;top:740px;width:500px;height:178px"><h4>${ic('layout-dashboard')}FitXpress Admin Panel <span style="font-weight:500;color:var(--mute);font-size:16px">· optional</span></h4><p>Monitoring and exporting results for teams that do not want to build their own dashboard. Shows the photo-deletion date and failed-scan messages. It does not replace integration.</p></div>`);
   H(`<svg class="wires" viewBox="0 0 1600 1000">
       <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5 0 10z" fill="#143DFF"/></marker></defs>
-      <path d="M884 560 C 960 560, 960 375, 1036 375" stroke="#143DFF" stroke-width="3" fill="none" marker-end="url(#a)"/>
+      <path d="M884 545 C 960 545, 960 375, 1036 375" stroke="#143DFF" stroke-width="3" fill="none" marker-end="url(#a)"/>
       <path d="M1290 450 L1290 516" stroke="#143DFF" stroke-width="3" fill="none" marker-end="url(#a)"/>
       <path d="M1540 375 C 1588 375, 1588 829, 1546 829" stroke="#9AAAF0" stroke-width="2.5" stroke-dasharray="7 6" fill="none" marker-end="url(#a)"/>
     </svg>`);
