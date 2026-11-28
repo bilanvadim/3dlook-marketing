@@ -1,0 +1,449 @@
+context_pack:
+  created: 2026-11-28
+  product: fitxpress
+  track: seo
+  channel: blog
+  profile: company
+  slug: top-mobile-body-scanning-software-wellness-apps
+  target_agent: seo-planner
+  objective: "New P0 article from content plan v3.0 row «Top Mobile Body Scanning Software for Wellness Apps» (Hub 5 Wellness Platforms, cluster Tools / listicle / vendor evaluation, MOFU/BOFU, Create net-new, P0). Listicle / buyer-guide hybrid for wellness-app product teams (wellness apps, employee wellness platforms, lifestyle coaching apps, nutrition platforms, rewards programs): what to look for in mobile body scanning software (capture UX, privacy, body measurements, body composition indicators, progress visualization, API/SDK, admin controls, data export), then a shortlist evaluated against those criteria, 3DLOOK FitXpress included. Seed source is HubSpot AEO and measured search demand is small, so this is a GEO / sales-support page."
+
+  # ---- STABLE sections, verbatim from _stable-fitxpress.yaml (rendered 2026-11-04) ----
+  company_oneliner: "3DLOOK turns two smartphone photos into a 3D body model and 80+ body measurements in 45 seconds, via API and SDK."
+
+  approved_claims:
+    # --- stable FXS-* (verbatim) ---
+    - id: FXS-SPEED
+      text: "Two photos (front + side); structured outputs in under 45 seconds."
+      source: "proof-points.md, Speed table"
+    - id: FXS-OUTPUTS
+      text: "80+ body measurements; body composition outputs: BMI, BMR, fat %, lean mass, fat mass, essential fat, beneficial fat."
+      source: "proof-points.md, Output coverage (формулировка строки 'Body composition outputs' дословно)"
+      note: "Всегда «80+ body measurements», никогда «80+ body metrics»; BMI/BMR/composition — calculated metrics/estimates, не measurements (terminology §2.13)."
+    - id: FXS-DELIVERY
+      text: "Delivered primarily via API/SDK integration directly into the customer's own product or interface; the FitXpress Admin Panel is an optional, complementary interface for monitoring and exporting results, for teams that do not want to build their own dashboard; it does not replace integration."
+      source: "overview.md (API and SDK) + решение Вадима на чекпоинте 1 Telehealth Documentation, 2026-09-21"
+      note: "«monitoring and exporting» — канон с 2026-09-23 (Вадим, Review 1 capture-quality FAQ, C11). Порядок ФИКСИРОВАН Вадимом 2026-09-21: API/SDK — главная история доставки, Admin Panel называется прямо («FitXpress Admin Panel», не «vendor console») и идёт вторым, как опция."
+    - id: FXS-ACCURACY
+      text: "3DLOOK's measurement accuracy of approximately 96-97% across body metrics, with a typical absolute error of 1.5-2.0 cm per measurement, varying by body part"
+      source: "accuracy-formulations.md §1.1, verbatim из живой framework-статьи"
+      note: "SECONDARY: только если статья реально обсуждает точность. Никогда без условия (референс/популяция/протокол) и без ссылки на framework-статью из того же абзаца. Два бенчмарка (этот и ISO 8559 0.40 cm) не совмещаются в одном абзаце."
+    - id: FXS-REPEAT
+      text: "For most evaluated measurements, repeated scans showed typical scan-to-scan differences of less than 1 cm"
+      source: "accuracy-formulations.md §1.2"
+      note: "SECONDARY: для longitudinal/repeat-scan тем. Пишется «< 1 cm» / «below 1 cm», locked convention."
+    - id: FXS-POPULATION
+      text: "FitXpress was not specifically trained on data representing people with physical disabilities, and its measurement performance has not been established for this population. This matters when a disability affects the standard standing pose or capture sequence. In those cases, the program needs a documented alternative measurement path."
+      source: "accuracy-formulations.md §5 «Population limitation»; апрув Вадима 2026-09-11"
+      note: "Третье предложение — для workflow-статей (§5 сам так говорит); в остальных берутся первые два. Цифр не несёт."
+    - id: FXS-HIPAA
+      text: "FitXpress can support HIPAA-governed deployments where 3DLOOK acts as a business associate under an executed BAA, where applicable."
+      source: "compliance.md §1, живой trust FAQ"
+      note: "Section-first: короткая заметка + ссылка на FAQ, ответы FAQ не пересказывать. «HIPAA compliant/certified» — hard fail детектора."
+    - id: FXS-GDPR
+      text: "In most enterprise deployments, the customer acts as the data controller and 3DLOOK acts as the data processor under GDPR."
+      source: "compliance.md §2 — каноническое предложение, дословно"
+      note: "Не выбрасывать «the data»; хедж «In most enterprise deployments» не срезается."
+    - id: FXS-IDS
+      text: "Scan records are associated with anonymized, randomly generated IDs; 3DLOOK cannot identify a specific individual from stored scan records."
+      source: "compliance.md §4"
+    - id: FXS-LIFECYCLE
+      text: "Submitted data: front/side photos + gender + height + optional weight. Generated data: body measurements, weight/BMI-related outputs, body composition estimates, a 3D model, scan-to-scan comparison outputs. Technical data: capture-quality/pose-validation flags, clothing classification, face-obfuscation confirmation, processing logs with timestamps and request metadata."
+      source: "compliance.md §3"
+    - id: FXS-RETENTION
+      text: "Measurements, body composition data and 3D models are retained on an ongoing basis unless the customer agreement says otherwise; deletion is by scan identifier on the customer's request."
+      source: "compliance.md §3/§4"
+      note: "«Processed, not stored» — запрещено: выводы ХРАНЯТСЯ."
+    - id: FXS-SCOPE
+      text: "Supports: remote intake and body-measurement capture; body composition outputs and Body Progress comparisons; structured data collection for research protocols; structured intake and supporting documentation for customer-managed eligibility workflows; patient/member engagement. Does not independently determine: a diagnosis, treatment, medication recommendation, fitness for duty, employment eligibility, insurance eligibility, clinical-trial eligibility, or any other high-impact individual decision. Final decisions stay with the customer's clinicians, underwriters or other designated decision-makers."
+      source: "compliance.md §7"
+      note: "Канонический boundary-блок («What FitXpress does not do», пункт 7 стандартной структуры about-me.md)."
+    - id: FXS-MEDICAL
+      text: "FitXpress is not a medical device."
+      source: "compliance.md; решение Вадима 2026-09-11 (4-е состояние правила)"
+      note: "Формулируется прямо; «positioned as» про любой product/intended-use/регуляторный факт — hard fail."
+    # --- TOPIC claims (wellness-app buyer criteria), each from a canon file ---
+    - id: FXW-PHOTOS
+      text: "Photos are deleted immediately after processing, or within 30 days under a customer-specific policy. Any retained photo is automatically blurred, and faces are obfuscated at capture."
+      source: "compliance.md §3 and customer Q&A 'How long do you keep photos?'; CLAUDE.md §12"
+      note: "Replaces the precedent's 'Production photos are deleted after processing', which drops the 30-day branch and the customer-policy condition. In SDK deployments the customer decides whether its own copies stay in its systems (compliance.md §3). Link the trust FAQ, do not retell it."
+    - id: FXW-DPA
+      text: "Where applicable, 3DLOOK provides a DPA that incorporates Standard Contractual Clauses (SCCs) for international transfers, with a UK Addendum where UK GDPR applies."
+      source: "compliance.md §2 (FAQ publishes it; approved 2026-09-18)"
+      note: "Use after FXS-GDPR. Never 'GDPR certified' or 'GDPR-aligned' as the whole answer. No article numbers."
+    - id: FXW-CCPA
+      text: "Where the CCPA and CPRA apply, 3DLOOK generally acts as a service provider or contractor. 3DLOOK does not sell personal information or share it for cross-context behavioral advertising."
+      source: "compliance.md §1 table, CCPA/CPRA row"
+      note: "Optional; one line max in the privacy criterion. Not 'CCPA compliant'."
+    - id: FXW-SOC2
+      text: "3DLOOK is working toward obtaining a SOC 2 Attestation Report and has completed an initial readiness assessment aligned with SOC 2 Trust Services Criteria. Alternative security documentation is available to qualified enterprise customers under NDA."
+      source: "compliance.md §1 table, SOC 2 row"
+      note: "Use only if the SOC 2 question is raised. Never 'SOC 2 certified/compliant/Type II'."
+    - id: FXW-AITRAIN
+      text: "3DLOOK does not use production customer data to train its models unless the customer gives explicit, documented authorization."
+      source: "compliance.md §1 table, AI training row; CLAUDE.md §12"
+    - id: FXW-SDK
+      text: "FitXpress is delivered through a REST API and web and mobile SDKs, including supported iOS and Android integrations. The API can be configured to return only the metrics a product needs."
+      source: "tech-spec.md Integration options + public SDK wording (Vadim, 2026-09-23); REST API 'customize data outputs'"
+      note: "Do not write 'React Native' or present 'Camera SDK (React)' as a separate product line. Do not write 'any Android device' (roadmap.md: gyroscope-free Android is planned Q4 2026)."
+    - id: FXW-WHITELABEL
+      text: "White-label: the customer controls onboarding UX, scan entry point, consent and instructions wording, progress and loading screens, error handling, post-scan messaging, and which metrics to display, hide or consume server-side. The photo capture layer in the SDK is protected by design, because pose and tilt validation runs there."
+      source: "tech-spec.md 'What's customizable (white-label)' and 'What's NOT customizable'"
+    - id: FXW-RTPV
+      text: "Real-Time Pose Validation (RTPV) gives pose and framing guidance during capture, with voice prompts for a member scanning alone."
+      source: "tech-spec.md Capture flow, safer wording in force since 2026-10-07 (fitness final, Vadim)"
+      note: "Spell out RTPV at first use. It is a capture-quality control, not a posture or health assessment. Do not describe a clothing flag in the returned record or 'prompts the user' (Clothing Detector API unreleased, roadmap.md). The capture-quality FAQ owns capture-UX answers: link it."
+    - id: FXW-ADMIN
+      text: "The FitXpress Admin Panel shows the photo-deletion date and failed-scan messages."
+      source: "roadmap.md FitXpress row, Live, 'OK as a capability'"
+      note: "Only these two items are confirmed for 'admin controls'. Do not invent roles, permissions, audit-log UI or bulk export formats. 'Monitoring and exporting results' comes from FXS-DELIVERY."
+    - id: FXW-BOUNDARY
+      text: "FitXpress covers body-measurement capture: waist circumference is measured from two photos, BMI is calculated from height and weight, and body composition comes as estimates. Blood pressure, cholesterol, glucose and other blood tests are out of scope. FitXpress makes no ADA, GINA, EEOC or HIPAA wellness-program compliance claim: incentive design is the employer's call, made with counsel."
+      source: "landing-map.md rule 7 (Hub 5 boundary, Vadim 2026-09-29); content-plan Hub 5 Biometric Screening row"
+      note: "Use for the employee-wellness / rewards segment of the audience. Do not interpret results or assign health risk."
+    - id: FXW-CLIENTS
+      text: "3DLOOK has worked with 100+ clients."
+      source: "proof-points.md, the one public client count (Vadim 2026-09-30)"
+      note: "Exact wording only. Never 'use FitXpress today' or 'already use'. The active-customer count is internal only."
+
+  banned_claims:
+    # stable (verbatim)
+    - "most accurate body scanning / best-in-class (без конкретного бенчмарка)"
+    - "любая цифра точности, сведённая к одному универсальному числу без условия decision/reference/protocol/population/tolerance"
+    - "medical device / diagnostic / clinical assessment / dosing / prescribing recommendation / eligibility decisioning"
+    - "replaces DXA (also written DEXA), BIA, calibrated scales, or clinician review"
+    - "automated eligibility, underwriting, or fraud-detection claims"
+    - "guaranteed compliance / «makes you compliant» / guaranteed outcomes"
+    - "любое число не из approved_claims"
+    - "named competitor comparisons (Prism Labs, Bodygram, Size Stream и др.)"
+    - "HIPAA compliant / HIPAA certified / SOC 2 certified / FDA-cleared"
+    - "«no personal identifiers» / «no personal data» — retired 2026-09-18: фото и измерения могут быть персональными данными"
+    - "«processed, not stored» — выводы хранятся on an ongoing basis"
+    - "«FitXpress tracks each patient over time» → «the program compares scans it selects» / «scan-to-scan comparison»"
+    - "«95%+ repeatability consistency» — внутренняя цифра, НЕ публикуется"
+    # topic-specific: traps found in the live precedent (top-7-remote-body-composition-tools-glp-1-clinics, published-live-2026-10-17.md)
+    - "TRAP: 'supports deployments compliant with HIPAA' / 'HIPAA-compliant deployments' and 'a BAA is available upon request'. Canon is FXS-HIPAA: HIPAA-governed deployments, executed BAA, where applicable"
+    - "TRAP: 'aligned with the GDPR' as the whole answer. Use FXS-GDPR plus FXW-DPA"
+    - "TRAP: 'Production photos are deleted after processing'. Use FXW-PHOTOS (immediately OR within 30 days, per customer policy, blurred, faces obfuscated)"
+    - "TRAP: 'positioned as / not positioned as a medical device'. Write 'FitXpress is not a medical device.'"
+    - "TRAP: 'processing typically takes approximately 30-45 seconds'. Canon is FXS-SPEED, under 45 seconds"
+    - "TRAP: 'FitXpress is intended to show meaningful progress over time rather than very small short-term changes' and 'Weight-management programs use production technology' (unsupported, corrective rather-than)"
+    - "TRAP: en dash in ranges (96–97%, 1.5–2.0 cm, 30–45). Canon is the hyphen. Also: 'utilize' ('may utilize' appears in the precedent)"
+    - "TRAP: 'Mobile body scanning serves a different role...' style hedging that replaces a scope statement. Use FXS-SCOPE wording"
+    - "any vendor feature, price, SOC 2 or HIPAA/BAA status, accuracy figure or study taken from competitors.md or a vendor site (competitors.md: claims, not facts; never quote competitor numbers)"
+    - "competitor wording as a category label: 'DEXA precision', 'DXA-level accuracy', 'DEXA-validated', 'no photos uploaded'"
+    - "'independent', 'third-party', 'validated', 'peer-reviewed' about our evidence base"
+    - "'best' / 'top' / '#1' ranking of any vendor, or any scoring table that implies a measured winner (no head-to-head exists)"
+    - "admin controls beyond FXW-ADMIN (roles, audit-log UI, SSO), data-export formats beyond 'monitoring and exporting results', webhooks, SLAs: no canon"
+    - "Smart Scales / weight-mismatch (verification feature, off-topic for wellness apps; beta labelling is inconsistent between tech-spec.md and landing-map.md)"
+    - "Clothing Detector API payload or flags; gyroscope-free Android support; fingers/head/wrist SDK (roadmap.md: not Live)"
+    - "medical, diagnostic, clearance, risk-scoring language (Wellness vertical: soft claims only). No claim that scan results change rewards or incentives automatically"
+
+  banned_words:
+    - comprehensive
+    - delve
+    - disrupt
+    - groundbreaking
+    - harness
+    - leverage
+    - realm
+    - revolutionary
+    - robust
+    - seamless
+    - tapestry
+    - unparalleled
+
+  terminology: "Механические запреты НЕ дублируются здесь (урок bans-card.py: 4 копии правил, исполняет одна). Писатель читает brand-assets/style-guides/hard-bans-card.md (generated, один экран, не может разойтись с детектором). Судейские строки — corrective negation, we/our, you, buyer/customer, ярлыки контент-плана в заголовках — остаются в terminology-guardrails.md за редактором."
+
+  tone_base:
+    - "calm, specific, evidence-led B2B (about-me.md); the reframe move как утверждение, не риторический вопрос (поправка 2026-09-11)"
+    - "предложения в среднем < 16 слов (article_lint gate 10); декларативно, конкретика над абстракцией"
+    - "честность про лимиты в одном дыхании с возможностями; actor framing (telehealth program, care team, clinic), не «you»-спам"
+    - "sensitive verticals (telehealth, GLP-1, insurance, occ health, clinical trials): ранняя scope note курсивом"
+
+  claims_discipline:
+    - "NEVER: diagnose, make treatment/eligibility/clearance decisions, replace clinician/DXA/BIA/calibrated scale, guarantee compliance, auto-detect fraud."
+    - "Describe as: a mobile body-scanning solution; a structured body-data capture layer; a remote intake and documentation layer; a workflow-standardization tool; support for review, monitoring, documentation, and operational efficiency (about-me.md verbatim). FitXpress is not a medical device."
+
+  live_slugs:
+    - mobile-body-scanning-patient-engagement
+    - the-potential-of-ai-in-telehealth
+    - ai-in-fitness-industry
+    - ai-body-data-health-hub
+    - clinical-trial-anthropometric-measurement-software-obesity-trials
+    - occupational-health-screening-software
+    - mobile-body-scanning-accuracy
+    - top-7-remote-body-composition-tools-glp-1-clinics
+    - online-pharmacy-bmi-verification-a-2026-compliance-guide
+    - glp-1-market
+    - bariatric-pre-qualification-mobile-3d-body-scanning
+    - remote-body-measurement-online-fitness-coaching
+    - ai-body-data-wellness-platforms
+    - fitxpress-data-privacy-security-regulatory-faq
+    - manual-vs-digital-intake-occupational-health-screening
+
+  recently_published: []   # stable file renders it empty (2026-11-04); topic-relevant recent pages are in published_inventory below
+
+  # ---- TOPIC DELTA ----
+  tone_delta:
+    voice_fingerprint:
+      - "Reframe as a statement: the buying question for a wellness app is which capture and data-handling behaviours its product team can live with, not which vendor wins"
+      - "Declarative, unhurried, concrete over abstract; every criterion names what to ask the vendor and what FitXpress does about it, with limits stated in the same paragraph"
+      - "Actor framing: product team, wellness program, coaching platform, employer. 'Buyer' only for evaluation and procurement, 'customer' only for contract or GDPR role"
+    wellness_register: "Softer than health pages (Wellness vertical): engagement, personalization, progress visibility, rewards. A short italic scope note near the top stating the boundary of FXW-BOUNDARY and FXS-MEDICAL is advisable because the employee-wellness segment touches biometric screening."
+    genre: "Criteria first (8 criteria from the row), then the shortlist read against them, then a short 'where FitXpress fits' and FAQ. AVOID the precedent's dominant angle ('no single best tool / build the right tool mix / programs combine categories'): the plan row says the angle is what wellness apps should look for in the software. The AEO angle: answer in the first lines the questions buyers ask assistants (API ease of integration, HIPAA or GDPR controls, SDKs for remote users)."
+    accuracy_framing:
+      - "Never reduce accuracy to one universal number; qualify by reference, protocol, population. FXS-ACCURACY and FXS-REPEAT only inside a 'body measurements' criterion, with a link to mobile-body-scanning-accuracy in the same paragraph. Two benchmarks never in one paragraph."
+      - "Repeatability written as less than 1 cm per FXS-REPEAT. Do not publish per-measurement numbers or 95%+ repeatability."
+      - "Ask-the-vendor questions about reference method and population are the safe way to discuss other vendors' accuracy: no vendor numbers."
+
+  competitors_context: |
+    DECISION NEEDED (Vadim): the objective wants a vendor shortlist, but competitors.md and stable banned_claims forbid naming direct competitors
+    in articles or quoting their claims. Recommended default if no answer: shortlist by solution archetype, each read against the 8 criteria,
+    with direct competitors unnamed: (1) hardware booth / kiosk scanners, in-person; (2) consumer scan apps (own app, own audience);
+    (3) developer-embedded photo-based body scanning via API/SDK (FitXpress sits here); (4) spin-video capture SDKs
+    (a different capture burden for members, described by method only); (5) adjacent non-scan methods: connected smart scales (Withings),
+    BIA analyzers (InBody), DXA access services (BodySpec), progress photos. Category-level examples in group (5) match the precedent
+    listicle's practice; their product facts are NOT in canon and need a fetchable public source before any is stated.
+    Differentiators in canon (competitors.md "how we differentiate"): two-photo capture with RTPV; white-label embed-first API/SDK;
+    BAA for HIPAA-governed deployments; two-product portfolio (MT is irrelevant here). Do not claim better accuracy.
+    Not usable as sources: AEO open_recommendations about platelens.app / gaugius.com / fit3d.com roundups: they are outreach tasks, not citable pages.
+    competitors.md last verified 2026-10-15 (under 6 months old; Bodygram not re-verified).
+    Longer-term risk: Apple/Google native primitives. So lead with workflow, governance, data handling, not 'better model'.
+
+  examples:
+    - file: "workspace/seo/articles/top-7-remote-body-composition-tools-glp-1-clinics/published-live-2026-10-17.md"
+      performance: "precedent listicle, live 2026-08-21 (modified 2026-09-22). Use structure: scope note, at-a-glance table, per-item blocks with 'questions to ask the vendor', buyer checklist, FAQ. Do NOT copy its HIPAA/photo/medical-device/en-dash lines or its 'tool mix' thesis (see banned_claims TRAPs)"
+    - file: "brand-assets/past-articles/blog/manual-vs-digital-intake-occupational-health-screening.md"
+      performance: "editor-final sentence-length reference for any comparison/workflow article (CLAUDE.md §15 item 2). Path from CLAUDE.md; not opened in this run"
+
+  icp_context:
+    segment: "Connected & Digital Fitness (icp-detail §8; audience.md layer 3), with the Wellness Rewards layer (audience.md layer 4) for employee wellness / rewards-program readers. Hub 5 landing angle: remote biometric screening."
+    buyer_persona: "Chief Product Officer / Head of Growth / VP Engagement-Retention / Product Manager (app side); Head of Wellness / Benefits & Wellness Director (employer-program side). Revenue floor $1M+ (fitness), $5M+ (rewards/enterprise)."
+    pain_points:
+      - "Users lose motivation without visible progress; high churn after onboarding"
+      - "Personalization limited to surveys and goals; crowded market competing on UX"
+      - "Rising CAC needs stronger engagement; users expect personalization"
+      - "Manual wellness verification is an admin burden; self-report is unreliable; hybrid and remote workforces complicate onsite screening (employer side)"
+    hero_message: "Make body progress visible and keep it in the app's own experience (hook from audience.md layer 3; no separate hero in icp-detail for this row)."
+    segment_hook: "Visible transformation plus body-data personalization leads to engagement, retention and premium-tier monetization; lighter, less clinical tone. Rewards layer: remote, standardized, audit-ready verification support, higher participation, more consistent incentives across distributed populations."
+    do_not_say:
+      - "No medical, diagnostic or clearance language; do not blur into GLP-1 clinical or wellness-rewards workflows (layer 3)"
+      - "Do not imply a reward or eligibility decision is automated; keep claims soft (layer 4)"
+      - "No ADA / GINA / EEOC / HIPAA wellness-program compliance claims; no result interpretation or health-risk assignment (landing-map rule 7)"
+
+  content_strategy:
+    hub: "Hub 5 Wellness Platforms (live hub: ai-body-data-wellness-platforms, 2026-09-14). The plan's header labels it 'Hub 5'; the inventory numbers it #8."
+    cluster: "Tools / listicle / vendor evaluation"
+    intent: "MOFU / BOFU"
+    action_type: "Create net-new"
+    priority: "P0"
+    gate: "GO to Phase 1. Recommendation has no 'Condition:' and no choice clause. Row 'Sheet date: October 2026'; Pages column empty ('—'); plan synced 2026-11-19 (tab v3.0, final). It is the plan's only open P0. Not published (inventory: 'pencilled Oct 2026, not started')."
+    existing_urls: []
+    cannibalization_guardrail: "Avoid duplicating Top Fitness Tech Companies, AI Body Scanning for Fitness Apps, or the future Wellness Buyer's Checklist. This should focus on mobile body scanning software specifically for wellness-app product teams."
+    recommendation: "Create as a listicle or buyer-guide hybrid for wellness apps, employee wellness platforms, lifestyle coaching apps, nutrition platforms, and rewards programs. The best angle is not 'top software in general,' but what wellness apps should look for in mobile body scanning software: capture UX, privacy, body measurements, body composition indicators, progress visualization, API/SDK, admin controls, and data export. Related: Wellness Rewards Verification; Beyond BMI; 3D Body Scanning Apps Market Analysis; Fitness Tracking with AI-Powered Body Scanning; FitXpress for Connected & Digital Fitness. Existing content covers wellness use cases and app-oriented body scanning, but not a wellness-app software listicle."
+    demand: "empty in the row (Demand / KD column blank). See keywords_raw: seed phrase has no Ahrefs data."
+    overlap_map_for_planner:
+      - "Top Fitness Tech Companies (live, top-fitness-tech-companies, May 2024; Hub 1 P2 Refresh / expand): a company landscape. Do not turn this into a company list."
+      - "AI Body Scanning for Fitness (live, ai-body-scanning-for-fitness; Hub 1 P1 Refresh / expand, the row 'AI Body Scanning for Fitness Apps' was closed 11-18 and merged there; refresh draft written 11-18, not live): do not re-explain body scanning for fitness apps."
+      - "Wellness Platform Buyer's Checklist (Hub 5 P2 lead magnet / sales asset, not yet built): the eight criteria must not read as a downloadable checklist. Link no checklist."
+      - "How to Add AI Body Scanning to a Fitness or Wellness App (Hub 1 P2, Create if validated): keep API/SDK at buyer-criterion depth, no integration walkthrough."
+      - "Top Employee Rewards Platforms (Hub 5 P1 listicle) and Biometric Screening (Hub 5 P1): do not list rewards vendors, do not explain what biometric screening is. The plan states the split: this article is vendor choice for apps; Biometric Screening is what it measures."
+      - "Privacy Considerations for Body Data in Wellness Apps (Hub 5 P2, Section-first): the trust FAQ owns storage, retention, deletion, HIPAA, GDPR, CCPA, SOC 2, FDA answers. Keep a short privacy criterion with a note and FAQ link; do not restate FAQ answers."
+    vertical_boundary: "Wellness owns engagement, personalization, progress visibility, rewards, wellness apps, employee wellness, and coaching. Keep claims softer. Avoid medical, diagnostic, clearance, or clinical decisioning language (content-strategy-guidelines §9). Fitness boundary: do not blur too much into wellness rewards or GLP-1 clinical workflows."
+    landing:
+      link_now: "/fitxpress/for-connected-and-digital-fitness/  (live; stand-in for planned /fitxpress/for-wellness-programs/, which 404s; never link the planned URL)"
+      placement: "within the first 30% of body, anchor from the row's list, lightly inflected: 'body scanning for fitness apps' / 'body composition tracking for fitness apps' (Hub 1 anchors, same landing) or 'body measurements for employee wellness programs' (Hub 5). Rule 3: title, H1 and meta title must not use the landing's primary keyword (first anchor: 'body scanning for fitness apps')."
+      demo_button: "same page; link {landing}#demo once live with the shared form. MOFU/BOFU, so an evaluation-level demo CTA is allowed. Two CTAs per article (early one in the first 30% to the same landing, plus a closing one); no link to /contact-us/."
+      debt_line_for_open_items: "Relink when /fitxpress/for-wellness-programs/ goes live: <anchor> → /fitxpress/for-connected-and-digital-fitness/"
+    internal_link_targets:
+      up: "https://3dlook.ai/content-hub/ai-body-data-wellness-platforms/"
+      sideways:
+        - "https://3dlook.ai/content-hub/wellness-rewards-verification-employers-insurers-using-ai-3d-body-scanning/"
+        - "https://3dlook.ai/content-hub/beyond-bmi-business/"
+        - "https://3dlook.ai/content-hub/3d-body-scanning-apps-market-analysis-and-innovation-benchmarks/"
+        - "https://3dlook.ai/content-hub/ai-body-scanning-for-fitness/"
+        - "https://3dlook.ai/content-hub/remote-body-measurement-online-fitness-coaching/"
+        - "https://3dlook.ai/content-hub/ai-in-fitness-industry/  (fitness hub)"
+        - "Fitness Tracking with AI-Powered Body Scanning: named in the row; no slug found in inventory or plan, planner to look it up before linking"
+      down: "https://3dlook.ai/fitxpress/for-connected-and-digital-fitness/"
+      trust:
+        - "https://3dlook.ai/content-hub/mobile-body-scanning-accuracy/"
+        - "https://3dlook.ai/content-hub/fitxpress-data-privacy-security-regulatory-faq/"
+        - "https://3dlook.ai/content-hub/fitxpress-capture-quality-user-experience-faq/  (live 2026-10-29 per content-plan; canonical answer page for capture UX questions)"
+
+  published_inventory:
+    already_live: false
+    note: "inventory last rendered before 2026-10-29; recent pages below taken from content-plan.md rows, verify against the live site if needed"
+    published_hub_articles:
+      - slug: "ai-body-data-wellness-platforms"
+        title: "AI Body Data for Wellness Platforms: Progress Tracking, Personalization, and Engagement"
+        published: "2026-09-14"
+        role: "hub (indexing was pending on 09-21 after the canonical fix)"
+      - slug: "wellness-rewards-verification-employers-insurers-using-ai-3d-body-scanning"
+        title: "Wellness Rewards Verification"
+        published: "2026-03-30"
+        role: "employer/insurer sub-hub (refresh P2 pending)"
+    recently_published:
+      - slug: "glp-1-muscle-loss-fitness-apps"
+        published: "2026-10-29"
+        hub: "Fitness (GLP-1 bridge)"
+      - slug: "fitxpress-capture-quality-user-experience-faq"
+        published: "2026-10-29"
+        hub: "trust asset"
+    refresh_status: "Not a refresh topic. Related open items: Hub 1 ai-body-scanning-for-fitness refresh written 11-18, not live on 11-19, do not plan another pass on it; the wellness landing is not live."
+
+  keywords_raw:
+    source: "ahrefs api v3 (keywords-explorer), country us"
+    pulled: "2026-11-28"
+    seed: "mobile body scanning software for wellness apps"
+    seed_has_data: false
+    seed_metrics: null
+    note: "Row seed came from HubSpot AEO. The seed phrase and its long variants have NO Ahrefs figure (no_data = not measured, not zero). Treat the article as GEO / sales-support. Full files, including every variant and idea, are on disk and listed under head_seed_files."
+    variants:
+      - {keyword: "mobile body scanning software for wellness apps", no_data: true}
+      - {keyword: "mobile body scanning software", no_data: true}
+      - {keyword: "software for wellness apps", no_data: true}
+      - {keyword: "mobile body scanning", volume: 0, difficulty: null, cpc: 190, traffic_potential: null, parent_topic: null}
+      - {keyword: "for wellness apps", no_data: true}
+      - {keyword: "mobile body", volume: 20, difficulty: 27, cpc: null, traffic_potential: 0, parent_topic: "mobile auto body"}
+      - {keyword: "wellness apps", volume: 1600, difficulty: 24, cpc: 140, traffic_potential: 1600, parent_topic: "wellness apps"}
+    idea_seed: "mobile body scanning"
+    ideas:
+      - {keyword: "top mobile body scanning apis for health apps", volume: 10, difficulty: null, cpc: null}
+      - {keyword: "best mobile body scanning solution for telehealth", volume: 10, difficulty: null, cpc: null}
+      - {keyword: "3dlook mobile body scanning", volume: 0, difficulty: null, cpc: null}
+      - {keyword: "3dlook mobile body scanning app", volume: 0, difficulty: null, cpc: null}
+      - {keyword: "mobile body scanning", volume: 0, difficulty: null, cpc: 190}
+      - {keyword: "mobile 3d body scanning", volume: 0, difficulty: null, cpc: null}
+      - {keyword: "best mobile body scanning solution telehealth", volume: 0, difficulty: null, cpc: null}
+    head_seed_files:
+      - file: "workspace/seo/_keywords/2026-11-28-top-mobile-body-scanning-software-wellness-apps--seed-body-scanner-app.yaml"
+        seed_has_data: true
+        seed_metrics: {keyword: "body scanner app", volume: 100, difficulty: 10, cpc: 60, traffic_potential: 300, parent_topic: "body scanner"}
+        variants_seen: [{keyword: "body scanner", volume: 1000, difficulty: 47, traffic_potential: 300}, {keyword: "scanner app", volume: 25000, difficulty: 79, traffic_potential: 4800, parent_topic: "best free pdf scanner online"}]
+        idea_seen: {keyword: "x ray body scanner app download", volume: 150, difficulty: null}
+      - file: "workspace/seo/_keywords/2026-11-28-top-mobile-body-scanning-software-wellness-apps--seed-body-scanning-app.yaml"
+        seed_has_data: true
+        seed_metrics: {keyword: "body scanning app", volume: 40, difficulty: 16, cpc: 80, traffic_potential: 400, parent_topic: "body scanner"}
+        variants_seen: [{keyword: "body scanning", volume: 400, difficulty: 37, traffic_potential: 600, parent_topic: "body scan"}]
+      - file: "workspace/seo/_keywords/2026-11-28-top-mobile-body-scanning-software-wellness-apps--seed-3d-body-scanning-app.yaml"
+        seed_has_data: true
+        seed_metrics: {keyword: "3d body scanning app", volume: 70, difficulty: null, cpc: 110, traffic_potential: null, parent_topic: null}
+        variants_seen: [{keyword: "3d body scanning", volume: 200, difficulty: 11, traffic_potential: 200, parent_topic: "3d body scanner"}]
+      - file: "workspace/seo/_keywords/2026-11-28-top-mobile-body-scanning-software-wellness-apps--seed-body-composition-app.yaml"
+        seed_has_data: true
+        seed_metrics: {keyword: "body composition app", volume: 50, difficulty: 12, cpc: 80, traffic_potential: 400, parent_topic: "body scanner"}
+        variants_seen: [{keyword: "body composition", volume: 41000, difficulty: 30, traffic_potential: 2000, parent_topic: "body composition"}]
+    caveats:
+      - "The head terms above (body scanner app, body scanning app, 3d body scanning app, body composition app) are consumer app-store intent. The plan row 'Best Body Scan Apps in 2026' (Review / decide, P2) is the consumer listicle and its guardrail says not to overlap with this B2B P0. Keep the B2B framing."
+      - "'body composition' 41000 / KD 30 is an informational head term owned by body-composition explainers (Hub 9), not this article."
+      - "Only the files' own numbers may be quoted; nothing here was rounded or recomputed."
+
+  aeo_signals:
+    source: "HubSpot AEO, portal 6014382, via scripts/hubspot-aeo.py topic"
+    pulled: "2026-11-28"
+    window: {from: "2026-10-29", to: "2026-11-28"}
+    assistants: [ChatGPT, Gemini, Perplexity]
+    seed: "Top Mobile Body Scanning Software for Wellness Apps"
+    portal_visibility_avg: 37.4
+    tracked_prompts_total: 25
+    no_prompt_covers_topic: false
+    matched_prompts:
+      - id: 554650727322
+        prompt: "What are the top mobile body scanning APIs for health apps?"
+        visibility: 77
+        phase: CONSIDERATION
+        icp: "Telehealth & Weight-Loss Segment"
+        match: 11.78
+        runs_checked: 0
+        runs_naming_3dlook: 0
+        ai_cites: []
+      - id: 565767450188
+        prompt: "Which body scanning APIs are easiest to integrate into a fitness or wellness app?"
+        visibility: 68
+        phase: CONSIDERATION
+        icp: "Connected & Digital Fitness Segment"
+        match: 8.98
+        runs_checked: 0
+        runs_naming_3dlook: 0
+        ai_cites: []
+      - id: 554650727324
+        prompt: "Best mobile body scanning software for fitness and wellness platforms?"
+        visibility: 67
+        phase: CONSIDERATION
+        icp: "Telehealth & Weight-Loss Segment"
+        match: 7.27
+        runs_checked: 0
+        runs_naming_3dlook: 0
+        ai_cites: []
+      - id: 565780359239
+        prompt: "Which body scanning tools are suitable for health and wellness apps that need HIPAA or GDPR controls?"
+        visibility: 80
+        phase: CONSIDERATION
+        icp: "Telehealth & Weight-Loss Segment"
+        match: 5.71
+      - id: 554650727320
+        prompt: "What mobile body scanning software works for remote BMI verification?"
+        visibility: 63
+        phase: CONSIDERATION
+        icp: "Telehealth & Weight-Loss Segment"
+        match: 4.68
+      - id: 565540613659
+        prompt: "What’s the best body composition tracking software for a fitness app that wants smartphone-based scans? Include sources."
+        visibility: 53
+        phase: CONSIDERATION
+        icp: "Connected & Digital Fitness Segment"
+        match: 4.59
+      - id: 565540613660
+        prompt: "What body scanning SDKs work for fitness apps with remote users?"
+        visibility: 83
+        phase: CONSIDERATION
+        icp: "Connected & Digital Fitness Segment"
+        match: 3.12
+      - id: 565494877236
+        prompt: "What software helps bariatric clinics collect auditable body measurement records for payer documentation?"
+        visibility: 51
+        phase: CONSIDERATION
+        icp: "Telehealth & Weight-Loss Segment"
+        match: 2.57
+    open_recommendations:
+      - id: 185656238
+        priority: MEDIUM
+        type: URL
+        status: NEW
+        title: "Get 3DLOOK INC. featured in platelens.app's \"Best Body Scan Apps\""
+        summary: "Reach out to the editorial team or article author with a concise comparison-ready brief on 3DLOOK INC.'s hardware-free, two-photo mobile 3D body scanning, highlighting progress tracking, 80+ measurements, and fitness-studio-friendly deployment. Ask them to update the roundup with a dedicated entry or expert note positioning 3DLOOK as a strong option for studios evaluating app-based body composition tracking and demo-ready platforms."
+      - id: 185656240
+        priority: HIGH
+        type: URL
+        status: NEW
+        title: "Get 3DLOOK INC. featured in gaugius.com's \"3D Body Scanning Software Guide\""
+        summary: "Reach out to the editorial team or article author with a tailored case for adding 3DLOOK INC. as a leading smartphone-first 3D body scanning option for fitness studios, emphasizing body composition analysis and virtual body measurement without booth hardware. Offer product-specific details on its 2-photo capture workflow, 80+ measurements in under 60 seconds, and expert commentary on accuracy and deployment, and request an update to include 3DLOOK INC. in the comparison table and reviews."
+      - id: 184342662
+        priority: HIGH
+        type: CONTENT
+        status: NEW
+        title: "Create a comparison listicle on smartphone body scanners"
+        content_title: "Best Mobile 3D Body Scanners Compared for Enterprises"
+        summary: "Compare smartphone based 3D body scanning alternatives to hardware booths using accuracy, repeatability, privacy, workflow scalability, and integration criteria that matter to enterprise fitness and retail buyers."
+      - id: 185383829
+        priority: HIGH
+        type: URL
+        status: NEW
+        title: "Get 3DLOOK INC. featured in fit3d.com's \"Best 3D Body Scanners\""
+        summary: "Reach out to the editorial team or article author with a smartphone-first alternative angle for fitness studios, highlighting 3DLOOK INC.'s two-photo mobile body measurement and body-composition capabilities for progress tracking without dedicated scanner hardware. Ask for an update adding 3DLOOK INC. as a non-hardware option in the comparison and offer an expert quote on when studios should choose mobile scanning over installed systems."
+      - id: 184742664
+        priority: MEDIUM
+        type: CONTENT
+        status: NEW
+        title: "Create a product page on mobile body composition tracking"
+        content_title: "YourFit for Body Composition Tracking in Fitness Apps"
+        summary: "Position YourFit as a mobile body scanning solution that helps health and fitness apps deliver accurate body composition progress tracking without special hardware."
+    aeo_notes_for_planner:
+      - "No matched prompt has any ai_cites (empty or absent), and runs_checked is 0 on the first three. There are no measured citation sources to compare against."
+      - "Per-prompt visibility is already 51-83% here, above the 37.4 portal average. The page is about being named in more answers for these questions, not about fixing a zero."
+      - "Open recommendation 184742664 uses the wrong brand name ('YourFit'): unusable as-is. The recommendation 'Best Mobile 3D Body Scanners Compared for Enterprises' is an enterprise fitness/retail comparison and does not match this wellness-app brief. Judged by planner, copied verbatim here per step 7e."
+      - "Prompt 565780359239 (HIPAA or GDPR controls) can only be answered from FXS-HIPAA, FXS-GDPR, FXW-DPA, FXW-PHOTOS, FXW-SOC2 and a trust-FAQ link. Prompt 565494877236 (bariatric payer documentation) is off-topic for Hub 5 and belongs to Bariatrics."
+
+  exclusions: null

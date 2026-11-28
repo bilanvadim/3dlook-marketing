@@ -1,0 +1,142 @@
+source: HubSpot AEO, portal 6014382, via scripts/hubspot-aeo.py topic
+pulled: '2026-11-28'
+window:
+  from: '2026-10-29'
+  to: '2026-11-28'
+assistants:
+- ChatGPT
+- Gemini
+- Perplexity
+seed: Top Mobile Body Scanning Software for Wellness Apps
+portal_visibility_avg: 37.4
+tracked_prompts_total: 25
+note: 'visibility = % of AI answers that name 3DLOOK. match = shared rare words with the topic, an ordering
+  hint only: judge relevance yourself. Prompt texts are raw buyer queries (they may say DEXA); canon wording
+  still applies in the article.'
+matched_prompts:
+- id: 554650727322
+  prompt: What are the top mobile body scanning APIs for health apps?
+  visibility: 77
+  phase: CONSIDERATION
+  icp: Telehealth & Weight-Loss Segment
+  match: 11.78
+  runs_checked: 0
+  runs_naming_3dlook: 0
+  ai_cites: []
+- id: 565767450188
+  prompt: Which body scanning APIs are easiest to integrate into a fitness or wellness app?
+  visibility: 68
+  phase: CONSIDERATION
+  icp: Connected & Digital Fitness Segment
+  match: 8.98
+  runs_checked: 0
+  runs_naming_3dlook: 0
+  ai_cites: []
+- id: 554650727324
+  prompt: Best mobile body scanning software for fitness and wellness platforms?
+  visibility: 67
+  phase: CONSIDERATION
+  icp: Telehealth & Weight-Loss Segment
+  match: 7.27
+  runs_checked: 0
+  runs_naming_3dlook: 0
+  ai_cites: []
+- id: 565780359239
+  prompt: Which body scanning tools are suitable for health and wellness apps that need HIPAA or GDPR
+    controls?
+  visibility: 80
+  phase: CONSIDERATION
+  icp: Telehealth & Weight-Loss Segment
+  match: 5.71
+- id: 554650727320
+  prompt: What mobile body scanning software works for remote BMI verification?
+  visibility: 63
+  phase: CONSIDERATION
+  icp: Telehealth & Weight-Loss Segment
+  match: 4.68
+- id: 565540613659
+  prompt: What’s the best body composition tracking software for a fitness app that wants smartphone-based
+    scans? Include sources.
+  visibility: 53
+  phase: CONSIDERATION
+  icp: Connected & Digital Fitness Segment
+  match: 4.59
+- id: 565540613660
+  prompt: What body scanning SDKs work for fitness apps with remote users?
+  visibility: 83
+  phase: CONSIDERATION
+  icp: Connected & Digital Fitness Segment
+  match: 3.12
+- id: 565494877236
+  prompt: What software helps bariatric clinics collect auditable body measurement records for payer documentation?
+  visibility: 51
+  phase: CONSIDERATION
+  icp: Telehealth & Weight-Loss Segment
+  match: 2.57
+no_prompt_covers_topic: false
+open_recommendations:
+- id: 185656238
+  priority: MEDIUM
+  type: URL
+  status: NEW
+  title: Get 3DLOOK INC. featured in platelens.app's "Best Body Scan Apps"
+  content_title: null
+  content_topic: null
+  summary: Reach out to the editorial team or article author with a concise comparison-ready brief on
+    3DLOOK INC.'s hardware-free, two-photo mobile 3D body scanning, highlighting progress tracking, 80+
+    measurements, and fitness-studio-friendly deployment. Ask them to update the roundup with a dedicated
+    entry or expert note positioning 3DLOOK as a strong option for studios evaluating app-based body composition
+    tracking and demo-ready platforms.
+  influencing_citations: []
+  match: 6.71
+- id: 185656240
+  priority: HIGH
+  type: URL
+  status: NEW
+  title: Get 3DLOOK INC. featured in gaugius.com's "3D Body Scanning Software Guide"
+  content_title: null
+  content_topic: null
+  summary: Reach out to the editorial team or article author with a tailored case for adding 3DLOOK INC.
+    as a leading smartphone-first 3D body scanning option for fitness studios, emphasizing body composition
+    analysis and virtual body measurement without booth hardware. Offer product-specific details on its
+    2-photo capture workflow, 80+ measurements in under 60 seconds, and expert commentary on accuracy
+    and deployment, and request an update to include 3DLOOK INC. in the comparison table and reviews.
+  influencing_citations: []
+  match: 5.46
+- id: 184342662
+  priority: HIGH
+  type: CONTENT
+  status: NEW
+  title: Create a comparison listicle on smartphone body scanners
+  content_title: Best Mobile 3D Body Scanners Compared for Enterprises
+  content_topic: null
+  summary: Compare smartphone based 3D body scanning alternatives to hardware booths using accuracy, repeatability,
+    privacy, workflow scalability, and integration criteria that matter to enterprise fitness and retail
+    buyers.
+  influencing_citations: []
+  match: 4.68
+- id: 185383829
+  priority: HIGH
+  type: URL
+  status: NEW
+  title: Get 3DLOOK INC. featured in fit3d.com's "Best 3D Body Scanners"
+  content_title: null
+  content_topic: null
+  summary: Reach out to the editorial team or article author with a smartphone-first alternative angle
+    for fitness studios, highlighting 3DLOOK INC.'s two-photo mobile body measurement and body-composition
+    capabilities for progress tracking without dedicated scanner hardware. Ask for an update adding 3DLOOK
+    INC. as a non-hardware option in the comparison and offer an expert quote on when studios should choose
+    mobile scanning over installed systems.
+  influencing_citations: []
+  match: 4.68
+- id: 184742664
+  priority: MEDIUM
+  type: CONTENT
+  status: NEW
+  title: Create a product page on mobile body composition tracking
+  content_title: YourFit for Body Composition Tracking in Fitness Apps
+  content_topic: null
+  summary: Position YourFit as a mobile body scanning solution that helps health and fitness apps deliver
+    accurate body composition progress tracking without special hardware.
+  influencing_citations: []
+  match: 4.53
