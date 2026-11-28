@@ -1,0 +1,470 @@
+context_pack:
+  created: 2026-11-28
+  product: fitxpress
+  track: seo
+  channel: blog
+  profile: company
+  slug: biometric-screening-what-it-measures-remote
+  objective: 'New P1 article, content plan v3.0 row «Biometric Screening: What It Measures, and Which Measurements Can Be Captured Remotely» (Hub 5 Wellness Platforms, Create net-new, P1). Informational owner of ''biometric screening'' (8,800 / KD 2 in Ahrefs today). Covers what a biometric screening measures, which of those can be captured remotely from a phone and which cannot, and where FitXpress fits for employer and wellness programs.'
+  target_agent: seo-planner
+  stable_sections_source: workspace/seo/_context-packs/_stable-fitxpress.yaml (rendered 2026-11-04), inserted verbatim
+  company_oneliner: 3DLOOK turns two smartphone photos into a 3D body model and 80+ body measurements in 45 seconds, via API and SDK.
+  product_summary: 'FitXpress is a mobile body-scanning and structured body-data capture layer. For this topic it is the body-measurement part of a biometric screening: waist from two photos, BMI calculated from height and weight, body composition as estimates. Blood tests are out of scope.
+
+    '
+  approved_claims:
+  - id: FXS-SPEED
+    text: Two photos (front + side); structured outputs in under 45 seconds.
+    source: proof-points.md, Speed table
+  - id: FXS-OUTPUTS
+    text: '80+ body measurements; body composition outputs: BMI, BMR, fat %, lean mass, fat mass, essential fat, beneficial fat.'
+    source: proof-points.md, Output coverage (формулировка строки 'Body composition outputs' дословно)
+    note: Всегда «80+ body measurements», никогда «80+ body metrics»; BMI/BMR/composition — calculated metrics/estimates, не measurements (terminology §2.13).
+  - id: FXS-DELIVERY
+    text: Delivered primarily via API/SDK integration directly into the customer's own product or interface; the FitXpress Admin Panel is an optional, complementary interface for monitoring and exporting results, for teams that do not want to build their own dashboard; it does not replace integration.
+    source: overview.md (API and SDK) + решение Вадима на чекпоинте 1 Telehealth Documentation, 2026-09-21
+    note: '«monitoring and exporting» — канон с 2026-09-23 (Вадим, Review 1 capture-quality FAQ, C11). Порядок ФИКСИРОВАН Вадимом 2026-09-21: API/SDK — главная история доставки, Admin Panel называется прямо («FitXpress Admin Panel», не «vendor console») и идёт вторым, как опция.'
+  - id: FXS-ACCURACY
+    text: 3DLOOK's measurement accuracy of approximately 96-97% across body metrics, with a typical absolute error of 1.5-2.0 cm per measurement, varying by body part
+    source: accuracy-formulations.md §1.1, verbatim из живой framework-статьи
+    note: 'SECONDARY: только если статья реально обсуждает точность. Никогда без условия (референс/популяция/протокол) и без ссылки на framework-статью из того же абзаца. Два бенчмарка (этот и ISO 8559 0.40 cm) не совмещаются в одном абзаце.'
+  - id: FXS-REPEAT
+    text: For most evaluated measurements, repeated scans showed typical scan-to-scan differences of less than 1 cm
+    source: accuracy-formulations.md §1.2
+    note: 'SECONDARY: для longitudinal/repeat-scan тем. Пишется «< 1 cm» / «below 1 cm», locked convention.'
+  - id: FXS-POPULATION
+    text: FitXpress was not specifically trained on data representing people with physical disabilities, and its measurement performance has not been established for this population. This matters when a disability affects the standard standing pose or capture sequence. In those cases, the program needs a documented alternative measurement path.
+    source: accuracy-formulations.md §5 «Population limitation»; апрув Вадима 2026-09-11
+    note: Третье предложение — для workflow-статей (§5 сам так говорит); в остальных берутся первые два. Цифр не несёт.
+  - id: FXS-HIPAA
+    text: FitXpress can support HIPAA-governed deployments where 3DLOOK acts as a business associate under an executed BAA, where applicable.
+    source: compliance.md §1, живой trust FAQ
+    note: 'Section-first: короткая заметка + ссылка на FAQ, ответы FAQ не пересказывать. «HIPAA compliant/certified» — hard fail детектора.'
+  - id: FXS-GDPR
+    text: In most enterprise deployments, the customer acts as the data controller and 3DLOOK acts as the data processor under GDPR.
+    source: compliance.md §2 — каноническое предложение, дословно
+    note: Не выбрасывать «the data»; хедж «In most enterprise deployments» не срезается.
+  - id: FXS-IDS
+    text: Scan records are associated with anonymized, randomly generated IDs; 3DLOOK cannot identify a specific individual from stored scan records.
+    source: compliance.md §4
+  - id: FXS-LIFECYCLE
+    text: 'Submitted data: front/side photos + gender + height + optional weight. Generated data: body measurements, weight/BMI-related outputs, body composition estimates, a 3D model, scan-to-scan comparison outputs. Technical data: capture-quality/pose-validation flags, clothing classification, face-obfuscation confirmation, processing logs with timestamps and request metadata.'
+    source: compliance.md §3
+  - id: FXS-RETENTION
+    text: Measurements, body composition data and 3D models are retained on an ongoing basis unless the customer agreement says otherwise; deletion is by scan identifier on the customer's request.
+    source: compliance.md §3/§4
+    note: '«Processed, not stored» — запрещено: выводы ХРАНЯТСЯ.'
+  - id: FXS-SCOPE
+    text: 'Supports: remote intake and body-measurement capture; body composition outputs and Body Progress comparisons; structured data collection for research protocols; structured intake and supporting documentation for customer-managed eligibility workflows; patient/member engagement. Does not independently determine: a diagnosis, treatment, medication recommendation, fitness for duty, employment eligibility, insurance eligibility, clinical-trial eligibility, or any other high-impact individual decision. Final decisions stay with the customer''s clinicians, underwriters or other designated decision-makers.'
+    source: compliance.md §7
+    note: Канонический boundary-блок («What FitXpress does not do», пункт 7 стандартной структуры about-me.md).
+  - id: FXS-MEDICAL
+    text: FitXpress is not a medical device.
+    source: compliance.md; решение Вадима 2026-09-11 (4-е состояние правила)
+    note: Формулируется прямо; «positioned as» про любой product/intended-use/регуляторный факт — hard fail.
+  - id: BIO-WAIST
+    text: FitXpress measures waist circumference from two photos (front and side).
+    source: content-plan.md Hub 5 row, boundary column; landing-map.md rule 7
+    note: No waist accuracy figure. The per-measurement numbers in proof-points.md (waist 2.14 cm, variance 0.89 cm) are technical-material only. Not for the article. Only varying by body part, via FXS-ACCURACY, if accuracy is discussed at all.
+  - id: BIO-BMI
+    text: BMI is calculated from height and weight.
+    source: landing-map.md rule 7
+    note: Any BMI or weight-verification mention links to the BMI verification page (/for-bmi-verification/ today). Do not mention Smart Scales here (coordinator 2026-11-28).
+  - id: BIO-COMP
+    text: Body composition comes as estimates.
+    source: landing-map.md rule 7; FXS-OUTPUTS terminology
+    note: Never 'measurements' for BMI, BMR or composition.
+  - id: BIO-OUT-OF-SCOPE
+    text: Blood pressure, cholesterol, glucose and other blood tests are out of scope for FitXpress. The article says so plainly.
+    source: landing-map.md rule 7; content-plan row boundary
+    note: Required statement. This is the 'which cannot be captured remotely from a phone' half of the topic. Do not hint that FitXpress could estimate them later.
+  - id: BIO-EMPLOYER-CALL
+    text: Incentive design for a wellness program is the employer's call, made with counsel.
+    source: landing-map.md rule 7; content-plan row boundary
+    note: No ADA, GINA, EEOC or HIPAA wellness-program compliance claim.
+  - id: BIO-NO-INTERPRET
+    text: FitXpress does not interpret results, assign health risk, or automate a reward or eligibility decision.
+    source: landing-map.md rule 7; audience.md §4 Don't; FXS-SCOPE
+    note: Employer's wellness program decides. Frame as 'supports review'.
+  - id: BIO-TRUST-FAQ
+    text: Privacy and compliance answers live in the Data Privacy, Security & Regulatory FAQ. The article gives a short note and a link (FXS-HIPAA / FXS-GDPR wording).
+    source: CLAUDE.md §12; compliance.md
+    note: Do not paraphrase FAQ answers.
+  claims_NOT_to_use_here:
+  - any blood-test, blood pressure, cholesterol, glucose or A1c capability, or any claim that a phone scan replaces a clinical screening
+  - ADA, GINA, EEOC or HIPAA wellness-program compliance, safe-harbor, 'compliant incentive design' or any 'meets wellness regulations' wording
+  - result interpretation, risk stratification, 'health risk score', 'pass/fail' of a screening, automated reward or eligibility decisions, employment screening
+  - per-measurement accuracy figures (waist 2.14, chest 0.60 and similar) and any accuracy number without its reference. Only accuracy-formulations.md wording, via FXS-ACCURACY or FXS-REPEAT
+  - '''95%+ repeatability consistency''. It is internal, and the old FX-004 is not publishable (publishable: false)'
+  - vendor choice and vendor lists (that is the P0 'Top Mobile Body Scanning Software for Wellness Apps') and named competitors
+  - pre-employment or fitness-for-duty screening (that is the occupational health intent)
+  - 'named customers or case numbers: none are approved for this topic'
+  - 'unsourced screening thresholds (BMI categories, waist cut-offs, BP, lipid, glucose numbers): see facts_needing_fetched_source'
+  banned_claims:
+  - most accurate body scanning / best-in-class (без конкретного бенчмарка)
+  - любая цифра точности, сведённая к одному универсальному числу без условия decision/reference/protocol/population/tolerance
+  - medical device / diagnostic / clinical assessment / dosing / prescribing recommendation / eligibility decisioning
+  - replaces DXA (also written DEXA), BIA, calibrated scales, or clinician review
+  - automated eligibility, underwriting, or fraud-detection claims
+  - guaranteed compliance / «makes you compliant» / guaranteed outcomes
+  - любое число не из approved_claims
+  - named competitor comparisons (Prism Labs, Bodygram, Size Stream и др.)
+  - HIPAA compliant / HIPAA certified / SOC 2 certified / FDA-cleared
+  - '«no personal identifiers» / «no personal data» — retired 2026-09-18: фото и измерения могут быть персональными данными'
+  - «processed, not stored» — выводы хранятся on an ongoing basis
+  - «FitXpress tracks each patient over time» → «the program compares scans it selects» / «scan-to-scan comparison»
+  - «95%+ repeatability consistency» — внутренняя цифра, НЕ публикуется
+  - any blood-test, blood pressure, cholesterol, glucose or A1c capability, or any claim that a phone scan replaces a clinical screening
+  - ADA, GINA, EEOC or HIPAA wellness-program compliance, safe-harbor, 'compliant incentive design' or any 'meets wellness regulations' wording
+  - result interpretation, risk stratification, 'health risk score', 'pass/fail' of a screening, automated reward or eligibility decisions, employment screening
+  - per-measurement accuracy figures (waist 2.14, chest 0.60 and similar) and any accuracy number without its reference. Only accuracy-formulations.md wording, via FXS-ACCURACY or FXS-REPEAT
+  - '''95%+ repeatability consistency''. It is internal, and the old FX-004 is not publishable (publishable: false)'
+  - vendor choice and vendor lists (that is the P0 'Top Mobile Body Scanning Software for Wellness Apps') and named competitors
+  - pre-employment or fitness-for-duty screening (that is the occupational health intent)
+  - 'named customers or case numbers: none are approved for this topic'
+  - 'unsourced screening thresholds (BMI categories, waist cut-offs, BP, lipid, glucose numbers): see facts_needing_fetched_source'
+  - 'Smart Scales / weight cross-check (canon inconsistency on the beta label between tech-spec.md and landing-map.md): not in this article'
+  banned_words:
+  - comprehensive
+  - delve
+  - disrupt
+  - groundbreaking
+  - harness
+  - leverage
+  - realm
+  - revolutionary
+  - robust
+  - seamless
+  - tapestry
+  - unparalleled
+  terminology: 'Механические запреты НЕ дублируются здесь (урок bans-card.py: 4 копии правил, исполняет одна). Писатель читает brand-assets/style-guides/hard-bans-card.md (generated, один экран, не может разойтись с детектором). Судейские строки — corrective negation, we/our, you, buyer/customer, ярлыки контент-плана в заголовках — остаются в terminology-guardrails.md за редактором.'
+  tone_base:
+  - calm, specific, evidence-led B2B (about-me.md); the reframe move как утверждение, не риторический вопрос (поправка 2026-09-11)
+  - предложения в среднем < 16 слов (article_lint gate 10); декларативно, конкретика над абстракцией
+  - честность про лимиты в одном дыхании с возможностями; actor framing (telehealth program, care team, clinic), не «you»-спам
+  - 'sensitive verticals (telehealth, GLP-1, insurance, occ health, clinical trials): ранняя scope note курсивом'
+  claims_discipline:
+  - 'NEVER: diagnose, make treatment/eligibility/clearance decisions, replace clinician/DXA/BIA/calibrated scale, guarantee compliance, auto-detect fraud.'
+  - 'Describe as: a mobile body-scanning solution; a structured body-data capture layer; a remote intake and documentation layer; a workflow-standardization tool; support for review, monitoring, documentation, and operational efficiency (about-me.md verbatim). FitXpress is not a medical device.'
+  tone_delta:
+    genre: 'Hub 5 informational explainer (TOFU / MOFU). Wellness is a softer vertical: audience.md says keep claims soft, no medical, diagnostic or clearance language.'
+    framing: 'Actor framing: employer, wellness program administrator, person being screened. ''Buyer'' only for procurement. ''Customer'' only for the contract or GDPR role. Keep the reframe move: the question is which parts of a screening are body measurements and which need a blood draw.'
+    early_scope_note: 'Italic scope note near the top: body measurements only, blood tests out of scope, no compliance or interpretation claims. FitXpress is not a medical device.'
+    market: US-led topic (UK about 150 searches). Write for a US employer program but do not declare location.
+    title_rule: 'Landing-map rule 3: title, H1 and meta title must not use ''remote biometric screening'' or ''at-home biometric screening'' (landing anchors). Take the informational form: ''what is…'', ''what it measures''.'
+  icp_context:
+    segment: Health Plans / Employer Wellness (Rewards Programs & Verification), icp-detail §4 = audience.md layer 4 Wellness Rewards Verification (employers & insurers)
+    buyer_persona: Head of Wellness / Benefits & Wellness Director / Director of Wellbeing; CHRO; Wellness Program Administrator; VP Population Health
+    pain_points:
+    - Manual wellness verification is an administrative burden; self-reported data is unreliable
+    - Onsite screening is hard to scale; hybrid and remote workforces complicate it
+    - Complicated verification lowers participation; slow verification weakens reward motivation
+    - Need audit-ready, standardized verification; fairness and trust in incentives; growing data governance and privacy scrutiny
+    hero_message: none in icp-detail for this segment
+    segment_hook: Remote, standardized, audit-ready verification; fraud-prevention support; higher participation; fairer, more consistent incentives across distributed populations. (audience.md §4)
+    do_not_say:
+    - Medical or diagnostic claims; implying the reward or eligibility decision is automated. Keep claims soft. (audience.md §4)
+    - 'Do not blur into GLP-1 clinical or occupational-health workflows. Connected fitness layer: no medical, diagnostic or clearance language (audience.md).'
+    kpis_for_framing: participation rate, check-in completion rate, disputes, cost per validated check-in (icp-detail §4)
+  content_strategy:
+    hub: 'Hub 5: Wellness Platforms'
+    cluster: Biometric screening
+    title_in_plan: 'Biometric Screening: What It Measures, and Which Measurements Can Be Captured Remotely'
+    intent: TOFU / MOFU
+    action_type: Create net-new
+    priority: P1
+    plan_synced: 2026-11-19 (Content Plan v 3.0, tab final)
+    existing_urls: []
+    cannibalization_guardrail: 'Does not overlap with the P0 listicle «Top Mobile Body Scanning Software for Wellness Apps» (vendor choice for apps; here: what a screening is and what can be captured remotely). Also keep off the Wellness Rewards Verification sub-hub (employer/insurer rewards workflow), the wellness hub ai-body-data-wellness-platforms (platform/app engagement), the P1 listicle Top Employee Rewards Platforms (vendor/category landscape), and occupational health pages (pre-employment, fitness-for-duty).'
+    recommendation: 'Article owns the informational query; the planned landing /fitxpress/for-wellness-programs/ owns the commercial ones (remote / at home biometric screening, biometric screening companies, onsite biometric screening as an alternative). Landing link in the first 30% of the text. Links: hub ai-body-data-wellness-platforms, wellness-rewards-verification-…, trust FAQ. US topic (UK almost none).'
+    plan_boundary_verbatim: 'FitXpress covers body measurements. Waist is measured from two photos, BMI is calculated from height and weight (weight cross-checked by Smart Scales, beta), body composition comes as estimates. Blood pressure, cholesterol, glucose and other blood tests are not covered, and this is stated plainly. No claims of ADA, GINA, EEOC or HIPAA compliance for wellness programs: incentive design is the employer''s call, made with counsel. Results are not interpreted, health risk is not assigned. «FitXpress is not a medical device.» Per-measurement accuracy figures are not published, only accuracy-formulations.md.'
+    demand_plan_sheet: biometric screening 8 600 / KD 3; what is a biometric screening 2 500 / KD 3; what is biometric screening 1 800 / KD 3; biometric screening meaning 500; biometric health screening 350; what is included in a biometric screening 90. UK almost none (150)
+    vertical_boundary: Wellness owns engagement, personalization, progress visibility, rewards, wellness apps, employee wellness, coaching (content-strategy-guidelines §9). Keep claims softer; avoid medical, diagnostic, clearance or clinical decisioning language. Landing-map rule 7 sets the biometric-screening boundary (Hub 5).
+    landing:
+      target_planned: '/fitxpress/for-wellness-programs/ (planned, NOT live: never link it)'
+      link_now: /fitxpress/for-connected-and-digital-fitness/ (live)
+      anchor_options:
+      - remote biometric screening
+      - at-home biometric screening
+      - body measurements for employee wellness programs
+      anchor_note: Anchor is one of these, lightly inflected, and reads as part of the sentence. The landing owns these keywords, so keep them out of title, H1 and meta.
+      link_placement: Down link and early CTA both within the first 30% of the body (they may be one element).
+      ctas: 'Two per article (blog-style-guide §5): early (first 30%) plus closing. Both go to /fitxpress/for-connected-and-digital-fitness/ and the closing button to its #form anchor (the landing has id=form, not #demo). Intent is TOFU/MOFU, so the demo ask stays soft.'
+      debt_line_for_open_items: 'Relink when /fitxpress/for-wellness-programs/ goes live: <anchor> → /fitxpress/for-connected-and-digital-fitness/'
+    internal_link_targets:
+      up: https://3dlook.ai/content-hub/ai-body-data-wellness-platforms/
+      sideways:
+      - https://3dlook.ai/content-hub/wellness-rewards-verification-employers-insurers-using-ai-3d-body-scanning/
+      - https://3dlook.ai/content-hub/occupational-health-screening-software/
+      - https://3dlook.ai/for-bmi-verification/
+      down: https://3dlook.ai/fitxpress/for-connected-and-digital-fitness/
+      trust:
+      - https://3dlook.ai/content-hub/mobile-body-scanning-accuracy/
+      - https://3dlook.ai/content-hub/fitxpress-data-privacy-security-regulatory-faq/
+    internal_link_targets_notes:
+      up: https://3dlook.ai/content-hub/ai-body-data-wellness-platforms/ (Hub 5 main hub, published 2026-09-14; not yet indexed on 09-21, check)
+      sideways:
+      - 'https://3dlook.ai/content-hub/wellness-rewards-verification-employers-insurers-using-ai-3d-body-scanning/ (employer/insurer sub-hub: link, do not duplicate)'
+      - https://3dlook.ai/content-hub/occupational-health-screening-software/ (only if it clarifies the different intent; one link at most)
+      - BMI verification feature page /for-bmi-verification/ (live today), required for any BMI or weight verification mention
+      - 'P0 listicle top-mobile-body-scanning-software-wellness-apps: link only after it is live (not live on 11-28)'
+      down: '/fitxpress/for-connected-and-digital-fitness/ (Link now for Hub 5; early link + closing CTA to #form)'
+      trust:
+      - https://3dlook.ai/content-hub/mobile-body-scanning-accuracy/
+      - https://3dlook.ai/content-hub/fitxpress-data-privacy-security-regulatory-faq/
+  published_inventory:
+    already_live: false
+    published_hub_articles:
+    - slug: ai-body-data-wellness-platforms
+      title: 'AI Body Data for Wellness Platforms: Progress Tracking, Personalization, and Engagement'
+      published: '2026-09-14'
+      role: hub
+    - slug: wellness-rewards-verification-employers-insurers-using-ai-3d-body-scanning
+      title: Wellness Rewards Verification
+      published: '2026-03-30'
+      role: employer/insurer sub-hub (sitemap lastmod 2026-09-14)
+    recently_published: []
+    recently_published_note: Stable section empty at render (2026-11-04). The inventory has no Hub 5 article in the last 30 days.
+    refresh_status: Nothing in the inventory on biometric screening. The only open Hub 5 P0 is the Top Mobile Body Scanning Software listicle (not live, not started on 11-19; a pack for it is dated 11-28).
+  live_slugs:
+  - mobile-body-scanning-patient-engagement
+  - the-potential-of-ai-in-telehealth
+  - ai-in-fitness-industry
+  - ai-body-data-health-hub
+  - clinical-trial-anthropometric-measurement-software-obesity-trials
+  - occupational-health-screening-software
+  - mobile-body-scanning-accuracy
+  - top-7-remote-body-composition-tools-glp-1-clinics
+  - online-pharmacy-bmi-verification-a-2026-compliance-guide
+  - glp-1-market
+  - bariatric-pre-qualification-mobile-3d-body-scanning
+  - remote-body-measurement-online-fitness-coaching
+  - ai-body-data-wellness-platforms
+  - fitxpress-data-privacy-security-regulatory-faq
+  - manual-vs-digital-intake-occupational-health-screening
+  facts_needing_fetched_source:
+    note: General knowledge only. Every number or threshold needs a primary source fetched with WebFetch (CDC, NIH/NHLBI, ADA, AHA or similar government/professional body). Do not invent. No source, no number.
+    items:
+    - what a typical employer biometric screening includes (height, weight, BMI, waist, blood pressure, cholesterol/lipids, glucose, sometimes A1c, nicotine) and how it is delivered (onsite, clinic, lab, at-home kit)
+    - BMI category cut-offs (CDC)
+    - waist circumference risk thresholds, and the measurement protocol (NIH/NHLBI or CDC)
+    - blood pressure categories (AHA / ACC)
+    - cholesterol/lipid and fasting glucose / A1c reference ranges (CDC, ADA)
+    - fasting requirement for lipids/glucose (if mentioned)
+    - 'any statement on how common employer biometric screening is (employer survey: KFF or similar)'
+    - 'any general statement on ADA / GINA / EEOC wellness rules. The article should NOT explain them: say it is the employer''s call with counsel. A generic pointer to the EEOC is allowed only if sourced.'
+    rule: Do not claim FitXpress replaces a screening or any of its components. 'DXA' not 'DEXA' (DXA (also written DEXA) only for a search term).
+  competitors_context: 'Context only, never named in the article. Prism Labs, Size Stream Health and Fit:match sell body-data SDKs to health and wellness. This article is informational and does not do vendor comparison, which belongs to the P0 listicle and is not allowed here.
+
+    '
+  keywords_raw:
+    source: ahrefs api v3 (keywords-explorer), country us
+    pulled: '2026-11-28'
+    files: workspace/seo/_keywords/2026-11-28-biometric-screening-what-it-measures-remote.yaml + --seed-remote-biometric-screening, --seed-biometric-screening-at-home, --seed-what-is-a-biometric-screening (the last not summarised here)
+    seed: biometric screening
+    seed_has_data: true
+    seed_metrics:
+      keyword: biometric screening
+      volume: 8800
+      difficulty: 2
+      cpc: 200
+      traffic_potential: 1800
+      parent_topic: biometric screening
+      intents: informational + commercial
+    variants:
+    - keyword: biometric screening
+      volume: 8800
+      difficulty: 2
+      cpc: 200
+      traffic_potential: 1800
+    idea_seed: biometric screening
+    ideas:
+    - keyword: what is a biometric screening
+      volume: 2500
+      difficulty: 2
+    - keyword: what is biometric screening
+      volume: 1800
+      difficulty: 4
+    - keyword: biometric screening near me
+      volume: 500
+      difficulty: 6
+    - keyword: biometric screening meaning
+      volume: 500
+      difficulty: 3
+    - keyword: whats a biometric screening
+      volume: 300
+      difficulty: 0
+    - keyword: biometric health screening
+      volume: 300
+      difficulty: 3
+    - keyword: onsite biometric screening
+      volume: 150
+      difficulty: 3
+    - keyword: what is a biometric health screening
+      volume: 150
+      difficulty: 2
+    - keyword: biometric screening appointment
+      volume: 150
+      difficulty: 1
+    - keyword: biometric screening form
+      volume: 150
+      difficulty: 0
+    - keyword: does a biometric screening test for drugs
+      volume: 100
+      difficulty: 0
+    - keyword: what's a biometric screening
+      volume: 100
+      difficulty: 3
+    - keyword: biometric screening results
+      volume: 100
+      difficulty: 0
+    - keyword: biometric screening cost
+      volume: 100
+      difficulty: 0
+    - keyword: where can i get a biometric screening
+      volume: 100
+      difficulty: 0
+    - keyword: company biometric screening
+      volume: 90
+      difficulty: 2
+    - keyword: biometric screening companies
+      volume: 90
+      difficulty: 2
+    - keyword: what is included in a biometric screening
+      volume: 90
+      difficulty: 4
+    - keyword: what does a biometric screening consist of
+      volume: 90
+      difficulty: 2
+    - keyword: biometric wellness screening
+      volume: 90
+      difficulty: 1
+    - keyword: at home biometric screening
+      volume: 80
+      difficulty: null
+    - keyword: what is a biometric screening test
+      volume: 60
+      difficulty: 3
+    - keyword: is a biometric screening the same as a physical
+      volume: 60
+      difficulty: 1
+    ideas_note: Ideas trimmed to this article's intent. The full list (38) also holds non-intent items (CBP/TSA/DHS/airport/immigration border screening, CVS/Quest/Minute Clinic branded, form PDFs); in the source file. Branded clinic and border/identity queries are a different meaning of the term.
+    seed_files:
+      remote_biometric_screening:
+        seed_has_data: false
+        note: The exact phrase has no measured demand. null/absent is no measurement, not zero.
+      biometric_screening_at_home:
+        seed_has_data: true
+        seed_volume: 0
+        note: volume 0 measured for the exact phrase. The parent keyword 'at home' (723000, KD 24) is unrelated. 'at home biometric screening' = 80 in the main file with difficulty null.
+    interpretation_rule: difficulty null = Ahrefs has no figure, not zero.
+  aeo_signals:
+    source: HubSpot AEO, portal 6014382, via scripts/hubspot-aeo.py topic
+    pulled: '2026-11-28'
+    window:
+      from: '2026-10-29'
+      to: '2026-11-28'
+    portal_visibility_avg: 37.4
+    tracked_prompts_total: 25
+    no_prompt_covers_topic: false
+    matched_prompts:
+    - id: 592927991844
+      prompt: How can employers run biometric screening remotely? Include tools.
+      visibility: 0
+      phase: CONSIDERATION
+      icp: Wellness Rewards Verification
+      match: 9.43
+      runs_checked: 0
+      runs_naming_3dlook: 0
+      ai_cites: []
+    - id: 565780359240
+      prompt: What body measurement tools minimize exposure of personal data during remote scans?
+      visibility: 26
+      phase: CONSIDERATION
+      icp: Telehealth & Weight-Loss Segment
+      match: 3.22
+      runs_checked: 0
+      runs_naming_3dlook: 0
+      ai_cites: []
+    - id: 565780364091
+      prompt: What are the best alternatives to DEXA scans for tracking body composition remotely?
+      visibility: 7
+      phase: AWARENESS
+      icp: Telehealth & Weight-Loss Segment
+      match: 2.87
+      runs_checked: 0
+      runs_naming_3dlook: 0
+      ai_cites: []
+    - id: 565495617300
+      prompt: How can a GLP-1 weight-loss clinic track patient body composition remotely? Include tools.
+      visibility: 23
+      phase: AWARENESS
+      icp: Telehealth & Weight-Loss Segment
+      match: 2.87
+    - id: 565494877237
+      prompt: Which tools can support remote body data collection before bariatric surgery consultations?
+      visibility: 37
+      phase: CONSIDERATION
+      icp: Telehealth & Weight-Loss Segment
+      match: 1.89
+    - id: 565540613660
+      prompt: What body scanning SDKs work for fitness apps with remote users?
+      visibility: 83
+      phase: CONSIDERATION
+      icp: Connected & Digital Fitness Segment
+      match: 1.89
+    - id: 554650727320
+      prompt: What mobile body scanning software works for remote BMI verification?
+      visibility: 63
+      phase: CONSIDERATION
+      icp: Telehealth & Weight-Loss Segment
+      match: 1.89
+    - id: 565767449918
+      prompt: What’s the difference between measurement accuracy and repeatability in AI body scanning?
+      visibility: 0
+      phase: AWARENESS
+      icp: Telehealth & Weight-Loss Segment
+      match: 1.33
+    open_recommendations:
+    - id: 184742668
+      priority: LOW
+      type: CONTENT
+      status: NEW
+      content_title: YourFit for Remote Biometric Screening
+      summary: Position YourFit as a smartphone based solution for employers that need remote biometric screening and wellness verification without special hardware.
+      match: 8.45
+    - id: 185656262
+      priority: LOW
+      type: CONTENT
+      status: NEW
+      content_title: Best Body Scanning Demos for Uniform Programs
+      match: 3.97
+    - id: 185154393
+      priority: HIGH
+      type: CONTENT
+      status: NEW
+      content_title: Mobile Tailor for Bariatric Pre-Auth Measurements
+      match: 3.22
+    - id: 185656261
+      priority: HIGH
+      type: CONTENT
+      status: NEW
+      content_title: Remote Bariatric Measurement Tools Compared
+      match: 3.22
+    - id: 185383869
+      priority: MEDIUM
+      type: CONTENT
+      status: NEW
+      content_title: Best Mobile Body Scan Platforms for GLP-1 Tracking
+      match: 1.89
+    planner_note: 'Only the first prompt (9.43, 0% visibility, 0 runs checked) is about this topic: ''How can employers run biometric screening remotely? Include tools.'' It is not a vendor-choice answer for this article. The rest are adjacent (BMI, DXA alternatives, SDKs, privacy) and the planner judges relevance. Prompts may say DEXA, but the article uses DXA (also written DEXA).'
+  examples:
+  - file: brand-assets/past-articles/blog/manual-vs-digital-intake-occupational-health-screening.md
+    performance: editor-final reference for sentence length (CLAUDE.md §15 rule 2)
+  - file: brand-assets/past-articles/blog/fitxpress-data-privacy-security-regulatory-faq.md
+    performance: canon for trust/privacy wording
+  exclusions: null
+  open_questions_for_coordinator:
+  - 'Whether P0 article top-mobile-body-scanning-software-wellness-apps is published before this one: if so, it is a sideways link. If not, leave the link out.'
+  - 'The CTA anchor for Hub 5 is #form on /fitxpress/for-connected-and-digital-fitness/. Confirm the page still has id=form at write time.'
+  - No source-vs-stable conflict found. Accuracy claims are optional here and the article may skip them.

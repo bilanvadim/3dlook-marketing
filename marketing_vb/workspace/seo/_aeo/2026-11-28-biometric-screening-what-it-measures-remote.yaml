@@ -1,0 +1,131 @@
+source: HubSpot AEO, portal 6014382, via scripts/hubspot-aeo.py topic
+pulled: '2026-11-28'
+window:
+  from: '2026-10-29'
+  to: '2026-11-28'
+assistants:
+- ChatGPT
+- Gemini
+- Perplexity
+seed: 'Biometric Screening: What It Measures, and Which Measurements Can Be Captured Remotely'
+portal_visibility_avg: 37.4
+tracked_prompts_total: 25
+note: 'visibility = % of AI answers that name 3DLOOK. match = shared rare words with the topic, an ordering
+  hint only: judge relevance yourself. Prompt texts are raw buyer queries (they may say DEXA); canon wording
+  still applies in the article.'
+matched_prompts:
+- id: 592927991844
+  prompt: How can employers run biometric screening remotely? Include tools.
+  visibility: 0
+  phase: CONSIDERATION
+  icp: Wellness Rewards Verification
+  match: 9.43
+  runs_checked: 0
+  runs_naming_3dlook: 0
+  ai_cites: []
+- id: 565780359240
+  prompt: What body measurement tools minimize exposure of personal data during remote scans?
+  visibility: 26
+  phase: CONSIDERATION
+  icp: Telehealth & Weight-Loss Segment
+  match: 3.22
+  runs_checked: 0
+  runs_naming_3dlook: 0
+  ai_cites: []
+- id: 565780364091
+  prompt: What are the best alternatives to DEXA scans for tracking body composition remotely?
+  visibility: 7
+  phase: AWARENESS
+  icp: Telehealth & Weight-Loss Segment
+  match: 2.87
+  runs_checked: 0
+  runs_naming_3dlook: 0
+  ai_cites: []
+- id: 565495617300
+  prompt: How can a GLP-1 weight-loss clinic track patient body composition remotely? Include tools.
+  visibility: 23
+  phase: AWARENESS
+  icp: Telehealth & Weight-Loss Segment
+  match: 2.87
+- id: 565494877237
+  prompt: Which tools can support remote body data collection before bariatric surgery consultations?
+  visibility: 37
+  phase: CONSIDERATION
+  icp: Telehealth & Weight-Loss Segment
+  match: 1.89
+- id: 565540613660
+  prompt: What body scanning SDKs work for fitness apps with remote users?
+  visibility: 83
+  phase: CONSIDERATION
+  icp: Connected & Digital Fitness Segment
+  match: 1.89
+- id: 554650727320
+  prompt: What mobile body scanning software works for remote BMI verification?
+  visibility: 63
+  phase: CONSIDERATION
+  icp: Telehealth & Weight-Loss Segment
+  match: 1.89
+- id: 565767449918
+  prompt: What’s the difference between measurement accuracy and repeatability in AI body scanning?
+  visibility: 0
+  phase: AWARENESS
+  icp: Telehealth & Weight-Loss Segment
+  match: 1.33
+no_prompt_covers_topic: false
+open_recommendations:
+- id: 184742668
+  priority: LOW
+  type: CONTENT
+  status: NEW
+  title: Create a product page on remote biometric screening
+  content_title: YourFit for Remote Biometric Screening
+  content_topic: null
+  summary: Position YourFit as a smartphone based solution for employers that need remote biometric screening
+    and wellness verification without special hardware.
+  influencing_citations: []
+  match: 8.45
+- id: 185656262
+  priority: LOW
+  type: CONTENT
+  status: NEW
+  title: Create a comparison listicle on body scanning demos
+  content_title: Best Body Scanning Demos for Uniform Programs
+  content_topic: null
+  summary: Compare body scanning tools that offer trials or live demos for uniform and made to measure
+    teams, emphasizing evaluation criteria, implementation fit, and clear differentiation from hardware
+    dependent alternatives.
+  influencing_citations: []
+  match: 3.97
+- id: 185154393
+  priority: HIGH
+  type: CONTENT
+  status: NEW
+  title: Create a product page on bariatric pre-auth measurements
+  content_title: Mobile Tailor for Bariatric Pre-Auth Measurements
+  content_topic: null
+  summary: Position Mobile Tailor as the smartphone based solution for automating remote body measurement
+    capture and reducing manual pre authorization work in bariatric surgery and weight loss programs.
+  influencing_citations: []
+  match: 3.22
+- id: 185656261
+  priority: HIGH
+  type: CONTENT
+  status: NEW
+  title: Create a comparison listicle on remote bariatric tools
+  content_title: Remote Bariatric Measurement Tools Compared
+  content_topic: null
+  summary: Compare remote measurement and body composition tools for bariatric programs and GLP 1 clinics
+    with clear decision criteria for pre auth, surgical readiness, and ongoing tracking.
+  influencing_citations: []
+  match: 3.22
+- id: 185383869
+  priority: MEDIUM
+  type: CONTENT
+  status: NEW
+  title: Create a comparison listicle on mobile body scanning
+  content_title: Best Mobile Body Scan Platforms for GLP-1 Tracking
+  content_topic: null
+  summary: Compare mobile body scanning platforms that support body composition progress tracking for
+    GLP-1 monitoring and remote weight loss programs with clear decision criteria for digital health teams.
+  influencing_citations: []
+  match: 1.89
