@@ -1,0 +1,39 @@
+{
+ "post_id": null,
+ "title": "What Is a Biometric Screening? What It Measures and What a Phone Can Capture",
+ "slug": "what-is-a-biometric-screening",
+ "category": "Blog",
+ "author": "Asselya Sekerova",
+ "description": "What a biometric screening measures, which parts a phone can capture at home, and which still need a cuff, a lab or a kit.",
+ "seo_title": "What Is a Biometric Screening? What It Measures | 3DLOOK",
+ "meta_description": "A biometric screening checks BMI, waist, blood pressure, cholesterol and glucose. Which parts a phone can capture, and which need a cuff or a blood sample.",
+ "focus_keyphrase": "biometric screening",
+ "featured": "what-is-a-biometric-screening-phone-cuff-kit.webp",
+ "images": [
+  {
+   "file": "what-is-a-biometric-screening-phone-cuff-kit.webp",
+   "alt": "Phone, blood pressure cuff and home blood test kit",
+   "title": "what is a biometric screening phone cuff kit"
+  },
+  {
+   "file": "biometric-screening-components-phone-cuff-blood-sample.webp",
+   "alt": "Biometric screening components by collection channel",
+   "title": "biometric screening components phone cuff blood sample"
+  },
+  {
+   "file": "biometric-screening-waist-bmi-body-fat-phone.webp",
+   "alt": "Waist measured, BMI calculated, body fat estimated on a 3D model",
+   "title": "biometric screening waist bmi body fat phone"
+  },
+  {
+   "file": "hybrid-biometric-screening-five-steps.webp",
+   "alt": "Five steps of a hybrid biometric screening",
+   "title": "hybrid biometric screening five steps"
+  }
+ ],
+ "faq_questions": [
+  "Is a biometric screening the same as a physical?",
+  "Does a biometric screening test for drugs?",
+  "How accurate are body measurements taken from phone photos?"
+ ]
+}
