@@ -1,0 +1,136 @@
+source: HubSpot AEO, portal 6014382, via scripts/hubspot-aeo.py topic
+pulled: '2026-11-28'
+window:
+  from: '2026-10-29'
+  to: '2026-11-28'
+assistants:
+- ChatGPT
+- Gemini
+- Perplexity
+seed: What Different Body Fat Percentages Look Like
+portal_visibility_avg: 37.4
+tracked_prompts_total: 25
+note: 'visibility = % of AI answers that name 3DLOOK. match = shared rare words with the topic, an ordering
+  hint only: judge relevance yourself. Prompt texts are raw buyer queries (they may say DEXA); canon wording
+  still applies in the article.'
+matched_prompts:
+- id: 565767451768
+  prompt: Which body scanning tools offer trials or demos?
+  visibility: 41
+  phase: EVALUATION
+  icp: Telehealth & Weight-Loss Segment
+  match: 0.39
+  runs_checked: 0
+  runs_naming_3dlook: 0
+  ai_cites: []
+- id: 565780359239
+  prompt: Which body scanning tools are suitable for health and wellness apps that need HIPAA or GDPR
+    controls?
+  visibility: 80
+  phase: CONSIDERATION
+  icp: Telehealth & Weight-Loss Segment
+  match: 0.39
+  runs_checked: 0
+  runs_naming_3dlook: 0
+  ai_cites: []
+- id: 565780359240
+  prompt: What body measurement tools minimize exposure of personal data during remote scans?
+  visibility: 26
+  phase: CONSIDERATION
+  icp: Telehealth & Weight-Loss Segment
+  match: 0.39
+  runs_checked: 0
+  runs_naming_3dlook: 0
+  ai_cites: []
+- id: 565494878373
+  prompt: Which body scanning tools support high-volume scan workflows for enterprise customers?
+  visibility: 46
+  phase: CONSIDERATION
+  icp: Telehealth & Weight-Loss Segment
+  match: 0.39
+- id: 565767450188
+  prompt: Which body scanning APIs are easiest to integrate into a fitness or wellness app?
+  visibility: 68
+  phase: CONSIDERATION
+  icp: Connected & Digital Fitness Segment
+  match: 0.39
+- id: 565767449916
+  prompt: What affects the accuracy of two-photo body scanning tools?
+  visibility: 1
+  phase: AWARENESS
+  icp: Telehealth & Weight-Loss Segment
+  match: 0.39
+- id: 565767449918
+  prompt: What’s the difference between measurement accuracy and repeatability in AI body scanning?
+  visibility: 0
+  phase: AWARENESS
+  icp: Telehealth & Weight-Loss Segment
+  match: 0.39
+- id: 565767449917
+  prompt: How should businesses evaluate body scanning accuracy before choosing a vendor?
+  visibility: 0
+  phase: AWARENESS
+  icp: Telehealth & Weight-Loss Segment
+  match: 0.39
+no_prompt_covers_topic: false
+open_recommendations:
+- id: 183469677
+  priority: MEDIUM
+  type: TECHNICAL
+  status: NEW
+  title: Use descriptive image filenames
+  content_title: null
+  content_topic: null
+  summary: Images saved with generic filenames like IMG_1234.jpg or screenshot.png tell AI search engines
+    nothing about what they show. Rename image files to describe their content (for example, running-shoes-review.jpg)
+    so answer engines can understand your images and surface them in responses.
+  influencing_citations: []
+  match: 2.87
+- id: 183469683
+  priority: MEDIUM
+  type: TECHNICAL
+  status: NEW
+  title: Put your headings in a logical order
+  content_title: null
+  content_topic: null
+  summary: Headings label the sections of a page and are ranked by level (H1 for the main title, then
+    H2, H3, and so on). Skipping a level, like jumping from an H1 straight to an H3, makes it harder for
+    AI search engines to follow your content's structure. Keep headings in order (H1, then H2, then H3)
+    so answer engines can parse and cite your sections.
+  influencing_citations: []
+  match: 2.87
+- id: 183469684
+  priority: MEDIUM
+  type: TECHNICAL
+  status: NEW
+  title: Break content into clear sections like FAQs, key takeaways, and how-to steps
+  content_title: null
+  content_topic: null
+  summary: Pages that run as one long block of text give AI search engines few distinct answers to cite.
+    Add clearly labeled sections, such as Key Takeaways, an FAQ, or step-by-step instructions, so answer
+    engines can extract and present specific answers from your page.
+  influencing_citations: []
+  match: 2.87
+- id: 184342662
+  priority: HIGH
+  type: CONTENT
+  status: NEW
+  title: Create a comparison listicle on smartphone body scanners
+  content_title: Best Mobile 3D Body Scanners Compared for Enterprises
+  content_topic: null
+  summary: Compare smartphone based 3D body scanning alternatives to hardware booths using accuracy, repeatability,
+    privacy, workflow scalability, and integration criteria that matter to enterprise fitness and retail
+    buyers.
+  influencing_citations: []
+  match: 0.39
+- id: 185154393
+  priority: HIGH
+  type: CONTENT
+  status: NEW
+  title: Create a product page on bariatric pre-auth measurements
+  content_title: Mobile Tailor for Bariatric Pre-Auth Measurements
+  content_topic: null
+  summary: Position Mobile Tailor as the smartphone based solution for automating remote body measurement
+    capture and reducing manual pre authorization work in bariatric surgery and weight loss programs.
+  influencing_citations: []
+  match: 0.39

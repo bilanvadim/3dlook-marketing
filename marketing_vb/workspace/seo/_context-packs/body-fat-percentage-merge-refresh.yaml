@@ -1,0 +1,393 @@
+context_pack:
+  created: 2026-11-28
+  product: fitxpress
+  track: seo
+  channel: blog
+  profile: company
+  slug: body-fat-percentage-merge-refresh
+  target_agent: seo-planner
+  objective: >-
+    Refresh / expand + merge IN PLACE (content plan v3.0, Hub 9, P1). Live article
+    /content-hub/body-fat-percentage-men-women-ai-3d-scanning-goals/ becomes
+    "What Different Body Fat Percentages Look Like" (new H1 and post title per the row; URL and slug unchanged,
+    published date 2026-02-27, byline Asselya Sekerova) and absorbs what is worth keeping from the 301-redirected
+    /content-hub/body-fat-percentage/ (redirect live 2026-11-28, one hop). Educational/visual intent (men and women at
+    10/12/15/20/25/30%+ body fat). FitXpress block in the first 30% per the Hub 9 rule.
+  main_input: workspace/seo/articles/body-fat-percentage-merge-refresh/refresh-gap-analysis.md
+  other_inputs:
+    - workspace/seo/articles/body-fat-percentage-merge-refresh/published-live-2026-11-28.md
+    - workspace/seo/articles/body-fat-percentage-merge-refresh/merged-source-body-fat-percentage-old-2026-11-28.md
+
+  # ---- STABLE sections, verbatim from _stable-fitxpress.yaml (rendered 2026-11-04) ----
+  company_oneliner: "3DLOOK turns two smartphone photos into a 3D body model and 80+ body measurements in 45 seconds, via API and SDK."
+
+  approved_claims:
+    # 13 stable claims, verbatim
+    - id: FXS-SPEED
+      text: "Two photos (front + side); structured outputs in under 45 seconds."
+      source: "proof-points.md, Speed table"
+    - id: FXS-OUTPUTS
+      text: "80+ body measurements; body composition outputs: BMI, BMR, fat %, lean mass, fat mass, essential fat, beneficial fat."
+      source: "proof-points.md, Output coverage (формулировка строки 'Body composition outputs' дословно)"
+      note: "Всегда «80+ body measurements», никогда «80+ body metrics»; BMI/BMR/composition — calculated metrics/estimates, не measurements (terminology §2.13). TOPIC NOTE: this stable text contains the term 'essential fat' (a FitXpress output name). If it is quoted in the article, article_lint's superseded gate will fire; list outputs as 'BMI, BMR, fat %, lean mass, fat mass' or flag it. Visceral fat is NOT an output."
+    - id: FXS-DELIVERY
+      text: "Delivered primarily via API/SDK integration directly into the customer's own product or interface; the FitXpress Admin Panel is an optional, complementary interface for monitoring and exporting results, for teams that do not want to build their own dashboard; it does not replace integration."
+      source: "overview.md (API and SDK) + решение Вадима на чекпоинте 1 Telehealth Documentation, 2026-09-21"
+      note: "«monitoring and exporting» — канон с 2026-09-23 (Вадим, Review 1 capture-quality FAQ, C11). Порядок ФИКСИРОВАН Вадимом 2026-09-21: API/SDK — главная история доставки, Admin Panel называется прямо («FitXpress Admin Panel», не «vendor console») и идёт вторым, как опция."
+    - id: FXS-ACCURACY
+      text: "3DLOOK's measurement accuracy of approximately 96-97% across body metrics, with a typical absolute error of 1.5-2.0 cm per measurement, varying by body part"
+      source: "accuracy-formulations.md §1.1, verbatim из живой framework-статьи"
+      note: "SECONDARY: только если статья реально обсуждает точность. Никогда без условия (референс/популяция/протокол) и без ссылки на framework-статью из того же абзаца. Два бенчмарка (этот и ISO 8559 0.40 cm) не совмещаются в одном абзаце. TOPIC NOTE: this is body-MEASUREMENT accuracy vs pattern-maker. It must NOT be applied to body fat %. Default for this page: do not quote it at all, link mobile-body-scanning-accuracy."
+    - id: FXS-REPEAT
+      text: "For most evaluated measurements, repeated scans showed typical scan-to-scan differences of less than 1 cm"
+      source: "accuracy-formulations.md §1.2"
+      note: "SECONDARY: для longitudinal/repeat-scan тем. Пишется «< 1 cm» / «below 1 cm», locked convention. TOPIC NOTE: about measurements, not body fat %. Optional, only with the framework link."
+    - id: FXS-POPULATION
+      text: "FitXpress was not specifically trained on data representing people with physical disabilities, and its measurement performance has not been established for this population. This matters when a disability affects the standard standing pose or capture sequence. In those cases, the program needs a documented alternative measurement path."
+      source: "accuracy-formulations.md §5 «Population limitation»; апрув Вадима 2026-09-11"
+      note: "Третье предложение — для workflow-статей (§5 сам так говорит); в остальных берутся первые два. Цифр не несёт."
+    - id: FXS-HIPAA
+      text: "FitXpress can support HIPAA-governed deployments where 3DLOOK acts as a business associate under an executed BAA, where applicable."
+      source: "compliance.md §1, живой trust FAQ"
+      note: "Section-first: короткая заметка + ссылка на FAQ, ответы FAQ не пересказывать. «HIPAA compliant/certified» — hard fail детектора. TOPIC NOTE: consumer educational page, so the planner may omit it entirely."
+    - id: FXS-GDPR
+      text: "In most enterprise deployments, the customer acts as the data controller and 3DLOOK acts as the data processor under GDPR."
+      source: "compliance.md §2 — каноническое предложение, дословно"
+      note: "Не выбрасывать «the data»; хедж «In most enterprise deployments» не срезается."
+    - id: FXS-IDS
+      text: "Scan records are associated with anonymized, randomly generated IDs; 3DLOOK cannot identify a specific individual from stored scan records."
+      source: "compliance.md §4"
+    - id: FXS-LIFECYCLE
+      text: "Submitted data: front/side photos + gender + height + optional weight. Generated data: body measurements, weight/BMI-related outputs, body composition estimates, a 3D model, scan-to-scan comparison outputs. Technical data: capture-quality/pose-validation flags, clothing classification, face-obfuscation confirmation, processing logs with timestamps and request metadata."
+      source: "compliance.md §3"
+    - id: FXS-RETENTION
+      text: "Measurements, body composition data and 3D models are retained on an ongoing basis unless the customer agreement says otherwise; deletion is by scan identifier on the customer's request."
+      source: "compliance.md §3/§4"
+      note: "«Processed, not stored» — запрещено: выводы ХРАНЯТСЯ."
+    - id: FXS-SCOPE
+      text: "Supports: remote intake and body-measurement capture; body composition outputs and Body Progress comparisons; structured data collection for research protocols; structured intake and supporting documentation for customer-managed eligibility workflows; patient/member engagement. Does not independently determine: a diagnosis, treatment, medication recommendation, fitness for duty, employment eligibility, insurance eligibility, clinical-trial eligibility, or any other high-impact individual decision. Final decisions stay with the customer's clinicians, underwriters or other designated decision-makers."
+      source: "compliance.md §7"
+      note: "Канонический boundary-блок («What FitXpress does not do», пункт 7 стандартной структуры about-me.md)."
+    - id: FXS-MEDICAL
+      text: "FitXpress is not a medical device."
+      source: "compliance.md; решение Вадима 2026-09-11 (4-е состояние правила)"
+      note: "Формулируется прямо; «positioned as» про любой product/intended-use/регуляторный факт — hard fail."
+    # ---- TOPIC claims (gate 3 reads only this key) ----
+    - id: BF-001
+      text: "BMI is a calculated metric from weight and height. It cannot separate fat mass from lean mass, so people with different body compositions can share a BMI category."
+      source: "Romero-Corral et al., Accuracy of body mass index in diagnosing obesity in the adult general population, Int J Obes 2008, PMC2877506 (already cited on the live page; re-check wording at the source before publish)"
+      note: "No number attached. Link the paper with an anchor that carries the meaning."
+    - id: BF-002
+      text: "Body fat percentage is fat mass divided by total body mass."
+      source: "definition; fixes the live page's wrong 'fat-to-lean mass ratio'"
+      note: "No source needed beyond the definition. Do not write 'fat-to-lean ratio'."
+    - id: BF-003
+      text: "A FitXpress body composition output is an estimate. Each avatar label in the article reads as that scan's estimated body fat, not a target body fat percentage."
+      source: "tech-spec.md (target-weight visualization is a 3D model at a goal WEIGHT, not at a body fat %); Vadim decision #2, 2026-11-28"
+    - id: BF-004
+      text: "A 3D model from two smartphone photos shows one body's shape at one estimated body fat level and can be compared scan to scan (Body Progress compares two scans the program selects)."
+      source: "compliance.md (Body Progress; 3DLOOK does not track individuals); FXS-SCOPE"
+      note: "Describe photo galleries by category only; never name BodySpec, InBody or other competitors (default). Vadim may license a name."
+    - id: BF-005
+      text: "ACE Percent Body Fat Norms for Men and Women (Description / Women / Men): Essential Fat 10-13% / 2-5%; Athletes 14-20% / 6-13%; Fitness 21-24% / 14-17%; Acceptable 25-31% / 18-24%; Obesity >32% / >25%."
+      source: "American Council on Exercise (ACE), Percent Body Fat Calculator page, table «Percent Body Fat Norms for Men and Women». The live URL now redirects to an index; archived copy https://web.archive.org/web/20221231003701/https://www.acefitness.org/resources/everyone/tools-calculators/percent-body-fat-calculator/ (fetched by the coordinator 2026-11-28, ranges copied verbatim). ACE's 2018 LeanScreen research summary repeats the obesity thresholds (women 32% or higher, men 25% or higher)."
+      note: "Copy the ranges verbatim (hyphens; '>32%' / '>25%' as the source writes them). The row label 'Essential Fat' trips the superseded-terms lint: relabel it 'Minimum for basic body function'. 'Acceptable' is ACE's word: keep it, do not rename it 'healthy' or 'average'. Label the table a fitness reference chart, not clinical thresholds; never apply 'Obesity' to a person, a level description or a figure."
+    - id: BF-007
+      text: "Hedged visual descriptions of typical appearance at approximate body fat levels (men about 10% to 30% and above, women about 15% to 35% and above), and a hypothetical same-weight example (three men of the same weight at about 30%, 25% and 15% body fat). Illustrations of typical appearance; they are not thresholds, targets or health categories. Height, frame, muscle mass, fat distribution and age change how a level looks."
+      source: "Editorial description, licensed by the pack's tone_topic_adjustments (hedged visual descriptions); the same-weight example is the merged article's hypothetical, renumbered to match 2025/08/body_fat_1.jpg (30/25/15). Added by the coordinator 2026-11-28 from plan-audit §D8."
+      note: "Use typically / often / usually. No chart category per level, no 'healthy', 'ideal' or 'obese'. Levels must match the H3s and the short answer exactly."
+    - id: BF-008
+      text: "The 3D figures made for this article are illustrative models, not scans of real people and not FitXpress output. Each figure's level is approximate: it was set so that the US Navy tape-measure estimate from the figure's own neck, waist, hip and height matches the label."
+      source: "Coordinator 2026-11-28 (Vadim: «зроби для боди фет сам зображення»): figures built from the MakeHuman base mesh and macro targets (CC0 1.0), parameters solved per level against the US Navy circumference formula; generator in workspace/seo/articles/body-fat-percentage-merge-refresh/images/src/."
+      note: "Every caption of these figures says illustrative / not a scan. Never caption them 'FitXpress 3D model' or 'estimated by FitXpress'. The US Navy sentence goes in one caption or a short note, not every caption. banner_1.webp (four women, FitXpress models) keeps BF-003."
+    - id: BF-006
+      text: "Different readings of the same person can differ by method and conditions, for example hydration before a bioelectrical impedance analysis (BIA) scale or technician technique with calipers."
+      source: "old article, qualitative point only; the British Heart Foundation link was missing, so cite no number and no named organisation unless a primary source is fetched"
+      note: "1-2 sentences inside 'how to estimate your own', then link how-to-measure-body-composition. DXA (also written DEXA) at first use."
+
+  banned_claims:
+    # stable
+    - "most accurate body scanning / best-in-class (без конкретного бенчмарка)"
+    - "любая цифра точности, сведённая к одному универсальному числу без условия decision/reference/protocol/population/tolerance"
+    - "medical device / diagnostic / clinical assessment / dosing / prescribing recommendation / eligibility decisioning"
+    - "replaces DXA (also written DEXA), BIA, calibrated scales, or clinician review"
+    - "automated eligibility, underwriting, or fraud-detection claims"
+    - "guaranteed compliance / «makes you compliant» / guaranteed outcomes"
+    - "любое число не из approved_claims"
+    - "named competitor comparisons (Prism Labs, Bodygram, Size Stream и др.); also do not name BodySpec or InBody in the text (default)"
+    - "HIPAA compliant / HIPAA certified / SOC 2 certified / FDA-cleared"
+    - "«no personal identifiers» / «no personal data» — retired 2026-09-18"
+    - "«processed, not stored» — выводы хранятся on an ongoing basis"
+    - "«FitXpress tracks each patient over time» → «scan-to-scan comparison»"
+    - "«95%+ repeatability consistency» — внутренняя цифра, НЕ публикуется"
+    # topic: every live-page defect from the gap analysis §2-§3
+    - "visceral fat: FitXpress does not estimate visceral fat; no 'high visceral fat ratio', no 'reveal the true body types hidden beneath the surface'"
+    - "'definitive body fat percentage' / 'definitive answer' / 'accurately determining' / 'instant determination of whether healthy or obese'"
+    - "'clinical accuracy' / 'professional-grade accuracy' / 'high-fidelity metabolic data' / 'highly accurate' / 'precise' / 'more accurate definition of health' (also not in image text or alt: the 'YOUR TOOL FOR PRECISE BODY FAT' banner_2.webp is retired)"
+    - "'vital early-warning system for clinical concerns'; any diagnosis-like or obesity/underweight classification framing for a person"
+    - "'less than a minute' / 'under 30 seconds' (canon: under 45 seconds from the photos to structured results)"
+    - "96-97% (or any FXS-ACCURACY figure) applied to body fat percentage; no accuracy figure for body fat exists in canon. Accuracy questions go to mobile-body-scanning-accuracy (link, quote nothing)"
+    - "'variability of 3–8%' BIA vs DXA: the linked PMID 15086864 is about childhood obesity classification; do not reuse the number or the citation"
+    - "citation PMID 18444705 under the anchor 'body fat percentage pictures' (it is a media/body-image meta-analysis); at most it may support a sentence about comparison images and body image, with an honest anchor"
+    - "'fat-to-lean mass ratio' as the definition of body fat %; 'BMI — a simple weight-to-height ratio' (BMI is weight / height squared; no em dash)"
+    - "'objectively obsolete', 'outperforms traditional observation', 'transformational', 'dramatically increases program adherence', 'significantly reduces churn', 'ensuring every client stays within a normal range', 'profound', 'fundamentally transforms', 'eliminates the logistical disadvantages', 'validate actual physiological changes', 'robust comparison', 'foster', 'Utilizing'"
+    - "'clinical benchmarks' for the fitness chart; 'maps clients' 3D avatars over time against clinical benchmarks'"
+    - "'ideal body fat percentage to achieve their target look safely and effectively' (prescriptive health claim)"
+    - "'It may undermine specialists' professional authority' (presumed reaction); five corrective 'rather than' constructions"
+    - "old article ranges 'healthy 18-28% women / 10-20% men' and 'high body fat above 25% women / 20% men': they contradict the chart; one number everywhere, only from the sourced chart"
+    - "old article: 'nearly 50% of new gym members quit within six months', '71.4%' retention, '$124.7 billion ... $202.78 billion by 2030', '46% of millennials ... 54%' (vendor blogs); '1-2% body fat reduction per month'; device costs ($25-200 scales, $10-50 calipers, $100-300 DXA); 'breakthrough', 'comprehensive', 'unparalleled', '3DLook' spelling, 'DEXA' as our own spelling"
+    - "Mayo Clinic Proceedings quote and British Heart Foundation hydration advice unless the wording is verified at the primary link; WHtR > 0.5 and WHR 0.90/0.85 (methods hub territory)"
+    - "ACE-like chart ranges from memory: only ranges copied from the fetched primary source (BF-005)"
+    - "any avatar label implying a TARGET body fat % (our model renders a target weight, not a target body fat %)"
+    - "broken citations: any anchor whose source does not support the sentence; B2B/practitioner framing ('wellness practitioners', 'B2B providers', 'outlier clients', premium pricing, churn) in the educational sections"
+    - "sitewide footer 'HIPAA Compliant' logo alt: out of scope for this article (coordinator reports it separately); do not copy it into the article"
+
+  claims_NOT_to_use_here:
+    - "FXS-ACCURACY / FXS-REPEAT figures for body fat; mobile-body-scanning-accuracy owns accuracy"
+    - "FXS-HIPAA / GDPR / retention: consumer educational page; privacy FAQ link at most"
+    - "UK Meds / Yazen / customer counts: not relevant to a TOFU visual page"
+    - "eBook (GLP-1/telehealth) block: off-topic, drop it (the plan does not name it)"
+
+  banned_words:
+    - comprehensive
+    - delve
+    - disrupt
+    - groundbreaking
+    - harness
+    - leverage
+    - realm
+    - revolutionary
+    - robust
+    - seamless
+    - tapestry
+    - unparalleled
+    # live-page extras that must not survive (CLAUDE.md §6 / reserved words)
+    - utilize
+    - validate / validated
+    - revolutionizing
+    - independent / third-party / peer-reviewed
+
+  terminology: "Механические запреты НЕ дублируются здесь (урок bans-card.py: 4 копии правил, исполняет одна). Писатель читает brand-assets/style-guides/hard-bans-card.md (generated, один экран, не может разойтись с детектором). Судейские строки — corrective negation, we/our, you, buyer/customer, ярлыки контент-плана в заголовках — остаются в terminology-guardrails.md за редактором."
+
+  tone_base:
+    - "calm, specific, evidence-led B2B (about-me.md); the reframe move как утверждение, не риторический вопрос (поправка 2026-09-11)"
+    - "предложения в среднем < 16 слов (article_lint gate 10); декларативно, конкретика над абстракцией"
+    - "честность про лимиты в одном дыхании с возможностями; actor framing (telehealth program, care team, clinic), не «you»-спам"
+    - "sensitive verticals (telehealth, GLP-1, insurance, occ health, clinical trials): ранняя scope note курсивом"
+  tone_topic_adjustments:
+    - "Neutral educational voice for a consumer searcher ('what does 15% body fat look like'). No 'you' in the educational sections and no practitioner/B2B framing. App and program owners are routed through the FitXpress block."
+    - "Hedged visual descriptions ('typically', 'often'); height, frame, muscle mass, fat distribution and age change how the same percentage looks."
+    - "Respectful body-image / eating-disorder line stays in the shortened disclaimer. Disclaimer is NOT an H3 under an unrelated H2 and does not say 'this article'; it includes 'FitXpress is not a medical device.'"
+    - "H2/H3 in sentence case (live page has 10 Title Case headings, a detector hard fail). Heading order H1 > H2 > H3 with no skips; chart caption as a real caption, not bold italic text."
+    - "Sentence-length gate: mean <= 16 words, <= 6% over 25, at most one over 35 (live page is 20.4 / 28% / 3). Length target 2,000-2,600 words; chart and first avatars within the first screen or two."
+
+  claims_discipline:
+    - "NEVER: diagnose, make treatment/eligibility/clearance decisions, replace clinician/DXA/BIA/calibrated scale, guarantee compliance, auto-detect fraud."
+    - "Describe as: a mobile body-scanning solution; a structured body-data capture layer; a remote intake and documentation layer; a workflow-standardization tool; support for review, monitoring, documentation, and operational efficiency (about-me.md verbatim). FitXpress is not a medical device."
+  accuracy_framing:
+    - "Never reduce accuracy to one universal number. No body-fat accuracy figure exists in canon, so this page quotes none."
+    - "Body composition, BMI and BMR are calculated metrics or estimates, not measurements (terminology §2.13)."
+    - "DXA, not DEXA; write 'DXA (also written DEXA)' at first use."
+
+  live_slugs:
+    - mobile-body-scanning-patient-engagement
+    - the-potential-of-ai-in-telehealth
+    - ai-in-fitness-industry
+    - ai-body-data-health-hub
+    - clinical-trial-anthropometric-measurement-software-obesity-trials
+    - occupational-health-screening-software
+    - mobile-body-scanning-accuracy
+    - top-7-remote-body-composition-tools-glp-1-clinics
+    - online-pharmacy-bmi-verification-a-2026-compliance-guide
+    - glp-1-market
+    - bariatric-pre-qualification-mobile-3d-body-scanning
+    - remote-body-measurement-online-fitness-coaching
+    - ai-body-data-wellness-platforms
+    - fitxpress-data-privacy-security-regulatory-faq
+    - manual-vs-digital-intake-occupational-health-screening
+  recently_published: []   # stable file empty (rendered 2026-11-04); newer live neighbours: lean-body-mass-vs-muscle-mass CTR refresh 2026-11-19
+
+  # ---- TOPIC DELTA ----
+  voice_note: "fitxpress voice from about-me.md applied via tone_base; about-me.md wins over CLAUDE.md §6 on voice."
+
+  icp_context:
+    segment: "Connected & Digital Fitness (landing hub for Hub 9). The article's own audience is consumer/educational and NOT an ICP buyer."
+    reader: "Person searching 'what does 15% body fat look like', 'body fat percentage chart women/men', 'body fat percentage pictures'."
+    buyer_persona: "Founder/CEO, CPO or Head of Growth of a fitness app. Reached only through the FitXpress block and closing CTA."
+    pain_points:
+      - "Comparison photos online mislead: lighting, pose, pump, camera angle and height change how a percentage looks"
+      - "Same body fat percentage looks different on different people (frame, muscle mass, fat distribution, age)"
+      - "Two readings of the same person differ by method and conditions"
+    hero_message: "If your app or program needs this measurement at scale: FitXpress API"
+    segment_hook: "Fitness apps that want structured body-composition data per member, with visible and comparable progress"
+    do_not_say:
+      - "No diagnosis or health-status determination from a body fat %; categories are a fitness reference, not clinical thresholds"
+      - "Not a DXA/BIA/scale replacement; accuracy goes to mobile-body-scanning-accuracy"
+      - "No 'AI body fat estimator' as the primary keyword; do not target calculator terms"
+
+  content_strategy:
+    hub: "Hub 9 - Body Composition & Measurement"
+    cluster: "Body fat reference"
+    article: "What Different Body Fat Percentages Look Like (Men and Women)"
+    intent: "Hub / TOFU"
+    action_type: "Refresh / expand + merge"   # verbatim from the sheet
+    priority: "P1"
+    gate_override: "Vadim 2026-11-28: «роби все що треба по боди фет» — refresh runs now; precedent ai-body-scanning-for-fitness-refresh / accuracy-roi-telehealth-refresh. Republish at the existing URL, slug unchanged, no net-new page."
+    existing_urls:
+      - "https://3dlook.ai/content-hub/body-fat-percentage-men-women-ai-3d-scanning-goals/  # survivor, refresh target"
+      - "https://3dlook.ai/content-hub/body-fat-percentage/  # merged, 301 to survivor live 2026-11-28, post 42444 is Draft"
+    cannibalization_guardrail: "Каннибализация решена: одна страница про body fat %, вторая уходит 301 на неё."
+    recommendation: "Остаётся /content-hub/body-fat-percentage-men-women-ai-3d-scanning-goals/ (решение Вадима, 18.11): за 90 дней 74 клика и 2 513 показов против 4 кликов и 996 показов у /content-hub/body-fat-percentage/, за май–август 188 кликов против 6. URL не меняем, меняем title и H1 на «What Different Body Fat Percentages Look Like». /content-hub/body-fat-percentage/ (только картиночные запросы вроде «skinny fat») ставим 301 на первую. Визуализация — наши 3D-аватары, это отличие от фото у BodySpec и InBody."
+    demand: "15% body fat 5 500 / KD 0; 20% 4 400 / KD 11; 10% 4 000 / KD 0; 25% 2 500 / KD 29; 12% 2 400 / KD 0 и др. (30+ ключей). Row figures; live Ahrefs 11-28 differ, see keywords_raw."
+    hub_rules_from_gap_analysis:
+      - "Educational traffic, not ICP buyers."
+      - "FitXpress API block in the first 30%, linking the fitness landing, with a 'Book a demo' CTA."
+      - "Accuracy questions go to mobile-body-scanning-accuracy, never answered here."
+      - "DXA in our text, DEXA only as a search term."
+      - "BMI and body composition are calculated metrics or estimates; no eligibility decisions."
+    conditional_row: "P2 series «X% body fat» (10/12/15/20/25/30) starts only if this page reaches the top 20 within 6-8 weeks; this page carries the per-level sections for now."
+    vertical_boundary: "Hub 9 owns body composition reference and methods (educational). It does NOT own: abs visibility (visible-abs-myths), skinny fat (skinny-fat-body-type), methods comparison (how-to-measure-body-composition), calculator terms (planned tool), AI-vs-DXA (ai-body-scanners-vs-dexa-scans). No diagnosis, no decisioning, no replacement of DXA/BIA/scales."
+    cannibalization_neighbours:
+      visible-abs-myths-measurable-outcomes-ai-driven-3d-body-scanning: "owns abs-visible family (24K impr.); one sentence per relevant level at most plus ONE link, no abs section"
+      skinny-fat-body-type: "owns skinny fat; one paragraph plus link"
+      how-to-measure-body-composition: "owns methods; short 'how to estimate your own' with one link up; live FAQ 'How to know body fat percentage?' shrinks to 2 sentences plus link or is dropped"
+      mobile-body-scanning-accuracy: "link wherever accuracy comes up, quote nothing"
+      lean-body-mass-vs-muscle-mass: "one link where lean mass comes up"
+      ai-body-scanners-vs-dexa-scans: "link if DXA comes up"
+      body-composition-scale: "link at most"
+      homepage_and_fitxpress: "do not make 'AI body fat estimator/scanner' the primary keyword"
+    internal_link_targets:
+      up: "how-to-measure-body-composition (Hub 9 methods hub)"
+      sideways: ["visible-abs-myths-measurable-outcomes-ai-driven-3d-body-scanning", "skinny-fat-body-type", "lean-body-mass-vs-muscle-mass", "optional: ai-body-scanners-vs-dexa-scans, 3d-body-scanning"]
+      down: "https://3dlook.ai/fitxpress/for-connected-and-digital-fitness/  # anchor: body composition tracking for fitness apps"
+      trust: ["mobile-body-scanning-accuracy", "fitxpress-data-privacy-security-regulatory-faq (optional)"]
+      drop: ["homepage link", "/contact-us/", "BMI Verification 'Further reading' unless the text discusses BMI verification"]
+      inbound_relinks_today: "beyond-bmi-business, remote-body-measurement-online-fitness-coaching, lean-body-mass-vs-muscle-mass link to the survivor; anchors should match the new H1 after publish"
+
+  coordinator_decisions:   # planner applies these
+    d1_h1_and_title: "H1 and post title = «What Different Body Fat Percentages Look Like» (row). Meta title may add 'Chart' (body fat percentage chart 11,000 / KD 33 vs H1 phrase 350 / KD 6) and may keep '3D' (the only queries that ever clicked were visualizer / estimator / 3D / am I fat AI). The planner proposes the exact meta title string and flags it in open items. Keep 'men and women' in the title tag or the first sentence. Do not make the AI-estimator family the primary keyword."
+    d2_avatars: "Avatar production (men 10-30%+, women 15-35%+) is NOT blocking. The text specifies the needed visuals as image briefs for the designer. Existing images stay: banner_1.webp (women avatar, same upload URL, fix alt) and embed the old page's 2025/08/body_fat_1.jpg under the same upload URL so image-search history follows the 301, new alt without 'essential metric'. Any avatar label reads as that scan's estimated body fat. New images get descriptive filenames (e.g. body-fat-15-percent-male-3d-model.webp). banner_2.webp (PRECISE) is retired; cover alt: 'estimate', not 'measure'. Faceless grey models avoid the people-in-frame question. Align the old three-150-lb text (28/22/15) with whichever image goes with it (the image says 30/25/15)."
+    d3_essential_fat: "'Essential fat' as a chart category: relabel with a non-banned label so article_lint's superseded-terms gate passes (e.g. a neutral 'minimum fat for basic body function'), and note in open items. Do not request a waiver. The primary ACE category name stays in the source citation only if the lint tolerates it; otherwise describe it."
+    d4_cta: "Hub 9 rule plus LBM precedent: FitXpress block in the first 30% (image linking /fitxpress/for-connected-and-digital-fitness/, right after the short answer, caption 'If your app or program needs this measurement at scale: FitXpress API', 'Book a demo' button). Closing CTA to the same landing's form anchor #form (landing has id=form, not #demo). No /contact-us/, no links to /. Conflict to note, not resolve: blog-style-guide §5 (TOFU gets no demo push) vs the Hub 9 rule; follow Hub 9."
+    d5_footer_alt: "Sitewide footer 'HIPAA Compliant' logo alt is out of scope, reported separately."
+    d6_naming: "Do not name BodySpec or InBody in text; describe photo galleries by category."
+    d7_chart: "If the chart is kept, its category source must be the fetched primary source (ACE page), cited with URL and date, or flagged. Fix the malformed header row, relabel 'Obesity Body Fat Percentage', keep 'average' separate from 'healthy'. Do not invent ranges."
+
+  merge_from_old_article:
+    take:
+      - "Same weight, different bodies: three hypothetical 150-lb people at three body fat levels (best illustration); align text numbers with the image"
+      - "BMI cannot separate fat from muscle; one paragraph with BF-001 source (PMC2877506)"
+      - "Skinny fat: one paragraph linking skinny-fat-body-type; show where it sits on the chart"
+      - "Why two readings differ (BF-006), one or two sentences inside 'how to estimate your own'"
+      - "Image 2025/08/body_fat_1.jpg (men 30% high / 25% skinny fat / 15% athletic), same upload URL"
+    leave: "every number in the old article, the 'choosing the right method for your clients' section, the methods comparison, the FitXpress paragraph, body_fat_3.jpg and body_fat_cover.jpg, the market-size close, 'you' coaching copy"
+  keep_on_survivor: "URL, published date 2026-02-27, byline Asselya Sekerova, FAQPage schema (questions rewritten), self-canonical, links to visible-abs and skinny-fat, PMC2877506 citation"
+  section_skeleton_hint: "Short answer plus compact sourced summary chart > FitXpress block (10-20%) > full chart > men H3 per level 10/12/15/20/25/30%+ (embed body_fat_1.jpg) > women H3 per level 15/20/25/30/35%+ (banner_1.webp covers 27-42.5%) > why the same % looks different (+150-lb trio, skinny fat) > why other people's photos mislead and what a 3D model shows > how to estimate your own (link up) > FAQ (what does 15% look like men/women, is 15% good, 20/25/30%, healthy range men and women, 'obese' hedged not a diagnosis, can AI estimate from a photo with 'estimate' wording plus accuracy link) > closing CTA > shortened disclaimer. Planner owns final wording; AEO: answer block, FAQ, captions an assistant can quote, logical heading order."
+
+  published_inventory:
+    already_live: true_for_survivor_url   # the survivor is live and is the refresh target; NOT net-new. The old URL is merged (301).
+    survivor: {slug: "body-fat-percentage-men-women-ai-3d-scanning-goals", title: "Body Fat Percentage: Men & Women", published: "2026-02-27", modified: "2026-10-30", role: "TOFU hub"}
+    merged: {slug: "body-fat-percentage", title: "Body Fat Percentage", published: "pre-2026", status: "301 to survivor since 2026-11-28"}
+    published_hub_articles:
+      - {slug: "lean-body-mass-vs-muscle-mass", note: "CTR refresh live since 2026-11-19, precedent for the answer block and FitXpress block"}
+      - {slug: "visible-abs-myths-measurable-outcomes-ai-driven-3d-body-scanning", note: "owns abs family"}
+      - {slug: "skinny-fat-body-type"}
+      - {slug: "how-to-measure-body-composition", note: "methods hub, P1 refresh pending"}
+      - {slug: "body-composition-scale"}
+      - {slug: "ai-body-scanners-vs-dexa-scans"}
+    recently_published: [{slug: "lean-body-mass-vs-muscle-mass", published: "refresh 2026-11-19", hub: "Hub 9"}]
+    refresh_status: "Not yet refreshed in place; this is the planned refresh. Net-new tools (Body Fat Percentage Calculator) not built: add a one-sentence link when it ships (open item)."
+
+  performance_baseline:
+    survivor_web: "Peak Mar-Apr 2026 679 clicks / 63,428 impr. pos 7.9; last 90 days to 11-27: 65 clicks / 2,196 impr. pos 10.8; GA4 0 key events"
+    old_image_search: "last 90 days 66,960 impr. pos 28.5 (21.0 in Nov); all time 238,846 impr.; queries: body fat percentage 49,530 impr., 25 body fat, 15 body fat male, body fat percentage skinny fat pos 12.5"
+    survivor_image_search: "body fat percentage women 14,756 impr. pos 21.6 (most likely banner_1.webp)"
+    clicks_came_from: "body fat visualizer, AI body fat estimator, body fat percentage ai, am i fat ai, body fat 3d"
+    impressions_without_clicks: "how to (visually) estimate body fat percentage from photo(s) male/female, pos 8-9, 0 clicks"
+    clarity: "scroll depth 36% (mobile 4%); chart sat at ~40% of the body; put chart and avatars in the first screen or two"
+
+  keywords_raw:
+    source: "ahrefs api v3 (keywords-explorer), US"
+    pulled: "2026-11-28"
+    files:
+      - workspace/seo/_keywords/2026-11-28-body-fat-percentage-merge-refresh.yaml
+      - "…--seed-chart / pictures / visual / visualizer / 10-body-fat / 15-body-fat / 20-body-fat / 25-body-fat / 30-body-fat .yaml"
+    seed: "what different body fat percentages look like"
+    seed_has_data: true
+    seed_metrics: {volume: 350, difficulty: 6, traffic_potential: 6200, parent_topic: "visual body fat percentage"}
+    variants:   # copied from gap analysis §1.5; null means no Ahrefs figure
+      - {keyword: "what do different body fat percentages look like", volume: 200, difficulty: 11}
+      - {keyword: "what does different body fat percentages look like", volume: 50, difficulty: 11}
+      - {keyword: "visual body fat percentage", volume: 400, difficulty: 27, traffic_potential: 5700}
+      - {keyword: "female visual body fat percentage", volume: 600, difficulty: 5}
+      - {keyword: "visual body fat percentage chart", volume: 250, difficulty: 14}
+      - {keyword: "body fat percentage chart", volume: 11000, difficulty: 33, traffic_potential: 20000}
+      - {keyword: "body fat percentage chart women", volume: 1100, difficulty: 29}
+      - {keyword: "body fat percentage chart male", volume: 1000, difficulty: 39}
+      - {keyword: "body fat percentage chart men", volume: 1000, difficulty: 33}
+      - {keyword: "body fat percentage chart female", volume: 900, difficulty: 39}
+      - {keyword: "body fat percentage", volume: 66000, difficulty: 53, note: "head term, out of reach"}
+      - {keyword: "body fat percentage pictures", volume: 700, difficulty: 12, traffic_potential: 3100}
+      - {keyword: "body fat percentage pictures female", volume: 500, difficulty: 5}
+      - {keyword: "15% body fat", volume: 5600, difficulty: 0}
+      - {keyword: "15 body fat male", volume: 5100, difficulty: 0}
+      - {keyword: "what does 15 body fat look like", volume: 900, difficulty: 8}
+      - {keyword: "15 body fat female", volume: 500, difficulty: 6}
+      - {keyword: "20% body fat", volume: 4700, difficulty: 0}
+      - {keyword: "20 body fat female", volume: 1100, difficulty: 3}
+      - {keyword: "what does 20 body fat look like", volume: 1000, difficulty: 0}
+      - {keyword: "10% body fat", volume: 4300, difficulty: 1}
+      - {keyword: "what does 10 body fat look like", volume: 600, difficulty: 7}
+      - {keyword: "10 body fat female", volume: 300, difficulty: 6}
+      - {keyword: "25% body fat", volume: 2300, difficulty: 12}
+      - {keyword: "25 body fat women", volume: 900, difficulty: 3}
+      - {keyword: "30% body fat", volume: 2900, difficulty: 27}
+      - {keyword: "30 body fat women", volume: 1600, difficulty: 4}
+      - {keyword: "what does 30 body fat look like", volume: 400, difficulty: 5}
+      - {keyword: "12% body fat", volume: null, difficulty: null, note: "not pulled; the row says 2,400 / KD 0"}
+      - {keyword: "body fat visualizer", volume: 400, difficulty: 10, traffic_potential: 100}
+      - {keyword: "body fat percentage visualizer", volume: 150, difficulty: 23}
+    idea_seed: "body fat percentage chart"
+    ideas: "per-seed files above; the per-level keys share one SERP family (parent topics point to '15 body fat male' and 'body fat percentage chart')"
+    primary_keyword: "what does X body fat look like / what different body fat percentages look like (350 / KD 6)"
+    secondary_by_section: "chart 11,000 / KD 33 (+ women 1,100, men 1,000); 15% / 20% / 10% / 30% / 25% / 12% per-level sections; pictures 700 / KD 12; female visual 600 / KD 5; visualizer 400 / KD 10"
+    do_not_target: "body fat percentage calculator (22,000, planned tool), 'AI body fat estimator' family, how-to-measure queries"
+
+  aeo_signals:
+    source: "HubSpot AEO, portal 6014382, via scripts/hubspot-aeo.py topic"
+    pulled: "2026-11-28"
+    file: workspace/seo/_aeo/2026-11-28-body-fat-percentage-merge-refresh.yaml
+    portal_visibility_avg: 37.4
+    tracked_prompts_total: 25
+    no_prompt_covers_topic: false   # flag as returned; the 8 matches share only generic words (match 0.39), buyer prompts on tools/privacy/accuracy. Coordinator's reading: no tracked prompt covers this topic.
+    matched_prompts:   # copied from the file, sorted as returned; relevance is the planner's call
+      - {id: 565767451768, prompt: "Which body scanning tools offer trials or demos?", visibility: 41, phase: EVALUATION, runs_naming_3dlook: 0, ai_cites: []}
+      - {id: 565780359239, prompt: "Which body scanning tools are suitable for health and wellness apps that need HIPAA or GDPR controls?", visibility: 80, phase: CONSIDERATION, runs_naming_3dlook: 0, ai_cites: []}
+      - {id: 565780359240, prompt: "What body measurement tools minimize exposure of personal data during remote scans?", visibility: 26, phase: CONSIDERATION, runs_naming_3dlook: 0, ai_cites: []}
+      - {id: 565494878373, prompt: "Which body scanning tools support high-volume scan workflows for enterprise customers?", visibility: 46, phase: CONSIDERATION}
+      - {id: 565767450188, prompt: "Which body scanning APIs are easiest to integrate into a fitness or wellness app?", visibility: 68, phase: CONSIDERATION}
+      - {id: 565767449916, prompt: "What affects the accuracy of two-photo body scanning tools?", visibility: 1, phase: AWARENESS}
+      - {id: 565767449918, prompt: "What's the difference between measurement accuracy and repeatability in AI body scanning?", visibility: 0, phase: AWARENESS}
+      - {id: 565767449917, prompt: "How should businesses evaluate body scanning accuracy before choosing a vendor?", visibility: 0, phase: AWARENESS}
+    open_recommendations:
+      - {id: 183469677, priority: MEDIUM, type: TECHNICAL, title: "Use descriptive image filenames"}
+      - {id: 183469683, priority: MEDIUM, type: TECHNICAL, title: "Put your headings in a logical order"}
+      - {id: 183469684, priority: MEDIUM, type: TECHNICAL, title: "Break content into clear sections like FAQs, key takeaways, and how-to steps"}
+      - {id: 184342662, priority: HIGH, type: CONTENT, content_title: "Best Mobile 3D Body Scanners Compared for Enterprises", note: "off-topic here"}
+      - {id: 185154393, priority: HIGH, type: CONTENT, content_title: "Mobile Tailor for Bariatric Pre-Auth Measurements", note: "off-topic here"}
+    planner_note: "The accuracy-prompt matches belong to mobile-body-scanning-accuracy, not this page. The AEO play for this page is an answer block, a compact table, FAQPage schema and quotable image captions; assistants already seem to pull the old page's images as visual answers."
+
+  competitors_context: |
+    Photo galleries (BodySpec, InBody and others) are the category to contrast: static photos of other people versus a 3D model of one body at one estimated level that can be compared scan to scan. Name no competitor in the text (default). Prism Labs and Bodygram do not belong in this TOFU piece.
+
+  tests_and_open_items_for_planner:
+    - "Meta title string (H1 phrase alone vs adding 'Chart' and '3D'); departure from the row needs Vadim's decision; keep 'men and women' in title or first sentence"
+    - "Chart source: fetch the primary ACE page (URL plus date), relabel the 'essential fat' row, fix malformed table, separate 'average' from 'healthy'"
+    - "Avatar image briefs: men 10/12/15/20/25/30%+, women 15/20/25/30/35%+; labels read estimated body fat; source (real scans with consent vs generated models) is the designer's/Vadim's call; consistent decimal format; descriptive filenames; alt per image"
+    - "Replace broken eBook image/block: drop it; fix cover alt and banner_1 alt (em dash, filler); retire banner_2.webp"
+    - "Body Fat Percentage Calculator link when the tool ships"
+    - "After publish: update anchors on the three relinked pages to the new H1; visible-abs and skinny-fat links come with their own rows"
+    - "Conflict to resolve: blog-style-guide §5 (TOFU, no demo push) vs Hub 9 rule 'Book a demo'; pack follows Hub 9"
+    - "Row demand figures differ from live Ahrefs (20% KD row 11 vs live 0; 25% KD row 29 vs live 12); use live"
+
+  exclusions: null

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Body fat levels: illustrative 3D models</title>
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+</script>
+<style>
+  :root { --blue: #143DFF; --ink: #0B0B0F; --grey: #F3F3F3; --mute: #6B6F7B; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  #stage { position: relative; overflow: hidden; font-family: 'Satoshi', sans-serif; color: var(--ink);
+    background:
+      radial-gradient(circle at 1px 1px, rgba(11,11,15,.07) 1px, transparent 1.4px) 0 0 / 22px 22px,
+      linear-gradient(180deg, #FAFAFB 0%, #F1F2F5 100%); }
+  canvas { position: absolute; inset: 0; }
+  .head { position: absolute; left: 56px; top: 44px; right: 56px; display: flex; align-items: flex-start; justify-content: space-between; }
+  .title { font-weight: 700; font-size: 40px; letter-spacing: -0.02em; line-height: 1.1; }
+  .sub { margin-top: 10px; font-weight: 500; font-size: 19px; color: var(--mute); }
+  .logo { height: 26px; margin-top: 6px; }
+  .label { position: absolute; transform: translateX(-50%); text-align: center; white-space: nowrap; }
+  .pill { display: inline-block; padding: 8px 16px; border-radius: 999px; background: #fff; border: 1.5px solid rgba(20,61,255,.18);
+    box-shadow: 0 6px 18px rgba(20,61,255,.10); font-weight: 700; font-size: 22px; letter-spacing: -0.01em; }
+  .pill b { color: var(--blue); }
+  .tag { margin-top: 8px; font-weight: 500; font-size: 15px; color: var(--mute); letter-spacing: .02em; text-transform: uppercase; }
+  .scale { position: absolute; height: 6px; border-radius: 6px; background: linear-gradient(90deg, #C9D3FF 0%, #143DFF 100%); }
+  .tick { position: absolute; width: 2px; height: 14px; background: var(--blue); transform: translate(-1px, -4px); border-radius: 2px; }
+  .view { position: absolute; font-weight: 500; font-size: 14px; color: var(--mute); text-transform: uppercase; letter-spacing: .08em; }
+  .note { position: absolute; left: 56px; bottom: 30px; right: 56px; font-weight: 500; font-size: 15px; color: var(--mute); }
+  .shadow { position: absolute; height: 18px; border-radius: 50%; background: radial-gradient(closest-side, rgba(11,11,15,.16), rgba(11,11,15,0)); transform: translateX(-50%); }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script type="module">
+import * as THREE from 'three';
+const q = new URLSearchParams(location.search);
+const W = +q.get('w') || 1600, H = +q.get('h') || 1000;
+const ids = (q.get('ids') || 'male-10,male-12,male-15,male-20,male-25,male-30').split(',');
+const mode = q.get('mode') || 'lineup';          // lineup | single
+const title = q.get('title') || '';
+const sub = q.get('sub') || '';
+const note = q.get('note') ?? 'Illustrative 3D models made for this article, not scans of real people. Levels are approximate.';
+const stage = document.getElementById('stage');
+stage.style.width = W + 'px'; stage.style.height = H + 'px';
+
+const data = await (await fetch('bodies.json')).json();
+const b64 = (s, T) => { const bin = atob(s); const u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return new T(u.buffer); };
+const faces = b64(data.faces, Uint32Array);
+
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1); renderer.setSize(W, H); renderer.setClearColor(0x000000, 0);
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+stage.appendChild(renderer.domElement);
+renderer.setScissorTest(true);
+
+const mat = new THREE.MeshStandardMaterial({ color: 0xE4E6EC, roughness: 0.62, metalness: 0.0 });
+function scene3(id, yaw) {
+  const s = new THREE.Scene();
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.BufferAttribute(b64(data.bodies[id], Float32Array), 3));
+  g.setIndex(new THREE.BufferAttribute(faces, 1));
+  g.computeVertexNormals();
+  const m = new THREE.Mesh(g, mat); m.rotation.y = yaw; s.add(m);
+  s.add(new THREE.HemisphereLight(0xffffff, 0xC9CCD6, 1.15));
+  const key = new THREE.DirectionalLight(0xffffff, 1.9); key.position.set(-120, 260, 300); s.add(key);
+  const fill = new THREE.DirectionalLight(0xF2F4FF, 0.55); fill.position.set(260, 120, 160); s.add(fill);
+  const rim = new THREE.DirectionalLight(0x143DFF, 0.9); rim.position.set(60, 140, -320); s.add(rim);
+  const rim2 = new THREE.DirectionalLight(0x8EA2FF, 0.5); rim2.position.set(-300, 80, -120); s.add(rim2);
+  return s;
+}
+const pct = id => id.split('-')[1];
+const sex = id => id.startsWith('male') ? 'Men' : 'Women';
+function cam(spanH) {
+  const c = new THREE.OrthographicCamera(-1, 1, 1, -1, 1, 2000);
+  c.position.set(0, spanH / 2 - 6, 900); c.lookAt(0, spanH / 2 - 6, 0); return c;
+}
+function draw(id, yaw, x, y, w, h, spanH) {
+  const c = cam(spanH); const aspect = w / h; const halfH = spanH / 2;
+  c.top = halfH; c.bottom = -halfH; c.left = -halfH * aspect; c.right = halfH * aspect; c.updateProjectionMatrix();
+  renderer.setViewport(x, H - y - h, w, h); renderer.setScissor(x, H - y - h, w, h);
+  renderer.render(scene3(id, yaw), c);
+}
+function el(html, css) { const d = document.createElement('div'); d.innerHTML = html; Object.assign(d.style, css || {}); stage.appendChild(d); return d.firstElementChild ? d : d; }
+function add(cls, html, css) { const d = document.createElement('div'); d.className = cls; d.innerHTML = html; Object.assign(d.style, css); stage.appendChild(d); return d; }
+
+// header
+const head = document.createElement('div'); head.className = 'head';
+head.innerHTML = `<div><div class="title">${title}</div>${sub ? `<div class="sub">${sub}</div>` : ''}</div><img class="logo" src="logo.svg" alt="">`;
+stage.appendChild(head);
+if (note) add('note', note, {});
+
+const SPAN = 200; // cm shown vertically in every viewport: same scale for all figures
+if (mode === 'lineup') {
+  const top = title ? 150 : 70, bottom = 150, n = ids.length;
+  const colW = (W - 112) / n, vh = H - top - bottom;
+  ids.forEach((id, i) => {
+    const cx = 56 + colW * i + colW / 2;
+    add('shadow', '', { left: cx + 'px', top: (top + vh - vh * 0.035) + 'px', width: colW * 0.62 + 'px' });
+    draw(id, 0, Math.round(cx - colW / 2), top, Math.round(colW), vh, SPAN);
+    add('label', `<div class="pill">≈<b>${pct(id)}%</b> body fat</div>`, { left: cx + 'px', top: (top + vh + 10) + 'px' });
+  });
+  const y = top + vh + 70;
+  add('scale', '', { left: (56 + colW / 2) + 'px', width: (colW * (n - 1)) + 'px', top: y + 'px' });
+  ids.forEach((id, i) => add('tick', '', { left: (56 + colW * i + colW / 2) + 'px', top: y + 'px' }));
+} else {
+  // single level: front + side, same scale
+  const id = ids[0], top = title ? 150 : 110, bottom = 120, vh = H - top - bottom, colW = (W - 112) / 2;
+  [[0, 'Front'], [Math.PI / 2, 'Side']].forEach(([yaw, lab], i) => {
+    const cx = 56 + colW * i + colW / 2;
+    add('shadow', '', { left: cx + 'px', top: (top + vh - vh * 0.035) + 'px', width: colW * 0.5 + 'px' });
+    draw(id, yaw, Math.round(cx - colW / 2), top, Math.round(colW), vh, SPAN);
+    add('view', lab, { left: (cx - 20) + 'px', top: (top + vh + 8) + 'px' });
+  });
+  const lab = add('label', `<div class="pill">${sex(id)} · ≈<b>${pct(id)}%</b> body fat</div>`, { left: '56px', top: '40px' }); lab.style.transform = 'none';
+}
+await document.fonts.ready;
+window.ready = true;
+</script>
+</body>
+</html>

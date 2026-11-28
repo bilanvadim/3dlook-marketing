@@ -1,0 +1,123 @@
+[
+ {
+  "gender": "male",
+  "level": 10,
+  "muscle": 0.8,
+  "weight": -0.0621,
+  "navy_bf": 10.0,
+  "height_cm": 178,
+  "neck_cm": 37.9,
+  "waist_cm": 77.4,
+  "hip_cm": 0.0
+ },
+ {
+  "gender": "male",
+  "level": 12,
+  "muscle": 0.7,
+  "weight": 0.2807,
+  "navy_bf": 12.0,
+  "height_cm": 178,
+  "neck_cm": 38.8,
+  "waist_cm": 80.5,
+  "hip_cm": 0.0
+ },
+ {
+  "gender": "male",
+  "level": 15,
+  "muscle": 0.55,
+  "weight": 0.9145,
+  "navy_bf": 15.0,
+  "height_cm": 178,
+  "neck_cm": 41.9,
+  "waist_cm": 87.1,
+  "hip_cm": 0.0
+ },
+ {
+  "gender": "male",
+  "level": 20,
+  "muscle": 0.45,
+  "weight": 1.0349,
+  "navy_bf": 20.0,
+  "height_cm": 178,
+  "neck_cm": 41.6,
+  "waist_cm": 93.2,
+  "hip_cm": 0.0
+ },
+ {
+  "gender": "male",
+  "level": 25,
+  "muscle": 0.3,
+  "weight": 1.0365,
+  "navy_bf": 25.0,
+  "height_cm": 178,
+  "neck_cm": 46.4,
+  "waist_cm": 105.5,
+  "hip_cm": 0.0
+ },
+ {
+  "gender": "male",
+  "level": 30,
+  "muscle": 0.2,
+  "weight": 1.1037,
+  "navy_bf": 30.0,
+  "height_cm": 178,
+  "neck_cm": 50.1,
+  "waist_cm": 117.6,
+  "hip_cm": 0.0
+ },
+ {
+  "gender": "female",
+  "level": 15,
+  "muscle": 1.0,
+  "weight": -0.2794,
+  "navy_bf": 15.0,
+  "height_cm": 164,
+  "neck_cm": 30.1,
+  "waist_cm": 61.2,
+  "hip_cm": 83.8
+ },
+ {
+  "gender": "female",
+  "level": 20,
+  "muscle": 0.75,
+  "weight": 0.174,
+  "navy_bf": 20.0,
+  "height_cm": 164,
+  "neck_cm": 30.3,
+  "waist_cm": 62.9,
+  "hip_cm": 90.7
+ },
+ {
+  "gender": "female",
+  "level": 25,
+  "muscle": 0.55,
+  "weight": 0.4336,
+  "navy_bf": 25.0,
+  "height_cm": 164,
+  "neck_cm": 30.2,
+  "waist_cm": 66.2,
+  "hip_cm": 96.4
+ },
+ {
+  "gender": "female",
+  "level": 30,
+  "muscle": 0.42,
+  "weight": 0.6627,
+  "navy_bf": 30.0,
+  "height_cm": 164,
+  "neck_cm": 30.9,
+  "waist_cm": 70.9,
+  "hip_cm": 102.1
+ },
+ {
+  "gender": "female",
+  "level": 35,
+  "muscle": 0.3,
+  "weight": 0.8547,
+  "navy_bf": 35.0,
+  "height_cm": 164,
+  "neck_cm": 34.7,
+  "waist_cm": 79.1,
+  "hip_cm": 108.0
+ }
+]
