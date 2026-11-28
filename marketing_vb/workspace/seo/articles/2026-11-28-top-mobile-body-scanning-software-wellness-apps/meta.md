@@ -36,7 +36,10 @@ category: Fitness and Connected Health
 - Fitness refresh dependency: if the ai-body-scanning-for-fitness slug changes, update the sideways link in Section 1.
 - FAQPage schema: use the three FAQ H3 questions verbatim: "Does 3DLOOK use member scans to train its models?", "Can a wellness app use scan results for rewards or incentives?", "Does mobile body scanning work for every member?"
 
-## Image and alt-text suggestions
+## Images (produced 2026-11-28, inserted in final.md)
 
-1. Cover, Section 1. Concept: a phone standing on a kitchen table, with a generic unbranded wellness app on screen showing a Start body scan button and front and side silhouette guides. Alt: "Phone on a kitchen table showing a wellness app with a start scan button and front and side body guides" (103 chars)
-2. Image 1, API and SDK integration. Concept: layer diagram of the app's own screens around a fixed SDK capture layer, outputs going to the app backend, optional Admin Panel at the side. Alt: "Diagram of app screens around a fixed phone capture layer, with results sent to the app backend and an optional admin panel" (123 chars)
+Files are in `images/` (WebP; sources in `images/src/`, rendered from HTML in 3DLOOK style: Satoshi, #143DFF, light dotted background; the 3D figure is an illustrative MakeHuman CC0 model, not a scan). Upload to WordPress under the same filenames; final.md points to the local `images/` copies, swap in the uploaded URLs.
+
+1. Cover / featured image (og:image), under the H1: `mobile-body-scanning-software-wellness-apps-cover.webp` (1600×1040). Unbranded wellness app on a phone with a Start body scan button and front and side guides, a 3D body model with scan brackets, title on the left. Alt: "Phone showing a wellness app with a Start body scan button and front and side guides, next to a 3D body model" (109 chars)
+2. Section "Eight criteria", under the intro line: `eight-criteria-mobile-body-scanning-software.webp` (1600×900). Eight cards, one question each, worded from the H3 sections. Alt: "Eight criteria for evaluating mobile body scanning software, from capture experience to data export" (99 chars)
+3. Section "API and SDK integration", after the white-label paragraph: `wellness-app-api-sdk-integration-layers-diagram.webp` (1600×1000). App-owned screens around the fixed SDK capture layer, FitXpress REST API → app backend, optional Admin Panel fed from the API. Every label is FXW-WHITELABEL / FXW-SDK / FXW-RTPV / FXS-DELIVERY / FXW-ADMIN wording. Alt: "Diagram of a wellness app's screens around a fixed SDK capture layer, the FitXpress API, app backend and optional Admin Panel" (124 chars)

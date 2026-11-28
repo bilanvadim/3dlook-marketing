@@ -83,7 +83,7 @@ By Assel Sekerova
 
 ## What a wellness app needs from body scanning software
 
-(Cover) - Concept <!-- visual: a phone standing on a table in a home setting; on screen a generic, unbranded wellness app with a "Start body scan" entry and front and side silhouette guides. The scan lives inside the app's own interface. No client brands. -->
+![Phone showing a wellness app with a Start body scan button and front and side guides, next to a 3D body model](images/mobile-body-scanning-software-wellness-apps-cover.webp)
 
 A member props a phone against a water bottle on the kitchen table and steps back. Two photos later, the result appears in the wellness app the member already uses.
 
@@ -108,6 +108,8 @@ Product teams can look at the capture flow and the outputs before booking a call
 ## Eight criteria for evaluating mobile body scanning software
 
 The same eight questions, asked of every vendor in the same words, keep the answers comparable.
+
+![Eight criteria for evaluating mobile body scanning software, from capture experience to data export](images/eight-criteria-mobile-body-scanning-software.webp)
 
 ### Capture experience for members scanning alone
 
@@ -157,7 +159,7 @@ The FitXpress API can be configured to return only the metrics a product needs. 
 
 The app controls onboarding, the scan entry point, consent and instructions wording, and progress and loading screens. It also controls error handling, post-scan messaging, and which metrics to display, hide, or consume server-side. The photo capture layer in the SDK is protected by design, because pose and tilt validation runs there. <!-- claim: FXW-WHITELABEL -->
 
-(Image 1) - Concept <!-- visual: layer diagram. The wellness app's own screens (onboarding, consent wording, progress screens, metric selection) frame a fixed SDK capture layer (pose and framing guidance). The API returns selected outputs to the app's backend, with the optional FitXpress Admin Panel at the side. Shows what the app controls and what stays protected. -->
+![Diagram of a wellness app's screens around a fixed SDK capture layer, the FitXpress API, app backend and optional Admin Panel](images/wellness-app-api-sdk-integration-layers-diagram.webp)
 
 ### Admin controls
 
