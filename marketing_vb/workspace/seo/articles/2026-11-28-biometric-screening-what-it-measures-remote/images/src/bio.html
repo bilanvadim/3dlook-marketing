@@ -41,7 +41,7 @@
 const q = new URLSearchParams(location.search);
 const v = q.get('v') || 'cover';
 const st = document.getElementById('stage');
-const size = { cover: [1600, 1040], measure: [1600, 1000] }[v];
+const size = { cover: [1600, 1040], measure: [1600, 1000], components: [1600, 820], workflow: [1600, 680] }[v];
 st.style.width = size[0] + 'px'; st.style.height = size[1] + 'px';
 const H = (h) => st.insertAdjacentHTML('beforeend', h);
 
@@ -137,6 +137,60 @@ if (v === 'measure') {
   });
   H(`<div class="note">Illustrative 3D model, not a scan of a real person. Blood pressure, cholesterol and glucose are not captured from photos.</div>`);
 }
+
+if (v === 'components') {
+  H(`<img class="logo" src="logo.svg" style="right:56px;top:50px">`);
+  H(`<div style="position:absolute;left:56px;top:44px">
+       <div class="eyebrow">Component by component</div>
+       <h1 style="font-size:42px;margin-top:12px">What a biometric screening includes</h1>
+     </div>`);
+  const row = (k, vtxt, tag) => `<div style="display:flex;justify-content:space-between;gap:14px;padding:15px 0;border-top:1px solid rgba(0,0,0,.07)">
+      <div><div style="font-weight:700;font-size:20px">${k}</div><div style="font-weight:500;font-size:15px;color:var(--mute);margin-top:3px">${vtxt}</div></div>
+      ${tag ? `<span class="tag ${tag[0]}" style="align-self:center">${tag[1]}</span>` : ''}</div>`;
+  const col = (x, w, head, sub, rows, blue) => `<div class="card" style="left:${x}px;top:170px;width:${w}px;height:540px;padding:26px 26px 0;${blue ? 'border:2px solid #143DFF' : ''}">
+      <div style="display:flex;align-items:center;gap:12px"><span class="dot" style="background:${blue ? '#143DFF' : '#9AA0AE'}"></span><span style="font-weight:700;font-size:24px">${head}</span></div>
+      <div style="font-weight:500;font-size:16px;color:var(--mute);margin:6px 0 14px">${sub}</div>${rows}</div>`;
+  H(col(56, 640, 'From a phone at home', 'Body measurements, calculated metrics and estimates',
+    row('Height', 'Entered by the person', null) +
+    row('Weight', 'Entered from a home scale or self-report', null) +
+    row('BMI', 'Calculated from height and weight', ['t-calc', 'Calculated']) +
+    row('Waist circumference', 'Two photos, or a self-measured tape', ['t-meas', 'Measured']) +
+    row('Body composition', 'Body fat percentage and lean mass from two photos', ['t-est', 'Estimated']), true));
+  H(col(722, 390, 'Needs a cuff', 'Not from a photo',
+    row('Blood pressure', 'A home cuff reading can be entered, or staff take one onsite', null), false));
+  H(col(1138, 406, 'Needs a blood sample', 'Lab draw, home kit or onsite event',
+    row('Cholesterol', 'Blood draw, or a finger-prick home kit', null) +
+    row('Glucose or A1C', 'Blood sample; finger-prick meters exist for glucose', null), false));
+  H(`<div class="note">Tobacco status is usually a questionnaire item. FitXpress covers the phone column only; blood pressure and blood tests stay with a cuff, a lab or a kit.</div>`);
+}
+
+if (v === 'workflow') {
+  H(`<img class="logo" src="logo.svg" style="right:56px;top:50px">`);
+  H(`<div style="position:absolute;left:56px;top:44px">
+       <div class="eyebrow">Remote and multi-site employees</div>
+       <h1 style="font-size:42px;margin-top:12px">A hybrid biometric screening in five steps</h1>
+     </div>`);
+  const S = [
+    ['Invitation and consent', 'What is collected, why, and who sees the results', false],
+    ['Body measurements by phone', 'Guided two-photo scan; height and weight entered', true],
+    ['Blood pressure', 'Home cuff reading, or staff take one onsite', false],
+    ['Blood work', 'Lab visit, home collection kit or onsite event', false],
+    ['Review and follow‑up', 'Screening provider or the program\'s clinicians', false],
+  ];
+  const w = 276, gap = 22, x0 = 56, top = 200;
+  S.forEach((s, i) => {
+    const x = x0 + i * (w + gap);
+    H(`<div class="card ${s[2] ? 'blue' : ''}" style="left:${x}px;top:${top}px;width:${w}px;height:330px;padding:28px 24px">
+         <div style="font-weight:700;font-size:64px;letter-spacing:-0.03em;${s[2] ? 'color:#fff' : 'color:#C9D3FF'}">0${i + 1}</div>
+         <div style="font-weight:700;font-size:24px;line-height:1.2;margin-top:18px">${s[0]}</div>
+         <div style="font-weight:500;font-size:17px;line-height:1.4;margin-top:12px;${s[2] ? 'color:rgba(255,255,255,.86)' : 'color:var(--mute)'}">${s[1]}</div>
+         ${s[2] ? '<div style="position:absolute;left:24px;bottom:26px" class="tag t-calc">FitXpress</div>' : ''}
+       </div>`);
+    if (i < S.length - 1) H(`<svg style="position:absolute;left:${x + w - 2}px;top:${top + 150}px" width="26" height="30" viewBox="0 0 26 30"><path d="M4 15h16M14 8l7 7-7 7" stroke="#143DFF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`);
+  });
+  H(`<div class="note">Each component goes to the channel that can collect it. FitXpress covers step 2; review and any follow-up stay with the provider or clinicians.</div>`);
+}
+
 await document.fonts.ready;
 await Promise.all([...document.images].map(i => i.complete ? 1 : new Promise(r => { i.onload = i.onerror = r; })));
 window.ready = true;

@@ -4,8 +4,8 @@ product: fitxpress
 status: ready_for_review
 created: 2026-11-28
 generated_by: scripts/article_package.py (mechanics) + seo-publisher meta.md (judgment)
-source_final: "final.md (2201 prose words, lint PASS)"
-word_count: 2201
+source_final: "final.md (2214 prose words, lint PASS)"
+word_count: 2214
 stop_rule: OK
 pipeline_mode: no-checkpoint
 ---
@@ -22,12 +22,12 @@ pipeline_mode: no-checkpoint
 ## Механический чек-лист (19/19, считал скрипт)
 
 - [x] **lint_verdict** — article_lint: PASS
-- [x] **detector_clean** — ai_density 0.37/1000, hard_fails [], house_rules []
+- [x] **detector_clean** — ai_density 0.36/1000, hard_fails [], house_rules []
 - [x] **keyword_h1** — «biometric screening» в H1: «What Is a Biometric Screening? What It Measures and What a Phone Can Capture»
 - [x] **keyword_h2** — keyword в 2 H2 (норма 1-2)
 - [x] **claims_traceable** — claims_used: ['BIO-BMI', 'BIO-COMP', 'BIO-EMPLOYER-CALL', 'BIO-NO-INTERPRET', 'BIO-OUT-OF-SCOPE', 'BIO-TRUST-FAQ', 'BIO-WAIST', 'FXS-ACCURACY', 'FXS-DELIVERY', 'FXS-GDPR', 'FXS-HIPAA', 'FXS-IDS', 'FXS-LIFECYCLE', 'FXS-MEDICAL', 'FXS-OUTPUTS', 'FXS-POPULATION', 'FXS-REPEAT', 'FXS-SCOPE', 'FXS-SPEED']
 - [x] **no_banned_claims** — banned claims + superseded figures gates
-- [x] **word_count** — 2201 слов против target 2000 (полоса линтера ±15%; жёсткие ±10% = MISS — отметить в open items)
+- [x] **word_count** — 2214 слов против target 2000 (полоса линтера ±15%; жёсткие ±10% = MISS — отметить в open items)
 - [x] **links_4_directions** — направления: {'up': 1, 'sideways': 3, 'down': 1, 'trust': 2}; обязательные по паку: ['up', 'sideways', 'down', 'trust']
 - [x] **medical_framing** — «FitXpress is not a medical device.» ×1; «positioned as» ×0
 - [x] **no_named_entities** — клиенты/конкуренты: нет
@@ -36,7 +36,7 @@ pipeline_mode: no-checkpoint
 - [x] **accuracy_discipline** — {'accuracy_figures_present': True, 'links_to_framework': True}
 - [x] **m1_abbreviations** — gate 8 (M1)
 - [x] **sentence_length** — mean 13.5
-- [x] **cta_placement** — ссылки на лендинг на [24.6, 99.6]% тела; ранний ≤30%: да; финальный в последней H2: да (blog-style-guide §5, два CTA)
+- [x] **cta_placement** — ссылки на лендинг на [24.3, 99.6]% тела; ранний ≤30%: да; финальный в последней H2: да (blog-style-guide §5, два CTA)
 - [x] **faq_present** — FAQ: 3 вопросов
 - [x] **boundary_section** — «does not do»-секция: False; scope note сверху: True
 - [x] **scope_note_early** — курсивная scope note в первых строках
@@ -81,6 +81,10 @@ pipeline_mode: no-checkpoint
 1. Cover / featured image, `what-is-a-biometric-screening-phone-cuff-kit.webp`, under the H2 "Biometric screening in employer wellness programs". Concept: phone with body guides, upper-arm cuff and home blood kit. Alt: "Phone with body guides, an upper-arm blood pressure cuff and a home blood test kit" (82 chars)
 2. `biometric-screening-waist-bmi-body-fat-phone.webp`, in the section on what a phone can capture. Concept: illustrative 3D model front and side with a waist ring, labels measured, calculated, estimated; the image caption says illustrative, not a scan. Alt: "Illustrative 3D body model, front and side, with a waist ring and labels for measured, calculated and estimated values" (118 chars)
 
+Added 2026-11-28 (coordinator, Vadim «і візуали ж також зроби»), same style, sources in `images/src/bio.html`:
+- Section "What a biometric screening includes", above the table: `biometric-screening-components-phone-cuff-blood-sample.webp` (1600×820). Three columns: from a phone at home (height, weight, BMI calculated, waist measured, body composition estimated) · needs a cuff (blood pressure) · needs a blood sample (cholesterol, glucose or A1C). Alt: "Biometric screening components by collection channel"
+- Section "How employers combine phone, kit, and onsite steps", after the intro line: `hybrid-biometric-screening-five-steps.webp` (1600×680). Five step cards, step 2 (body measurements by phone) highlighted as FitXpress. Alt: "Five steps of a hybrid biometric screening"
+
 ## article_lint.py, verbatim
 
 ```
@@ -88,13 +92,13 @@ workspace/seo/articles/2026-11-28-biometric-screening-what-it-measures-remote/fi
 mode: article
 
 [ok  ] hard bans (detect-ai-tells)
-         . detector_words: 2722
-         . ai_density: 0.37
+         . detector_words: 2751
+         . ai_density: 0.36
          . verdict: CLEAN
-         . rhythm_variation: 0.59
+         . rhythm_variation: 0.6
 [ok  ] prose length
-         prose words 2201 vs target 2000 (band 1700-2300)
-         . prose_words: 2201
+         prose words 2214 vs target 2000 (band 1700-2300)
+         . prose_words: 2214
          . target: 2000
 [ok  ] claim traceability
          . claims_used: ['BIO-BMI', 'BIO-COMP', 'BIO-EMPLOYER-CALL', 'BIO-NO-INTERPRET', 'BIO-OUT-OF-SCOPE', 'BIO-TRUST-FAQ', 'BIO-WAIST', 'FXS-ACCURACY', 'FXS-DELIVERY', 'FXS-GDPR', 'FXS-HIPAA', 'FXS-IDS', 'FXS-LIFECYCLE', 'FXS-MEDICAL', 'FXS-OUTPUTS', 'FXS-POPULATION', 'FXS-REPEAT', 'FXS-SCOPE', 'FXS-SPEED']
@@ -108,7 +112,7 @@ mode: article
          . directions: {'up': 1, 'sideways': 3, 'down': 1, 'trust': 2}
 [ok  ] keyword placement
          . keyword: biometric screening
-         . occurrences: 16
+         . occurrences: 18
          . h2_count: 10
          . in_first_paragraph: False
 [ok  ] abbreviations (M1)
@@ -122,7 +126,7 @@ mode: article
          . p90_words: 21
          . over_25: 0 (0.0%)
          . over_35: 0
-         . near_duplicate_pairs: ['L53~L119 (0.70)', 'L53~L139 (0.60)', 'L53~L58 (0.59)', 'L59~L113 (0.50)']
+         . near_duplicate_pairs: ['L53~L121 (0.70)', 'L53~L143 (0.60)', 'L53~L58 (0.59)', 'L59~L115 (0.50)']
          . repeated_phrases: ['height and weight x5', 'the screening provider x4', 'and body composition x4', 'a blood sample x4', 'program s clinicians x3', 'from two photos x3']
 
 VERDICT: PASS
@@ -133,14 +137,14 @@ the argument holds and whether each section earns its place.
 ## detect-ai-tells.py, verbatim (--summary)
 
 ```
-SEO / blog article · en · 2722 words
-AI density: 0.37/1000 (budget 6.0) -> low
+SEO / blog article · en · 2751 words
+AI density: 0.36/1000 (budget 6.0) -> low
 VERDICT: CLEAN — check the positive side (voice, varied rhythm, a stated boundary) and ship.
 
 TOP SOFT MARKERS:
-  1x 'serve as' (L163)
+  1x 'serve as' (L167)
 ```
 
 ## Article
 
-Текст НЕ дублируется в пакете: единственный источник — `final.md` (2201 prose words) рядом с этим файлом.
+Текст НЕ дублируется в пакете: единственный источник — `final.md` (2214 prose words) рядом с этим файлом.

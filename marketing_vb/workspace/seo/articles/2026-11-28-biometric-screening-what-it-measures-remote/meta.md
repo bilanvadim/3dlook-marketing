@@ -42,3 +42,7 @@ category: Fitness and Connected Health
 
 1. Cover / featured image, `what-is-a-biometric-screening-phone-cuff-kit.webp`, under the H2 "Biometric screening in employer wellness programs". Concept: phone with body guides, upper-arm cuff and home blood kit. Alt: "Phone with body guides, an upper-arm blood pressure cuff and a home blood test kit" (82 chars)
 2. `biometric-screening-waist-bmi-body-fat-phone.webp`, in the section on what a phone can capture. Concept: illustrative 3D model front and side with a waist ring, labels measured, calculated, estimated; the image caption says illustrative, not a scan. Alt: "Illustrative 3D body model, front and side, with a waist ring and labels for measured, calculated and estimated values" (118 chars)
+
+Added 2026-11-28 (coordinator, Vadim «і візуали ж також зроби»), same style, sources in `images/src/bio.html`:
+- Section "What a biometric screening includes", above the table: `biometric-screening-components-phone-cuff-blood-sample.webp` (1600×820). Three columns: from a phone at home (height, weight, BMI calculated, waist measured, body composition estimated) · needs a cuff (blood pressure) · needs a blood sample (cholesterol, glucose or A1C). Alt: "Biometric screening components by collection channel"
+- Section "How employers combine phone, kit, and onsite steps", after the intro line: `hybrid-biometric-screening-five-steps.webp` (1600×680). Five step cards, step 2 (body measurements by phone) highlighted as FitXpress. Alt: "Five steps of a hybrid biometric screening"

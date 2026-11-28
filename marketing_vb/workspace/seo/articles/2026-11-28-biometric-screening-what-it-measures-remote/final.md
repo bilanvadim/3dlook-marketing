@@ -66,6 +66,8 @@ If you are planning the body-measurement step, see how FitXpress supports [body 
 
 What is included in a biometric screening varies by program. OPM lists blood pressure, cholesterol, diabetes, and obesity, assessed with BMI. Each component has a usual collection method, and some of those methods also work at home.
 
+![Biometric screening components by collection channel](images/biometric-screening-components-phone-cuff-blood-sample.webp)
+
 | **Component** | **How it is usually collected** | **From a phone at home?** | **Notes** |
 |---|---|---|---|
 | Height | Measured by staff at an event or clinic | Entered by the person | FitXpress takes height as an input and does not measure it |
@@ -121,6 +123,8 @@ Blood pressure, cholesterol, glucose, and other blood tests are out of scope for
 ## How employers combine phone, kit, and onsite steps
 
 A remote screening is usually a hybrid, with each component sent to the channel that can collect it. A program can run it in five steps.
+
+![Five steps of a hybrid biometric screening](images/hybrid-biometric-screening-five-steps.webp)
 
 - **Invitation and consent.** The program tells employees what is collected, why, and who sees the results.
 - **Body measurements by phone.** The employee completes a guided two-photo scan and enters height and weight. Results go to the program's own system.
