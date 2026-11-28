@@ -83,7 +83,7 @@ By Assel Sekerova
 
 ## What a wellness app needs from body scanning software
 
-![Phone showing a wellness app with a Start body scan button and front and side guides, next to a 3D body model](images/mobile-body-scanning-software-wellness-apps-cover.webp)
+![Woman setting up a phone on a tripod in a kitchen, its screen showing a body scan guide](images/mobile-body-scanning-software-wellness-apps-cover.webp)
 
 A member props a phone against a water bottle on the kitchen table and steps back. Two photos later, the result appears in the wellness app the member already uses.
 

@@ -4,8 +4,8 @@ product: fitxpress
 status: ready_for_review
 created: 2026-11-28
 generated_by: scripts/article_package.py (mechanics) + seo-publisher meta.md (judgment)
-source_final: "final.md (2272 prose words, lint PASS)"
-word_count: 2272
+source_final: "final.md (2268 prose words, lint PASS)"
+word_count: 2268
 stop_rule: OK
 pipeline_mode: no-checkpoint
 ---
@@ -27,7 +27,7 @@ pipeline_mode: no-checkpoint
 - [x] **keyword_h2** — keyword в 1 H2 (норма 1-2)
 - [x] **claims_traceable** — claims_used: ['FXS-ACCURACY', 'FXS-DELIVERY', 'FXS-GDPR', 'FXS-HIPAA', 'FXS-IDS', 'FXS-LIFECYCLE', 'FXS-MEDICAL', 'FXS-OUTPUTS', 'FXS-POPULATION', 'FXS-REPEAT', 'FXS-RETENTION', 'FXS-SCOPE', 'FXS-SPEED', 'FXW-ADMIN', 'FXW-AITRAIN', 'FXW-BOUNDARY', 'FXW-CLIENTS', 'FXW-DPA', 'FXW-PHOTOS', 'FXW-RTPV', 'FXW-SDK', 'FXW-WHITELABEL']
 - [x] **no_banned_claims** — banned claims + superseded figures gates
-- [x] **word_count** — 2272 слов против target 2100 (полоса линтера ±15%; жёсткие ±10% = ok)
+- [x] **word_count** — 2268 слов против target 2100 (полоса линтера ±15%; жёсткие ±10% = ok)
 - [x] **links_4_directions** — направления: {'up': 1, 'sideways': 5, 'down': 1, 'trust': 2}; обязательные по паку: ['up', 'sideways', 'down', 'trust']
 - [x] **medical_framing** — «FitXpress is not a medical device.» ×1; «positioned as» ×0
 - [x] **no_named_entities** — клиенты/конкуренты: нет
@@ -36,7 +36,7 @@ pipeline_mode: no-checkpoint
 - [x] **accuracy_discipline** — {'accuracy_figures_present': True, 'links_to_framework': True}
 - [x] **m1_abbreviations** — gate 8 (M1)
 - [x] **sentence_length** — mean 13.9
-- [x] **cta_placement** — ссылки на лендинг на [21.9, 99.2]% тела; ранний ≤30%: да; финальный в последней H2: да (blog-style-guide §5, два CTA)
+- [x] **cta_placement** — ссылки на лендинг на [21.8, 99.2]% тела; ранний ≤30%: да; финальный в последней H2: да (blog-style-guide §5, два CTA)
 - [x] **faq_present** — FAQ: 3 вопросов
 - [x] **boundary_section** — «does not do»-секция: False; scope note сверху: True
 - [x] **scope_note_early** — курсивная scope note в первых строках
@@ -78,7 +78,7 @@ pipeline_mode: no-checkpoint
 
 Files are in `images/` (WebP; sources in `images/src/`, rendered from HTML in 3DLOOK style: Satoshi, #143DFF, light dotted background; the 3D figure is an illustrative MakeHuman CC0 model, not a scan). Upload to WordPress under the same filenames; final.md points to the local `images/` copies, swap in the uploaded URLs.
 
-1. Cover / featured image (og:image), under the H1: `mobile-body-scanning-software-wellness-apps-cover.webp` (1600×1040). Unbranded wellness app on a phone with a Start body scan button and front and side guides, a 3D body model with scan brackets, title on the left. Alt: "Phone showing a wellness app with a Start body scan button and front and side guides, next to a 3D body model" (109 chars)
+1. Cover / featured image (og:image), under the H1: `mobile-body-scanning-software-wellness-apps-cover.webp` (1600×1040). v2: Pexels photo 7669732 (woman setting up a phone on a tripod in a kitchen) with the phone screen edited to an unbranded body-scan guide (Seedream 5.5), title and logo on the left panel. Alt: "Woman setting up a phone on a tripod in a kitchen, its screen showing a body scan guide"
 2. Section "Eight criteria", under the intro line: `eight-criteria-mobile-body-scanning-software.webp` (1600×900). Eight cards, one question each, worded from the H3 sections. Alt: "Eight criteria for evaluating mobile body scanning software, from capture experience to data export" (99 chars)
 3. Section "API and SDK integration", after the white-label paragraph: `wellness-app-api-sdk-integration-layers-diagram.webp` (1600×1000). App-owned screens around the fixed SDK capture layer, FitXpress REST API → app backend, optional Admin Panel fed from the API. Every label is FXW-WHITELABEL / FXW-SDK / FXW-RTPV / FXS-DELIVERY / FXW-ADMIN wording. Alt: "Diagram of a wellness app's screens around a fixed SDK capture layer, the FitXpress API, app backend and optional Admin Panel" (124 chars)
 
@@ -89,13 +89,13 @@ workspace/seo/articles/2026-11-28-top-mobile-body-scanning-software-wellness-app
 mode: article
 
 [ok  ] hard bans (detect-ai-tells)
-         . detector_words: 2631
+         . detector_words: 2627
          . ai_density: 0.0
          . verdict: CLEAN
-         . rhythm_variation: 0.42
+         . rhythm_variation: 0.41
 [ok  ] prose length
-         prose words 2272 vs target 2100 (band 1785-2415)
-         . prose_words: 2272
+         prose words 2268 vs target 2100 (band 1785-2415)
+         . prose_words: 2268
          . target: 2100
 [ok  ] claim traceability
          . claims_used: ['FXS-ACCURACY', 'FXS-DELIVERY', 'FXS-GDPR', 'FXS-HIPAA', 'FXS-IDS', 'FXS-LIFECYCLE', 'FXS-MEDICAL', 'FXS-OUTPUTS', 'FXS-POPULATION', 'FXS-REPEAT', 'FXS-RETENTION', 'FXS-SCOPE', 'FXS-SPEED', 'FXW-ADMIN', 'FXW-AITRAIN', 'FXW-BOUNDARY', 'FXW-CLIENTS', 'FXW-DPA', 'FXW-PHOTOS', 'FXW-RTPV', 'FXW-SDK', 'FXW-WHITELABEL']
@@ -134,11 +134,11 @@ the argument holds and whether each section earns its place.
 ## detect-ai-tells.py, verbatim (--summary)
 
 ```
-SEO / blog article · en · 2631 words
+SEO / blog article · en · 2627 words
 AI density: 0.0/1000 (budget 6.0) -> low
 VERDICT: CLEAN — check the positive side (voice, varied rhythm, a stated boundary) and ship.
 ```
 
 ## Article
 
-Текст НЕ дублируется в пакете: единственный источник — `final.md` (2272 prose words) рядом с этим файлом.
+Текст НЕ дублируется в пакете: единственный источник — `final.md` (2268 prose words) рядом с этим файлом.

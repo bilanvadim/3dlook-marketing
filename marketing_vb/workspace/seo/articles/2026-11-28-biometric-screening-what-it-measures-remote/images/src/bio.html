@@ -33,6 +33,7 @@
   .t-calc { background: #E8EDFF; color: var(--blue); }
   .t-est { background: #EEF0F5; color: #3B3F4C; }
   .dot { width: 12px; height: 12px; border-radius: 50%; flex: none; }
+.lu{display:inline-block;background:#143DFF;-webkit-mask:var(--u) center/contain no-repeat;mask:var(--u) center/contain no-repeat}
 </style>
 </head>
 <body>
@@ -41,7 +42,8 @@
 const q = new URLSearchParams(location.search);
 const v = q.get('v') || 'cover';
 const st = document.getElementById('stage');
-const size = { cover: [1600, 1040], measure: [1600, 1000], components: [1600, 820], workflow: [1600, 680] }[v];
+const size = { cover: [1600, 1040], measure: [1600, 1000], measure2: [1600, 900], components: [1600, 820], workflow: [1600, 680] }[v];
+const LU='https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/'; const ic=(n,s=26,c='#143DFF')=>`<span class="lu" style="width:${s}px;height:${s}px;background:${c};--u:url(${LU}${n}.svg)"></span>`;
 st.style.width = size[0] + 'px'; st.style.height = size[1] + 'px';
 const H = (h) => st.insertAdjacentHTML('beforeend', h);
 
@@ -147,21 +149,21 @@ if (v === 'components') {
   const row = (k, vtxt, tag) => `<div style="display:flex;justify-content:space-between;gap:14px;padding:15px 0;border-top:1px solid rgba(0,0,0,.07)">
       <div><div style="font-weight:700;font-size:20px">${k}</div><div style="font-weight:500;font-size:15px;color:var(--mute);margin-top:3px">${vtxt}</div></div>
       ${tag ? `<span class="tag ${tag[0]}" style="align-self:center">${tag[1]}</span>` : ''}</div>`;
-  const col = (x, w, head, sub, rows, blue) => `<div class="card" style="left:${x}px;top:170px;width:${w}px;height:540px;padding:26px 26px 0;${blue ? 'border:2px solid #143DFF' : ''}">
-      <div style="display:flex;align-items:center;gap:12px"><span class="dot" style="background:${blue ? '#143DFF' : '#9AA0AE'}"></span><span style="font-weight:700;font-size:24px">${head}</span></div>
+  const col = (x, w, head, sub, rows, blue, iconName) => `<div class="card" style="left:${x}px;top:170px;width:${w}px;height:540px;padding:26px 26px 0;${blue ? 'border:2px solid #143DFF' : ''}">
+      <div style="display:flex;align-items:center;gap:12px">${ic(iconName, 28, blue ? '#143DFF' : '#6B7080')}<span style="font-weight:700;font-size:24px">${head}</span></div>
       <div style="font-weight:500;font-size:16px;color:var(--mute);margin:6px 0 14px">${sub}</div>${rows}</div>`;
   H(col(56, 640, 'From a phone at home', 'Body measurements, calculated metrics and estimates',
     row('Height', 'Entered by the person', null) +
     row('Weight', 'Entered from a home scale or self-report', null) +
     row('BMI', 'Calculated from height and weight', ['t-calc', 'Calculated']) +
     row('Waist circumference', 'Two photos, or a self-measured tape', ['t-meas', 'Measured']) +
-    row('Body composition', 'Body fat percentage and lean mass from two photos', ['t-est', 'Estimated']), true));
+    row('Body composition', 'Body fat percentage and lean mass from two photos', ['t-est', 'Estimated']), true, 'smartphone'));
   H(col(722, 390, 'Needs a cuff', 'Not from a photo',
-    row('Blood pressure', 'A home cuff reading can be entered, or staff take one onsite', null), false));
+    row('Blood pressure', 'A home cuff reading can be entered, or staff take one onsite', null), false, 'heart-pulse'));
   H(col(1138, 406, 'Needs a blood sample', 'Lab draw, home kit or onsite event',
     row('Cholesterol', 'Blood draw, or a finger-prick home kit', null) +
-    row('Glucose or A1C', 'Blood sample; finger-prick meters exist for glucose', null), false));
-  H(`<div class="note">Tobacco status is usually a questionnaire item. FitXpress covers the phone column only; blood pressure and blood tests stay with a cuff, a lab or a kit.</div>`);
+    row('Glucose or A1C', 'Blood sample; finger-prick meters exist for glucose', null), false, 'test-tube'));
+  H(`<div class="note">Tobacco status is usually a questionnaire item. FitXpress captures waist, BMI and body composition from two photos; height and weight are entered. Blood pressure and blood tests stay with a cuff, a lab or a kit.</div>`);
 }
 
 if (v === 'workflow') {
@@ -181,7 +183,7 @@ if (v === 'workflow') {
   S.forEach((s, i) => {
     const x = x0 + i * (w + gap);
     H(`<div class="card ${s[2] ? 'blue' : ''}" style="left:${x}px;top:${top}px;width:${w}px;height:330px;padding:28px 24px">
-         <div style="font-weight:700;font-size:64px;letter-spacing:-0.03em;${s[2] ? 'color:#fff' : 'color:#C9D3FF'}">0${i + 1}</div>
+         <div style="display:flex;justify-content:space-between;align-items:center"><div style="font-weight:700;font-size:64px;letter-spacing:-0.03em;${s[2] ? 'color:#fff' : 'color:#C9D3FF'}">0${i + 1}</div>${ic(['mail','smartphone','heart-pulse','test-tube','clipboard-check'][i], 34, s[2] ? '#fff' : '#143DFF')}</div>
          <div style="font-weight:700;font-size:24px;line-height:1.2;margin-top:18px">${s[0]}</div>
          <div style="font-weight:500;font-size:17px;line-height:1.4;margin-top:12px;${s[2] ? 'color:rgba(255,255,255,.86)' : 'color:var(--mute)'}">${s[1]}</div>
          ${s[2] ? '<div style="position:absolute;left:24px;bottom:26px" class="tag t-calc">FitXpress</div>' : ''}
@@ -191,7 +193,28 @@ if (v === 'workflow') {
   H(`<div class="note">Each component goes to the channel that can collect it. FitXpress covers step 2; review and any follow-up stay with the provider or clinicians.</div>`);
 }
 
+
+if (v === 'measure2') {
+  H(`<img class="logo" src="logo.svg" style="right:56px;top:50px">`);
+  H(`<div style="position:absolute;left:56px;top:44px"><div class="eyebrow">What a phone can capture</div><h1 style="font-size:42px;margin-top:12px">Measured, calculated or estimated</h1></div>`);
+  const sc = 960 / 1536, ix = 56, iy = 170, wy = iy + 405 * sc;
+  H(`<div style="position:absolute;left:${ix}px;top:${iy}px;width:960px;height:${1024 * sc}px;border-radius:24px;overflow:hidden;box-shadow:0 12px 34px rgba(20,30,80,.10)"><img src="full-f-25.png" style="width:100%;height:100%;display:block"></div>`);
+  const fx = ix + 407 * sc, sx = ix + 1140 * sc;
+  H(`<svg style="position:absolute;inset:0" viewBox="0 0 1600 900">
+      <ellipse cx="${fx}" cy="${wy}" rx="${86 * sc}" ry="11" fill="none" stroke="#143DFF" stroke-width="4"/>
+      <ellipse cx="${sx}" cy="${wy}" rx="${64 * sc}" ry="10" fill="none" stroke="#143DFF" stroke-width="4"/>
+      <path d="M${sx + 64 * sc + 6} ${wy} L 1056 ${wy}" stroke="#143DFF" stroke-width="2.5" stroke-dasharray="6 6"/><circle cx="1056" cy="${wy}" r="6" fill="#143DFF"/></svg>`);
+  const items = [['t-meas','Measured','Waist circumference','Taken from two photos, front and side','ruler'],['t-calc','Calculated','BMI','Calculated from height and weight','calculator'],['t-est','Estimated','Body fat percentage','A body composition estimate','chart-pie']];
+  items.forEach((it, i) => {
+    H(`<div class="pill" style="left:1076px;top:${wy - 50 + i * 150}px;width:468px;flex-direction:column;align-items:flex-start;gap:6px;padding:18px 24px">
+         <div style="display:flex;align-items:center;gap:10px">${ic(it[4], 22)}<span class="tag ${it[0]}">${it[1]}</span></div>
+         <span class="k">${it[2]}</span><span class="v">${it[3]}</span></div>`);
+  });
+  H(`<div class="note">Illustrative AI-generated 3D figure, not a scan of a real person. Blood pressure, cholesterol and glucose are not captured from photos.</div>`);
+}
+
 await document.fonts.ready;
+await Promise.all([...document.querySelectorAll('.lu')].map(e=>{const u=getComputedStyle(e).getPropertyValue('--u').match(/url\((.*)\)/);if(!u)return 1;const im=new Image();im.src=u[1];return new Promise(r=>{im.onload=im.onerror=r});}));
 await Promise.all([...document.images].map(i => i.complete ? 1 : new Promise(r => { i.onload = i.onerror = r; })));
 window.ready = true;
 </script>

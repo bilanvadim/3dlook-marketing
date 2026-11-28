@@ -63,6 +63,7 @@
   .node p { font-weight: 500; font-size: 15px; color: var(--mute); line-height: 1.4; margin-top: 6px; }
   .dashed { border: 2px dashed #B9C4F5; background: rgba(255,255,255,.7); box-shadow: none; }
   svg.wires { position: absolute; inset: 0; pointer-events: none; }
+.lu{display:inline-block;background:#143DFF;-webkit-mask:var(--u) center/contain no-repeat;mask:var(--u) center/contain no-repeat}
 </style>
 </head>
 <body>
@@ -75,14 +76,14 @@ const size = { cover: [1600, 1040], criteria: [1600, 900], diagram: [1600, 1000]
 st.style.width = size[0] + 'px'; st.style.height = size[1] + 'px';
 const H = (html) => { st.insertAdjacentHTML('beforeend', html); };
 const ICON = {
-  capture: '<svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><circle cx="12" cy="9" r="2"/><path d="M9 16c.6-1.8 1.7-2.7 3-2.7s2.4.9 3 2.7"/></svg>',
-  privacy: '<svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.4-3 8.3-7 10-4-1.7-7-5.6-7-10V6z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg>',
-  measure: '<svg viewBox="0 0 24 24"><path d="M3 15.5L15.5 3 21 8.5 8.5 21z"/><path d="M7 11.5l1.8 1.8M9.8 8.7l1.2 1.2M12.6 5.9l1.8 1.8M8.4 14.1l1.2 1.2"/></svg>',
-  comp: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5V12l6 6"/></svg>',
-  progress: '<svg viewBox="0 0 24 24"><path d="M3 19h18"/><path d="M5 15l4-4 3 3 6-7"/><path d="M15 7h3v3"/></svg>',
-  api: '<svg viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg>',
-  admin: '<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 13l3-3 2 2 4-4"/></svg>',
-  export: '<svg viewBox="0 0 24 24"><path d="M12 3v12M7.5 10.5L12 15l4.5-4.5"/><path d="M4 15v3.5A2.5 2.5 0 006.5 21h11a2.5 2.5 0 002.5-2.5V15"/></svg>',
+  capture: '<span class="lu" style="width:28px;height:28px;--u:url(https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/scan-line.svg)"></span>',
+  privacy: '<span class="lu" style="width:28px;height:28px;--u:url(https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/shield-check.svg)"></span>',
+  measure: '<span class="lu" style="width:28px;height:28px;--u:url(https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/ruler.svg)"></span>',
+  comp: '<span class="lu" style="width:28px;height:28px;--u:url(https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/chart-pie.svg)"></span>',
+  progress: '<span class="lu" style="width:28px;height:28px;--u:url(https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/trending-up.svg)"></span>',
+  api: '<span class="lu" style="width:28px;height:28px;--u:url(https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/code-xml.svg)"></span>',
+  admin: '<span class="lu" style="width:28px;height:28px;--u:url(https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/layout-dashboard.svg)"></span>',
+  export: '<span class="lu" style="width:28px;height:28px;--u:url(https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/download.svg)"></span>'
 };
 const SIL = (side) => side
   ? '<svg viewBox="0 0 60 150"><path d="M30 6c5 0 8 4 8 9s-3 9-8 9-8-4-8-9 3-9 8-9zM27 26h8c4 1 6 5 6 10l-1 22c0 4 2 6 2 10l-3 26-2 44h-6l-1-38-3 38h-5l-1-44c-1-8-2-18-1-26l1-22c0-11 2-19 6-20z" fill="none" stroke="#143DFF" stroke-width="1.6" stroke-dasharray="4 3"/></svg>'
@@ -188,6 +189,7 @@ if (v === 'diagram') {
   H(`<div class="note" style="bottom:22px">Simplified view. Delivery is primarily through API and SDK integration directly into the app.</div>`);
 }
 await document.fonts.ready;
+await Promise.all([...document.querySelectorAll('.lu')].map(e=>{const u=getComputedStyle(e).getPropertyValue('--u').match(/url\((.*)\)/);if(!u)return 1;const im=new Image();im.src=u[1];return new Promise(r=>{im.onload=im.onerror=r});}));
 await Promise.all([...document.images].map(i => i.complete ? 1 : new Promise(r => { i.onload = i.onerror = r; })));
 window.ready = true;
 </script>
