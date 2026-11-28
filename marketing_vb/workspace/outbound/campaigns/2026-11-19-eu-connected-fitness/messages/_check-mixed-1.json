@@ -1,0 +1,915 @@
+{
+ "campaign": "2026-11-19-eu-connected-fitness",
+ "checked": 25,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "mixed-1",
+ "generated": "2026-11-28T12:29:56",
+ "hard": [],
+ "soft": [
+  [
+   "call ask in Message 1?",
+   "kine-stensrud-5b347829 M1",
+   "referral_call: the call belongs in Message 2"
+  ],
+  [
+   "greeting",
+   "elo%c3%afse-cilia-6131b3147 M1",
+   "«Hi Eloïse,» has no «Eloise»"
+  ],
+  [
+   "greeting",
+   "elo%c3%afse-cilia-6131b3147 M2",
+   "«Hi Eloïse,» has no «Eloise»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: wencheevertsen / hwille",
+   "«hi wenche, sats members log loads and reps in tra…»"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: wencheevertsen / susanne-sundström-70733055",
+   "«A load log records effort, and a scale reading gives one nu…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: wencheevertsen / margrethe-giæver-379614104",
+   "«a scan adds measured body numbers next to the log.»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: wencheevertsen / kristianandas",
+   "«two photos from the member's phone give 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: wencheevertsen / ellen-marie-vanberg-53098b7b",
+   "«two photos from the member's phone give 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: wencheevertsen / christopherhenriksen",
+   "«two photos from the member's phone give 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: wencheevertsen / annika-stark-844a1920",
+   "«two photos from the member's phone give 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: wencheevertsen / gaute-thu-sandal-ab25602",
+   "«two photos from the member's phone give 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: wencheevertsen / sondregravir",
+   "«two photos from the member's phone give 80+ body…»"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: wencheevertsen / camilla-westad-kolsrud-0a066b16",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: wencheevertsen / kine-stensrud-5b347829",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: camilla-westad-kolsrud-0a066b16 / ellen-marie-vanberg-53098b7b",
+   "«two photos give 80+ body measurements and body co…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: camilla-westad-kolsrud-0a066b16 / martinstormolsen",
+   "«two photos give 80+ body measurements and body co…»"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: camilla-westad-kolsrud-0a066b16 / susanne-sundström-70733055",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: camilla-westad-kolsrud-0a066b16 / kine-stensrud-5b347829",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: camilla-westad-kolsrud-0a066b16 / kristianandas",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: camilla-westad-kolsrud-0a066b16 / margrethe-giæver-379614104",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: camilla-westad-kolsrud-0a066b16 / christopherhenriksen",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: camilla-westad-kolsrud-0a066b16 / annika-stark-844a1920",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: camilla-westad-kolsrud-0a066b16 / gaute-thu-sandal-ab25602",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: camilla-westad-kolsrud-0a066b16 / sondregravir",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: camilla-westad-kolsrud-0a066b16 / hwille",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: susanne-sundström-70733055 / margrethe-giæver-379614104",
+   "«a scan adds measured body numbers next to it.»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: susanne-sundström-70733055 / kristianandas",
+   "«two photos from the member's phone give 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: susanne-sundström-70733055 / ellen-marie-vanberg-53098b7b",
+   "«two photos from the member's phone give 80+ body…»"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: susanne-sundström-70733055 / christopherhenriksen",
+   "«Two photos from the member's phone give 80+ body measuremen…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: susanne-sundström-70733055 / gaute-thu-sandal-ab25602",
+   "«two photos from the member's phone give 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: susanne-sundström-70733055 / sondregravir",
+   "«two photos from the member's phone give 80+ body…»"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: susanne-sundström-70733055 / kine-stensrud-5b347829",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: susanne-sundström-70733055 / annika-stark-844a1920",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: susanne-sundström-70733055 / hwille",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: kine-stensrud-5b347829 / ellen-marie-vanberg-53098b7b",
+   "«two photos give 80+ body measurements and body co…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: kine-stensrud-5b347829 / annika-stark-844a1920",
+   "«two photos give 80+ body measurements and body co…»"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: kine-stensrud-5b347829 / kristianandas",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: kine-stensrud-5b347829 / margrethe-giæver-379614104",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: kine-stensrud-5b347829 / christopherhenriksen",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: kine-stensrud-5b347829 / gaute-thu-sandal-ab25602",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: kine-stensrud-5b347829 / sondregravir",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: kine-stensrud-5b347829 / hwille",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: kristianandas / gaute-thu-sandal-ab25602",
+   "«Hi Kristian, The SATS Q3 report speaks of digital tools for…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: kristianandas / ellen-marie-vanberg-53098b7b",
+   "«two photos give 80+ body measurements and body co…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: kristianandas / margrethe-giæver-379614104",
+   "«two photos give 80+ body measurements and body co…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: kristianandas / christopherhenriksen",
+   "«two photos give 80+ body measurements and body co…»"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: kristianandas / sondregravir",
+   "«Two photos give 80+ body measurements and body composition…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: kristianandas / martinstormolsen",
+   "«two photos give 80+ body measurements and body co…»"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: kristianandas / annika-stark-844a1920",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: kristianandas / hwille",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: ellen-marie-vanberg-53098b7b / margrethe-giæver-379614104",
+   "«two photos give 80+ body measurements and body co…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: ellen-marie-vanberg-53098b7b / christopherhenriksen",
+   "«two photos give 80+ body measurements and body co…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: ellen-marie-vanberg-53098b7b / gaute-thu-sandal-ab25602",
+   "«two photos give 80+ body measurements and body co…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: ellen-marie-vanberg-53098b7b / sondregravir",
+   "«two photos give 80+ body measurements and body co…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: ellen-marie-vanberg-53098b7b / annika-stark-844a1920",
+   "«hi ellen marie, trainer and member share the reco…»"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: ellen-marie-vanberg-53098b7b / hwille",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: margrethe-giæver-379614104 / annika-stark-844a1920",
+   "«a scan adds measured body numbers to that picture.»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: margrethe-giæver-379614104 / christopherhenriksen",
+   "«two photos from the member's phone give 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: margrethe-giæver-379614104 / gaute-thu-sandal-ab25602",
+   "«two photos from the member's phone give 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: margrethe-giæver-379614104 / sondregravir",
+   "«two photos from the member's phone give 80+ body…»"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: margrethe-giæver-379614104 / hwille",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: christopherhenriksen / gaute-thu-sandal-ab25602",
+   "«two photos from the member's phone give 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: christopherhenriksen / sondregravir",
+   "«two photos from the member's phone give 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: christopherhenriksen / hwille",
+   "«measures are scan completion and day-30 and day-9…»"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: christopherhenriksen / annika-stark-844a1920",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: annika-stark-844a1920 / gaute-thu-sandal-ab25602",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: annika-stark-844a1920 / sondregravir",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: annika-stark-844a1920 / hwille",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: gaute-thu-sandal-ab25602 / sondregravir",
+   "«Two photos give 80+ body measurements and body composition…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: gaute-thu-sandal-ab25602 / martinstormolsen",
+   "«two photos give 80+ body measurements and body co…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: gaute-thu-sandal-ab25602 / hwille",
+   "«we would count scan completion, repeat scans and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: sondregravir / martinstormolsen",
+   "«two photos give 80+ body measurements and body co…»"
+  ],
+  [
+   "same sentence at one company",
+   "SATS: sondregravir / hwille",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "SATS: hwille / martinstormolsen",
+   "«i would be glad to show it on a call, or you can…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: sébastien-taylor-19823218 / edgar-damen-b2340928",
+   "«fitxpress adds a scan to the basic-fit app.»"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: sébastien-taylor-19823218 / rédouane-zekkri-a89689b8",
+   "«FitXpress adds a scan to the Basic-Fit app.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: sébastien-taylor-19823218 / sec-ching-yong-msc-54432a58",
+   "«two photos from the member's phone give 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: sébastien-taylor-19823218 / pierre-coolen-770755164",
+   "«two photos from the member's phone give 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: sébastien-taylor-19823218 / henk-jan-thoes-7629356",
+   "«two photos from the member's phone give 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: sébastien-taylor-19823218 / jakehofmeester",
+   "«two photos from the member's phone give 80+ body…»"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: sébastien-taylor-19823218 / raluca-marin-3b25391a1",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: sébastien-taylor-19823218 / youri-van-baast-8178b71a6",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: sébastien-taylor-19823218 / valentina-subbotina-bb9245182",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: sébastien-taylor-19823218 / elo%c3%afse-cilia-6131b3147",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: sébastien-taylor-19823218 / ievaaleksandravica",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: sec-ching-yong-msc-54432a58 / pierre-coolen-770755164",
+   "«FitXpress adds a scan on the member's own phone.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: sec-ching-yong-msc-54432a58 / henk-jan-thoes-7629356",
+   "«fitxpress adds a scan on the member's own phone.»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: sec-ching-yong-msc-54432a58 / elo%c3%afse-cilia-6131b3147",
+   "«fitxpress adds a scan on the member's own phone.»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: sec-ching-yong-msc-54432a58 / rédouane-zekkri-a89689b8",
+   "«two photos at home give 80+ body measurements and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: sec-ching-yong-msc-54432a58 / jakehofmeester",
+   "«two photos at home give 80+ body measurements and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: sec-ching-yong-msc-54432a58 / youri-van-baast-8178b71a6",
+   "«each scan returns one timestamped record through…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: sec-ching-yong-msc-54432a58 / raluca-marin-3b25391a1",
+   "«hi sec ching, members who ask about progress betw…»"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: sec-ching-yong-msc-54432a58 / edgar-damen-b2340928",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: sec-ching-yong-msc-54432a58 / valentina-subbotina-bb9245182",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: sec-ching-yong-msc-54432a58 / ievaaleksandravica",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: edgar-damen-b2340928 / raluca-marin-3b25391a1",
+   "«A phone scan adds a measured check at home between club vis…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: edgar-damen-b2340928 / valentina-subbotina-bb9245182",
+   "«a phone scan adds a measured check at home betwee…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: edgar-damen-b2340928 / ievaaleksandravica",
+   "«a phone scan adds a measured check at home betwee…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: edgar-damen-b2340928 / rédouane-zekkri-a89689b8",
+   "«fitxpress puts that scan inside the basic-fit app.»"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: edgar-damen-b2340928 / pierre-coolen-770755164",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: edgar-damen-b2340928 / henk-jan-thoes-7629356",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: edgar-damen-b2340928 / youri-van-baast-8178b71a6",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: edgar-damen-b2340928 / jakehofmeester",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: edgar-damen-b2340928 / elo%c3%afse-cilia-6131b3147",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: rédouane-zekkri-a89689b8 / pierre-coolen-770755164",
+   "«two photos from the member's phone give 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: rédouane-zekkri-a89689b8 / henk-jan-thoes-7629356",
+   "«two photos from the member's phone give 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: rédouane-zekkri-a89689b8 / jakehofmeester",
+   "«two photos from the member's phone give 80+ body…»"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: rédouane-zekkri-a89689b8 / raluca-marin-3b25391a1",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: rédouane-zekkri-a89689b8 / youri-van-baast-8178b71a6",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: rédouane-zekkri-a89689b8 / valentina-subbotina-bb9245182",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: rédouane-zekkri-a89689b8 / elo%c3%afse-cilia-6131b3147",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: rédouane-zekkri-a89689b8 / ievaaleksandravica",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: raluca-marin-3b25391a1 / valentina-subbotina-bb9245182",
+   "«hi raluca, the basic-fit app already tracks weigh…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: raluca-marin-3b25391a1 / ievaaleksandravica",
+   "«a phone scan adds a measured view at home between…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: raluca-marin-3b25391a1 / pierre-coolen-770755164",
+   "«what do members in belgium ask about their body p…»"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: raluca-marin-3b25391a1 / henk-jan-thoes-7629356",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: raluca-marin-3b25391a1 / youri-van-baast-8178b71a6",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: raluca-marin-3b25391a1 / jakehofmeester",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: raluca-marin-3b25391a1 / elo%c3%afse-cilia-6131b3147",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: pierre-coolen-770755164 / henk-jan-thoes-7629356",
+   "«fitxpress adds a scan on the member's own phone.»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: pierre-coolen-770755164 / elo%c3%afse-cilia-6131b3147",
+   "«fitxpress adds a scan on the member's own phone.»"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: pierre-coolen-770755164 / jakehofmeester",
+   "«Two photos give 80+ body measurements and a 3D model at hom…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: pierre-coolen-770755164 / youri-van-baast-8178b71a6",
+   "«Each scan returns one timestamped record through the API, i…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: pierre-coolen-770755164 / valentina-subbotina-bb9245182",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: pierre-coolen-770755164 / ievaaleksandravica",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: henk-jan-thoes-7629356 / elo%c3%afse-cilia-6131b3147",
+   "«FitXpress adds a scan on the member's own phone, inside the…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: henk-jan-thoes-7629356 / jakehofmeester",
+   "«Two photos give 80+ body measurements and a 3D model at hom…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: henk-jan-thoes-7629356 / youri-van-baast-8178b71a6",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: henk-jan-thoes-7629356 / valentina-subbotina-bb9245182",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: henk-jan-thoes-7629356 / ievaaleksandravica",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: youri-van-baast-8178b71a6 / elo%c3%afse-cilia-6131b3147",
+   "«Each scan returns one timestamped record through the API, i…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: youri-van-baast-8178b71a6 / jakehofmeester",
+   "«We would count onboarding completion and day-30 and day-90…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: youri-van-baast-8178b71a6 / valentina-subbotina-bb9245182",
+   "«we would count onboarding completion and day-30 a…»"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: youri-van-baast-8178b71a6 / ievaaleksandravica",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: jakehofmeester / elo%c3%afse-cilia-6131b3147",
+   "«We would count scan completion, onboarding completion and d…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: jakehofmeester / valentina-subbotina-bb9245182",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: jakehofmeester / ievaaleksandravica",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: valentina-subbotina-bb9245182 / ievaaleksandravica",
+   "«two photos from the member's phone give the measu…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Basic-Fit: valentina-subbotina-bb9245182 / elo%c3%afse-cilia-6131b3147",
+   "«one cohort scans at onboarding and at the first p…»"
+  ],
+  [
+   "same sentence at one company",
+   "Basic-Fit: elo%c3%afse-cilia-6131b3147 / ievaaleksandravica",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "sentence opening repeated",
+   "SATS ×5",
+   "«a scan adds measured body…»: annika-stark-844a1920, camilla-westad-kolsrud-0a066b16, margrethe-giæver-379614104, susanne-sundström-70733055"
+  ],
+  [
+   "sentence opening repeated",
+   "SATS ×9",
+   "«fitxpress works inside the sats…»: annika-stark-844a1920, ellen-marie-vanberg-53098b7b, gaute-thu-sandal-ab25602, hwille"
+  ],
+  [
+   "sentence opening repeated",
+   "SATS ×5",
+   "«two photos from the member's…»: annika-stark-844a1920, christopherhenriksen, margrethe-giæver-379614104, susanne-sundström-70733055"
+  ],
+  [
+   "sentence opening repeated",
+   "SATS ×12",
+   "«it provides structured body data…»: annika-stark-844a1920, camilla-westad-kolsrud-0a066b16, christopherhenriksen, ellen-marie-vanberg-53098b7b"
+  ],
+  [
+   "sentence opening repeated",
+   "SATS ×13",
+   "«i would be glad to…»: annika-stark-844a1920, camilla-westad-kolsrud-0a066b16, christopherhenriksen, ellen-marie-vanberg-53098b7b"
+  ],
+  [
+   "sentence opening repeated",
+   "SATS ×13",
+   "«pick a time that suits…»: annika-stark-844a1920, camilla-westad-kolsrud-0a066b16, christopherhenriksen, ellen-marie-vanberg-53098b7b"
+  ],
+  [
+   "sentence opening repeated",
+   "SATS ×8",
+   "«two photos give 80+ body…»: camilla-westad-kolsrud-0a066b16, ellen-marie-vanberg-53098b7b, gaute-thu-sandal-ab25602, hwille"
+  ],
+  [
+   "sentence opening repeated",
+   "Basic-Fit ×5",
+   "«two photos from the member's…»: raluca-marin-3b25391a1, rédouane-zekkri-a89689b8, sébastien-taylor-19823218, valentina-subbotina-bb9245182"
+  ],
+  [
+   "sentence opening repeated",
+   "Basic-Fit ×12",
+   "«it provides structured body data…»: edgar-damen-b2340928, elo%c3%afse-cilia-6131b3147, henk-jan-thoes-7629356, ievaaleksandravica"
+  ],
+  [
+   "sentence opening repeated",
+   "Basic-Fit ×12",
+   "«i would be glad to…»: edgar-damen-b2340928, elo%c3%afse-cilia-6131b3147, henk-jan-thoes-7629356, ievaaleksandravica"
+  ],
+  [
+   "sentence opening repeated",
+   "Basic-Fit ×12",
+   "«pick a time that suits…»: edgar-damen-b2340928, elo%c3%afse-cilia-6131b3147, henk-jan-thoes-7629356, ievaaleksandravica"
+  ],
+  [
+   "sentence opening repeated",
+   "Basic-Fit ×4",
+   "«fitxpress adds a scan on…»: elo%c3%afse-cilia-6131b3147, henk-jan-thoes-7629356, pierre-coolen-770755164, sec-ching-yong-msc-54432a58"
+  ],
+  [
+   "sentence opening repeated",
+   "Basic-Fit ×5",
+   "«each scan returns one timestamped…»: elo%c3%afse-cilia-6131b3147, henk-jan-thoes-7629356, pierre-coolen-770755164, sec-ching-yong-msc-54432a58"
+  ],
+  [
+   "sentence opening repeated",
+   "Basic-Fit ×3",
+   "«a phone scan adds a…»: edgar-damen-b2340928, ievaaleksandravica, raluca-marin-3b25391a1"
+  ],
+  [
+   "sentence opening repeated",
+   "Basic-Fit ×6",
+   "«two photos give 80+ body…»: edgar-damen-b2340928, elo%c3%afse-cilia-6131b3147, henk-jan-thoes-7629356, ievaaleksandravica"
+  ],
+  [
+   "sentence opening repeated",
+   "SATS ×4",
+   "«a scan on the member's…»: ellen-marie-vanberg-53098b7b, gaute-thu-sandal-ab25602, kristianandas, sondregravir"
+  ],
+  [
+   "sentence opening repeated",
+   "SATS ×3",
+   "«a typed weight or an…»: kristianandas, martinstormolsen, sondregravir"
+  ],
+  [
+   "sentence opening repeated",
+   "Basic-Fit ×3",
+   "«one cohort scans at onboarding…»: elo%c3%afse-cilia-6131b3147, jakehofmeester, valentina-subbotina-bb9245182"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Basic-Fit ×6",
+   "«the basic fit…»: elo%c3%afse-cilia-6131b3147, ievaaleksandravica, jakehofmeester, pierre-coolen-770755164"
+  ],
+  [
+   "M1 product sentence shared",
+   "Basic-Fit ×5",
+   "«two photos from the member's phone…»: raluca-marin-3b25391a1, rédouane-zekkri-a89689b8, sébastien-taylor-19823218, valentina-subbotina-bb9245182"
+  ],
+  [
+   "M1 product sentence shared",
+   "Basic-Fit ×6",
+   "«two photos give 80+ body measurements…»: edgar-damen-b2340928, elo%c3%afse-cilia-6131b3147, henk-jan-thoes-7629356, ievaaleksandravica"
+  ],
+  [
+   "M1 product sentence shared",
+   "Basic-Fit ×4",
+   "«x adds a scan on the…»: elo%c3%afse-cilia-6131b3147, henk-jan-thoes-7629356, pierre-coolen-770755164, sec-ching-yong-msc-54432a58"
+  ],
+  [
+   "M1 product sentence shared",
+   "Basic-Fit ×2",
+   "«x adds a scan to the…»: rédouane-zekkri-a89689b8, sébastien-taylor-19823218"
+  ],
+  [
+   "M1 product sentence shared",
+   "Basic-Fit ×2",
+   "«x needs no hardware in the…»: rédouane-zekkri-a89689b8, sébastien-taylor-19823218"
+  ],
+  [
+   "M1 product sentence shared",
+   "Basic-Fit ×5",
+   "«x returns one timestamped record through…»: elo%c3%afse-cilia-6131b3147, henk-jan-thoes-7629356, pierre-coolen-770755164, sec-ching-yong-msc-54432a58"
+  ],
+  [
+   "M1 product sentence shared",
+   "Basic-Fit ×4",
+   "«x works inside the app…»: ievaaleksandravica, jakehofmeester, raluca-marin-3b25391a1, valentina-subbotina-bb9245182"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "SATS ×2",
+   "«sats members log…»: hwille, wencheevertsen"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "SATS ×2",
+   "«sats personal trainers…»: annika-stark-844a1920, ellen-marie-vanberg-53098b7b"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "SATS ×3",
+   "«the sats app…»: camilla-westad-kolsrud-0a066b16, margrethe-giæver-379614104, martinstormolsen"
+  ],
+  [
+   "M1 product sentence shared",
+   "SATS ×5",
+   "«two photos from the member's phone…»: annika-stark-844a1920, christopherhenriksen, margrethe-giæver-379614104, susanne-sundström-70733055"
+  ],
+  [
+   "M1 product sentence shared",
+   "SATS ×8",
+   "«two photos give 80+ body measurements…»: camilla-westad-kolsrud-0a066b16, ellen-marie-vanberg-53098b7b, gaute-thu-sandal-ab25602, hwille"
+  ],
+  [
+   "M1 product sentence shared",
+   "SATS ×2",
+   "«x works inside the app…»: camilla-westad-kolsrud-0a066b16, margrethe-giæver-379614104"
+  ],
+  [
+   "M1 product sentence shared",
+   "SATS ×9",
+   "«x works inside the sats app…»: annika-stark-844a1920, ellen-marie-vanberg-53098b7b, gaute-thu-sandal-ab25602, hwille"
+  ],
+  [
+   "M2 value-line opening shared",
+   "SATS ×3",
+   "«trainer and member…»: annika-stark-844a1920, ellen-marie-vanberg-53098b7b, kine-stensrud-5b347829"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×8",
+   "«the member s own phone…»: camilla-westad-kolsrud-0a066b16, elo%c3%afse-cilia-6131b3147, gaute-thu-sandal-ab25602, henk-jan-thoes-7629356"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×7",
+   "«30 and day 90 retention…»: christopherhenriksen, elo%c3%afse-cilia-6131b3147, gaute-thu-sandal-ab25602, hwille"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«at the first progress check…»: christopherhenriksen, elo%c3%afse-cilia-6131b3147, gaute-thu-sandal-ab25602, hwille"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«members still active in the…»: elo%c3%afse-cilia-6131b3147, gaute-thu-sandal-ab25602, jakehofmeester, valentina-subbotina-bb9245182"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«owner of the digital roadmap…»: annika-stark-844a1920, margrethe-giæver-379614104, rédouane-zekkri-a89689b8, sec-ching-yong-msc-54432a58"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«the head office training lead…»: edgar-damen-b2340928, kine-stensrud-5b347829, susanne-sundström-70733055, wencheevertsen"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«at onboarding and at the…»: elo%c3%afse-cilia-6131b3147, gaute-thu-sandal-ab25602, valentina-subbotina-bb9245182"
+  ]
+ ]
+}

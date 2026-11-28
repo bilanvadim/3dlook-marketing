@@ -1,0 +1,155 @@
+{
+ "campaign": "2026-11-19-eu-connected-fitness",
+ "checked": 26,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "mixed-3",
+ "generated": "2026-11-28T12:28:18",
+ "hard": [],
+ "soft": [
+  [
+   "same sentence at one company",
+   "Actic: niklas-johansson-b7913443 / cathrine-alterlund-654a09b8",
+   "«A weight and a session log cannot show where the body chang…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Actic: niklas-johansson-b7913443 / viktor-johansson-19813761",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Actic: viktor-johansson-19813761 / cathrine-alterlund-654a09b8",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "LifeFit Group: martin-seibold-76992615 / alexander-schopenhauer-a16502325",
+   "«fitxpress adds a scan: two photos on the member's…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "LifeFit Group: martin-seibold-76992615 / johannes-ma%c3%9fen-649645142",
+   "«fitxpress adds a scan: two photos on the member's…»"
+  ],
+  [
+   "same sentence at one company",
+   "LifeFit Group: alexander-schopenhauer-a16502325 / johannes-ma%c3%9fen-649645142",
+   "«A weight reading cannot show where the body changed between…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nordic Wellness: jenny-lundgren-84026a48 / malin-söder-06719516a",
+   "«A strength log cannot show where the body changed.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nordic Wellness: jenny-lundgren-84026a48 / magnus-wilhelmsson-725634aa",
+   "«fitxpress adds a scan next to it: two photos on t…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nordic Wellness: magnus-wilhelmsson-725634aa / malin-söder-06719516a",
+   "«fitxpress adds it with a scan: two photos on the…»"
+  ],
+  [
+   "same sentence at one company",
+   "Bodystreet: emma-lehner / matthias-h-lehner-036524195",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Fitness24Seven: chris-alexander-lunder-a980b188 / peter-wiwen-nilsson",
+   "«fitxpress adds a scan: two photos on the member's…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "ELEMENTS Fitness & Wellness: yara-pastrelli-kamada-b1a76857 / andre-nagel-067b96145",
+   "«fitxpress adds a scan on the member's own phone:…»"
+  ],
+  [
+   "sentence opening repeated",
+   "Actic ×3",
+   "«it provides structured body data…»: cathrine-alterlund-654a09b8, niklas-johansson-b7913443, viktor-johansson-19813761"
+  ],
+  [
+   "sentence opening repeated",
+   "LifeFit Group ×3",
+   "«it provides structured body data…»: alexander-schopenhauer-a16502325, johannes-ma%c3%9fen-649645142, martin-seibold-76992615"
+  ],
+  [
+   "sentence opening repeated",
+   "Nordic Wellness ×3",
+   "«two photos on the member's…»: jenny-lundgren-84026a48, magnus-wilhelmsson-725634aa, malin-söder-06719516a"
+  ],
+  [
+   "sentence opening repeated",
+   "Nordic Wellness ×3",
+   "«it provides structured body data…»: jenny-lundgren-84026a48, magnus-wilhelmsson-725634aa, malin-söder-06719516a"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Actic ×2",
+   "«the actic app…»: cathrine-alterlund-654a09b8, niklas-johansson-b7913443"
+  ],
+  [
+   "M1 product sentence shared",
+   "Actic ×2",
+   "«x adds a scan two photos…»: cathrine-alterlund-654a09b8, niklas-johansson-b7913443"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "LifeFit Group ×2",
+   "«at fitness first…»: alexander-schopenhauer-a16502325, johannes-ma%c3%9fen-649645142"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×10",
+   "«30 and day 90 retention…»: alexander-benker-151059156, andre-nagel-067b96145, benbak, daria-kurchinskaia"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×9",
+   "«at the first progress check…»: alexander-benker-151059156, andre-nagel-067b96145, benbak, daria-kurchinskaia"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×9",
+   "«on the member s own…»: alexander-schopenhauer-a16502325, beatrice-brestrich-84539a175, chris-alexander-lunder-a980b188, jenny-lundgren-84026a48"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×8",
+   "«flow assigned at random where…»: alexander-benker-151059156, andre-nagel-067b96145, benbak, daria-kurchinskaia"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×8",
+   "«only if they are met…»: alexander-benker-151059156, andre-nagel-067b96145, daria-kurchinskaia, martinmazanec"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«a comparable cohort on the…»: alexander-benker-151059156, andre-nagel-067b96145, martinmazanec, ricardo-manrique-2a2782a4"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«cohort on the usual flow…»: alexander-benker-151059156, andre-nagel-067b96145, martinmazanec, ricardo-manrique-2a2782a4"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«first progress check in against…»: alexander-benker-151059156, andre-nagel-067b96145, martinmazanec, viktor-johansson-19813761"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«onboarding and at the first…»: andre-nagel-067b96145, daria-kurchinskaia, martinmazanec, matthias-h-lehner-036524195"
+  ],
+  [
+   "card question target as the question",
+   "campaign ×4",
+   "«body progress in the app between club visits today»: chris-alexander-lunder-a980b188, jenny-lundgren-84026a48, malin-söder-06719516a, matthias-h-lehner-036524195"
+  ]
+ ]
+}

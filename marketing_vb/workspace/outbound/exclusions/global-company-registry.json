@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-11-28",
   "companies": {
     "safariland": {
       "covered_by_profile": null,
@@ -1018,33 +1018,33 @@
     "fastic": {
       "display_name": "Fastic",
       "covered_by_profile": "olena",
-      "campaign_id": "2026-09-14-eu-erakulis-similar",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
       "product": "fitxpress",
-      "date": "2026-09-14",
+      "date": "2026-11-19",
       "status": "active"
     },
     "fitify": {
       "display_name": "Fitify",
       "covered_by_profile": "olena",
-      "campaign_id": "2026-09-14-eu-erakulis-similar",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
       "product": "fitxpress",
-      "date": "2026-09-14",
+      "date": "2026-11-19",
       "status": "active"
     },
     "freeletics": {
       "display_name": "Freeletics",
       "covered_by_profile": "olena",
-      "campaign_id": "2026-09-14-eu-erakulis-similar",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
       "product": "fitxpress",
-      "date": "2026-09-14",
+      "date": "2026-11-19",
       "status": "active"
     },
     "gymondo": {
       "display_name": "Gymondo",
       "covered_by_profile": "olena",
-      "campaign_id": "2026-09-14-eu-erakulis-similar",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
       "product": "fitxpress",
-      "date": "2026-09-14",
+      "date": "2026-11-19",
       "status": "active"
     },
     "kilo-health": {
@@ -1058,9 +1058,9 @@
     "lifesum": {
       "display_name": "Lifesum",
       "covered_by_profile": "olena",
-      "campaign_id": "2026-09-14-eu-erakulis-similar",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
       "product": "fitxpress",
-      "date": "2026-09-14",
+      "date": "2026-11-19",
       "status": "active"
     },
     "welltech": {
@@ -1074,9 +1074,9 @@
     "yazio": {
       "display_name": "Yazio",
       "covered_by_profile": "olena",
-      "campaign_id": "2026-09-14-eu-erakulis-similar",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
       "product": "fitxpress",
-      "date": "2026-09-14",
+      "date": "2026-11-19",
       "status": "active"
     },
     "center-for-medical-weight-loss-cmwl": {
@@ -4264,6 +4264,158 @@
       "display_name": "Tecnofit",
       "covered_by_profile": "katya",
       "campaign_id": "2026-11-19-latam-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-19",
+      "status": "active"
+    },
+    "actic": {
+      "display_name": "Actic",
+      "covered_by_profile": "olena",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-19",
+      "status": "active"
+    },
+    "activerse": {
+      "display_name": "Activerse",
+      "covered_by_profile": "olena",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-19",
+      "status": "active"
+    },
+    "basic-fit": {
+      "display_name": "Basic-Fit",
+      "covered_by_profile": "olena",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-19",
+      "status": "active"
+    },
+    "benefit-systems": {
+      "display_name": "Benefit Systems",
+      "covered_by_profile": "olena",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-19",
+      "status": "active"
+    },
+    "bodystreet": {
+      "display_name": "Bodystreet",
+      "covered_by_profile": "olena",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-19",
+      "status": "active"
+    },
+    "elements-fitness-wellness": {
+      "display_name": "ELEMENTS Fitness & Wellness",
+      "covered_by_profile": "olena",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-19",
+      "status": "active"
+    },
+    "evo-fitness": {
+      "display_name": "EVO Fitness",
+      "covered_by_profile": "olena",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-19",
+      "status": "active"
+    },
+    "fitness24seven": {
+      "display_name": "Fitness24Seven",
+      "covered_by_profile": "olena",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-19",
+      "status": "active"
+    },
+    "go-fit": {
+      "display_name": "GO fit",
+      "covered_by_profile": "olena",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-19",
+      "status": "active"
+    },
+    "injoy": {
+      "display_name": "INJOY",
+      "covered_by_profile": "olena",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-19",
+      "status": "active"
+    },
+    "lifefit": {
+      "display_name": "LifeFit Group",
+      "covered_by_profile": "olena",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-19",
+      "status": "active"
+    },
+    "lorange-bleue": {
+      "display_name": "L'Orange Bleue",
+      "covered_by_profile": "olena",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-19",
+      "status": "active"
+    },
+    "nordic-wellness": {
+      "display_name": "Nordic Wellness",
+      "covered_by_profile": "olena",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-19",
+      "status": "active"
+    },
+    "sats": {
+      "display_name": "SATS",
+      "covered_by_profile": "olena",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-19",
+      "status": "active"
+    },
+    "solinca": {
+      "display_name": "Solinca",
+      "covered_by_profile": "olena",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-19",
+      "status": "active"
+    },
+    "sportcity": {
+      "display_name": "SportCity",
+      "covered_by_profile": "olena",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-19",
+      "status": "active"
+    },
+    "trainingym": {
+      "display_name": "Trainingym",
+      "covered_by_profile": "olena",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-19",
+      "status": "active"
+    },
+    "trainmore": {
+      "display_name": "TrainMore",
+      "covered_by_profile": "olena",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-19",
+      "status": "active"
+    },
+    "vivagym": {
+      "display_name": "VivaGym",
+      "covered_by_profile": "olena",
+      "campaign_id": "2026-11-19-eu-connected-fitness",
       "product": "fitxpress",
       "date": "2026-11-19",
       "status": "active"

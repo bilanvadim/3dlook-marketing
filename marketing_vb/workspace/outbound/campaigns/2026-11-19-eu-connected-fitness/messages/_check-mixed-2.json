@@ -1,0 +1,945 @@
+{
+ "campaign": "2026-11-19-eu-connected-fitness",
+ "checked": 35,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "mixed-2",
+ "generated": "2026-11-28T12:29:57",
+ "hard": [],
+ "soft": [
+  [
+   "pricing word",
+   "kribba M2",
+   "We count completed scans, upgrades to a paid tier where it applies, and retention at day 30 and day 90."
+  ],
+  [
+   "M2 closing ask repeated",
+   "VivaGym ×2",
+   "«would a call help?»: antonioprietogarcia, albachamizo"
+  ],
+  [
+   "M2 closing ask repeated",
+   "L'Orange Bleue ×3",
+   "«would a call help?»: nicolas-s-a9532325, xavier-seignour-🌐-8005a8133, clément-c-23b377345"
+  ],
+  [
+   "M2 closing ask repeated",
+   "GO fit ×2",
+   "«would a call be useful?»: darío-cruz-terrón-9663362a, mario-barbosa-7b652a"
+  ],
+  [
+   "M2 closing ask repeated",
+   "Lifesum ×2",
+   "«would a call help?»: andrew-o-connell-474547109, cecilia-girell"
+  ],
+  [
+   "M2 closing ask repeated",
+   "L'Orange Bleue ×2",
+   "«would a call be useful?»: nicolas-imielski, josenercellas"
+  ],
+  [
+   "M2 closing ask repeated",
+   "Trainingym ×2",
+   "«would a call work?»: juanmamontero, rafael-martos"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: antonioprietogarcia / francisco-tortosa-aguilar-36b67349",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: antonioprietogarcia / dipanda-vilhena-silva-b8326248",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: antonioprietogarcia / jose-medina-3a0b065b",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: antonioprietogarcia / aurelio-arpaia-3a4754122",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: antonioprietogarcia / albachamizo",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: antonioprietogarcia / jaime-olazabal-83423ba9",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: antonioprietogarcia / cristinaburzako",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: antonioprietogarcia / pablofridlender",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: antonioprietogarcia / jaime-huete-ormaechea-ab923726",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: antonioprietogarcia / esmeralda-ramirez-sanchez-b2171a168",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "VivaGym: francisco-tortosa-aguilar-36b67349 / dipanda-vilhena-silva-b8326248",
+   "«fitxpress adds a scan step to the vivagym app.»"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: francisco-tortosa-aguilar-36b67349 / jose-medina-3a0b065b",
+   "«FitXpress adds a scan step to the VivaGym app.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "VivaGym: francisco-tortosa-aguilar-36b67349 / aurelio-arpaia-3a4754122",
+   "«fitxpress adds a scan step to the vivagym app.»"
+  ],
+  [
+   "near-duplicate sentence",
+   "VivaGym: francisco-tortosa-aguilar-36b67349 / cristinaburzako",
+   "«fitxpress adds a scan step to the vivagym app.»"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: francisco-tortosa-aguilar-36b67349 / pablofridlender",
+   "«FitXpress adds a scan step to the VivaGym app.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: francisco-tortosa-aguilar-36b67349 / albachamizo",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: francisco-tortosa-aguilar-36b67349 / jaime-olazabal-83423ba9",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "VivaGym: francisco-tortosa-aguilar-36b67349 / esmeralda-ramirez-sanchez-b2171a168",
+   "«each scan returns one timestamped record through…»"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: francisco-tortosa-aguilar-36b67349 / jaime-huete-ormaechea-ab923726",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: dipanda-vilhena-silva-b8326248 / albachamizo",
+   "«Hi Dipanda, The VivaGym app holds training plans by goal an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "VivaGym: dipanda-vilhena-silva-b8326248 / jose-medina-3a0b065b",
+   "«a weight number cannot show where a body changed.»"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: dipanda-vilhena-silva-b8326248 / aurelio-arpaia-3a4754122",
+   "«FitXpress adds a scan to the VivaGym app.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: dipanda-vilhena-silva-b8326248 / cristinaburzako",
+   "«FitXpress adds a scan to the VivaGym app.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "VivaGym: dipanda-vilhena-silva-b8326248 / pablofridlender",
+   "«fitxpress adds a scan to the vivagym app.»"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: dipanda-vilhena-silva-b8326248 / jaime-olazabal-83423ba9",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: dipanda-vilhena-silva-b8326248 / jaime-huete-ormaechea-ab923726",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: dipanda-vilhena-silva-b8326248 / esmeralda-ramirez-sanchez-b2171a168",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "VivaGym: jaime-huete-ormaechea-ab923726 / esmeralda-ramirez-sanchez-b2171a168",
+   "«the vivagym app already holds training plans by g…»"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: jaime-huete-ormaechea-ab923726 / jose-medina-3a0b065b",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: jaime-huete-ormaechea-ab923726 / aurelio-arpaia-3a4754122",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: jaime-huete-ormaechea-ab923726 / jaime-olazabal-83423ba9",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: jaime-huete-ormaechea-ab923726 / cristinaburzako",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: jaime-huete-ormaechea-ab923726 / pablofridlender",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "VivaGym: jose-medina-3a0b065b / aurelio-arpaia-3a4754122",
+   "«fitxpress adds a scan step to the vivagym app.»"
+  ],
+  [
+   "near-duplicate sentence",
+   "VivaGym: jose-medina-3a0b065b / cristinaburzako",
+   "«fitxpress adds a scan step to the vivagym app.»"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: jose-medina-3a0b065b / pablofridlender",
+   "«FitXpress adds a scan step to the VivaGym app.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: jose-medina-3a0b065b / albachamizo",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: jose-medina-3a0b065b / jaime-olazabal-83423ba9",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: jose-medina-3a0b065b / esmeralda-ramirez-sanchez-b2171a168",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: aurelio-arpaia-3a4754122 / cristinaburzako",
+   "«FitXpress adds a scan to the VivaGym app.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "VivaGym: aurelio-arpaia-3a4754122 / pablofridlender",
+   "«fitxpress adds a scan to the vivagym app.»"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: aurelio-arpaia-3a4754122 / albachamizo",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: aurelio-arpaia-3a4754122 / jaime-olazabal-83423ba9",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: aurelio-arpaia-3a4754122 / esmeralda-ramirez-sanchez-b2171a168",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: albachamizo / jaime-olazabal-83423ba9",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: albachamizo / cristinaburzako",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: albachamizo / pablofridlender",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "VivaGym: jaime-olazabal-83423ba9 / cristinaburzako",
+   "«hi jaime, vivagym's own october guide points memb…»"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: jaime-olazabal-83423ba9 / pablofridlender",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: jaime-olazabal-83423ba9 / esmeralda-ramirez-sanchez-b2171a168",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "VivaGym: esmeralda-ramirez-sanchez-b2171a168 / pablofridlender",
+   "«each scan returns one timestamped record through…»"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: esmeralda-ramirez-sanchez-b2171a168 / cristinaburzako",
+   "«It provides structured body data for coaching and program w…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "VivaGym: cristinaburzako / pablofridlender",
+   "«A trend needs measurements taken the same way each time.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "L'Orange Bleue: nicolas-s-a9532325 / jérôme-olivard-900181128",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "L'Orange Bleue: nicolas-s-a9532325 / clement-collet-0b195390",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "L'Orange Bleue: nicolas-s-a9532325 / xavier-seignour-🌐-8005a8133",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "L'Orange Bleue: nicolas-s-a9532325 / nicolas-imielski",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "L'Orange Bleue: nicolas-s-a9532325 / clément-c-23b377345",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "L'Orange Bleue: nicolas-s-a9532325 / josenercellas",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "L'Orange Bleue: jérôme-olivard-900181128 / clement-collet-0b195390",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "L'Orange Bleue: jérôme-olivard-900181128 / xavier-seignour-🌐-8005a8133",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "L'Orange Bleue: jérôme-olivard-900181128 / nicolas-imielski",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "L'Orange Bleue: jérôme-olivard-900181128 / clément-c-23b377345",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "L'Orange Bleue: jérôme-olivard-900181128 / josenercellas",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "L'Orange Bleue: clement-collet-0b195390 / xavier-seignour-🌐-8005a8133",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "L'Orange Bleue: clement-collet-0b195390 / nicolas-imielski",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "L'Orange Bleue: clement-collet-0b195390 / clément-c-23b377345",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "L'Orange Bleue: clement-collet-0b195390 / josenercellas",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "L'Orange Bleue: xavier-seignour-🌐-8005a8133 / nicolas-imielski",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "L'Orange Bleue: xavier-seignour-🌐-8005a8133 / clément-c-23b377345",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "L'Orange Bleue: xavier-seignour-🌐-8005a8133 / josenercellas",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "L'Orange Bleue: nicolas-imielski / clément-c-23b377345",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "L'Orange Bleue: nicolas-imielski / josenercellas",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "L'Orange Bleue: clément-c-23b377345 / josenercellas",
+   "«a scale reading shows only part of how a body cha…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "GO fit: darío-cruz-terrón-9663362a / bart-mermans-08932782",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "GO fit: darío-cruz-terrón-9663362a / maria-jose-pascual-0b9a8281",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "GO fit: darío-cruz-terrón-9663362a / eugenio-perez-carlini-6887b2100",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "same sentence at one company",
+   "GO fit: darío-cruz-terrón-9663362a / davidmonteroh",
+   "«Two photos on the member's own phone return 80+ body measur…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "GO fit: darío-cruz-terrón-9663362a / javier-gualix-vidal-038bb5141",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "GO fit: darío-cruz-terrón-9663362a / mario-barbosa-7b652a",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "GO fit: darío-cruz-terrón-9663362a / jesus-diaz-garcia",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "same sentence at one company",
+   "GO fit: bart-mermans-08932782 / maria-jose-pascual-0b9a8281",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "GO fit: bart-mermans-08932782 / eugenio-perez-carlini-6887b2100",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "GO fit: bart-mermans-08932782 / davidmonteroh",
+   "«the member takes two photos on their own phone an…»"
+  ],
+  [
+   "same sentence at one company",
+   "GO fit: bart-mermans-08932782 / javier-gualix-vidal-038bb5141",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "GO fit: bart-mermans-08932782 / mario-barbosa-7b652a",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "GO fit: bart-mermans-08932782 / jesus-diaz-garcia",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "GO fit: maria-jose-pascual-0b9a8281 / jesus-diaz-garcia",
+   "«a weight and a few photos cannot show where a bod…»"
+  ],
+  [
+   "same sentence at one company",
+   "GO fit: maria-jose-pascual-0b9a8281 / eugenio-perez-carlini-6887b2100",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "GO fit: maria-jose-pascual-0b9a8281 / davidmonteroh",
+   "«the member takes two photos on their own phone an…»"
+  ],
+  [
+   "same sentence at one company",
+   "GO fit: maria-jose-pascual-0b9a8281 / javier-gualix-vidal-038bb5141",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "GO fit: maria-jose-pascual-0b9a8281 / mario-barbosa-7b652a",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "GO fit: eugenio-perez-carlini-6887b2100 / davidmonteroh",
+   "«the member takes two photos on their own phone an…»"
+  ],
+  [
+   "same sentence at one company",
+   "GO fit: eugenio-perez-carlini-6887b2100 / javier-gualix-vidal-038bb5141",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "GO fit: eugenio-perez-carlini-6887b2100 / mario-barbosa-7b652a",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "GO fit: eugenio-perez-carlini-6887b2100 / jesus-diaz-garcia",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "GO fit: davidmonteroh / javier-gualix-vidal-038bb5141",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "GO fit: davidmonteroh / mario-barbosa-7b652a",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "GO fit: davidmonteroh / jesus-diaz-garcia",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "same sentence at one company",
+   "GO fit: marioprieto6 / javier-gualix-vidal-038bb5141",
+   "«Or you can point me to whoever reviews new app vendors.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "GO fit: javier-gualix-vidal-038bb5141 / mario-barbosa-7b652a",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "GO fit: javier-gualix-vidal-038bb5141 / jesus-diaz-garcia",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "GO fit: mario-barbosa-7b652a / jesus-diaz-garcia",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Lifesum: andrew-o-connell-474547109 / dtsomaia",
+   "«the member takes two photos on their own phone an…»"
+  ],
+  [
+   "same sentence at one company",
+   "Lifesum: andrew-o-connell-474547109 / kribba",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Lifesum: andrew-o-connell-474547109 / cecilia-girell",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Lifesum: dtsomaia / kribba",
+   "«a typed number gives one value, and a scan gives…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Lifesum: dtsomaia / cecilia-girell",
+   "«the member takes two photos on their own phone an…»"
+  ],
+  [
+   "same sentence at one company",
+   "Lifesum: kribba / cecilia-girell",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Trainingym: iñigo-colomina-fajardo-b94476a0 / bernardo-hernandez-bola%c3%b1o",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Trainingym: iñigo-colomina-fajardo-b94476a0 / rafael-martos",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Trainingym: bernardo-hernandez-bola%c3%b1o / rafael-martos",
+   "«The member takes two photos on their own phone and gets 80+…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Trainingym: juanmamontero / rafael-martos",
+   "«a pilot could run with one client-club cohort: me…»"
+  ],
+  [
+   "sentence opening repeated",
+   "VivaGym ×5",
+   "«fitxpress adds a scan to…»: antonioprietogarcia, aurelio-arpaia-3a4754122, cristinaburzako, dipanda-vilhena-silva-b8326248"
+  ],
+  [
+   "sentence opening repeated",
+   "VivaGym ×9",
+   "«the member takes two photos…»: albachamizo, antonioprietogarcia, aurelio-arpaia-3a4754122, cristinaburzako"
+  ],
+  [
+   "sentence opening repeated",
+   "VivaGym ×10",
+   "«it provides structured body data…»: antonioprietogarcia, aurelio-arpaia-3a4754122, cristinaburzako, dipanda-vilhena-silva-b8326248"
+  ],
+  [
+   "sentence opening repeated",
+   "VivaGym ×9",
+   "«or you can point me…»: albachamizo, antonioprietogarcia, aurelio-arpaia-3a4754122, dipanda-vilhena-silva-b8326248"
+  ],
+  [
+   "sentence opening repeated",
+   "VivaGym ×3",
+   "«fitxpress adds a scan step…»: francisco-tortosa-aguilar-36b67349, jose-medina-3a0b065b, pablofridlender"
+  ],
+  [
+   "sentence opening repeated",
+   "VivaGym ×7",
+   "«each scan returns one timestamped…»: albachamizo, cristinaburzako, dipanda-vilhena-silva-b8326248, esmeralda-ramirez-sanchez-b2171a168"
+  ],
+  [
+   "sentence opening repeated",
+   "VivaGym ×4",
+   "«the vivagym app holds training…»: albachamizo, dipanda-vilhena-silva-b8326248, esmeralda-ramirez-sanchez-b2171a168, pablofridlender"
+  ],
+  [
+   "sentence opening repeated",
+   "L'Orange Bleue ×7",
+   "«fitxpress adds a scan to…»: clement-collet-0b195390, clément-c-23b377345, josenercellas, jérôme-olivard-900181128"
+  ],
+  [
+   "sentence opening repeated",
+   "L'Orange Bleue ×7",
+   "«the member takes two photos…»: clement-collet-0b195390, clément-c-23b377345, josenercellas, jérôme-olivard-900181128"
+  ],
+  [
+   "sentence opening repeated",
+   "L'Orange Bleue ×6",
+   "«each scan returns one timestamped…»: clement-collet-0b195390, josenercellas, jérôme-olivard-900181128, nicolas-imielski"
+  ],
+  [
+   "sentence opening repeated",
+   "L'Orange Bleue ×7",
+   "«it provides structured body data…»: clement-collet-0b195390, clément-c-23b377345, josenercellas, jérôme-olivard-900181128"
+  ],
+  [
+   "sentence opening repeated",
+   "L'Orange Bleue ×6",
+   "«or you can point me…»: clement-collet-0b195390, clément-c-23b377345, jérôme-olivard-900181128, nicolas-imielski"
+  ],
+  [
+   "sentence opening repeated",
+   "GO fit ×5",
+   "«fitxpress adds a scan inside…»: darío-cruz-terrón-9663362a, davidmonteroh, jesus-diaz-garcia, maria-jose-pascual-0b9a8281"
+  ],
+  [
+   "sentence opening repeated",
+   "GO fit ×3",
+   "«two photos on the member's…»: darío-cruz-terrón-9663362a, davidmonteroh, marioprieto6"
+  ],
+  [
+   "sentence opening repeated",
+   "GO fit ×7",
+   "«it provides structured body data…»: bart-mermans-08932782, darío-cruz-terrón-9663362a, davidmonteroh, eugenio-perez-carlini-6887b2100"
+  ],
+  [
+   "sentence opening repeated",
+   "GO fit ×7",
+   "«or you can point me…»: bart-mermans-08932782, darío-cruz-terrón-9663362a, davidmonteroh, eugenio-perez-carlini-6887b2100"
+  ],
+  [
+   "sentence opening repeated",
+   "GO fit ×6",
+   "«the member takes two photos…»: bart-mermans-08932782, eugenio-perez-carlini-6887b2100, javier-gualix-vidal-038bb5141, jesus-diaz-garcia"
+  ],
+  [
+   "sentence opening repeated",
+   "GO fit ×5",
+   "«each scan returns one timestamped…»: bart-mermans-08932782, javier-gualix-vidal-038bb5141, jesus-diaz-garcia, maria-jose-pascual-0b9a8281"
+  ],
+  [
+   "sentence opening repeated",
+   "Lifesum ×3",
+   "«lifesum's measurement log holds weight…»: andrew-o-connell-474547109, cecilia-girell, kribba"
+  ],
+  [
+   "sentence opening repeated",
+   "Lifesum ×3",
+   "«fitxpress adds a scan to…»: andrew-o-connell-474547109, cecilia-girell, kribba"
+  ],
+  [
+   "sentence opening repeated",
+   "Lifesum ×4",
+   "«the member takes two photos…»: andrew-o-connell-474547109, cecilia-girell, dtsomaia, kribba"
+  ],
+  [
+   "sentence opening repeated",
+   "Lifesum ×3",
+   "«each scan returns one timestamped…»: andrew-o-connell-474547109, cecilia-girell, dtsomaia"
+  ],
+  [
+   "sentence opening repeated",
+   "Lifesum ×4",
+   "«it provides structured body data…»: andrew-o-connell-474547109, cecilia-girell, dtsomaia, kribba"
+  ],
+  [
+   "sentence opening repeated",
+   "Lifesum ×4",
+   "«or you can point me…»: andrew-o-connell-474547109, cecilia-girell, dtsomaia, kribba"
+  ],
+  [
+   "sentence opening repeated",
+   "Trainingym ×4",
+   "«the member takes two photos…»: bernardo-hernandez-bola%c3%b1o, iñigo-colomina-fajardo-b94476a0, juanmamontero, rafael-martos"
+  ],
+  [
+   "sentence opening repeated",
+   "Trainingym ×3",
+   "«each scan returns one timestamped…»: bernardo-hernandez-bola%c3%b1o, iñigo-colomina-fajardo-b94476a0, rafael-martos"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "GO fit ×2",
+   "«go fit's method…»: darío-cruz-terrón-9663362a, davidmonteroh"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "GO fit ×2",
+   "«the go fit…»: bart-mermans-08932782, jesus-diaz-garcia"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "GO fit ×2",
+   "«the november release…»: eugenio-perez-carlini-6887b2100, javier-gualix-vidal-038bb5141"
+  ],
+  [
+   "M1 product sentence shared",
+   "GO fit ×6",
+   "«the member takes two photos on…»: bart-mermans-08932782, eugenio-perez-carlini-6887b2100, javier-gualix-vidal-038bb5141, jesus-diaz-garcia"
+  ],
+  [
+   "M1 product sentence shared",
+   "GO fit ×3",
+   "«two photos on the member's own…»: darío-cruz-terrón-9663362a, davidmonteroh, marioprieto6"
+  ],
+  [
+   "M1 product sentence shared",
+   "GO fit ×4",
+   "«x adds a scan inside my…»: darío-cruz-terrón-9663362a, jesus-diaz-garcia, maria-jose-pascual-0b9a8281, mario-barbosa-7b652a"
+  ],
+  [
+   "M1 product sentence shared",
+   "GO fit ×2",
+   "«x adds a scan to the…»: bart-mermans-08932782, eugenio-perez-carlini-6887b2100"
+  ],
+  [
+   "M1 product sentence shared",
+   "GO fit ×2",
+   "«x returns one timestamped record through…»: javier-gualix-vidal-038bb5141, maria-jose-pascual-0b9a8281"
+  ],
+  [
+   "M1 product sentence shared",
+   "GO fit ×3",
+   "«x returns one timestamped record to…»: bart-mermans-08932782, jesus-diaz-garcia, mario-barbosa-7b652a"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "L'Orange Bleue ×2",
+   "«at l'orange bleue…»: jérôme-olivard-900181128, xavier-seignour-🌐-8005a8133"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "L'Orange Bleue ×2",
+   "«l'orange bleue builds…»: josenercellas, nicolas-s-a9532325"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "L'Orange Bleue ×3",
+   "«the l'orange bleue…»: clement-collet-0b195390, clément-c-23b377345, nicolas-imielski"
+  ],
+  [
+   "M1 product sentence shared",
+   "L'Orange Bleue ×7",
+   "«the member takes two photos on…»: clement-collet-0b195390, clément-c-23b377345, josenercellas, jérôme-olivard-900181128"
+  ],
+  [
+   "M1 product sentence shared",
+   "L'Orange Bleue ×7",
+   "«x adds a scan to the…»: clement-collet-0b195390, clément-c-23b377345, josenercellas, jérôme-olivard-900181128"
+  ],
+  [
+   "M1 product sentence shared",
+   "L'Orange Bleue ×6",
+   "«x returns one timestamped record through…»: clement-collet-0b195390, josenercellas, jérôme-olivard-900181128, nicolas-imielski"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Lifesum ×3",
+   "«lifesum's measurement log…»: andrew-o-connell-474547109, cecilia-girell, kribba"
+  ],
+  [
+   "M1 product sentence shared",
+   "Lifesum ×4",
+   "«the member takes two photos on…»: andrew-o-connell-474547109, cecilia-girell, dtsomaia, kribba"
+  ],
+  [
+   "M1 product sentence shared",
+   "Lifesum ×2",
+   "«x adds a scan to lifesum…»: andrew-o-connell-474547109, kribba"
+  ],
+  [
+   "M1 product sentence shared",
+   "Lifesum ×3",
+   "«x returns one timestamped record through…»: andrew-o-connell-474547109, cecilia-girell, dtsomaia"
+  ],
+  [
+   "M1 product sentence shared",
+   "Trainingym ×4",
+   "«the member takes two photos on…»: bernardo-hernandez-bola%c3%b1o, iñigo-colomina-fajardo-b94476a0, juanmamontero, rafael-martos"
+  ],
+  [
+   "M1 product sentence shared",
+   "Trainingym ×2",
+   "«x adds a scan module…»: iñigo-colomina-fajardo-b94476a0, rafael-martos"
+  ],
+  [
+   "M1 product sentence shared",
+   "Trainingym ×2",
+   "«x returns one timestamped record through…»: bernardo-hernandez-bola%c3%b1o, iñigo-colomina-fajardo-b94476a0"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "VivaGym ×4",
+   "«the vivagym app…»: albachamizo, dipanda-vilhena-silva-b8326248, esmeralda-ramirez-sanchez-b2171a168, pablofridlender"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "VivaGym ×2",
+   "«vivagym's october guide…»: aurelio-arpaia-3a4754122, jose-medina-3a0b065b"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "VivaGym ×3",
+   "«vivagym's own october…»: cristinaburzako, francisco-tortosa-aguilar-36b67349, jaime-olazabal-83423ba9"
+  ],
+  [
+   "M1 product sentence shared",
+   "VivaGym ×9",
+   "«the member takes two photos on…»: albachamizo, antonioprietogarcia, aurelio-arpaia-3a4754122, cristinaburzako"
+  ],
+  [
+   "M1 product sentence shared",
+   "VivaGym ×3",
+   "«x adds a scan step to…»: francisco-tortosa-aguilar-36b67349, jose-medina-3a0b065b, pablofridlender"
+  ],
+  [
+   "M1 product sentence shared",
+   "VivaGym ×5",
+   "«x adds a scan to the…»: antonioprietogarcia, aurelio-arpaia-3a4754122, cristinaburzako, dipanda-vilhena-silva-b8326248"
+  ],
+  [
+   "M1 product sentence shared",
+   "VivaGym ×2",
+   "«x returns 80+ body measurements and…»: esmeralda-ramirez-sanchez-b2171a168, jaime-huete-ormaechea-ab923726"
+  ],
+  [
+   "M1 product sentence shared",
+   "VivaGym ×7",
+   "«x returns one timestamped record through…»: albachamizo, cristinaburzako, dipanda-vilhena-silva-b8326248, esmeralda-ramirez-sanchez-b2171a168"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×10",
+   "«owner of the digital roadmap…»: aurelio-arpaia-3a4754122, bart-mermans-08932782, clement-collet-0b195390, clément-c-23b377345"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×8",
+   "«brand on the result screens…»: andrew-o-connell-474547109, bart-mermans-08932782, clement-collet-0b195390, cristinaburzako"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«at day 30 and day…»: dtsomaia, eugenio-perez-carlini-6887b2100, juanmamontero, kribba"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«the head office training lead…»: antonioprietogarcia, dipanda-vilhena-silva-b8326248, esmeralda-ramirez-sanchez-b2171a168, jérôme-olivard-900181128"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«on the member s own…»: darío-cruz-terrón-9663362a, davidmonteroh, esmeralda-ramirez-sanchez-b2171a168, jaime-huete-ormaechea-ab923726"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«only if they are met…»: dtsomaia, eugenio-perez-carlini-6887b2100, juanmamontero, pablofridlender"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«at the first progress check…»: eugenio-perez-carlini-6887b2100, juanmamontero, pablofridlender, rafael-martos"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«pose validation runs in the…»: albachamizo, bernardo-hernandez-bola%c3%b1o, javier-gualix-vidal-038bb5141, marioprieto6"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«a dpa with standard contractual…»: albachamizo, bernardo-hernandez-bola%c3%b1o, javier-gualix-vidal-038bb5141"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«at onboarding and at the…»: juanmamontero, pablofridlender, rafael-martos"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«whoever reviews new app vendors…»: albachamizo, javier-gualix-vidal-038bb5141, marioprieto6"
+  ]
+ ]
+}
