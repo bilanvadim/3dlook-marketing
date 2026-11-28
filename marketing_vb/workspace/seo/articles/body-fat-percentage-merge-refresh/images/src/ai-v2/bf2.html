@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+<style>
+ :root{--blue:#143DFF;--ink:#0B0B0F;--mute:#646876}
+ *{box-sizing:border-box;margin:0;padding:0} html,body{background:#fff}
+ .stage{position:relative;overflow:hidden;font-family:'Satoshi',sans-serif;color:var(--ink);
+  background:radial-gradient(circle at 1px 1px,rgba(11,11,15,.07) 1px,transparent 1.4px) 0 0/22px 22px,linear-gradient(160deg,#fff 0%,#F1F3F8 100%)}
+ .title{position:absolute;left:56px;top:44px;font-weight:700;font-size:40px;letter-spacing:-.02em}
+ .sub{position:absolute;left:56px;top:98px;font-weight:500;font-size:19px;color:var(--mute)}
+ .logo{position:absolute;right:56px;top:52px;height:26px}
+ .card{position:absolute;border-radius:22px;overflow:hidden;background:#C7C6C7;box-shadow:0 10px 30px rgba(20,30,80,.10)}
+ .card img{width:100%;height:100%;object-fit:cover;display:block}
+ .pill{position:absolute;display:inline-block;padding:8px 16px;border-radius:999px;background:#fff;border:1.5px solid rgba(20,61,255,.18);box-shadow:0 6px 18px rgba(20,61,255,.12);font-weight:700;font-size:21px;white-space:nowrap}
+ .pill b{color:var(--blue)}
+ .note{position:absolute;left:56px;right:56px;bottom:26px;font-weight:500;font-size:15px;color:var(--mute)}
+ .onimg{position:absolute;font-weight:500;font-size:16px;color:#3B3F4C}
+</style></head><body><div class="stage" id="stage"></div>
+<script type="module">
+const q=new URLSearchParams(location.search), mode=q.get('mode'), W=+q.get('w'), H=+q.get('h');
+const st=document.getElementById("stage"); st.style.width=W+'px'; st.style.height=H+'px';
+const A=(h)=>st.insertAdjacentHTML('beforeend',h);
+const lab=id=>`≈<b>${id.split('-')[1]}%</b> body fat`;
+const NOTE='Illustrative AI-generated 3D figures, not scans of real people. Levels are approximate.';
+if(mode==='lineup'||mode==='cover'){
+  const ids=q.get('ids').split(','); const n=ids.length;
+  const top=mode==='cover'?250:150, gap=16, cw=(W-112-gap*(n-1))/n, ch=cw*950/480;
+  if(q.get('title')) A(`<div class="title" ${mode==='cover'?'style="font-size:56px;top:70px"':''}>${q.get('title')}</div>`);
+  if(q.get('sub')) A(`<div class="sub" ${mode==='cover'?'style="top:146px;font-size:22px"':''}>${q.get('sub')}</div>`);
+  A(`<img class="logo" src="logo.svg">`);
+  ids.forEach((id,i)=>{const x=56+i*(cw+gap);
+    A(`<div class="card" style="left:${x}px;top:${top}px;width:${cw}px;height:${ch}px"><img src="front-${id}.png"></div>`);
+    const p=mode==='cover'?`${id.startsWith('m')?'Men':'Women'} · ${lab(id)}`:lab(id);
+    A(`<div class="pill" style="left:${x+cw/2}px;top:${top+ch+16}px;transform:translateX(-50%);font-size:${mode==='cover'?17:20}px">${p}</div>`);});
+  A(`<div class="note">${q.get('note')||NOTE}</div>`);
+}
+if(mode==='level'){
+  const id=q.get('ids'); const sex=id.startsWith('m')?'Men':'Women';
+  A(`<img src="full-${id}.png" style="position:absolute;left:0;top:0;width:${W}px;height:${H}px">`);
+  A(`<div class="pill" style="left:40px;top:36px">${sex} · ${lab(id)}</div>`);
+  A(`<img class="logo" src="logo.svg" style="right:40px;top:44px">`);
+  A(`<div class="onimg" style="left:40px;bottom:24px">Illustrative AI-generated 3D figure, not a scan of a real person. Level is approximate.</div>`);
+  }
+await document.fonts.ready;
+await Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>{i.onload=i.onerror=r})));
+window.ready=true;
+</script></body></html>

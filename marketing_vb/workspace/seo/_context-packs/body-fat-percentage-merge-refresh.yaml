@@ -97,9 +97,9 @@ context_pack:
       source: "Editorial description, licensed by the pack's tone_topic_adjustments (hedged visual descriptions); the same-weight example is the merged article's hypothetical, renumbered to match 2025/08/body_fat_1.jpg (30/25/15). Added by the coordinator 2026-11-28 from plan-audit §D8."
       note: "Use typically / often / usually. No chart category per level, no 'healthy', 'ideal' or 'obese'. Levels must match the H3s and the short answer exactly."
     - id: BF-008
-      text: "The 3D figures made for this article are illustrative models, not scans of real people and not FitXpress output. Each figure's level is approximate: it was set so that the US Navy tape-measure estimate from the figure's own neck, waist, hip and height matches the label."
-      source: "Coordinator 2026-11-28 (Vadim: «зроби для боди фет сам зображення»): figures built from the MakeHuman base mesh and macro targets (CC0 1.0), parameters solved per level against the US Navy circumference formula; generator in workspace/seo/articles/body-fat-percentage-merge-refresh/images/src/."
-      note: "Every caption of these figures says illustrative / not a scan. Never caption them 'FitXpress 3D model' or 'estimated by FitXpress'. The US Navy sentence goes in one caption or a short note, not every caption. banner_1.webp (four women, FitXpress models) keeps BF-003."
+      text: "The 3D figures in this article are illustrative AI-generated images made for it, not scans of real people and not FitXpress output. Each level is an approximate visual reference."
+      source: "Coordinator 2026-11-28: v2 figures generated with Seedream 5.5 via oo (fusion-api) after Vadim judged the MakeHuman v1 set too simple; prompts and composer in workspace/seo/articles/body-fat-percentage-merge-refresh/images/src/ai-v2/. The v1 US Navy calibration no longer applies and is not claimed."
+      note: "Every caption of these figures says illustrative / AI-generated / not a scan. Never caption them 'FitXpress 3D model' and never claim a measured or calculated level for them. banner_1.webp (four women, FitXpress models) keeps BF-003."
     - id: BF-006
       text: "Different readings of the same person can differ by method and conditions, for example hydration before a bioelectrical impedance analysis (BIA) scale or technician technique with calipers."
       source: "old article, qualitative point only; the British Heart Foundation link was missing, so cite no number and no named organisation unless a primary source is fetched"

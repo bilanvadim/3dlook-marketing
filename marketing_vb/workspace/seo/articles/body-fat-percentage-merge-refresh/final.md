@@ -75,7 +75,7 @@ The women's ranges sit higher because women typically carry more of the fat the 
 ## What body fat percentages look like in men
 
 ![Illustrative 3D models of men at about 10%, 12%, 15%, 20%, 25%, and 30% body fat, front view](images/body-fat-percentage-men-10-to-30-percent-3d-models.webp) <!-- claim: BF-008 -->
-Illustrative 3D models of men at about 10% to 30% body fat, same height and scale. Each figure's label matches what the US Navy tape-measure formula gives for its own neck, waist, and height. They are not scans of real people. <!-- claim: BF-008 -->
+Illustrative AI-generated 3D figures of one man at about 10% to 30% body fat, in the same pose and light. They are not scans of real people, and each level is approximate. <!-- claim: BF-008 -->
 
 In men, extra fat usually collects around the abdomen and lower back first. The waist therefore changes earliest, and the chest, upper arms, and face fill out later. <!-- claim: BF-007 -->
 
@@ -84,47 +84,47 @@ In men, extra fat usually collects around the abdomen and lower back first. The 
 At about 10% body fat, the separation between muscles is typically clear. The abdominal outline is often visible, and forearm veins may show. How clearly abs show depends on the level and on build, and a separate guide explains [at what body fat percentage abs become visible](https://3dlook.ai/content-hub/visible-abs-myths-measurable-outcomes-ai-driven-3d-body-scanning/). <!-- claim: BF-007 -->
 
 ![Illustrative 3D model of a man at about 10% body fat, front and side view](images/10-percent-body-fat-male-3d-model.webp) <!-- claim: BF-008 -->
-Illustrative 3D model, about 10% body fat. <!-- claim: BF-008 -->
+Illustrative 3D figure, about 10% body fat. <!-- claim: BF-008 -->
 
 ### Men at 12% body fat
 
 A man at about 12% looks similar, but softer, especially across the lower abdomen. Muscle shape in the shoulders, arms, and chest tends to stay visible. <!-- claim: BF-007 -->
 
 ![Illustrative 3D model of a man at about 12% body fat, front and side view](images/12-percent-body-fat-male-3d-model.webp) <!-- claim: BF-008 -->
-Illustrative 3D model, about 12% body fat. <!-- claim: BF-008 -->
+Illustrative 3D figure, about 12% body fat. <!-- claim: BF-008 -->
 
 ### Men at 15% body fat
 
 A lean, athletic look is typical for a man at about 15% body fat. The shoulders and arms keep a defined shape. The abdominal outline is faint or partial, depending on light and build. <!-- claim: BF-007 -->
 
 ![Illustrative 3D model of a man at about 15% body fat, front and side view](images/15-percent-body-fat-male-3d-model.webp) <!-- claim: BF-008 -->
-Illustrative 3D model, about 15% body fat. <!-- claim: BF-008 -->
+Illustrative 3D figure, about 15% body fat. <!-- claim: BF-008 -->
 
 ### Men at 20% body fat
 
 By about 20%, muscles look softer and little definition shows. Some fat often sits at the waist and lower back. <!-- claim: BF-007 -->
 
 ![Illustrative 3D model of a man at about 20% body fat, front and side view](images/20-percent-body-fat-male-3d-model.webp) <!-- claim: BF-008 -->
-Illustrative 3D model, about 20% body fat. <!-- claim: BF-008 -->
+Illustrative 3D figure, about 20% body fat. <!-- claim: BF-008 -->
 
 ### Men at 25% body fat
 
 The step from 20% to 25% shows mostly at the waist, which is typically wider relative to the chest by about 25%. More fat sits at the abdomen, the sides, and the chest. Muscle separation is rarely visible at rest. <!-- claim: BF-007 -->
 
 ![Illustrative 3D model of a man at about 25% body fat, front and side view](images/25-percent-body-fat-male-3d-model.webp) <!-- claim: BF-008 -->
-Illustrative 3D model, about 25% body fat. <!-- claim: BF-008 -->
+Illustrative 3D figure, about 25% body fat. <!-- claim: BF-008 -->
 
 ### Men at 30% body fat and above
 
 From about 30%, the midsection usually looks rounder, and the waist is often as wide as the hips or wider. The chest, upper arms, face, and neck look fuller. <!-- claim: BF-007 -->
 
 ![Illustrative 3D model of a man at about 30% body fat, front and side view](images/30-percent-body-fat-male-3d-model.webp) <!-- claim: BF-008 -->
-Illustrative 3D model, about 30% body fat. <!-- claim: BF-008 -->
+Illustrative 3D figure, about 30% body fat. <!-- claim: BF-008 -->
 
 ## What body fat percentages look like in women
 
 ![Illustrative 3D models of women at about 15%, 20%, 25%, 30%, and 35% body fat, front view](images/body-fat-percentage-women-15-to-35-percent-3d-models.webp) <!-- claim: BF-008 -->
-From left to right, illustrative 3D figures of women at about 15% to 35% body fat, drawn at one height and scale. None of them shows a real person. <!-- claim: BF-008 -->
+Five AI-generated figures of one woman, from about 15% body fat on the left to about 35% on the right. None of them shows a real person. <!-- claim: BF-008 -->
 
 Women typically carry more fat on the hips, thighs, and buttocks, and more body fat overall than men at a similar fitness level. Because each chart row starts higher for women, the women's figures begin at about 15%. <!-- claim: BF-007 --> <!-- claim: BF-005 -->
 
@@ -133,35 +133,35 @@ Women typically carry more fat on the hips, thighs, and buttocks, and more body 
 A woman at about 15% body fat usually looks very lean. Muscle definition tends to show in the shoulders, arms, abdomen, and legs. The hips and chest look less full than at higher levels. <!-- claim: BF-007 -->
 
 ![Illustrative 3D model of a woman at about 15% body fat, front and side view](images/15-percent-body-fat-female-3d-model.webp) <!-- claim: BF-008 -->
-Illustrative 3D model, about 15% body fat. <!-- claim: BF-008 -->
+Illustrative 3D figure, about 15% body fat. <!-- claim: BF-008 -->
 
 ### Women at 20% body fat
 
 At about 20%, the look is often athletic, with visible curves at the hips and thighs. Some abdominal definition may still show. <!-- claim: BF-007 -->
 
 ![Illustrative 3D model of a woman at about 20% body fat, front and side view](images/20-percent-body-fat-female-3d-model.webp) <!-- claim: BF-008 -->
-Illustrative 3D model, about 20% body fat. <!-- claim: BF-008 -->
+Illustrative 3D figure, about 20% body fat. <!-- claim: BF-008 -->
 
 ### Women at 25% body fat
 
 The move from 20% to 25% shows mostly as softness. Little separation between muscles stays visible, and the hips, thighs, and buttocks are fuller. <!-- claim: BF-007 -->
 
 ![Illustrative 3D model of a woman at about 25% body fat, front and side view](images/25-percent-body-fat-female-3d-model.webp) <!-- claim: BF-008 -->
-Illustrative 3D model, about 25% body fat. <!-- claim: BF-008 -->
+Illustrative 3D figure, about 25% body fat. <!-- claim: BF-008 -->
 
 ### Women at 30% body fat
 
 Women at about 30% body fat usually carry fuller hips, thighs, and upper arms, and the abdomen looks softer. <!-- claim: BF-007 -->
 
 ![Illustrative 3D model of a woman at about 30% body fat, front and side view](images/30-percent-body-fat-female-3d-model.webp) <!-- claim: BF-008 -->
-Illustrative 3D model, about 30% body fat. <!-- claim: BF-008 -->
+Illustrative 3D figure, about 30% body fat. <!-- claim: BF-008 -->
 
 ### Women at 35% body fat and above
 
 From about 35%, the face and midsection tend to look rounder. Fat covers the body more evenly, and the back and upper arms look fuller than at lower levels. <!-- claim: BF-007 -->
 
 ![Illustrative 3D model of a woman at about 35% body fat, front and side view](images/35-percent-body-fat-female-3d-model.webp) <!-- claim: BF-008 -->
-Illustrative 3D model, about 35% body fat. <!-- claim: BF-008 -->
+Illustrative 3D figure, about 35% body fat. <!-- claim: BF-008 -->
 
 For contrast, these four women's models are FitXpress outputs. Their labels give each scan's estimated body fat and do not mark a target. <!-- claim: BF-003 -->
 
@@ -201,7 +201,7 @@ Comparison images can also affect body image. [A meta-analysis on media images a
 
 **From a 3D model.** Some fitness apps include a guided scan that builds a 3D model from two smartphone photos, front and side. The scan returns body fat percentage as an estimate. FitXpress by 3DLOOK is one such technology. The model shows the person's own body at one estimated level. Another person at the same level can look quite different. The app or program can also compare two scans it selects, such as a first scan and a later one. Any accuracy figure depends on the reference method and the test conditions, and [how mobile body scanning accuracy is measured](https://3dlook.ai/content-hub/mobile-body-scanning-accuracy/) describes both. <!-- claim: BF-004 --> <!-- claim: BF-003 -->
 
-**Other methods.** Tape-measure formulas, such as the US Navy method behind the illustrative figures, work from height and a few circumferences. Other options are skinfold calipers, smart scales that use bioelectrical impedance analysis (BIA), and dual-energy X-ray absorptiometry (DXA, also written DEXA). Readings of the same person can differ by method and by conditions, such as hydration before a BIA reading or caliper technique. Compare readings from the same method under the same conditions. [Body composition testing methods compared](https://3dlook.ai/content-hub/how-to-measure-body-composition/) covers each one. Two narrower guides look at [AI body scanners and DXA scans](https://3dlook.ai/content-hub/ai-body-scanners-vs-dexa-scans/) and [how smart scales estimate body fat](https://3dlook.ai/content-hub/body-composition-scale/). <!-- claim: BF-006 --> <!-- claim: BF-008 -->
+**Other methods.** Tape-measure formulas, such as the US Navy method, work from height and a few circumferences. Other options are skinfold calipers, smart scales that use bioelectrical impedance analysis (BIA), and dual-energy X-ray absorptiometry (DXA, also written DEXA). Readings of the same person can differ by method and by conditions, such as hydration before a BIA reading or caliper technique. Compare readings from the same method under the same conditions. [Body composition testing methods compared](https://3dlook.ai/content-hub/how-to-measure-body-composition/) covers each one. Two narrower guides look at [AI body scanners and DXA scans](https://3dlook.ai/content-hub/ai-body-scanners-vs-dexa-scans/) and [how smart scales estimate body fat](https://3dlook.ai/content-hub/body-composition-scale/). <!-- claim: BF-006 --> <!-- claim: BF-008 -->
 
 ## Frequently asked questions
 

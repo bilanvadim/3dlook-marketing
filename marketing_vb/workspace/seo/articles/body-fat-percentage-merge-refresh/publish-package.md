@@ -4,8 +4,8 @@ product: fitxpress
 status: ready_for_review
 created: 2026-11-28
 generated_by: scripts/article_package.py (mechanics) + seo-publisher meta.md (judgment)
-source_final: "final.md (2404 prose words, lint PASS)"
-word_count: 2404
+source_final: "final.md (2389 prose words, lint PASS)"
+word_count: 2389
 stop_rule: OK
 pipeline_mode: no-checkpoint
 ---
@@ -27,7 +27,7 @@ pipeline_mode: no-checkpoint
 - [x] **keyword_h2** — keyword в 1 H2 (норма 1-2)
 - [x] **claims_traceable** — claims_used: ['BF-001', 'BF-002', 'BF-003', 'BF-004', 'BF-005', 'BF-006', 'BF-007', 'BF-008', 'FXS-DELIVERY', 'FXS-MEDICAL', 'FXS-OUTPUTS']
 - [x] **no_banned_claims** — banned claims + superseded figures gates
-- [x] **word_count** — 2404 слов против target 2345 (полоса линтера ±15%; жёсткие ±10% = ok)
+- [x] **word_count** — 2389 слов против target 2345 (полоса линтера ±15%; жёсткие ±10% = ok)
 - [x] **links_4_directions** — направления: {'up': 0, 'sideways': 0, 'down': 1, 'trust': 0}; обязательные по паку: ['down']
 - [x] **medical_framing** — «FitXpress is not a medical device.» ×1; «positioned as» ×0
 - [x] **no_named_entities** — клиенты/конкуренты: нет
@@ -36,7 +36,7 @@ pipeline_mode: no-checkpoint
 - [x] **accuracy_discipline** — {'accuracy_figures_present': False, 'links_to_framework': True}
 - [x] **m1_abbreviations** — gate 8 (M1)
 - [x] **sentence_length** — mean 13.2
-- [x] **cta_placement** — ссылки на лендинг на [11.9, 13.4, 14.3, 96.6, 97.4]% тела; ранний ≤30%: да; финальный в последней H2: да (blog-style-guide §5, два CTA)
+- [x] **cta_placement** — ссылки на лендинг на [12.0, 13.5, 14.4, 96.6, 97.4]% тела; ранний ≤30%: да; финальный в последней H2: да (blog-style-guide §5, два CTA)
 - [x] **faq_present** — FAQ: 4 вопросов
 - [x] **boundary_section** — «does not do»-секция: False; scope note сверху: True
 - [x] **scope_note_early** — курсивная scope note в первых строках
@@ -68,7 +68,7 @@ pipeline_mode: no-checkpoint
 1. Meta title is Vadim's call. The planner added "(Chart and 3D)" (60 chars) to the row's H1 to pick up the chart family (11,000 a month) and the old "3D" clicks. Fallback "... in Men and Women" is 62 chars. The H1 and post title stay "What Different Body Fat Percentages Look Like".
 2. Republish at the existing URL https://3dlook.ai/content-hub/body-fat-percentage-men-women-ai-3d-scanning-goals/ (slug unchanged). Keep Published 2026-02-27, set Updated at republish, byline Asselya Sekerova. The old URL /content-hub/body-fat-percentage/ already 301s here (live 2026-11-28; old post 42444 stays in Draft).
 3. Images: upload the 14 new figures from `images/` under the same filenames and swap the relative paths for the WordPress URLs. Keep three live uploads: `2026/02/banner_1.webp`, `2025/08/body_fat_1.jpg` (exact URL, so its Google Images history follows the 301) and `2024/08/fitxpress-for-connected-fitness.jpg`. Featured image and og:image = `what-different-body-fat-percentages-look-like-3d-models.webp`. Retire `banner_2.webp` and the eBook block.
-4. The new figures are illustrative MakeHuman CC0 models, not scans and not FitXpress output (BF-008). Levels are set so each figure's own US Navy circumference estimate equals its label; the generator is in `images/src/`. Only the banner_1 caption says FitXpress models.
+4. The new figures (v2, 2026-11-28) are illustrative AI-generated images (Seedream 5.5), not scans and not FitXpress output (BF-008); levels are approximate visual references. Prompts and composer are in `images/src/ai-v2/`; the earlier MakeHuman set is archived in `images/src/v1-makehuman/`. Only the banner_1 caption says FitXpress models.
 5. Chart: ACE "Percent Body Fat Norms for Men and Women", archived copy (BF-005, Wayback capture, accessed 2026-11-28). The lowest row is relabelled "Minimum for basic body function"; ACE's greater-than sign is written "Above 32%" / "Above 25%" and the caption says so. The live ACE page is gone, so the archive link is the source.
 6. FAQPage schema: replace the eight live questions with the four new ones, verbatim from final.md (Custom HTML block, not a Yoast FAQ block; Google stopped most FAQ rich results).
 7. The coordinator moved the Disclaimer from its own H2 into a trailing italic paragraph inside "Next steps", so the closing CTA sits in the last H2.
@@ -97,13 +97,13 @@ workspace/seo/articles/body-fat-percentage-merge-refresh/final.md
 mode: article
 
 [ok  ] hard bans (detect-ai-tells)
-         . detector_words: 2990
+         . detector_words: 2975
          . ai_density: 0.0
          . verdict: CLEAN
          . rhythm_variation: 0.65
 [ok  ] prose length
-         prose words 2404 vs target 2345 (band 1993-2696)
-         . prose_words: 2404
+         prose words 2389 vs target 2345 (band 1993-2696)
+         . prose_words: 2389
          . target: 2345
 [ok  ] claim traceability
          . claims_used: ['BF-001', 'BF-002', 'BF-003', 'BF-004', 'BF-005', 'BF-006', 'BF-007', 'BF-008', 'FXS-DELIVERY', 'FXS-MEDICAL', 'FXS-OUTPUTS']
@@ -126,13 +126,13 @@ mode: article
          . links_to_framework: True
 [ok  ] sentence length
          . limits: article (mean <= 16, <= 6% over 25, <= 1 over 35)
-         . sentences: 146
+         . sentences: 145
          . mean_words: 13.2
-         . p90_words: 21
+         . p90_words: 20
          . over_25: 0 (0.0%)
          . over_35: 0
          . near_duplicate_pairs: none
-         . repeated_phrases: ['illustrative 3d model x11', '3d model about x11', '30 body fat x5', '15 body fat x5', 'body fat the x4', 'body fat from x4']
+         . repeated_phrases: ['illustrative 3d figure x11', '3d figure about x11', '15 body fat x6', 'about 15 body x5', '30 body fat x5', 'body fat the x4']
 
 VERDICT: PASS
 Mechanics are clean. Judgment is still open: run quality-controller on whether
@@ -142,11 +142,11 @@ the argument holds and whether each section earns its place.
 ## detect-ai-tells.py, verbatim (--summary)
 
 ```
-SEO / blog article · en · 2990 words
+SEO / blog article · en · 2975 words
 AI density: 0.0/1000 (budget 6.0) -> low
 VERDICT: CLEAN — check the positive side (voice, varied rhythm, a stated boundary) and ship.
 ```
 
 ## Article
 
-Текст НЕ дублируется в пакете: единственный источник — `final.md` (2404 prose words) рядом с этим файлом.
+Текст НЕ дублируется в пакете: единственный источник — `final.md` (2389 prose words) рядом с этим файлом.

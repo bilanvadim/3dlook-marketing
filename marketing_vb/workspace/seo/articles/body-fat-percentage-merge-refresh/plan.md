@@ -529,3 +529,7 @@ lighting. Every image carries the on-image note "Illustrative 3D model(s) … no
 stay as planned. The old cover `2026/02/cover.webp` is replaced by the new cover above. Open item 6
 (avatar production) is closed by this update; the only remaining image item is the FitXpress block image
 (reuse the LBM one).
+
+## Coordinator update 2 (2026-11-28, images v2)
+
+Vadim judged the MakeHuman v1 figures too simple and asked for better visuals. All 14 images were regenerated with Seedream 5.5 (AI-generated, illustrative, consistent base + per-level references; prompts and composer in `images/src/ai-v2/`, v1 archived in `images/src/v1-makehuman/`). Same filenames. The US Navy calibration sentence no longer applies: captions now say "illustrative AI-generated 3D figures … not scans … approximate" (BF-008 updated in the pack).
