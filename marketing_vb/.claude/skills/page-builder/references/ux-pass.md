@@ -63,6 +63,13 @@ it never blocks the pass.
   layout problem only: no client names, no internal numbers, nothing that is not already public.
 - **Record what you used.** List the reference slugs in `workspace/pages/{slug}/log.md` and, if a
   layout choice came from one, say so in `fact-sheet.md`.
+- **When the server is missing or thin for the vertical,** look by hand, with the same rules
+  (composition only, tokens from `DESIGN.md`): Saaspo (`saaspo.com`, SaaS marketing sites, the
+  closest to our problem), Lapa Ninja (`lapa.ninja`, browse one section type at a time: pricing
+  blocks, hero sections), Land-book (`land-book.com`, landing pages by industry), Navbar Gallery
+  (`navbar.gallery`, header patterns). Godly and Awwwards are agency showpieces with heavy motion:
+  mood only, never a pattern for a B2B health page. Saaspo, Lapa Ninja and Land-book refuse `curl`
+  from the VPS (429 / 403, checked 2026-11-28): open them in a browser.
 
 The two composition rules the server sends with every `recommend` are checks in §4 below; they hold
 whether or not the server was used.
@@ -80,6 +87,11 @@ whether or not the server was used.
 - [ ] `aria-label` on icon-only buttons
 - [ ] Every form field has a real `<label>` tied by `for` — the demo form especially
 - [ ] Operable by keyboard alone, including the primary action and the FAQ accordion
+- [ ] No `outline: none` without a `:focus-visible` replacement; the sticky header never covers the
+      focused element
+- [ ] `<button>` for actions, `<a href>` for navigation; no `<div>` or `<span>` with a click handler
+- [ ] Anchor targets carry `scroll-margin-top` equal to the sticky header height
+- [ ] Zoom never disabled: no `user-scalable=no`, no `maximum-scale=1`
 
 A page that fails contrast or keyboard operation fails the pass outright. It is also a hard fail at
 the blind judge, and for a company selling into US healthcare and EU enterprises it is a procurement
@@ -93,11 +105,25 @@ question, not a polish item.
 - [ ] Errors appear next to the field that caused them, in plain language
 - [ ] FAQ accordion opens on tap, and its state is announced
 - [ ] `cursor: pointer` on anything clickable
+- [ ] Decorative layers over content (scrim, navy glow, texture, full-bleed `::after`) have
+      `pointer-events: none`; otherwise the button underneath looks live and does nothing
+- [ ] Form inputs, selects and textareas at `font-size: 16px` or more; iOS Safari zooms the page on
+      anything smaller and does not zoom back
+- [ ] Inputs have the right `type` (`email`, `tel`, `url`), `inputmode`, `autocomplete` and a
+      meaningful `name`; paste is never blocked
+- [ ] `html{-webkit-tap-highlight-color:transparent}` and `touch-action: manipulation` on buttons
+      and links, with an `:active` state on each to replace the feedback the browser gave
+- [ ] A logo or testimonial carousel uses native `scroll-snap`, not a hand-rolled drag
 
 ### 3. Performance
 
 - [ ] Images WebP with `srcset`, lazy-loaded below the fold, under 200KB where possible
 - [ ] Space reserved for async content so nothing jumps as it loads
+- [ ] Every `<img>` has explicit `width` and `height`; the hero image is `fetchpriority="high"` and
+      never `loading="lazy"`
+- [ ] Looping product motion is `<video autoplay muted loop playsinline poster>`, never a GIF; it
+      stops under `prefers-reduced-motion`, and a loop longer than 5 seconds has a pause control
+- [ ] `<link rel="preconnect">` for the font and asset domains
 - [ ] `prefers-reduced-motion` respected — required by `DESIGN.md` §9
 - [ ] Satoshi subset and preloaded; no layout shift when it swaps in
 
@@ -128,6 +154,15 @@ question, not a polish item.
 - [ ] Heading levels used for hierarchy, not for size
 - [ ] Sentence case in headings, per the humanisation pass
 - [ ] Colour never the only carrier of meaning
+- [ ] `text-wrap: balance` on headings and short subheads, `text-wrap: pretty` on paragraphs; never
+      `balance` on a paragraph
+- [ ] `font-variant-numeric: tabular-nums` on stat rows, pricing, and numeric table columns
+- [ ] `&nbsp;` between a number and its unit (`45&nbsp;seconds`, `1.5-2.0&nbsp;cm`) so the value
+      never splits across lines
+- [ ] Line height unitless, letter-spacing in `em`; text that wraps to three or more lines has line
+      height 1.4 or more, even in a card
+- [ ] Nothing lighter than weight 400 below 18px
+- [ ] `overflow-wrap: break-word` wherever a long URL, email or ID could escape its container
 
 ### 6. Motion
 
@@ -143,6 +178,21 @@ question, not a polish item.
 - [ ] Reduced motion removes movement but keeps short opacity fades
 - [ ] Watched once at 10% speed in DevTools → Animations
 - [ ] Loading states are skeletons, never a blank region
+
+### 7. Finish
+
+Small things nobody names and everybody feels. None of them blocks; check them last.
+
+- [ ] Nested radii are concentric: outer radius = inner radius + padding, taken from the nearest step
+      of the `DESIGN.md` §5 scale. The same radius on a card and on the image inside it looks pinched
+- [ ] A button with a trailing arrow has about 2px less padding on the icon side; the play triangle
+      is shifted about 2px toward its point. Centred by the box, both look off-centre
+- [ ] Screenshots and product images on a white or `--g50` background carry
+      `outline: 1px solid rgba(0,0,0,.1); outline-offset: -1px`, so a light image edge does not melt
+      into the page. `outline`, not `border`: it does not change the image size
+- [ ] One entrance per section, cast by role: the heading moves first and furthest, supporting copy
+      and CTAs follow with less travel, pills and badges only fade, the container and background
+      stay still
 
 ---
 

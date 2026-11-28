@@ -199,6 +199,9 @@ Exit is faster than enter (e.g. open 250ms, close 200ms).
 - Gate hover motion behind `@media (hover: hover) and (pointer: fine)`. A phone fires hover on tap and the lift sticks.
 - Dropdowns and popovers scale from their trigger (`transform-origin` at the trigger side); modals stay centred.
 - Stagger: 30–80ms between items, capped so the last item starts within ~300ms. Never block clicks while a stagger plays.
+- Cast a section before animating it: the **lead** (heading, the new view) moves first and travels furthest; **support** (subhead, CTAs, list) follows with shorter, smaller motion; **decoration** (pills, badges, accents) only fades; containers and backgrounds stay still. One entrance per section.
+- A hero is `min-height: 100svh`, never `100vh` (overflows under the mobile URL bar) or `100dvh` (shifts layout mid-scroll).
+- Looping or autoplaying motion that runs longer than 5 seconds next to other content needs a pause control and stops under reduced motion.
 - Interactive states (menu, tabs, accordion) use `transition`, not `@keyframes`: a transition retargets when the visitor clicks again mid-way, a keyframe restarts from zero.
 - Offsets in `%` (`translateY(100%)` = the element's own height), not hard-coded px.
 - Image and screenshot reveals: `clip-path: inset(0 0 100% 0)` → `inset(0)` on entering the viewport, once. Before/after sliders: one image clipped over the other, no extra DOM.
@@ -214,7 +217,7 @@ Exit is faster than enter (e.g. open 250ms, close 200ms).
 
 **Check before handoff:** play the page at 10% speed in Chrome DevTools → Animations and look for two states visibly overlapping, a wrong `transform-origin`, properties out of sync. Test menus and sliders on a real phone.
 
-Source for the rules above: Emil Kowalski's `emil-design-eng` skill (github.com/emilkowalski/skills), adapted 2026-11-28. Left out as not relevant to static marketing pages: spring physics, the Motion library, drag gestures, toast components.
+Source for the rules above: Emil Kowalski's `emil-design-eng`, `choreograph` and `mobile-native` skills (github.com/emilkowalski/skills) and Vercel's Web Interface Guidelines, adapted 2026-11-28. Left out as not relevant to static marketing pages: spring physics, the Motion library, drag gestures, toast components.
 
 ---
 
