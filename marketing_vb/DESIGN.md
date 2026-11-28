@@ -169,6 +169,53 @@ Full-width navy radial-glow band, rounded top corners (~30–40px). Three CTA-he
 ## 9. Motion
 Scroll-reveal with stagger on section entry; `scroll-behavior: smooth`; always honor `@media (prefers-reduced-motion: reduce)`. Button hover lift `translateY(-1px)`; transitions ~0.15s ease. Keep motion subtle and precise — no bounce/overshoot.
 
+**Does it animate at all?** Every animation needs a reason: it explains the product, confirms an action, or softens a change that would otherwise jump. The more often a visitor sees it, the less it should move: a hero reveal seen once can take its time; nav, tabs, FAQ and anything keyboard-triggered stays near-instant.
+
+**Easing** (tokens in §13). Built-in CSS easings are too weak to read as intentional.
+| Case | Easing |
+|---|---|
+| Element enters or exits (reveal, dropdown, accordion, modal) | `var(--ease)` — strong ease-out |
+| Element moves or morphs while on screen | `var(--ease-in-out)` |
+| Hover / colour change | `ease` |
+| Constant motion (logo marquee, progress) | `linear` |
+
+Never `ease-in` on UI: it delays the first frames, exactly when the visitor is watching.
+
+**Duration**
+| Element | Duration |
+|---|---|
+| Press feedback, hover | 100–160ms |
+| Tooltip, dropdown, tab, accordion | 150–250ms |
+| Modal, mobile menu drawer | 200–400ms |
+| Scroll-reveal, hero and explanatory product animation | 500–800ms |
+
+Exit is faster than enter (e.g. open 250ms, close 200ms).
+
+**Rules**
+- List the properties: `transition: transform .15s ease, background .15s ease`. Never `transition: all`.
+- Animate `transform`, `opacity` and `clip-path` only. Never `width`, `height`, `margin`, `padding`, `top`/`left` — they trigger layout.
+- Never enter from `scale(0)`. Start at `scale(.95–.98)` + `opacity: 0`.
+- Press feedback on every button and clickable card: `:active { transform: scale(.97) }`, 100–160ms.
+- Gate hover motion behind `@media (hover: hover) and (pointer: fine)`. A phone fires hover on tap and the lift sticks.
+- Dropdowns and popovers scale from their trigger (`transform-origin` at the trigger side); modals stay centred.
+- Stagger: 30–80ms between items, capped so the last item starts within ~300ms. Never block clicks while a stagger plays.
+- Interactive states (menu, tabs, accordion) use `transition`, not `@keyframes`: a transition retargets when the visitor clicks again mid-way, a keyframe restarts from zero.
+- Offsets in `%` (`translateY(100%)` = the element's own height), not hard-coded px.
+- Image and screenshot reveals: `clip-path: inset(0 0 100% 0)` → `inset(0)` on entering the viewport, once. Before/after sliders: one image clipped over the other, no extra DOM.
+- `backdrop-filter` / `filter: blur` under 20px; heavy blur stutters in Safari.
+
+**Reduced motion** means no movement, not no feedback: drop `transform` and `clip-path` motion and smooth scroll, keep short opacity and colour fades.
+```css
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .reveal{transform:none; clip-path:none; transition:opacity .2s ease}
+}
+```
+
+**Check before handoff:** play the page at 10% speed in Chrome DevTools → Animations and look for two states visibly overlapping, a wrong `transform-origin`, properties out of sync. Test menus and sliders on a real phone.
+
+Source for the rules above: Emil Kowalski's `emil-design-eng` skill (github.com/emilkowalski/skills), adapted 2026-11-28. Left out as not relevant to static marketing pages: spring physics, the Motion library, drag gestures, toast components.
+
 ---
 
 ## 10. Art direction & imagery
@@ -230,6 +277,9 @@ Body text meets **AA contrast** minimum. Never place light text on light imagery
   /* layout + type */
   --maxw:1200px; --pad:clamp(24px,5vw,80px);
   --font:'Satoshi','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  /* motion (§9) */
+  --ease:cubic-bezier(.2,.75,.15,1); --ease-in-out:cubic-bezier(.77,0,.175,1);
+  --t-press:.15s; --t-ui:.2s; --t-reveal:.6s;
   /* product colour coding (§2, 2026-10-22) */
   --fx:#143DFF; --fx-l:#8A9CFF; --wm-deep:#1B0942; --wm:#7A3CF0; --wm-l:#B89BEE;
   --mt-paper:#EEEBE5; --mt-ink:#111111; --ink2:#070A1C;
@@ -241,7 +291,7 @@ Body text meets **AA contrast** minimum. Never place light text on light imagery
 
 ## 14. Do / Don't
 **Do:** keep electric blue as one sharp accent · lead proof zones with oversized numerals · use navy radial glow + texture, never flat · prefer product imagery · use the type scale and spacing steps exactly · use the eyebrow technique · white CTA button on navy · honor reduced-motion.
-**Don't:** spread `#143DFF` across large fills · use flat navy blocks · use icons where a product asset fits · invent sizes/radii off-scale · put light text on imagery without a scrim · introduce fonts other than Satoshi (web, print, social, video) and Jost (decks, Mobile Tailor widget) · colour the logo or use a 3D version of the symbol · request Satoshi 600.
+**Don't:** spread `#143DFF` across large fills · use flat navy blocks · use icons where a product asset fits · invent sizes/radii off-scale · put light text on imagery without a scrim · introduce fonts other than Satoshi (web, print, social, video) and Jost (decks, Mobile Tailor widget) · colour the logo or use a 3D version of the symbol · request Satoshi 600 · write `transition: all`, `ease-in` or an entry from `scale(0)` (§9).
 
 ---
 

@@ -133,7 +133,15 @@ question, not a polish item.
 
 - [ ] Scroll-reveal with stagger on section entry, subtle and precise — no bounce or overshoot
 - [ ] Transitions ~150ms; hover lift `translateY(-1px)` on buttons
-- [ ] Animate `transform` and `opacity`, not `width` and `height`
+- [ ] Animate `transform`, `opacity` and `clip-path`, not `width` and `height`
+- [ ] No `transition: all`, no `ease-in`, no entry from `scale(0)` — `DESIGN.md` §9
+- [ ] Entries use `var(--ease)`; UI transitions ≤ 250ms, only reveals and product animation run longer
+- [ ] Buttons and clickable cards have `:active { transform: scale(.97) }`
+- [ ] Hover motion sits inside `@media (hover: hover) and (pointer: fine)`
+- [ ] Menu, tabs and accordion use `transition`, not `@keyframes`; closing is faster than opening
+- [ ] Stagger 30–80ms per item; nothing blocks clicks while it plays
+- [ ] Reduced motion removes movement but keeps short opacity fades
+- [ ] Watched once at 10% speed in DevTools → Animations
 - [ ] Loading states are skeletons, never a blank region
 
 ---
