@@ -5,3 +5,9 @@
 - Figure on the biometric measure card: AI-generated illustrative 3D figure (Seedream 5.5), not a scan.
 
 - Review fixes (2026-11-28): garbled micro-text on the phone button painted out (wellness); phone-screen blob and cuff markings incl. a partial brand name removed by a second Seedream edit (biometric); waist ring redrawn as a semi-transparent fading tape arc, hidden behind the arm on the side view; Lucide icons on the API/SDK diagram; component cards restacked.
+
+## v3 cover (2026-11-29): real FitXpress screen, no generated UI
+
+Vadim: the generated phone screens looked weak. The cover now uses **Pexels photo 8217463** (hand holding a phone, lilac background; free Pexels license, no attribution required) and the **real FitXpress «Front photo» capture screen**, rendered from Kristina's 3DLOOK website Figma file `nSO7lnnQqCaTRokR841Ew1`, node `4853:5281` (the same UI as the live telehealth page), via `oo connector run figma --action render_images` at scale 4.
+
+`phone-screen/`: `quad3.py` finds the screen opening and fits its four edges; `comp.py` warps the screen into it (perspective transform, 4× supersampling), keeps the notch and the fingertip on top (`w-region.png` = white screen pixels only), matches shading and white balance of the original screen and adds a faint glass reflection. Config: `w.json`. File renamed to `mobile-body-scanning-software-front-photo-capture.webp`, so a Media Library copy of the old cover is never reused.

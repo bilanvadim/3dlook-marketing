@@ -40,7 +40,7 @@ By Assel Sekerova
 
 ## Biometric screening in employer wellness programs
 
-![Phone, blood pressure cuff and home blood test kit](images/what-is-a-biometric-screening-phone-cuff-kit.webp)
+![Phone with FitXpress body scan results next to a blood pressure cuff and home blood test kit](images/what-is-a-biometric-screening-phone-scan-results-cuff-kit.webp)
 
 A single biometric screening day assumes every employee can attend, which remote and multi-site employees often cannot. The usual format puts a scale, a tape measure, a blood pressure cuff, and a blood draw in one place on one date.
 

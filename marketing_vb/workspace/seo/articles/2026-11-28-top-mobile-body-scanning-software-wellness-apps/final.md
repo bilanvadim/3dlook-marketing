@@ -83,7 +83,7 @@ By Assel Sekerova
 
 ## What a wellness app needs from body scanning software
 
-![Woman setting up a phone on a tripod in a kitchen, its screen showing a body scan guide](images/mobile-body-scanning-software-wellness-apps-cover.webp)
+![Hand holding a phone with the FitXpress front photo capture screen and pose guidance](images/mobile-body-scanning-software-front-photo-capture.webp)
 
 A member props a phone against a water bottle on the kitchen table and steps back. Two photos later, the result appears in the wellness app the member already uses.
 

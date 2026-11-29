@@ -1,0 +1,2 @@
+{"photo_path":"b-crop.jpg","out_path":"b-crop-new.jpg","quad":[[311.4,137.8],[492.9,221.9],[301.9,562.1],[116.0,471.9]],
+ "screen_png":"../figma/kscreens/5004-4380.png","roi":[60,100,520,620],"mode":"bluewhite","grow":2.5,"tint_strength":0.8,"region_png":"b-open.png","refl_amt":8}

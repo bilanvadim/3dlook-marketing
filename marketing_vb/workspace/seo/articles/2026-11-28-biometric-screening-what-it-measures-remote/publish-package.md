@@ -78,7 +78,7 @@ pipeline_mode: no-checkpoint
 
 ## Image and alt-text suggestions
 
-1. Cover / featured image, `what-is-a-biometric-screening-phone-cuff-kit.webp`, under the H2 "Biometric screening in employer wellness programs". Concept: phone with body guides, upper-arm cuff and home blood kit. Alt: "Phone with body guides, an upper-arm blood pressure cuff and a home blood test kit" (82 chars)
+1. Cover / featured image, `what-is-a-biometric-screening-phone-scan-results-cuff-kit.webp`, under the H2 "Biometric screening in employer wellness programs". v3 (2026-11-29): the phone screen is the real FitXpress «Check out your results» screen rendered from the 3DLOOK website Figma file (nSO7lnnQqCaTRokR841Ew1, node 5004:4380) and placed with a perspective warp; cuff and home blood kit unchanged. Numbers on the screen are illustrative UI, not claims. Alt: "Phone with FitXpress body scan results next to a blood pressure cuff and home blood test kit"
 2. `biometric-screening-waist-bmi-body-fat-phone.webp`, in the section on what a phone can capture. Concept: illustrative 3D model front and side with a waist ring, labels measured, calculated, estimated; the image caption says illustrative, not a scan. Alt: "Illustrative 3D body model, front and side, with a waist ring and labels for measured, calculated and estimated values" (118 chars)
 
 Added 2026-11-28 (coordinator, Vadim «і візуали ж також зроби»), same style, sources in `images/src/bio.html`:
