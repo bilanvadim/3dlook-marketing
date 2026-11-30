@@ -1,0 +1,865 @@
+{
+ "campaign": "2026-11-22-uk-connected-fitness",
+ "checked": 35,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "mixed-1",
+ "generated": "2026-11-30T17:06:07",
+ "hard": [],
+ "soft": [
+  [
+   "detector: british_spelling",
+   "marcoiannone M1",
+   "personalised"
+  ],
+  [
+   "detector: british_spelling",
+   "tom-goodhand-8abb2331 M1",
+   "centre, centres"
+  ],
+  [
+   "detector: british_spelling",
+   "tom-goodhand-8abb2331 M2",
+   "centre"
+  ],
+  [
+   "detector: british_spelling",
+   "amy-bettany-78007b32 M1",
+   "centres, personalised"
+  ],
+  [
+   "pricing word",
+   "isabella-williamson-hawkins M1",
+   "Two photos on the member's phone return 80+ body measurements and body composition estimates as one timestamp…"
+  ],
+  [
+   "detector: british_spelling",
+   "jonny-pickering-pgcert-17b31543 M1",
+   "personalised"
+  ],
+  [
+   "detector: british_spelling",
+   "louise-bagshaw-17970518 M1",
+   "centres"
+  ],
+  [
+   "detector: british_spelling",
+   "belinda-atkins M1",
+   "centre, programme"
+  ],
+  [
+   "detector: british_spelling",
+   "sam-bryant-2b3aa5129 M1",
+   "centre"
+  ],
+  [
+   "detector: british_spelling",
+   "kate-day-84664535 M1",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "phil-curran-a4331536 M1",
+   "personalised"
+  ],
+  [
+   "pricing word",
+   "david-naumann-82b47034 M1",
+   "Two photos from the member's phone return 80+ body measurements and body composition estimates as one timesta…"
+  ],
+  [
+   "detector: british_spelling",
+   "david-naumann-82b47034 M1",
+   "personalised"
+  ],
+  [
+   "pricing word",
+   "david-naumann-82b47034 M2",
+   "I would welcome a call, or a pointer to whoever shapes the tier proposition on the digital side."
+  ],
+  [
+   "detector: british_spelling",
+   "ellis-buckley-8001681b5 M1",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "james-parker-73640a1a1 M1",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "libby-day-30105763 M1",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "alastair-crew-432295246 M1",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "mia-manson-bishop M1",
+   "personalised"
+  ],
+  [
+   "detector: british_spelling",
+   "ben-grant-217332311 M1",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "mark-attewell-bab1b3200 M1",
+   "programme"
+  ],
+  [
+   "same sentence at one company",
+   "Virgin Active: michelleeverittuk / sarahbaker",
+   "«A member takes two photos on their own phone, and the app r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Virgin Active: michelleeverittuk / rob-l-4b955910",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "same sentence at one company",
+   "Virgin Active: michelleeverittuk / georgina-lennon-28b48294",
+   "«A member takes two photos on their own phone, and the app r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virgin Active: michelleeverittuk / charlotte-mullins-0b3795195",
+   "«A member takes two photos on their own phone, and the app r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Virgin Active: michelleeverittuk / joanne-fernandez-23b42319a",
+   "«i would welcome a call, or a pointer to whoever o…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Virgin Active: marcoiannone / elenareznikorskaya",
+   "«two photos from the member's phone return 80+ bod…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Virgin Active: marcoiannone / joanne-fernandez-23b42319a",
+   "«two photos from the member's phone return 80+ bod…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Virgin Active: sarahbaker / rob-l-4b955910",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "same sentence at one company",
+   "Virgin Active: sarahbaker / georgina-lennon-28b48294",
+   "«A member takes two photos on their own phone, and the app r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virgin Active: sarahbaker / charlotte-mullins-0b3795195",
+   "«A member takes two photos on their own phone, and the app r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virgin Active: sarahbaker / joanne-fernandez-23b42319a",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Virgin Active: sarahbaker / isabella-williamson-hawkins",
+   "«i would welcome a call to go through the design f…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Virgin Active: rob-l-4b955910 / georgina-lennon-28b48294",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Virgin Active: rob-l-4b955910 / charlotte-mullins-0b3795195",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Virgin Active: isabella-williamson-hawkins / kate-day-84664535",
+   "«an end date and completed sessions cannot show th…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Virgin Active: isabella-williamson-hawkins / elenareznikorskaya",
+   "«two photos on the member's phone return 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Virgin Active: isabella-williamson-hawkins / joanne-fernandez-23b42319a",
+   "«two photos on the member's phone return 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Virgin Active: elenareznikorskaya / joanne-fernandez-23b42319a",
+   "«two photos from the member's phone return 80+ bod…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Virgin Active: elenareznikorskaya / kate-day-84664535",
+   "«two photos from the member's phone return 80+ bod…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Virgin Active: hugh-hanley-0640b430 / kate-day-84664535",
+   "«hi hugh, trainer and member would return to one r…»"
+  ],
+  [
+   "same sentence at one company",
+   "Virgin Active: georgina-lennon-28b48294 / charlotte-mullins-0b3795195",
+   "«A member takes two photos on their own phone, and the app r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Virgin Active: joanne-fernandez-23b42319a / donna-collins-234924138",
+   "«two photos from the member's phone return 80+ bod…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Virgin Active: joanne-fernandez-23b42319a / kate-day-84664535",
+   "«two photos from the member's phone return 80+ bod…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Virgin Active: donna-collins-234924138 / kate-day-84664535",
+   "«two photos on the member's phone return 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Places Leisure: tom-goodhand-8abb2331 / amy-bettany-78007b32",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "same sentence at one company",
+   "Places Leisure: tom-goodhand-8abb2331 / jonny-pickering-pgcert-17b31543",
+   "«A member takes two photos on their own phone, and the Place…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Places Leisure: tom-goodhand-8abb2331 / claire-lynch-24179616",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Places Leisure: tom-goodhand-8abb2331 / louise-bagshaw-17970518",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Places Leisure: tom-goodhand-8abb2331 / damian-watts-38475718",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "same sentence at one company",
+   "Places Leisure: tom-goodhand-8abb2331 / daniel-walker-062b9b21",
+   "«A member takes two photos on their own phone, and the Place…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Places Leisure: tom-goodhand-8abb2331 / belinda-atkins",
+   "«A member takes two photos on their own phone, and the Place…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Places Leisure: amy-bettany-78007b32 / jonny-pickering-pgcert-17b31543",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Places Leisure: amy-bettany-78007b32 / claire-lynch-24179616",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Places Leisure: amy-bettany-78007b32 / louise-bagshaw-17970518",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Places Leisure: amy-bettany-78007b32 / damian-watts-38475718",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Places Leisure: amy-bettany-78007b32 / daniel-walker-062b9b21",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Places Leisure: amy-bettany-78007b32 / belinda-atkins",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Places Leisure: jonny-pickering-pgcert-17b31543 / claire-lynch-24179616",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Places Leisure: jonny-pickering-pgcert-17b31543 / louise-bagshaw-17970518",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Places Leisure: jonny-pickering-pgcert-17b31543 / damian-watts-38475718",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "same sentence at one company",
+   "Places Leisure: jonny-pickering-pgcert-17b31543 / daniel-walker-062b9b21",
+   "«A member takes two photos on their own phone, and the Place…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Places Leisure: jonny-pickering-pgcert-17b31543 / belinda-atkins",
+   "«A member takes two photos on their own phone, and the Place…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Places Leisure: claire-lynch-24179616 / damian-watts-38475718",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Places Leisure: claire-lynch-24179616 / daniel-walker-062b9b21",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Places Leisure: claire-lynch-24179616 / belinda-atkins",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Places Leisure: louise-bagshaw-17970518 / sam-bryant-2b3aa5129",
+   "«two photos on the member's phone return 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Places Leisure: damian-watts-38475718 / daniel-walker-062b9b21",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Places Leisure: damian-watts-38475718 / belinda-atkins",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Places Leisure: damian-watts-38475718 / sam-bryant-2b3aa5129",
+   "«the scan is taken in the places fitness app, on t…»"
+  ],
+  [
+   "same sentence at one company",
+   "Places Leisure: daniel-walker-062b9b21 / belinda-atkins",
+   "«A member takes two photos on their own phone, and the Place…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: phil-curran-a4331536 / lauren-bellini-819603108",
+   "«a goal set in conversation cannot show, on its ow…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: phil-curran-a4331536 / james-parker-73640a1a1",
+   "«fitxpress adds a starting record inside your app.»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: phil-curran-a4331536 / sarah-gardiner-advertising",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: phil-curran-a4331536 / ellis-buckley-8001681b5",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: phil-curran-a4331536 / mia-manson-bishop",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: phil-curran-a4331536 / ben-cranfield-755304b3",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "same sentence at one company",
+   "David Lloyd Leisure: phil-curran-a4331536 / mark-williams",
+   "«One cohort of new members scans at onboarding and at the fi…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: phil-curran-a4331536 / libby-day-30105763",
+   "«the scan runs on the member's own phone inside th…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: phil-curran-a4331536 / alastair-crew-432295246",
+   "«the scan runs on the member's own phone inside th…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: phil-curran-a4331536 / ben-grant-217332311",
+   "«the scan runs on the member's own phone inside th…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: sarah-gardiner-advertising / david-naumann-82b47034",
+   "«fitxpress adds a scan to the david lloyd clubs ap…»"
+  ],
+  [
+   "same sentence at one company",
+   "David Lloyd Leisure: sarah-gardiner-advertising / libby-day-30105763",
+   "«FitXpress adds a scan to the David Lloyd Clubs app.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "David Lloyd Leisure: sarah-gardiner-advertising / alastair-crew-432295246",
+   "«FitXpress adds a scan to the David Lloyd Clubs app.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "David Lloyd Leisure: sarah-gardiner-advertising / ben-grant-217332311",
+   "«FitXpress adds a scan to the David Lloyd Clubs app.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: sarah-gardiner-advertising / lauren-bellini-819603108",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: sarah-gardiner-advertising / mia-manson-bishop",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: sarah-gardiner-advertising / ben-cranfield-755304b3",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "same sentence at one company",
+   "David Lloyd Leisure: sarah-gardiner-advertising / ellis-buckley-8001681b5",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "David Lloyd Leisure: sarah-gardiner-advertising / ben-griffiths-tech-leader",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: david-naumann-82b47034 / libby-day-30105763",
+   "«fitxpress puts a scan in the david lloyd clubs ap…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: david-naumann-82b47034 / alastair-crew-432295246",
+   "«fitxpress puts a scan in the david lloyd clubs ap…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: david-naumann-82b47034 / ben-grant-217332311",
+   "«fitxpress puts a scan in the david lloyd clubs ap…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: mark-williams / ben-griffiths-tech-leader",
+   "«two photos from the member's phone return 80+ bod…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: mark-williams / ellis-buckley-8001681b5",
+   "«we would count onboarding completion, scan comple…»"
+  ],
+  [
+   "same sentence at one company",
+   "David Lloyd Leisure: mark-williams / lauren-bellini-819603108",
+   "«The scan runs on the member's phone inside the app.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: mark-williams / alastair-crew-432295246",
+   "«the scan runs on the member's phone inside the ap…»"
+  ],
+  [
+   "same sentence at one company",
+   "David Lloyd Leisure: mark-williams / ben-grant-217332311",
+   "«The scan runs on the member's phone inside the app.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: ellis-buckley-8001681b5 / lauren-bellini-819603108",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: ellis-buckley-8001681b5 / mia-manson-bishop",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: ellis-buckley-8001681b5 / ben-cranfield-755304b3",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "same sentence at one company",
+   "David Lloyd Leisure: ellis-buckley-8001681b5 / ben-griffiths-tech-leader",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: lauren-bellini-819603108 / mia-manson-bishop",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "same sentence at one company",
+   "David Lloyd Leisure: lauren-bellini-819603108 / ben-cranfield-755304b3",
+   "«A member takes two photos on their own phone, and the app r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: lauren-bellini-819603108 / alastair-crew-432295246",
+   "«the scan runs on their phone inside the app.»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: lauren-bellini-819603108 / ben-grant-217332311",
+   "«the scan runs on their phone inside the app.»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: james-parker-73640a1a1 / libby-day-30105763",
+   "«two photos on the member's phone return 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: james-parker-73640a1a1 / alastair-crew-432295246",
+   "«two photos on the member's phone return 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: james-parker-73640a1a1 / ben-grant-217332311",
+   "«two photos on the member's phone return 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: james-parker-73640a1a1 / mark-attewell-bab1b3200",
+   "«two photos on the member's phone return 80+ body…»"
+  ],
+  [
+   "same sentence at one company",
+   "David Lloyd Leisure: libby-day-30105763 / alastair-crew-432295246",
+   "«FitXpress adds a scan to the David Lloyd Clubs app.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "David Lloyd Leisure: libby-day-30105763 / ben-grant-217332311",
+   "«FitXpress adds a scan to the David Lloyd Clubs app.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: libby-day-30105763 / mark-attewell-bab1b3200",
+   "«two photos on the member's phone return 80+ body…»"
+  ],
+  [
+   "same sentence at one company",
+   "David Lloyd Leisure: alastair-crew-432295246 / ben-grant-217332311",
+   "«FitXpress adds a scan to the David Lloyd Clubs app.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: alastair-crew-432295246 / mark-attewell-bab1b3200",
+   "«two photos on the member's phone return 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: alastair-crew-432295246 / ben-cranfield-755304b3",
+   "«david lloyd clubs owns the record, and no hardwar…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: mia-manson-bishop / ben-cranfield-755304b3",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: ben-cranfield-755304b3 / ben-grant-217332311",
+   "«david lloyd clubs owns it, and no hardware is ins…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "David Lloyd Leisure: ben-grant-217332311 / mark-attewell-bab1b3200",
+   "«two photos on the member's phone return 80+ body…»"
+  ],
+  [
+   "sentence opening repeated",
+   "Virgin Active ×5",
+   "«a member takes two photos…»: charlotte-mullins-0b3795195, georgina-lennon-28b48294, michelleeverittuk, rob-l-4b955910"
+  ],
+  [
+   "sentence opening repeated",
+   "Virgin Active ×10",
+   "«it provides structured body data…»: charlotte-mullins-0b3795195, donna-collins-234924138, elenareznikorskaya, georgina-lennon-28b48294"
+  ],
+  [
+   "sentence opening repeated",
+   "Virgin Active ×12",
+   "«i would welcome a call…»: charlotte-mullins-0b3795195, donna-collins-234924138, elenareznikorskaya, georgina-lennon-28b48294"
+  ],
+  [
+   "sentence opening repeated",
+   "Virgin Active ×3",
+   "«two photos from the member's…»: elenareznikorskaya, joanne-fernandez-23b42319a, marcoiannone"
+  ],
+  [
+   "sentence opening repeated",
+   "Places Leisure ×7",
+   "«a member takes two photos…»: amy-bettany-78007b32, belinda-atkins, claire-lynch-24179616, damian-watts-38475718"
+  ],
+  [
+   "sentence opening repeated",
+   "Places Leisure ×8",
+   "«it provides structured body data…»: belinda-atkins, claire-lynch-24179616, damian-watts-38475718, daniel-walker-062b9b21"
+  ],
+  [
+   "sentence opening repeated",
+   "Places Leisure ×9",
+   "«i would welcome a call…»: amy-bettany-78007b32, belinda-atkins, claire-lynch-24179616, damian-watts-38475718"
+  ],
+  [
+   "sentence opening repeated",
+   "Places Leisure ×3",
+   "«places leisure owns the record…»: amy-bettany-78007b32, belinda-atkins, damian-watts-38475718"
+  ],
+  [
+   "sentence opening repeated",
+   "Virgin Active ×4",
+   "«two photos on the member's…»: donna-collins-234924138, hugh-hanley-0640b430, isabella-williamson-hawkins, kate-day-84664535"
+  ],
+  [
+   "sentence opening repeated",
+   "Virgin Active ×3",
+   "«fitxpress adds a scan to…»: elenareznikorskaya, joanne-fernandez-23b42319a, kate-day-84664535"
+  ],
+  [
+   "sentence opening repeated",
+   "David Lloyd Leisure ×6",
+   "«a member takes two photos…»: ben-cranfield-755304b3, ellis-buckley-8001681b5, lauren-bellini-819603108, mia-manson-bishop"
+  ],
+  [
+   "sentence opening repeated",
+   "David Lloyd Leisure ×4",
+   "«david lloyd clubs owns the…»: alastair-crew-432295246, ben-grant-217332311, mia-manson-bishop, phil-curran-a4331536"
+  ],
+  [
+   "sentence opening repeated",
+   "David Lloyd Leisure ×3",
+   "«the scan runs on the…»: ben-grant-217332311, mark-williams, phil-curran-a4331536"
+  ],
+  [
+   "sentence opening repeated",
+   "David Lloyd Leisure ×11",
+   "«it provides structured body data…»: alastair-crew-432295246, ben-cranfield-755304b3, ben-grant-217332311, david-naumann-82b47034"
+  ],
+  [
+   "sentence opening repeated",
+   "David Lloyd Leisure ×14",
+   "«i would welcome a call…»: alastair-crew-432295246, ben-cranfield-755304b3, ben-grant-217332311, ben-griffiths-tech-leader"
+  ],
+  [
+   "sentence opening repeated",
+   "David Lloyd Leisure ×5",
+   "«fitxpress adds a scan to…»: alastair-crew-432295246, ben-grant-217332311, lauren-bellini-819603108, libby-day-30105763"
+  ],
+  [
+   "sentence opening repeated",
+   "David Lloyd Leisure ×3",
+   "«it needs no hardware in…»: libby-day-30105763, mark-attewell-bab1b3200, sarah-gardiner-advertising"
+  ],
+  [
+   "sentence opening repeated",
+   "David Lloyd Leisure ×3",
+   "«fitxpress provides structured body data…»: ben-griffiths-tech-leader, ellis-buckley-8001681b5, sarah-gardiner-advertising"
+  ],
+  [
+   "sentence opening repeated",
+   "David Lloyd Leisure ×6",
+   "«two photos on the member's…»: alastair-crew-432295246, ben-grant-217332311, ben-griffiths-tech-leader, james-parker-73640a1a1"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "David Lloyd Leisure ×4",
+   "«david lloyd clubs…»: ben-cranfield-755304b3, david-naumann-82b47034, mark-attewell-bab1b3200, mark-williams"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "David Lloyd Leisure ×3",
+   "«the david lloyd…»: ben-griffiths-tech-leader, ellis-buckley-8001681b5, sarah-gardiner-advertising"
+  ],
+  [
+   "M1 product sentence shared",
+   "David Lloyd Leisure ×6",
+   "«a member takes two photos on…»: ben-cranfield-755304b3, ellis-buckley-8001681b5, lauren-bellini-819603108, mia-manson-bishop"
+  ],
+  [
+   "M1 product sentence shared",
+   "David Lloyd Leisure ×2",
+   "«two photos from the member's phone…»: david-naumann-82b47034, mark-williams"
+  ],
+  [
+   "M1 product sentence shared",
+   "David Lloyd Leisure ×6",
+   "«two photos on the member's phone…»: alastair-crew-432295246, ben-grant-217332311, ben-griffiths-tech-leader, james-parker-73640a1a1"
+  ],
+  [
+   "M1 product sentence shared",
+   "David Lloyd Leisure ×4",
+   "«x adds a scan to the…»: alastair-crew-432295246, ben-grant-217332311, libby-day-30105763, sarah-gardiner-advertising"
+  ],
+  [
+   "M1 product sentence shared",
+   "David Lloyd Leisure ×2",
+   "«x adds that to the app…»: ellis-buckley-8001681b5, mark-attewell-bab1b3200"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Places Leisure ×2",
+   "«activate and focus…»: belinda-atkins, damian-watts-38475718"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Places Leisure ×2",
+   "«activate at places…»: jonny-pickering-pgcert-17b31543, sam-bryant-2b3aa5129"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Places Leisure ×2",
+   "«the places fitness…»: amy-bettany-78007b32, louise-bagshaw-17970518"
+  ],
+  [
+   "M1 product sentence shared",
+   "Places Leisure ×7",
+   "«a member takes two photos on…»: amy-bettany-78007b32, belinda-atkins, claire-lynch-24179616, damian-watts-38475718"
+  ],
+  [
+   "M1 product sentence shared",
+   "Places Leisure ×2",
+   "«two photos on the member's phone…»: louise-bagshaw-17970518, sam-bryant-2b3aa5129"
+  ],
+  [
+   "M1 product sentence shared",
+   "Places Leisure ×2",
+   "«x adds a scan between the…»: daniel-walker-062b9b21, jonny-pickering-pgcert-17b31543"
+  ],
+  [
+   "M1 product sentence shared",
+   "Places Leisure ×2",
+   "«x adds a scan to that…»: belinda-atkins, sam-bryant-2b3aa5129"
+  ],
+  [
+   "M1 product sentence shared",
+   "Virgin Active ×5",
+   "«a member takes two photos on…»: charlotte-mullins-0b3795195, georgina-lennon-28b48294, michelleeverittuk, rob-l-4b955910"
+  ],
+  [
+   "M1 product sentence shared",
+   "Virgin Active ×3",
+   "«two photos from the member's phone…»: elenareznikorskaya, joanne-fernandez-23b42319a, marcoiannone"
+  ],
+  [
+   "M1 product sentence shared",
+   "Virgin Active ×4",
+   "«two photos on the member's phone…»: donna-collins-234924138, hugh-hanley-0640b430, isabella-williamson-hawkins, kate-day-84664535"
+  ],
+  [
+   "M1 product sentence shared",
+   "Virgin Active ×3",
+   "«x adds a scan to the…»: elenareznikorskaya, joanne-fernandez-23b42319a, kate-day-84664535"
+  ],
+  [
+   "M2 value-line opening shared",
+   "Virgin Active ×3",
+   "«a scan would…»: charlotte-mullins-0b3795195, georgina-lennon-28b48294, michelleeverittuk"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×20",
+   "«on the member s phone…»: alastair-crew-432295246, belinda-atkins, ben-grant-217332311, ben-griffiths-tech-leader"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«30 and day 90 retention…»: amy-bettany-78007b32, ellis-buckley-8001681b5, isabella-williamson-hawkins, mark-williams"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«a comparable cohort on the…»: amy-bettany-78007b32, ellis-buckley-8001681b5, isabella-williamson-hawkins, louise-bagshaw-17970518"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«before the next programme block…»: alastair-crew-432295246, ellis-buckley-8001681b5, james-parker-73640a1a1, kate-day-84664535"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«the member s own phone…»: isabella-williamson-hawkins, kate-day-84664535, libby-day-30105763, mark-attewell-bab1b3200"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«active in the app s…»: ellis-buckley-8001681b5, mark-williams, phil-curran-a4331536, sarahbaker"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«assigned at random where practical…»: amy-bettany-78007b32, mark-williams, phil-curran-a4331536, sarahbaker"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«first progress check in against…»: ellis-buckley-8001681b5, isabella-williamson-hawkins, phil-curran-a4331536, sarahbaker"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«only if they are met…»: isabella-williamson-hawkins, louise-bagshaw-17970518, phil-curran-a4331536, sarahbaker"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«and at the first progress…»: ellis-buckley-8001681b5, mark-williams, phil-curran-a4331536"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«on the usual flow assigned…»: amy-bettany-78007b32, phil-curran-a4331536, sarahbaker"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«owner of the digital roadmap…»: belinda-atkins, elenareznikorskaya, marcoiannone"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«the body change behind a…»: amy-bettany-78007b32, charlotte-mullins-0b3795195, michelleeverittuk"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«the head office training lead…»: charlotte-mullins-0b3795195, rob-l-4b955910, tom-goodhand-8abb2331"
+  ]
+ ]
+}

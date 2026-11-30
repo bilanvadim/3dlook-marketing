@@ -1,0 +1,231 @@
+apollo_id,first_name,last_name_obfuscated,title,apollo_org,domain,company_name,last_refreshed_at,status
+671ea4bb9eb72b00019cb2ce,Jess,Bo***e,Head of Fitness Product,PureGym,puregym.com,PureGym,2026-11-18T09:29:44.000+00:00,enriched
+54a2fff67468692e7177f24c,Kenneth,Fo***n,Group Head of Partnerships,PureGym,puregym.com,PureGym,2026-11-25T18:54:32.872+00:00,enriched
+66fdd4fcd36f19000123770e,Alex,Wo***d,Chief Executive Officer,PureGym,puregym.com,PureGym,2026-11-28T12:51:24.807+00:00,in-sales-nav
+676c50e70e61880001df4f46,Jordan,Kn***s,Head Coach and Founder of Prodigy Strength and Conditioning AGM,PureGym,puregym.com,PureGym,2026-11-08T06:40:55.960+00:00,held-off-persona
+6700bd5d93082e000152725c,Arantxa,Be***o,Product Owner,PureGym,puregym.com,PureGym,2026-11-03T01:41:56.000+00:00,enriched
+66fb60b459b0010001db75a4,Luke,O'***y,Data Product Owner,PureGym,puregym.com,PureGym,2026-11-18T07:58:54.000+00:00,enriched
+68650c1c1369d100018e5408,Shana,Ma***y,Managing Director,PureGym,puregym.com,PureGym,2026-10-23T00:55:55.000+00:00,in-sales-nav
+66fcd58136c0c100016afc73,Martyn,Br***e,UK & Ireland Managing Director,PureGym,puregym.com,PureGym,2026-11-09T21:51:50.000+00:00,in-sales-nav
+6ad117618d10630001ec905b,Miles,Mi***r,Group Chief Transformation and Technology Officer,PureGym,puregym.com,PureGym,2026-10-23T06:02:57.000+00:00,in-sales-nav
+671f82eab712c200016e6d20,Sam,Co***s,Digital Product Analyst/Owner,PureGym,puregym.com,PureGym,2026-11-04T21:26:58.000+00:00,enriched
+601a98c2995a440001e2bda5,Margaret,Ca***l,General Manager/Product Facilitator,PureGym,puregym.com,PureGym,2026-11-18T05:07:23.000+00:00,messaged-katerina?
+681701aa450ddd000137c10b,Alex,Cr***r,Product Marketing Manager,PureGym,puregym.com,PureGym,2026-10-22T20:01:37.000+00:00,held-off-persona
+60d4ef8653805000011e4b23,Milan,Ju***a,Chief Technology Officer,The Gym Group,thegymgroup.com,The Gym Group,2026-11-30T05:38:34.537+00:00,in-sales-nav
+57dfffcea6da980b4a0c7522,Will,Orr,Chief Executive Officer,The Gym Group,thegymgroup.com,The Gym Group,2026-11-30T06:36:33.774+00:00,in-sales-nav
+6102134702bd6800010536b8,Sarah,Gr***e,Director of Gym Product & Property Development,The Gym Group,thegymgroup.com,The Gym Group,2026-11-11T07:56:00.000+00:00,enriched
+54a3eb7574686938ac0ed81d,Carlos,Mc***e,Senior Digital Product Manager,The Gym Group,thegymgroup.com,The Gym Group,2026-11-11T07:52:33.000+00:00,enriched
+5ae3f9eaa6da98d3f296fb0e,Hannah,Ho***t,Senior Digital Product Manager,The Gym Group,thegymgroup.com,The Gym Group,2026-10-24T19:26:19.000+00:00,enriched
+60c72a08ef4d2e0001442393,Seanpaul,Wa***h,Digital Trading Director,The Gym Group,thegymgroup.com,The Gym Group,2026-11-20T10:19:01.000+00:00,enriched
+613a230b0adaac0001af1e3a,Tanya,Gr***s,Head Coach,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-19T15:40:10.000+00:00,held-off-persona
+601aaec3995a440001e30fdd,Dan,Kn***t,Head Coach,Virgin Active,virginactive.co.uk,Virgin Active,2026-10-25T17:16:14.000+00:00,held-off-persona
+66f687d5b0111100014b83f8,Hugh,Ha***y,Group Chief Product Officer,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-12T06:32:50.000+00:00,in-sales-nav
+6082a4b33e11fe000149e440,Sarah,Ba***e,Group Head of Product,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-18T09:04:36.000+00:00,in-sales-nav
+6aff110a20959f0001554e42,Joseph,Ba***y,Head of Digital Marketing,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-17T19:30:27.000+00:00,held-off-persona
+66f97ece9901a20001b820d2,Joseph,Cm***r,Head of Digital Marketing,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-03T01:36:26.000+00:00,held-off-persona
+60c0b15267fbd400013008fe,Desmond,Ma***d,Head Coach & Master Trainer,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-18T07:07:22.000+00:00,held-off-persona
+5e5b65e4aa9fd2000104a3df,Max,Br***n,Head Coach & Master Trainer,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-19T06:21:57.000+00:00,held-off-persona
+5ce7f0eaf65125aab1f10077,Donna,Co***s,UK Head of Product,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-09T22:00:12.000+00:00,in-sales-nav
+5e82f9f74fb5770001516cf1,Isabella,Wi***s,Group Chief Digital & Technology Transformation Officer,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-20T01:56:35.000+00:00,in-sales-nav
+600828f8ca963400014bc7da,David,Mc***t,Product Manager,Virgin Active,virginactive.co.uk,Virgin Active,2026-10-29T19:44:46.000+00:00,held-off-persona
+611445aaaa2c5000010195a2,Dan,Os***n,Product Manager,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-18T21:51:09.000+00:00,held-off-persona
+5adc1600a6da9861eb3720c1,Liz,Sh***w,Founder/Director,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-21T10:21:29.237+00:00,held-off-persona
+642491cb8e020300015c2f02,Noel,No***t,Product Manager,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-22T07:29:15.000+00:00,held-off-persona
+673da8fa8753930001cb8306,Lindsay,Du***n,Product Manager,Virgin Active,virginactive.co.uk,Virgin Active,2026-10-23T10:14:53.000+00:00,held-off-persona
+663c98a3b6be9a0001741c3b,Austin,Mi***d,Product Manager,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-08T16:37:02.000+00:00,held-off-persona
+68a53f20eb43840001930380,Feliks,Tz***o,Product Manager,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-22T20:37:30.000+00:00,held-off-persona
+5f518d4f1597ce00011c7197,Molly,Bo***g,Product Manager,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-11T21:48:27.000+00:00,held-off-persona
+54a42b9474686938ac305b32,Emma-Louise,Vi***t,Product Manager,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-10T12:05:24.000+00:00,held-off-persona
+6502ccb606d9c3000195b176,Diana,Sh***i,Product Manager,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-10T22:52:51.629+00:00,held-off-persona
+6138769b23a98c00012518f9,Bethany,Ay***g,Product Manager,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-08T03:06:20.000+00:00,held-off-persona
+69ba3bfa8ce2aa0001699d53,Craig,Mo***s,Product Manager,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-19T08:18:31.000+00:00,held-off-persona
+634a43c1a5ec900001c71701,Jocelin,Co***a,Product Manager,Virgin Active,virginactive.co.uk,Virgin Active,2026-10-22T00:43:02.000+00:00,held-off-persona
+674017001b5af200012e3128,Ryan,Ga***d,Product Manager,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-07T09:40:22.000+00:00,held-off-persona
+6618a9515e0b65000724cb0d,Deborah,Su***n,Product Manager,Virgin Active,virginactive.co.uk,Virgin Active,2026-10-22T09:58:00.000+00:00,held-off-persona
+5dc8f9f63118920001f6e8b5,Edgaras,Li***s,Senior Product Manager,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-20T13:36:53.423+00:00,enriched
+54a5485d7468693676f2808b,Alan,Ho***l,Head of Commercial Fitness,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-22T06:40:48.000+00:00,in-sales-nav
+60425798dae3fb0001c3d694,Kate,Day,National Fitness Product and Programming Manager,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-11T21:30:08.000+00:00,enriched
+62bee77052cde40001c095ba,Sophie,Ty***l,Product Events and Experiences Lead,Virgin Active,virginactive.co.uk,Virgin Active,2026-11-19T17:57:51.944+00:00,held-off-persona
+6700af8a93082e00014d52eb,Tim,An***s,UK Head of Fitness Product,Fitness First UK,fitnessfirst.com,Fitness First UK,2026-10-24T00:52:44.433+00:00,in-sales-nav
+60c1ff2e75596800019460f3,Gayane,Gh***n,"Head of Member Experience, Retention and Sales",Fitness First UK,fitnessfirst.com,Fitness First UK,2026-11-07T18:04:40.000+00:00,enriched
+66f2d2edd220c4000110b291,Marc,Di***r,CEO,Fitness First UK,fitnessfirst.com,Fitness First UK,2026-11-19T05:32:17.000+00:00,in-sales-nav
+67051a24a5ef2a00018ee54c,Oliver,Cox,Head of Fitness Strategy and Analytics,Fitness First UK,fitnessfirst.com,Fitness First UK,2026-11-03T23:36:59.000+00:00,in-sales-nav
+5ad34500a6da9884c5720093,Scott,Be***t,Managing Director,Fitness First UK,fitnessfirst.com,Fitness First UK,2026-10-26T16:11:40.678+00:00,held-off-persona
+5570e6097369643670680600,Ina,Pa***j,Fitness Product Manager,Fitness First UK,fitnessfirst.com,Fitness First UK,2026-11-21T22:21:14.000+00:00,held-off-persona
+63a59fdb26a11b000184dce8,Ben,Ha***h,Fitness Product Manager,Fitness First UK,fitnessfirst.com,Fitness First UK,2026-10-22T14:30:57.000+00:00,held-off-persona
+64d3505d6b28480001cf0037,Augustine,Me***h,Fitness Product Manager,Fitness First UK,fitnessfirst.com,Fitness First UK,2026-11-08T15:02:32.000+00:00,held-off-persona
+61d4709edfec68000107585d,Aaron,Qu***k,Fitness Product Manager,Fitness First UK,fitnessfirst.com,Fitness First UK,2026-11-03T11:13:18.000+00:00,held-off-persona
+60fe8a40a2a19e0001939ebc,Lucas,Ja***n,Chief Technology Officer,The Bannatyne Group,bannatyne.co.uk,Bannatyne Group,2026-11-11T21:13:49.000+00:00,in-sales-nav
+6543bad2c4e434000124f831,Karen,Wi***n,Managing Director,The Bannatyne Group,bannatyne.co.uk,Bannatyne Group,2026-11-10T04:48:25.460+00:00,in-sales-nav
+6121920c9a37a500019cb210,Brad,Ro***n,Head Coach,Everyone Active - SLM,everyoneactive.com,Everyone Active,2026-10-25T17:30:38.000+00:00,held-off-persona
+67049f74aefb4c000169ea9b,Lorenzo,Cl***k,Partnerships Manager,Everyone Active - SLM,everyoneactive.com,Everyone Active,2026-10-29T09:34:21.000+00:00,held-off-persona
+5b9dcb8a324d4437fb41060f,Stephen,Hu***e,Chief Executive Officer,Everyone Active - SLM,everyoneactive.com,Everyone Active,2026-10-08T08:33:08.000+00:00,in-sales-nav
+6107c02320aa1f000135edc0,Duncan,Je***d,Managing Director,Everyone Active - SLM,everyoneactive.com,Everyone Active,2026-11-24T03:16:51.000+00:00,in-sales-nav
+60ff39beeca902000197078f,David,Bi***y,Managing Director,Everyone Active - SLM,everyoneactive.com,Everyone Active,2026-11-27T16:36:06.000+00:00,in-sales-nav
+54a2aeb17468693fdaac5835,Claire,Gr***s,PR & Partnerships Manager,Everyone Active - SLM,everyoneactive.com,Everyone Active,2026-11-27T14:52:34.301+00:00,held-off-persona
+5ce4d55180f93e74cee0e2e5,Chris,Ri***y,Head Coach (Gymnastics & Trampolinimg),Everyone Active - SLM,everyoneactive.com,Everyone Active,2026-10-22T21:41:37.000+00:00,held-off-persona
+637cd14d0448820001579650,Tim,No***s,Co-Founder Team Leader,Everyone Active - SLM,everyoneactive.com,Everyone Active,2026-09-15T18:36:40.138+00:00,held-off-persona
+66fb78c859b0010001e21cb4,Maksim,Gr***n,Newsletter Runner and Founder,Everyone Active - SLM,everyoneactive.com,Everyone Active,2026-11-08T09:27:01.120+00:00,held-off-persona
+5adb10dda6da98629fe01657,Doug,Ca***l,Aquatics Director & Head Coach Basildon & Phoenix SC,Everyone Active - SLM,everyoneactive.com,Everyone Active,2026-11-20T06:45:18.000+00:00,held-off-persona
+6704f8cae159ff00011e7b2c,Michael,Da***n,Assistant National Fitness Training and Product Manager,Everyone Active - SLM,everyoneactive.com,Everyone Active,2026-11-03T01:38:38.000+00:00,enriched
+54a4e11c7468692abfc2a36a,Costas,Ra***s,Head Basketball Coach,Everyone Active - SLM,everyoneactive.com,Everyone Active,2026-10-27T10:47:22.000+00:00,held-off-persona
+6704fdd5e159ff0001201f2e,Kellie,Th***e,Head Gymnastics Coach,Everyone Active - SLM,everyoneactive.com,Everyone Active,2026-10-22T14:47:10.000+00:00,held-off-persona
+604c21c856a9b00001f76e7b,Matt,Ha***e,"Group Fitness Partnerships, PT & Developments Manager",Everyone Active - SLM,everyoneactive.com,Everyone Active,2026-10-31T02:24:58.000+00:00,enriched
+685e19f8288cdb00012ab125,Stephanie,He***h,National Fitness Product and Training Manager,Everyone Active - SLM,everyoneactive.com,Everyone Active,2026-10-22T12:28:41.000+00:00,enriched
+61383764765a1a00013d635a,D,Gi***o,Application Manager,Everyone Active - SLM,everyoneactive.com,Everyone Active,2026-11-12T01:35:02.000+00:00,held-off-persona
+6704910caefb4c00015d194d,Laszlo,To***h,Head of Tennis,Everyone Active - SLM,everyoneactive.com,Everyone Active,2026-11-08T15:11:03.000+00:00,held-off-persona
+670160e523d9e00001d66d7d,Sam,Br***t,Head of Fitness,Places Leisure,placesleisure.org,Places Leisure,2026-11-08T04:12:47.000+00:00,in-sales-nav
+54c29c4274686916399d92ae,Damian,Wa***s,Head of Business Development,Places Leisure,placesleisure.org,Places Leisure,2026-11-09T04:34:28.527+00:00,in-sales-nav
+6700c59357287a0001603b54,Tara,St***d,Courses Product Manager,Places Leisure,placesleisure.org,Places Leisure,2026-11-12T11:04:31.595+00:00,held-off-persona
+54a4fc427468692fa219b173,Adam,Br***e,Gym Product Manager,Places Leisure,placesleisure.org,Places Leisure,2026-11-18T11:21:03.000+00:00,enriched
+5a959bd07dda4d70cea5de36,Belinda,St***d,"Managing Director Leisure, Health and Wellbeing",Places Leisure,placesleisure.org,Places Leisure,2026-10-26T18:06:46.173+00:00,in-sales-nav
+66f2e787a48c6c0001e4f6b4,Hannah,Cr***e,Director of Customer Experience & Product Strategy,Places Leisure,placesleisure.org,Places Leisure,2026-11-01T19:28:58.000+00:00,in-sales-nav
+66f64b28fec6180001694145,Gemma,St***y,Customer Experience Product Manager,Places Leisure,placesleisure.org,Places Leisure,2026-11-04T01:45:13.000+00:00,enriched
+57e1fab0a6da9808e62667a5,Nikki,Ni***n,Product Manager - Padel and Participation Sport,Places Leisure,placesleisure.org,Places Leisure,2026-10-23T14:13:52.877+00:00,held-off-persona
+66f8d0468dcef00001634d8d,Amy,Be***y,Director of Customer Experience and Product Strategy (Mat Cover),Places Leisure,placesleisure.org,Places Leisure,2026-10-26T10:48:07.000+00:00,in-sales-nav
+6775655d8b124900014629de,Mark,Ro***s,Community and Partnerships Director,Fusion Lifestyle,fusion-lifestyle.com,Fusion Lifestyle,2026-11-18T08:32:46.433+00:00,in-sales-nav
+54a44ec37468692fa2bc4f3d,Ashley,St***s,Fitness Director / Personal Trainer,Fusion Lifestyle,fusion-lifestyle.com,Fusion Lifestyle,2026-11-18T07:23:36.000+00:00,messaged-katerina?
+57d820f7a6da980a2669c690,Matthew,Ke***r,Head Football Coach,Fusion Lifestyle,fusion-lifestyle.com,Fusion Lifestyle,2026-11-18T10:25:50.000+00:00,held-off-persona
+61123edfac16e300015a9ef3,Anthony,Ca***y,Chief Executive,Fusion Lifestyle,fusion-lifestyle.com,Fusion Lifestyle,2026-11-10T06:02:50.000+00:00,in-sales-nav
+61265a5e4d869b00016e48af,Emily,Mc***y,Head of Digital,GLL,gll.org,GLL,2026-11-08T01:56:11.000+00:00,enriched
+5cbf5739b9f25b09693a5637,Vishal,Ka***a,Partnerships Manager,GLL,gll.org,GLL,2026-11-18T23:04:43.000+00:00,held-off-persona
+66d4dd2a12fab60001d8a0cc,Paul,Bi***e,Partnerships Manager,GLL,gll.org,GLL,2026-11-19T22:49:30.737+00:00,held-off-persona
+5d4b9b30f651256ba0b690c8,Paul,Sh***n,Partnerships Manager,GLL,gll.org,GLL,2026-10-23T16:52:53.152+00:00,held-off-persona
+54a2bd857468693318bb1539,Rick,Du***t,National Partnerships Director,GLL,gll.org,GLL,2026-10-21T23:37:22.000+00:00,enriched
+57dd2d4fa6da987afd918b93,Fateh,Be***i,Gymnastics Head Coach,GLL,gll.org,GLL,2026-10-16T12:28:06.353+00:00,held-off-persona
+63474279b9de84000146b0d9,Sufyan,Mu***r,CEO of SM Therapy,GLL,gll.org,GLL,2026-11-13T23:08:35.524+00:00,held-off-persona
+54aabe3d7468690b75a13616,Nicki,El***n,"Head of Business Development, London Leisure College",GLL,gll.org,GLL,2026-11-12T02:22:21.000+00:00,held-off-persona
+5d6514d5f65125a3196a4226,Kofi,Lo***s,Product Manager,GLL,gll.org,GLL,2026-11-04T11:47:20.000+00:00,enriched
+64ed0a247fac4400017d2098,Karen,He***s,Product Manager,GLL,gll.org,GLL,2026-10-22T16:17:26.000+00:00,enriched
+54a58e047468693b8ce7599b,Fiona,Bu***s,Product Manager,GLL,gll.org,GLL,2026-10-22T19:17:20.000+00:00,enriched
+646bfaba762ccd0001f18ce6,Andy,Bi***n,"Deputy CEO / Chief Officer, Change & Values",GLL,gll.org,GLL,2026-11-20T06:12:21.000+00:00,enriched
+5f763c15c3e60d0001b25c18,Tom,Lee,Digital Product Manager,GLL,gll.org,GLL,2026-11-12T07:39:10.000+00:00,enriched
+57d54932a6da98537203ae88,Owen,Ma***l,National Product Manager,GLL,gll.org,GLL,2026-11-18T04:33:51.000+00:00,enriched
+6320686803648c0001399b25,Daniel,La***t,National Product Manager,GLL,gll.org,GLL,2026-10-27T13:41:55.000+00:00,enriched
+6124671faf1f8a00017b4277,Michelle,Ca***r,Regional Lessons and Courses Product Manager,GLL,gll.org,GLL,2026-10-22T17:41:40.000+00:00,held-off-persona
+57df668ea6da980add327511,Thomas,Fa***t,Head Squash Coach,GLL,gll.org,GLL,2026-11-09T03:03:01.000+00:00,held-off-persona
+61146bfd98ba1d000148696a,Matt,We***b,Assistant Commercial Product Manager - Projects,GLL,gll.org,GLL,2026-10-27T13:37:22.000+00:00,held-off-persona
+5ac7be9ba6da9840db6f77a0,Chris,Pe***y,Sales & Fitness Product Manager - Cornwall Partnership,GLL,gll.org,GLL,2026-10-22T09:18:30.000+00:00,held-off-persona
+565b9cb9a6da981c590067e0,Tom,Po***s,National Products Project Manager,GLL,gll.org,GLL,2026-10-22T03:29:59.000+00:00,held-off-persona
+611896c38ebc530001f55204,Mehul,Ta***k,Chief Executive Officer,Ultimate Performance,ultimateperformance.com,Ultimate Performance,2026-11-20T05:01:48.000+00:00,in-sales-nav
+66f120cdf34c5e00019c8c96,Kieran,Be***e,Head of Digital Marketing,Ultimate Performance,ultimateperformance.com,Ultimate Performance,2026-11-14T07:15:18.000+00:00,held-off-persona
+686098f7a691950001ee6948,Chris,Fi***r,Head of Product Management,Ultimate Performance,ultimateperformance.com,Ultimate Performance,2026-11-06T17:10:45.000+00:00,in-sales-nav
+6712c3cd2eab8300015c44ec,Ellie,Fo***d,Product Manager,Ultimate Performance,ultimateperformance.com,Ultimate Performance,2026-11-01T18:51:45.000+00:00,enriched
+62eaffb3ac93060001b4ea60,Oliver,Ti***s,"Founder, Director, CEO",JD Gyms,xercise4less.co.uk,Xercise4Less,2026-10-28T07:35:54.016+00:00,held-off-persona
+668d7bd258533d000120291e,Rez,Mo***a,Head Coach,JD Gyms,xercise4less.co.uk,Xercise4Less,2026-11-04T11:56:55.000+00:00,held-off-persona
+55e2ac51f3e5bb6c2d002d90,Daniel,Jnr,Head Coach,JD Gyms,xercise4less.co.uk,Xercise4Less,2026-10-29T19:48:15.000+00:00,held-off-persona
+65d5f4d3cd877700017d2a24,Rach,Ba***l,Product Director - Fitness,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-10-26T05:22:48.000+00:00,in-sales-nav
+66f6e403c3fdaa00010ef063,Will,La***e,Head of Fitness Performance,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-10-20T20:35:16.000+00:00,enriched
+610282d504f0ee00010e4c14,Alex,Pe***y,Chief Executive Officer,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-28T09:17:44.430+00:00,in-sales-nav
+54a5977c7468692cf0b4609c,Andy,Br***n,MD Fitness & Wellbeing,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-18T08:44:56.510+00:00,enriched
+66fe7920b074400001114eaa,Gareth,Ho***n,Product Owner,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-20T13:08:50.000+00:00,enriched
+54a753a7746869682929272a,Roxanne,Ma***e,Head of Finance - Fitness & Wellbeing,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-11T22:28:12.000+00:00,held-off-persona
+5acbae95a6da98c5eaa7745b,Paul,Al***n,Partnerships Manager,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-21T10:12:15.000+00:00,held-off-persona
+57db87d0a6da9868abe0df3c,Hana,St***t,Product Owner,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-03T21:52:06.000+00:00,enriched
+54aa9be674686906300f420e,Charlotte,El***y,Head of HR (Fitness & Wellbeing),Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-20T12:29:18.000+00:00,held-off-persona
+66f7a880a26e73000185583f,Darran,Ko***j,Principal Product Owner,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-07T08:52:51.000+00:00,enriched
+6905b8245ab2dc0001c8af4d,Neil,Ja***n,National Wellbeing & Fitness Director,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-10-22T15:27:07.000+00:00,enriched
+66fb67df59b0010001ddd4d8,Alex,Pa***r,Principal Product Owner - Complex Product,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-03T11:08:20.000+00:00,held-off-persona
+6ad3c27118da510001de024d,Hans,St***l,Product Owner - Digital Workplace & Identity,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-19T16:30:20.344+00:00,held-off-persona
+5fa190871b46d900010707b4,Paul,We***n,Director of Fitness and Wellbeing,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-10-26T13:19:09.000+00:00,enriched
+66f7a18c26ca48000135a67a,Alex,Al***s,Head of Trading - Fitness,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-11T22:12:36.000+00:00,held-off-persona
+5f6d8c58391fa300015c3e84,Joanna,Se***n,Fitness Innovation Director,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-11T18:30:50.000+00:00,in-sales-nav
+54a525cc746869344294b680,Richard,Be***t,Regional Director of Fitness,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-07T16:12:22.000+00:00,held-off-persona
+5ffa291719d1d00001bff7c4,Garry,Ma***i,Regional Director of Fitness,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-05T11:54:46.000+00:00,held-off-persona
+66f66f1bad62ab00019da87d,Neill,Br***n,Head of Corporate Fitness Operations,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-11T21:36:33.000+00:00,in-sales-nav
+681ee74c3ed4bb00011febb4,Jacqs,Ha***r,Chief Digital Information Officer (CDIO),Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-10T06:23:49.000+00:00,enriched
+67017b6f0f15ea0001cbef0b,Mike,Pa***r,Senior Product Manager - Primary Care,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-10-23T02:06:33.000+00:00,held-off-persona
+66f7a457a26e73000183d510,Alison,Ga***r,"Co-founder, Director, The Private GP Unit, Nuffield Health, Bournemouth.",Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-12T07:37:17.000+00:00,held-off-persona
+54a41eba7468692fa2f9f32d,Sally,Ba***r,Account Manager - PMI Partnerships,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-04T04:38:09.000+00:00,held-off-persona
+557068ca736964524f662900,Lindsey,Ca***r,New Product Introduction Manager,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-22T07:25:23.000+00:00,held-off-persona
+66fd75c6a5c8530001c327b2,Suwadith,Sr***r,Associate Technology Application Manager,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-18T05:32:15.000+00:00,held-off-persona
+5b40bb17a6da984c07d347a2,Rachel,Wa***s,NHS Partnership Director,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-11T21:15:13.000+00:00,in-sales-nav
+60dc7035b376e0000113ccf6,Jamie,Ba***d,Corporate Partnerships & Business Development,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-10-31T20:05:52.000+00:00,held-off-persona
+60d2b0bf5adefd000148e8d5,Hemant,Si***h,Head of Technology - Products & Services,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-03T23:47:34.000+00:00,in-sales-nav
+66fd8881a5c8530001c9adc0,Rochelle,Bo***r,Senior Technology Application Manager,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-10-08T09:22:40.000+00:00,held-off-persona
+63ee30f2892d44000195072c,Parv,Ka***r,Senior Technology Application Manager,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-07T07:33:50.000+00:00,held-off-persona
+66f66d87c09a28000151e8ed,Gary,Sm***t,Senior Technology Application Manager,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-07T08:58:02.000+00:00,held-off-persona
+66fd7df2a5c8530001c61e5d,Jeremy,Ca***e,Lead Technology Application Manager,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-11-20T05:46:44.000+00:00,held-off-persona
+6701b6740f15ea0001da42c4,Milton,Va***i,Senior Technology Application Manager,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-10-30T20:56:58.000+00:00,held-off-persona
+5ac2b747a6da98e6c50acba4,Sophie,Mi***l,Associate Technology Application Manager,Nuffield Health,nuffieldhealth.com,Nuffield Health,2026-10-22T00:02:30.000+00:00,held-off-persona
+60f05b78574b8600012e208a,Phil,Cu***n,Head of Digital Product,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-07T08:43:11.000+00:00,enriched
+66f3e10e31c7f4000185fb95,Sarah,Au***n,Head of Partnerships,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-12T05:37:08.000+00:00,enriched
+65ec580e5fb2e2000783db60,David,Na***n,Commercial Product Director,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-10-29T08:41:35.000+00:00,enriched
+55709c7e736964214f6c0500,Darren,Ro***s,Head Coach,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-10-27T23:24:44.000+00:00,held-off-persona
+612a169d737b7c0001f208a4,Michelle,Ga***h,Head Coach,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-28T12:02:44.424+00:00,held-off-persona
+66fb790959b0010001e229f8,Russell,Ba***s,Chief Executive Officer,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-20T10:59:41.000+00:00,enriched
+6102424859979e00019a1c41,Mark,Wi***s,Digital Director,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-27T12:33:26.987+00:00,enriched
+57d38d45f651252c01c7fdb1,Lilly,Mo***o,Founder,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2025-06-03T19:30:00.182+00:00,held-off-persona
+61fdd07d5506840001db1666,Ellis,Bu***y,Digital Product Owner,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-07T15:01:12.000+00:00,enriched
+60f05e23b231e70001604ee9,Lauren,Wi***n,Head of Digital Marketing,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-04T07:57:09.000+00:00,held-off-persona
+60112d08ed55660001635c86,Paul,Ba***r,Head Coach & Junior Coordinator,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-20T05:42:42.000+00:00,held-off-persona
+6739ea501bb6e800018d54ea,Jay,Si***i,Racquets Manager/Head Coach,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-18T20:26:24.000+00:00,held-off-persona
+645506c475256c000160cddb,Robbie,Gi***n,Racquets Manager & Head Coach,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-06T03:08:09.233+00:00,held-off-persona
+65ca3549faf4500001cca574,Lauren,Be***i,European Corporate & Partnerships Manager,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-18T16:01:26.523+00:00,enriched
+66fc17340d08c300013972de,Ben,Gr***s,Head of Digital Delivery & Operations,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-06T15:26:53.000+00:00,enriched
+6167c18b1dfe7c00014f1117,James,Pa***r,European Product Manager,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-11T21:49:01.000+00:00,enriched
+66f9b1a361199700016d02d7,Libby,Day,Group Exercise Product Manager,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-04T07:39:07.000+00:00,enriched
+54c196157468697af7049f26,Alastair,Cr***w,Product Head,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-09T08:20:34.000+00:00,enriched
+60acdb32d5a51300012b305f,Mia,Ma***p,Member Experience and Membership Director (Executive Team),David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-15T08:29:51.010+00:00,enriched
+60eedc88d55e03000125de9a,Ben,Cr***d,Head of UK Partnerships,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-04T15:01:17.000+00:00,enriched
+5b1f8b9ea6da98e2463e3622,Marie,Gr***m,Product Head - Reformer,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-11T21:06:05.000+00:00,held-off-persona
+55710544736964777c5fd200,Jago,Na***i,Head Squash Coach,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-10-08T05:51:40.000+00:00,held-off-persona
+57db3a3aa6da984c106b2c0a,Tom,Su***n,Head Tennis Coach,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-18T09:36:53.000+00:00,held-off-persona
+5e78227fda1cf50001ce0653,Abbey,Sw***n,Spirit Product Head,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-21T18:51:42.362+00:00,held-off-persona
+5b1eaad3a6da98e2266f7564,Kelly,Co***r,Head of Kids Product Development,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-05T19:51:29.895+00:00,held-off-persona
+62e29ee9301f180001220b50,Ben,Gr***t,Group Exercise Product Head Trainer,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-19T07:11:43.000+00:00,enriched
+61385024eed33100013889ba,Tina,Tr***a,Product Integration Manager,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-18T21:56:04.000+00:00,held-off-persona
+66ada898a6d5a30001bb6559,Chris,Lee,Product Support Manager,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-18T10:11:40.000+00:00,held-off-persona
+55702a3a736964081ba1b800,Louisa,Bo***e,Product Support Manager,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-10-27T13:06:35.000+00:00,held-off-persona
+620a8e2f459292000120eb11,Nuala,Mu***e,Swimming Product Development Manager,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-11-18T06:34:23.000+00:00,held-off-persona
+54a736ad746869730af0931f,Bjorn,Sc***r,"Head of Padel, Padel Coach, Padel Travels & Event Manager",David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-10-28T21:32:28.000+00:00,held-off-persona
+62e1117b9753d20001ebe713,Mark,At***l,PT & Gym Product Support Manager,David Lloyd Clubs,davidlloyd.co.uk,David Lloyd Leisure,2026-10-22T21:44:46.000+00:00,enriched
+5e5ad6c8509b060001bc5060,Sarah,Cl***e,Head of Member Experience,Gymbox,gymbox.com,Gymbox,2026-11-08T09:18:40.258+00:00,in-sales-nav
+5a7aef06a3ae61e7dec20f3a,Natalie,Wh***e,Product Owner Marketing & Sales,Gymbox,gymbox.com,Gymbox,2026-11-11T21:43:59.000+00:00,enriched
+66952f8f2333cd0001fe508d,Philip,Ti***u,Head Coach Team Tieu (Muay Thai),Gymbox,gymbox.com,Gymbox,2026-10-09T16:40:10.352+00:00,held-off-persona
+54a52e8274686938ac018c83,Adam,Ng***n,Personal Training Product Manager,Gymbox,gymbox.com,Gymbox,2026-11-21T22:21:57.000+00:00,enriched
+5d41f76580f93e7502d0d8b8,Zach,Cu***s,PT Manager,Gymbox,gymbox.com,Gymbox,2026-11-03T11:27:25.000+00:00,held-off-persona
+6690c25feb3e120001bec7da,Chevaun,T,PT Manager,Gymbox,gymbox.com,Gymbox,2026-10-22T23:56:44.000+00:00,held-off-persona
+61f396275690e200010ae1b5,James,We***t,Managing Director at Energie Fitness Homerton & Owner & Founder,Energie Fitness,energiefitness.com,énergie Fitness,2026-10-20T20:12:49.743+00:00,held-off-persona
+6443e89ecffbe90001cc9125,Energie,Sk***n,Managing Director,Energie Fitness,energiefitness.com,énergie Fitness,2026-11-11T21:48:17.000+00:00,held-off-persona
+57d541fea6da9853deff543e,Ivan,Tu***r,Chief Executive Officer,Freedom Leisure,freedom-leisure.co.uk,Freedom Leisure,2026-11-16T03:15:37.000+00:00,in-sales-nav
+60a4cbec8c22840001b3e438,Jeff,Ha***t,Managing Director,Freedom Leisure,freedom-leisure.co.uk,Freedom Leisure,2026-10-22T09:35:45.000+00:00,in-sales-nav
+54a18c1d7468697b231eb901,Chris,Ma***n,Head Coach Multisports and Assistant Tennnis Coach,Freedom Leisure,freedom-leisure.co.uk,Freedom Leisure,2026-10-22T16:23:07.000+00:00,held-off-persona
+5e7877708c6667000132cae2,Alistair,Go***d,Area Manager - Derbyshire Dales and Stafford Partnerships,Freedom Leisure,freedom-leisure.co.uk,Freedom Leisure,2026-11-18T05:24:01.000+00:00,held-off-persona
+6704d39c1c10440001c47d94,Dean,Zw***k,Head of Product,Total Fitness,totalfitness.co.uk,Total Fitness,2026-11-18T04:22:08.000+00:00,in-sales-nav
+64d540c52c401100014aa13e,Kinga,Bu***k,Co-Founder,Total Fitness,totalfitness.co.uk,Total Fitness,2026-09-22T15:02:51.375+00:00,held-off-persona
+6684c79caa844300010fb115,Kieran,Qu***n,Product Manager,Total Fitness,totalfitness.co.uk,Total Fitness,2026-11-02T12:30:09.000+00:00,enriched
+57d55851a6da985396896ac1,Phill,Pa***y,Product Manager,Total Fitness,totalfitness.co.uk,Total Fitness,2026-11-18T11:53:52.000+00:00,enriched
+54a40ac37468692cf0718627,Kevin,Da***y,Head of Commercial Partnerships,Total Fitness,totalfitness.co.uk,Total Fitness,2026-11-08T15:26:52.000+00:00,in-sales-nav
+61813b07bdd9f40001494e23,Elliot,Bo***n,Product Experience Manager,Total Fitness,totalfitness.co.uk,Total Fitness,2026-11-07T08:45:17.000+00:00,enriched
+64ec9acac9bcc900015d627d,Luke,Go***t,Product Experience Manager,Total Fitness,totalfitness.co.uk,Total Fitness,2026-11-19T07:34:38.676+00:00,enriched
+6598fe375cb1e000016f3c1b,Sophie,La***r,Chief Executive,Total Fitness,totalfitness.co.uk,Total Fitness,2026-11-28T00:18:59.986+00:00,enriched
+5ffaab1f9984e40001f1f4b0,Andy,St***l,Co-Founder,Buzz Gym,buzzgym.co.uk,Buzz Gym,2026-11-09T10:06:02.000+00:00,enriched
+67dcffa903b8010001fa031c,Tee,Ko***a,Head of Product and Operations,Buzz Gym,buzzgym.co.uk,Buzz Gym,2026-11-18T10:07:18.135+00:00,in-sales-nav
+61528d7af152790001950ba8,Harley,Be***h,Product Manager,My PT Hub (Fitii Ltd),mypthub.net,My PT Hub,2026-10-26T09:02:26.000+00:00,enriched
+5fb4f9b7c1d52500011db84d,Leon,Ca***y,Founder & CEO,Fitr,fitr.training,Fitr,2026-11-26T18:41:20.716+00:00,in-sales-nav
+684a3196bf791e0001e80fd5,Theo,Ki***m,Coach Growth and Partnerships Manager,Fitr,fitr.training,Fitr,2026-11-16T20:08:32.000+00:00,enriched
+66f6a39f04ad110001f1d55a,Phil,Sa***n,Senior Product Manager,Fitr,fitr.training,Fitr,2026-11-05T19:29:32.000+00:00,enriched
+5e7534ad4b05c70001b36231,Harry,Fr***r,Senior Product Manager,Fitr,fitr.training,Fitr,2026-11-20T06:37:36.000+00:00,enriched
+66fb24d64f270c0001d2c9e3,Nadiia,Iv***a,Co-Founder | App Manager,Kahunas,kahunas.io,Kahunas,2026-11-21T09:48:29.303+00:00,enriched
+66f51c0ad7947800014702e9,Wayne,He***h,Founder and CEO,ClubRight,clubright.co.uk,ClubRight,2026-11-12T10:27:45.000+00:00,in-sales-nav
+66f17c7ff1f4e5000138ed9f,Tom,Vi***n,Chief Technology Officer,myFitApp,myfitapp.com,myFitApp,2026-11-11T22:05:54.000+00:00,in-sales-nav
+66f37dee10671200015f49e4,Jack,Bu***e,Co-Founder & CEO,EvolveYou,evolveyou.app,EvolveYou,2026-11-12T07:29:44.000+00:00,in-sales-nav
+62c673e3f853c4000196c86d,Emma,Wi***k,Product Manager,EvolveYou,evolveyou.app,EvolveYou,2026-11-21T22:27:10.000+00:00,enriched
+5fd3ad667c538b000189cb65,Nikki,Wi***s,CEO,The Body Coach,thebodycoach.com,The Body Coach,2026-11-25T07:56:10.000+00:00,messaged-katerina?
+60fe747e5aa1cc000148b0f7,Grace,Sa***y,Head of Product,The Body Coach,thebodycoach.com,The Body Coach,2026-11-04T21:15:31.000+00:00,in-sales-nav
+68799eb3ee4a220001bb5fdc,Joe,Wi***s,Managing Director,The Body Coach,thebodycoach.com,The Body Coach,2026-11-28T10:04:46.467+00:00,in-sales-nav
+6924571900bdbd0001c4710d,Lizzie,Hi***s,Product Manager,The Body Coach,thebodycoach.com,The Body Coach,2026-10-22T23:47:22.000+00:00,enriched
+54a577637468693442368b97,Alicia,Gi***d,Product Marketing Manager,The Body Coach,thebodycoach.com,The Body Coach,2026-11-11T17:19:05.030+00:00,held-off-persona
+6899f707f9f5cd00019b938f,Daisy,Fo***d,Partnerships Manager,Nutracheck,nutracheck.co.uk,Nutracheck,2026-11-19T13:02:44.797+00:00,messaged-katerina?
+54a3f3427468693209997720,Daniel,Hu***n,Managing Director,Nutracheck,nutracheck.co.uk,Nutracheck,2026-11-28T09:44:42.207+00:00,in-sales-nav
+563b5612a6da9815b7004719,Jack,Ya***y,Product Manager,Nutracheck,nutracheck.co.uk,Nutracheck,2026-11-18T19:34:22.000+00:00,messaged-katerina?
+5d509824f651255983d80015,Eleanor,Be***t,Head of Data Product,Nutracheck,nutracheck.co.uk,Nutracheck,2026-10-25T04:24:59.498+00:00,in-sales-nav
+613ad4fcb3420f0001684aed,Sid,La***e,Product Executive,Nutracheck,nutracheck.co.uk,Nutracheck,2026-10-27T13:08:49.000+00:00,messaged-katerina?
+66f6d06d15807e00013e59e8,Dan,St***g,CEO and Co Founder,Coopah,coopah.com,Coopah,2026-11-12T10:40:51.000+00:00,enriched
+6a5756b76aa9600001f43394,Pete,Co***r,Co-Founder & CCO,Coopah,coopah.com,Coopah,2026-11-20T21:09:47.783+00:00,in-sales-nav
+698d9ec63d586600017d1329,Kaleigh,Fr***t,Co-Founder & CEO,10XU,10xu.group,10XU,2026-11-22T03:21:22.000+00:00,enriched
+6700eeee5f60ba000162b0c5,Amy,Mc***n,Partnerships Manager,10XU,10xu.group,10XU,2026-11-27T17:22:53.670+00:00,enriched
+6099d5c0b6a51b0001ffe680,Steve,Cl***e,Co-Founder & Chairman,10XU,10xu.group,10XU,2026-11-24T03:23:41.000+00:00,in-sales-nav
+66ff968c235d7c000119f9ee,Adam,Wr***t,Senior Product Manager,10XU,10xu.group,10XU,2026-11-02T05:32:30.000+00:00,enriched
+6aceb1f6cc7ef50001de78f5,Charlotte,Ha***y,Product Growth Lead,10XU,10xu.group,10XU,2026-11-05T19:49:54.000+00:00,enriched

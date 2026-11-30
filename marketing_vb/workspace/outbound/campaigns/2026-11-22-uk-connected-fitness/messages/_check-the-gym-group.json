@@ -1,0 +1,815 @@
+{
+ "campaign": "2026-11-22-uk-connected-fitness",
+ "checked": 19,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "the-gym-group",
+ "generated": "2026-11-30T17:05:33",
+ "hard": [],
+ "soft": [
+  [
+   "detector: british_spelling",
+   "mrnicholascole M1",
+   "personalised"
+  ],
+  [
+   "detector: british_spelling",
+   "laura-gillson M1",
+   "personalised"
+  ],
+  [
+   "detector: british_spelling",
+   "seanpaul-walsh M1",
+   "personalised"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: catherine-ferma-71a3a863 / elliott-atkinson-14a6b835",
+   "«fitxpress gives each member a scan at home: two p…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: catherine-ferma-71a3a863 / wendy-kershaw",
+   "«fitxpress gives each member a scan at home: two p…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: catherine-ferma-71a3a863 / joseph-crosby-666a6888",
+   "«fitxpress gives each member a scan at home: two p…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: catherine-ferma-71a3a863 / martin-scholes-6b16a1162",
+   "«fitxpress gives each member a scan at home: two p…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: catherine-ferma-71a3a863 / seanpaul-walsh",
+   "«fitxpress gives each member a scan at home: two p…»"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: catherine-ferma-71a3a863 / mrnicholascole",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: catherine-ferma-71a3a863 / nickshelmerdine",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: catherine-ferma-71a3a863 / will-orr-892b2b8",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: catherine-ferma-71a3a863 / cornelia-woschek-5a28a93a",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: catherine-ferma-71a3a863 / jon-baker-64425312",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: catherine-ferma-71a3a863 / jim-frith-8802b624",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: catherine-ferma-71a3a863 / laura-gillson",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: catherine-ferma-71a3a863 / rajpalaubby",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: catherine-ferma-71a3a863 / sarah-grime-6a048a39",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: catherine-ferma-71a3a863 / carlos-mcwayne-672b234",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: catherine-ferma-71a3a863 / hannahholt94",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: mrnicholascole / seanpaul-walsh",
+   "«a goal set at the start cannot show the body chan…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: mrnicholascole / elliott-atkinson-14a6b835",
+   "«fitxpress adds it as one capture step in the app:…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: mrnicholascole / wendy-kershaw",
+   "«fitxpress adds it as one capture step in the app:…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: mrnicholascole / joseph-crosby-666a6888",
+   "«fitxpress adds it as one capture step in the app:…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: mrnicholascole / martin-scholes-6b16a1162",
+   "«fitxpress adds it as one capture step in the app:…»"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: mrnicholascole / nickshelmerdine",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: mrnicholascole / will-orr-892b2b8",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: mrnicholascole / cornelia-woschek-5a28a93a",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: mrnicholascole / jon-baker-64425312",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: mrnicholascole / jim-frith-8802b624",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: mrnicholascole / laura-gillson",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: mrnicholascole / rajpalaubby",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: mrnicholascole / sarah-grime-6a048a39",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: mrnicholascole / carlos-mcwayne-672b234",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: mrnicholascole / hannahholt94",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: milanjuza / sarah-grime-6a048a39",
+   "«Neither can show the body change behind a goal.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: milanjuza / elliott-atkinson-14a6b835",
+   "«fitxpress adds an sdk capture step to the app: tw…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: milanjuza / colmc103",
+   "«fitxpress adds an sdk capture step to the app: tw…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: milanjuza / laura-gillson",
+   "«the result screens follow the gym group's design…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: elliott-atkinson-14a6b835 / jim-frith-8802b624",
+   "«hi elliott, the gym group app shows a weekly visi…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: elliott-atkinson-14a6b835 / jon-baker-64425312",
+   "«fitxpress adds a scan to the app: two photos on t…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: elliott-atkinson-14a6b835 / wendy-kershaw",
+   "«fitxpress adds a scan to the app: two photos on t…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: elliott-atkinson-14a6b835 / joseph-crosby-666a6888",
+   "«fitxpress adds a scan to the app: two photos on t…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: elliott-atkinson-14a6b835 / martin-scholes-6b16a1162",
+   "«fitxpress adds a scan to the app: two photos on t…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: elliott-atkinson-14a6b835 / hannahholt94",
+   "«fitxpress adds a scan to the app: two photos on t…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: elliott-atkinson-14a6b835 / seanpaul-walsh",
+   "«fitxpress adds a scan to the app: two photos on t…»"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: elliott-atkinson-14a6b835 / nickshelmerdine",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: elliott-atkinson-14a6b835 / will-orr-892b2b8",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: elliott-atkinson-14a6b835 / cornelia-woschek-5a28a93a",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: elliott-atkinson-14a6b835 / laura-gillson",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: elliott-atkinson-14a6b835 / rajpalaubby",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: elliott-atkinson-14a6b835 / sarah-grime-6a048a39",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: elliott-atkinson-14a6b835 / carlos-mcwayne-672b234",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: nickshelmerdine / joseph-crosby-666a6888",
+   "«fitxpress does it from the member's own phone: tw…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: nickshelmerdine / seanpaul-walsh",
+   "«fitxpress does it from the member's own phone: tw…»"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: nickshelmerdine / will-orr-892b2b8",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: nickshelmerdine / cornelia-woschek-5a28a93a",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: nickshelmerdine / jon-baker-64425312",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: nickshelmerdine / wendy-kershaw",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: nickshelmerdine / jim-frith-8802b624",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: nickshelmerdine / laura-gillson",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: nickshelmerdine / rajpalaubby",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: nickshelmerdine / martin-scholes-6b16a1162",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: nickshelmerdine / sarah-grime-6a048a39",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: nickshelmerdine / carlos-mcwayne-672b234",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: nickshelmerdine / hannahholt94",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: will-orr-892b2b8 / cornelia-woschek-5a28a93a",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: will-orr-892b2b8 / jon-baker-64425312",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: will-orr-892b2b8 / wendy-kershaw",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: will-orr-892b2b8 / jim-frith-8802b624",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: will-orr-892b2b8 / laura-gillson",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: will-orr-892b2b8 / rajpalaubby",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: will-orr-892b2b8 / joseph-crosby-666a6888",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: will-orr-892b2b8 / martin-scholes-6b16a1162",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: will-orr-892b2b8 / sarah-grime-6a048a39",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: will-orr-892b2b8 / carlos-mcwayne-672b234",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: will-orr-892b2b8 / hannahholt94",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: will-orr-892b2b8 / seanpaul-walsh",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: cornelia-woschek-5a28a93a / joseph-crosby-666a6888",
+   "«two photos return 80+ body measurements and body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: cornelia-woschek-5a28a93a / seanpaul-walsh",
+   "«two photos return 80+ body measurements and body…»"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: cornelia-woschek-5a28a93a / jon-baker-64425312",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: cornelia-woschek-5a28a93a / wendy-kershaw",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: cornelia-woschek-5a28a93a / jim-frith-8802b624",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: cornelia-woschek-5a28a93a / laura-gillson",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: cornelia-woschek-5a28a93a / rajpalaubby",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: cornelia-woschek-5a28a93a / martin-scholes-6b16a1162",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: cornelia-woschek-5a28a93a / sarah-grime-6a048a39",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: cornelia-woschek-5a28a93a / carlos-mcwayne-672b234",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: cornelia-woschek-5a28a93a / hannahholt94",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: jon-baker-64425312 / wendy-kershaw",
+   "«fitxpress adds a scan on the member's own phone:…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: jon-baker-64425312 / martin-scholes-6b16a1162",
+   "«fitxpress adds a scan on the member's own phone:…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: jon-baker-64425312 / seanpaul-walsh",
+   "«fitxpress adds a scan on the member's own phone:…»"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: jon-baker-64425312 / jim-frith-8802b624",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: jon-baker-64425312 / laura-gillson",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: jon-baker-64425312 / rajpalaubby",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: jon-baker-64425312 / joseph-crosby-666a6888",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: jon-baker-64425312 / sarah-grime-6a048a39",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: jon-baker-64425312 / carlos-mcwayne-672b234",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: jon-baker-64425312 / hannahholt94",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: wendy-kershaw / jim-frith-8802b624",
+   "«fitxpress adds one: two photos on the member's ow…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: wendy-kershaw / laura-gillson",
+   "«fitxpress adds one: two photos on the member's ow…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: wendy-kershaw / rajpalaubby",
+   "«fitxpress adds one: two photos on the member's ow…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: wendy-kershaw / joseph-crosby-666a6888",
+   "«fitxpress adds one: two photos on the member's ow…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: wendy-kershaw / martin-scholes-6b16a1162",
+   "«fitxpress adds one: two photos on the member's ow…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: wendy-kershaw / hannahholt94",
+   "«fitxpress adds one: two photos on the member's ow…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: wendy-kershaw / seanpaul-walsh",
+   "«fitxpress adds one: two photos on the member's ow…»"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: wendy-kershaw / sarah-grime-6a048a39",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: wendy-kershaw / carlos-mcwayne-672b234",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: jim-frith-8802b624 / joseph-crosby-666a6888",
+   "«fitxpress adds a scan between visits: two photos…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: jim-frith-8802b624 / martin-scholes-6b16a1162",
+   "«fitxpress adds a scan between visits: two photos…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: jim-frith-8802b624 / seanpaul-walsh",
+   "«fitxpress adds a scan between visits: two photos…»"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: jim-frith-8802b624 / laura-gillson",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: jim-frith-8802b624 / rajpalaubby",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: jim-frith-8802b624 / sarah-grime-6a048a39",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: jim-frith-8802b624 / carlos-mcwayne-672b234",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: jim-frith-8802b624 / hannahholt94",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: laura-gillson / martin-scholes-6b16a1162",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: laura-gillson / sarah-grime-6a048a39",
+   "«The result screens carry The Gym Group's brand and the comp…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: laura-gillson / seanpaul-walsh",
+   "«the result screens carry the gym group's brand an…»"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: laura-gillson / hannahholt94",
+   "«Success criteria are agreed first, with rollout only if the…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: laura-gillson / rajpalaubby",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: laura-gillson / joseph-crosby-666a6888",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: laura-gillson / carlos-mcwayne-672b234",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: rajpalaubby / joseph-crosby-666a6888",
+   "«fitxpress adds one record type: two photos on the…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: rajpalaubby / seanpaul-walsh",
+   "«fitxpress adds one record type: two photos on the…»"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: rajpalaubby / martin-scholes-6b16a1162",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: rajpalaubby / sarah-grime-6a048a39",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: rajpalaubby / carlos-mcwayne-672b234",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: rajpalaubby / hannahholt94",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: joseph-crosby-666a6888 / martin-scholes-6b16a1162",
+   "«fitxpress supplies one: two photos on the member'…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: joseph-crosby-666a6888 / seanpaul-walsh",
+   "«fitxpress supplies one: two photos on the member'…»"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: joseph-crosby-666a6888 / sarah-grime-6a048a39",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: joseph-crosby-666a6888 / carlos-mcwayne-672b234",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: joseph-crosby-666a6888 / hannahholt94",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: martin-scholes-6b16a1162 / seanpaul-walsh",
+   "«fitxpress adds a scan before the session: two pho…»"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: martin-scholes-6b16a1162 / sarah-grime-6a048a39",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: martin-scholes-6b16a1162 / carlos-mcwayne-672b234",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: martin-scholes-6b16a1162 / hannahholt94",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: colmc103 / hannahholt94",
+   "«the company owns the record and designs the resul…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: sarah-grime-6a048a39 / seanpaul-walsh",
+   "«the result screens carry the gym group's brand, a…»"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: sarah-grime-6a048a39 / carlos-mcwayne-672b234",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: sarah-grime-6a048a39 / hannahholt94",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: carlos-mcwayne-672b234 / hannahholt94",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "The Gym Group: carlos-mcwayne-672b234 / seanpaul-walsh",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "The Gym Group: hannahholt94 / seanpaul-walsh",
+   "«fitxpress adds a scan the member takes at home: t…»"
+  ],
+  [
+   "sentence opening repeated",
+   "The Gym Group ×17",
+   "«fitxpress provides structured body data…»: carlos-mcwayne-672b234, catherine-ferma-71a3a863, cornelia-woschek-5a28a93a, elliott-atkinson-14a6b835"
+  ],
+  [
+   "sentence opening repeated",
+   "The Gym Group ×3",
+   "«otherwise i would welcome a…»: catherine-ferma-71a3a863, elliott-atkinson-14a6b835, wendy-kershaw"
+  ],
+  [
+   "sentence opening repeated",
+   "The Gym Group ×10",
+   "«two photos on the member's…»: colmc103, elliott-atkinson-14a6b835, jim-frith-8802b624, joseph-crosby-666a6888"
+  ],
+  [
+   "sentence opening repeated",
+   "The Gym Group ×16",
+   "«i would welcome a call…»: carlos-mcwayne-672b234, colmc103, cornelia-woschek-5a28a93a, hannahholt94"
+  ],
+  [
+   "sentence opening repeated",
+   "The Gym Group ×3",
+   "«the company owns the record…»: colmc103, elliott-atkinson-14a6b835, hannahholt94"
+  ],
+  [
+   "sentence opening repeated",
+   "The Gym Group ×3",
+   "«two photos return 80+ body…»: cornelia-woschek-5a28a93a, jon-baker-64425312, nickshelmerdine"
+  ],
+  [
+   "sentence opening repeated",
+   "The Gym Group ×3",
+   "«the result screens carry the…»: jim-frith-8802b624, laura-gillson, sarah-grime-6a048a39"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "The Gym Group ×9",
+   "«the gym group…»: cornelia-woschek-5a28a93a, elliott-atkinson-14a6b835, jim-frith-8802b624, jon-baker-64425312"
+  ],
+  [
+   "M1 product sentence shared",
+   "The Gym Group ×2",
+   "«a member takes two photos on…»: carlos-mcwayne-672b234, laura-gillson"
+  ],
+  [
+   "M1 product sentence shared",
+   "The Gym Group ×2",
+   "«x adds a scan on the…»: cornelia-woschek-5a28a93a, jon-baker-64425312"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×15",
+   "«the member s own phone…»: colmc103, cornelia-woschek-5a28a93a, elliott-atkinson-14a6b835, jim-frith-8802b624"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«owner of the digital roadmap…»: cornelia-woschek-5a28a93a, joseph-crosby-666a6888, mrnicholascole, nickshelmerdine"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«the body change behind a…»: cornelia-woschek-5a28a93a, laura-gillson, milanjuza, rajpalaubby"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«a comparable cohort on the…»: carlos-mcwayne-672b234, hannahholt94, laura-gillson, will-orr-892b2b8"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«the head office training lead…»: catherine-ferma-71a3a863, jon-baker-64425312, martin-scholes-6b16a1162, wendy-kershaw"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«and at the first progress…»: carlos-mcwayne-672b234, hannahholt94, laura-gillson"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«runs the app s onboarding…»: elliott-atkinson-14a6b835, jim-frith-8802b624, seanpaul-walsh"
+  ]
+ ]
+}

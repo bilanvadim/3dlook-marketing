@@ -1,0 +1,405 @@
+{
+ "campaign": "2026-11-22-uk-connected-fitness",
+ "checked": 29,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "mixed-3",
+ "generated": "2026-11-30T17:02:10",
+ "hard": [],
+ "soft": [
+  [
+   "detector: british_spelling",
+   "hannah-curtis-nunn-1751a210 M1",
+   "personalised"
+  ],
+  [
+   "detector: british_spelling",
+   "karen-wilkinson-38075a12 M1",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "karen-wilkinson-38075a12 M2",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "patrick-mulkerrin-289a7712 M1",
+   "personalised"
+  ],
+  [
+   "detector: british_spelling",
+   "adam-stowell-34841914 M1",
+   "personalised"
+  ],
+  [
+   "detector: british_spelling",
+   "steve-nelson-2717994a M1",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "steve-nelson-2717994a M2",
+   "centres"
+  ],
+  [
+   "detector: british_spelling",
+   "tim-saye-personal-trainer-software M1",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "warren-higgins-733b07196 M1",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "warren-higgins-733b07196 M2",
+   "centres"
+  ],
+  [
+   "label before a number or link",
+   "lewis-agnew-6601a2161 M2",
+   "«The scale so far»: say it in a sentence or drop it"
+  ],
+  [
+   "detector: british_spelling",
+   "sarah-clarke-77a99615a M1",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "rick-durrant-35166a26 M2",
+   "centre"
+  ],
+  [
+   "detector: british_spelling",
+   "mrtomlee M1",
+   "centre"
+  ],
+  [
+   "detector: british_spelling",
+   "owen-maskell-8a2a81ba M1",
+   "centres"
+  ],
+  [
+   "detector: british_spelling",
+   "daniel-laight-4a405a231 M2",
+   "centres"
+  ],
+  [
+   "detector: british_spelling",
+   "ellie-foxford-403838101 M1",
+   "programme"
+  ],
+  [
+   "near-duplicate sentence",
+   "Ultimate Performance: mehul-tank-68700120 / chris-daniel-fisher",
+   "«two photos return 80+ body measurements and body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Ultimate Performance: mehul-tank-68700120 / ellie-foxford-403838101",
+   "«two photos return 80+ body measurements and body…»"
+  ],
+  [
+   "same sentence at one company",
+   "Ultimate Performance: chris-daniel-fisher / ellie-foxford-403838101",
+   "«FitXpress adds a scan on the client's own phone inside UP T…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Gymbox: hannah-curtis-nunn-1751a210 / patrick-mulkerrin-289a7712",
+   "«two photos return 80+ body measurements and body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Gymbox: hannah-curtis-nunn-1751a210 / sarah-clarke-77a99615a",
+   "«two photos return 80+ body measurements and body…»"
+  ],
+  [
+   "same sentence at one company",
+   "Gymbox: patrick-mulkerrin-289a7712 / sarah-clarke-77a99615a",
+   "«Two photos return 80+ body measurements and body compositio…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Buzz Gym: adam-stowell-34841914 / tee-k-61311a230",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "same sentence at one company",
+   "Buzz Gym: adam-stowell-34841914 / andy-stowell-1679592",
+   "«FitXpress adds a scan on the member's own phone inside the…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Buzz Gym: tee-k-61311a230 / andy-stowell-1679592",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Serco Leisure: steve-nelson-2717994a / warren-higgins-733b07196",
+   "«hi steve, serco leisure members moved to the more…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "EvolveYou: hayley-clark-molloy-60258856 / jack-bullimore-9b56a2178",
+   "«fitxpress adds an optional scan on the member's o…»"
+  ],
+  [
+   "same sentence at one company",
+   "EvolveYou: hayley-clark-molloy-60258856 / emma-wilcock",
+   "«FitXpress adds an optional scan on the member's own phone i…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "EvolveYou: jack-bullimore-9b56a2178 / emma-wilcock",
+   "«fitxpress adds an optional scan on the member's o…»"
+  ],
+  [
+   "same sentence at one company",
+   "My PT Hub: lewis-agnew-6601a2161 / harley-beech-5636401b2",
+   "«A photo carries no measurement, and a typed figure depends…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "GLL: emily-thoroughgood / rick-durrant-35166a26",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "GLL: emily-thoroughgood / mrtomlee",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "GLL: emily-thoroughgood / owen-maskell-8a2a81ba",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "GLL: emily-thoroughgood / daniel-laight-4a405a231",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "GLL: rick-durrant-35166a26 / mrtomlee",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "GLL: rick-durrant-35166a26 / owen-maskell-8a2a81ba",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "same sentence at one company",
+   "GLL: rick-durrant-35166a26 / daniel-laight-4a405a231",
+   "«FitXpress adds a scan on the member's own phone inside the…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "GLL: mrtomlee / daniel-laight-4a405a231",
+   "«fitxpress adds a scan on the member's own phone.»"
+  ],
+  [
+   "near-duplicate sentence",
+   "GLL: mrtomlee / owen-maskell-8a2a81ba",
+   "«two photos return 80+ body measurements and body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "GLL: owen-maskell-8a2a81ba / daniel-laight-4a405a231",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "sentence opening repeated",
+   "Gymbox ×3",
+   "«two photos return 80+ body…»: hannah-curtis-nunn-1751a210, patrick-mulkerrin-289a7712, sarah-clarke-77a99615a"
+  ],
+  [
+   "sentence opening repeated",
+   "Buzz Gym ×3",
+   "«fitxpress adds a scan on…»: adam-stowell-34841914, andy-stowell-1679592, tee-k-61311a230"
+  ],
+  [
+   "sentence opening repeated",
+   "Buzz Gym ×3",
+   "«two photos return 80+ body…»: adam-stowell-34841914, andy-stowell-1679592, tee-k-61311a230"
+  ],
+  [
+   "sentence opening repeated",
+   "Ultimate Performance ×3",
+   "«fitxpress adds a scan on…»: chris-daniel-fisher, ellie-foxford-403838101, mehul-tank-68700120"
+  ],
+  [
+   "sentence opening repeated",
+   "Ultimate Performance ×3",
+   "«two photos return 80+ body…»: chris-daniel-fisher, ellie-foxford-403838101, mehul-tank-68700120"
+  ],
+  [
+   "sentence opening repeated",
+   "EvolveYou ×3",
+   "«fitxpress adds an optional scan…»: emma-wilcock, hayley-clark-molloy-60258856, jack-bullimore-9b56a2178"
+  ],
+  [
+   "sentence opening repeated",
+   "EvolveYou ×3",
+   "«two photos return 80+ body…»: emma-wilcock, hayley-clark-molloy-60258856, jack-bullimore-9b56a2178"
+  ],
+  [
+   "sentence opening repeated",
+   "EvolveYou ×3",
+   "«it provides structured body data…»: emma-wilcock, hayley-clark-molloy-60258856, jack-bullimore-9b56a2178"
+  ],
+  [
+   "sentence opening repeated",
+   "GLL ×5",
+   "«fitxpress adds a scan on…»: daniel-laight-4a405a231, emily-thoroughgood, mrtomlee, owen-maskell-8a2a81ba"
+  ],
+  [
+   "sentence opening repeated",
+   "GLL ×5",
+   "«two photos return 80+ body…»: daniel-laight-4a405a231, emily-thoroughgood, mrtomlee, owen-maskell-8a2a81ba"
+  ],
+  [
+   "sentence opening repeated",
+   "GLL ×4",
+   "«it provides structured body data…»: daniel-laight-4a405a231, emily-thoroughgood, mrtomlee, rick-durrant-35166a26"
+  ],
+  [
+   "M1 product sentence shared",
+   "Buzz Gym ×3",
+   "«two photos return 80+ body measurements…»: adam-stowell-34841914, andy-stowell-1679592, tee-k-61311a230"
+  ],
+  [
+   "M1 product sentence shared",
+   "Buzz Gym ×3",
+   "«x adds a scan on the…»: adam-stowell-34841914, andy-stowell-1679592, tee-k-61311a230"
+  ],
+  [
+   "M1 product sentence shared",
+   "EvolveYou ×3",
+   "«two photos return 80+ body measurements…»: emma-wilcock, hayley-clark-molloy-60258856, jack-bullimore-9b56a2178"
+  ],
+  [
+   "M1 product sentence shared",
+   "EvolveYou ×3",
+   "«x adds an optional scan on…»: emma-wilcock, hayley-clark-molloy-60258856, jack-bullimore-9b56a2178"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "GLL ×2",
+   "«the better uk…»: daniel-laight-4a405a231, rick-durrant-35166a26"
+  ],
+  [
+   "M1 product sentence shared",
+   "GLL ×5",
+   "«two photos return 80+ body measurements…»: daniel-laight-4a405a231, emily-thoroughgood, mrtomlee, owen-maskell-8a2a81ba"
+  ],
+  [
+   "M1 product sentence shared",
+   "GLL ×5",
+   "«x adds a scan on the…»: daniel-laight-4a405a231, emily-thoroughgood, mrtomlee, owen-maskell-8a2a81ba"
+  ],
+  [
+   "M1 product sentence shared",
+   "Gymbox ×3",
+   "«two photos return 80+ body measurements…»: hannah-curtis-nunn-1751a210, patrick-mulkerrin-289a7712, sarah-clarke-77a99615a"
+  ],
+  [
+   "M1 product sentence shared",
+   "Serco Leisure ×2",
+   "«two photos return 80+ body measurements…»: steve-nelson-2717994a, warren-higgins-733b07196"
+  ],
+  [
+   "M1 product sentence shared",
+   "Serco Leisure ×2",
+   "«x adds a scan on the…»: steve-nelson-2717994a, warren-higgins-733b07196"
+  ],
+  [
+   "M1 product sentence shared",
+   "Ultimate Performance ×3",
+   "«two photos return 80+ body measurements…»: chris-daniel-fisher, ellie-foxford-403838101, mehul-tank-68700120"
+  ],
+  [
+   "M1 product sentence shared",
+   "Ultimate Performance ×3",
+   "«x adds a scan on the…»: chris-daniel-fisher, ellie-foxford-403838101, mehul-tank-68700120"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×18",
+   "«the member s own phone…»: adam-stowell-34841914, andy-stowell-1679592, daniel-laight-4a405a231, emily-thoroughgood"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×16",
+   "«s own phone inside the…»: adam-stowell-34841914, andy-stowell-1679592, dan-strang, daniel-laight-4a405a231"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×11",
+   "«at onboarding and at the…»: adam-stowell-34841914, andy-stowell-1679592, chris-daniel-fisher, dan-strang"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×10",
+   "«at the first progress check…»: adam-stowell-34841914, andy-stowell-1679592, dan-strang, emma-wilcock"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×10",
+   "«first progress check in against…»: adam-stowell-34841914, dan-strang, emily-thoroughgood, emma-wilcock"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×9",
+   "«day 30 and day 90…»: chris-daniel-fisher, ellie-foxford-403838101, emily-thoroughgood, emma-wilcock"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×7",
+   "«only if they are met…»: chris-daniel-fisher, ellie-foxford-403838101, emma-wilcock, hannah-curtis-nunn-1751a210"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«brand on the result screens…»: chris-daniel-fisher, emily-thoroughgood, emma-wilcock, hayley-clark-molloy-60258856"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«cohort on the usual flow…»: emily-thoroughgood, emma-wilcock, hannah-curtis-nunn-1751a210, lizzie-h-88b898123"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«in the app s progress…»: chris-daniel-fisher, ellie-foxford-403838101, emily-thoroughgood, hannah-curtis-nunn-1751a210"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«pose validation runs in the…»: bharathks1, borisfelix, lucas-jackson-26832691, oliverreeves"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«runs the app s onboarding…»: bharathks1, borisfelix, hayley-clark-molloy-60258856, karen-wilkinson-38075a12"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«the member chooses to take…»: borisfelix, hayley-clark-molloy-60258856, jack-bullimore-9b56a2178, lizzie-h-88b898123"
+  ],
+  [
+   "card question target as the question",
+   "campaign ×2",
+   "«the vendor review steps for a new data processor in the app»: bharathks1, lucas-jackson-26832691"
+  ],
+  [
+   "card question target as the question",
+   "campaign ×2",
+   "«entry of a new SDK step into the app's onboarding»: borisfelix, oliverreeves"
+  ]
+ ]
+}

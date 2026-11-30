@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-30",
   "companies": {
     "safariland": {
       "covered_by_profile": null,
@@ -640,9 +640,9 @@
     "body-coach": {
       "display_name": "The Body Coach",
       "covered_by_profile": "katerina",
-      "campaign_id": "2026-07-31-uk-telehealth-digital-health",
+      "campaign_id": "2026-11-22-uk-connected-fitness",
       "product": "fitxpress",
-      "date": "2026-07-31",
+      "date": "2026-11-22",
       "status": "active"
     },
     "healthier-weight": {
@@ -954,9 +954,9 @@
     "nuffield-health": {
       "display_name": "Nuffield Health",
       "covered_by_profile": "katerina",
-      "campaign_id": "2026-09-27-uk-bariatric-prequal",
+      "campaign_id": "2026-11-22-uk-connected-fitness",
       "product": "fitxpress",
-      "date": "2026-09-27",
+      "date": "2026-11-22",
       "status": "active"
     },
     "phoenix-health": {
@@ -1658,9 +1658,9 @@
     "coopah": {
       "display_name": "Coopah",
       "covered_by_profile": "katerina",
-      "campaign_id": "2026-09-01-uk-erakulis-similar",
+      "campaign_id": "2026-11-22-uk-connected-fitness",
       "product": "fitxpress",
-      "date": "2026-09-01",
+      "date": "2026-11-22",
       "status": "active"
     },
     "fiit": {
@@ -4418,6 +4418,158 @@
       "campaign_id": "2026-11-19-eu-connected-fitness",
       "product": "fitxpress",
       "date": "2026-11-19",
+      "status": "active"
+    },
+    "10xu": {
+      "display_name": "10XU",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-11-22-uk-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-22",
+      "status": "active"
+    },
+    "bannatyne": {
+      "display_name": "Bannatyne Group",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-11-22-uk-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-22",
+      "status": "active"
+    },
+    "buzz-gym": {
+      "display_name": "Buzz Gym",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-11-22-uk-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-22",
+      "status": "active"
+    },
+    "david-lloyd-leisure": {
+      "display_name": "David Lloyd Leisure",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-11-22-uk-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-22",
+      "status": "active"
+    },
+    "everyone-active": {
+      "display_name": "Everyone Active",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-11-22-uk-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-22",
+      "status": "active"
+    },
+    "evolveyou": {
+      "display_name": "EvolveYou",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-11-22-uk-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-22",
+      "status": "active"
+    },
+    "fitness-first-uk": {
+      "display_name": "Fitness First UK",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-11-22-uk-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-22",
+      "status": "active"
+    },
+    "fitr": {
+      "display_name": "Fitr",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-11-22-uk-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-22",
+      "status": "active"
+    },
+    "gll": {
+      "display_name": "GLL",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-11-22-uk-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-22",
+      "status": "active"
+    },
+    "gym": {
+      "display_name": "The Gym Group",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-11-22-uk-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-22",
+      "status": "active"
+    },
+    "gymbox": {
+      "display_name": "Gymbox",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-11-22-uk-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-22",
+      "status": "active"
+    },
+    "my-pt-hub": {
+      "display_name": "My PT Hub",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-11-22-uk-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-22",
+      "status": "active"
+    },
+    "places-leisure": {
+      "display_name": "Places Leisure",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-11-22-uk-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-22",
+      "status": "active"
+    },
+    "pt-distinction": {
+      "display_name": "PT Distinction",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-11-22-uk-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-22",
+      "status": "active"
+    },
+    "puregym": {
+      "display_name": "PureGym",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-11-22-uk-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-22",
+      "status": "active"
+    },
+    "serco-leisure": {
+      "display_name": "Serco Leisure",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-11-22-uk-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-22",
+      "status": "active"
+    },
+    "total-fitness": {
+      "display_name": "Total Fitness",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-11-22-uk-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-22",
+      "status": "active"
+    },
+    "ultimate-performance": {
+      "display_name": "Ultimate Performance",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-11-22-uk-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-22",
+      "status": "active"
+    },
+    "virgin-active": {
+      "display_name": "Virgin Active",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-11-22-uk-connected-fitness",
+      "product": "fitxpress",
+      "date": "2026-11-22",
       "status": "active"
     }
   }

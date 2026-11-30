@@ -1,0 +1,24 @@
+# Grid — nuffield-health (clubs only), 18 people
+
+Company line (Account facts): Personal Best, free 60-minute body check with a trainer then an action plan; free 30-minute programme session; app = booking centred. Never say plans or Personal Best are in or missing from the app. Pain: a body check at an appointment is a point in time, repeated when the member is in the club (MSG-4, one neutral sentence). Mechanism: scan on member's phone inside the Nuffield Health app, two photos, 80+ body measurements, body composition estimates, one timestamped record per scan through the API, own brand, no hardware.
+
+| person | lane | company hook | pain | mechanism + gets | M1 question | M2 value line | easy out | CTA / URL |
+|---|---|---|---|---|---|---|---|---|
+| rach-backwell | member-app P1 | Personal Best | point-in-time body check | scan in app, record via API, brand, no hardware | where in a member journey a phone body check between appointments fits | first progress check-in after Personal Best; pilot incl. day-30/90 active | none | call line; no URL |
+| joanna-seldon | member-app P2 | free 30-min programme session | measured check sits in a different appointment | scan in app, estimates, brand on result screens | how to judge a scan step's effect on new-member onboarding | onboarding completion needs one cohort + comparison; pilot | none | call; URL |
+| paul-weighton | training P2 | trainer-run Personal Best | trainer sees body change only when member returns | one record shared by trainer and member before next programme block | what a trainer reviews between sessions | record both open; company picks what each sees; repeatability sentence | none | call; URL |
+| ashley-ladds | referral P3 | partnership work | point-in-time check | scan in app, record via API, brand | how a third-party feature is judged before it reaches members | continues, partner view | whoever reviews new app vendors | call; URL |
+| alex-perry | referral P3 (CEO, none) | Personal Best | point-in-time | brand on result screens, no hardware | what a member-facing check under the brand must show for sign-off | 100+ clients line | none | call |
+| jag-jhagra | referral P3 | club operations | between appointments | no hardware, trainers see record | what a member is pointed to for progress between appointments | continues | whoever runs the app's onboarding | call |
+| danny-bellew | referral P3 | clubs in region (profile mentions corporate sites: NOT used) | point-in-time | no hardware rollout | how club teams answer a member's progress question | continues | head-office training lead | call; URL |
+| barry-briggs | referral P3 | trainer hand-off | between programme blocks | record before next block | how progress passes from one programme block to the next | continues | head-office training lead | call |
+| minesh-shah | referral P3 | consistency | same capture guidance everywhere | pose and framing guidance | how consistent the progress review is across clubs | continues | owner of the digital roadmap | call; URL |
+| kat-errey | referral P3 | free programme session | nothing measured to compare after | record to compare | what a member leaves the programme session with to measure against | continues | head-office training lead | call |
+| alex-lewis | referral P3 | new capabilities | point-in-time | white-label, no hardware | who sets the test for a new member-facing capability | continues | whoever reviews new app vendors | call; URL |
+| nicholas-fox | referral P3 | care between visits | point-in-time | brand + record | how the club experience continues away from the club | continues | owner of the digital roadmap | call |
+| lucia-farrance | referral P3 | club to app and back | point-in-time | record in app | what the progress conversation rests on when a member moves between club and app | continues | whoever runs the app's onboarding | call; URL |
+| gurpreet-gujral | referral P3 (COO, "you") | his stated direction beyond the visit | point-in-time | record trainers read | what body data a trainer wants in a weekly review of work outside the clubs | continues | none | call |
+| will-gale | referral P3 | programme review | trainer sees one data point | record before next block | what a trainer has at a member's programme review | continues | head-office training lead | call; URL |
+| gareth-hopkin | referral P3 | product | n/a | SDK/API, record path | which journey step would take a new SDK step first | continues | owner of the digital roadmap | call |
+| darran-kolodziej | referral P3 | product | n/a | structured record to member profile | where the structured record from a scan would sit in the member profile | continues | owner of the digital roadmap | call; URL |
+| jacqs-harper | referral P3 | CDIO | n/a | API, SDK, record | how a new capture SDK would be assessed before it joins the app | continues | whoever reviews new app vendors | call |

@@ -1,0 +1,525 @@
+{
+ "campaign": "2026-11-22-uk-connected-fitness",
+ "checked": 35,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "mixed-2",
+ "generated": "2026-11-30T17:04:57",
+ "hard": [],
+ "soft": [
+  [
+   "detector: british_spelling",
+   "katrinalincoln M2",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "benwebber1 M2",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "pete-williams-a2215012 M2",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "duncan-jefford-52b8a21a M1",
+   "centre"
+  ],
+  [
+   "detector: british_spelling",
+   "duncan-jefford-52b8a21a M2",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "tim-andrews-tja M1",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "david-greenwood-54b29b142 M1",
+   "centres"
+  ],
+  [
+   "detector: british_spelling",
+   "david-greenwood-54b29b142 M2",
+   "centres"
+  ],
+  [
+   "detector: british_spelling",
+   "oliver-cox-1b8a7917b M1",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "oliver-cox-1b8a7917b M2",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "sara-newton-6a9841238 M2",
+   "programme"
+  ],
+  [
+   "call ask in Message 1?",
+   "sara-newton-6a9841238 M1",
+   "referral_call: the call belongs in Message 2"
+  ],
+  [
+   "detector: british_spelling",
+   "michael-dalton-b2376a46 M1",
+   "centre, programme"
+  ],
+  [
+   "detector: british_spelling",
+   "matt-hague-13a219204 M1",
+   "centre, personalised"
+  ],
+  [
+   "call ask in Message 1?",
+   "sophielawler M1",
+   "referral_call: the call belongs in Message 2"
+  ],
+  [
+   "detector: british_spelling",
+   "theo-kilham-6a3646170 M1",
+   "programmes"
+  ],
+  [
+   "same sentence at one company",
+   "Fitr: katrinalincoln / tom-livings-b8049a50",
+   "«A client takes two photos on their own phone, and the coach…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Fitr: katrinalincoln / leon-c-76774b2b",
+   "«a client takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Fitr: katrinalincoln / ryanvir-singh",
+   "«a client takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Fitr: katrinalincoln / iamphilsampson",
+   "«a client takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Fitr: katrinalincoln / harry-frazer",
+   "«a client takes two photos on their own phone, and…»"
+  ],
+  [
+   "same sentence at one company",
+   "Fitr: tom-livings-b8049a50 / leon-c-76774b2b",
+   "«FitXpress adds a scan to the Fitr Client app.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Fitr: tom-livings-b8049a50 / ryanvir-singh",
+   "«FitXpress adds a scan to the Fitr Client app.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Fitr: tom-livings-b8049a50 / harry-frazer",
+   "«FitXpress adds a scan to the Fitr Client app.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Fitr: tom-livings-b8049a50 / iamphilsampson",
+   "«a client takes two photos on their own phone, and…»"
+  ],
+  [
+   "same sentence at one company",
+   "Fitr: tom-livings-b8049a50 / theo-kilham-6a3646170",
+   "«A pilot would take one cohort of coaches and their clients…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Fitr: leon-c-76774b2b / iamphilsampson",
+   "«a typed weight or tape measurement depends on how…»"
+  ],
+  [
+   "same sentence at one company",
+   "Fitr: leon-c-76774b2b / ryanvir-singh",
+   "«FitXpress adds a scan to the Fitr Client app.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Fitr: leon-c-76774b2b / harry-frazer",
+   "«FitXpress adds a scan to the Fitr Client app.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Fitr: ryanvir-singh / iamphilsampson",
+   "«A typed entry depends on how and when the client takes it.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Fitr: ryanvir-singh / harry-frazer",
+   "«FitXpress adds a scan to the Fitr Client app.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Fitr: theo-kilham-6a3646170 / harry-frazer",
+   "«A pilot would take one cohort of coaches against a comparab…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Fitr: iamphilsampson / harry-frazer",
+   "«a client takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Fitness First UK: marc-diaper-9757b64 / gayaneghazaryan",
+   "«fitxpress returns one timestamped record per scan…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Fitness First UK: marc-diaper-9757b64 / kris-williams1",
+   "«the scan is described on a page for connected and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Fitness First UK: loiswoods / matt-sharpe-188a2a103",
+   "«between two of them, goals and workouts show the…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Fitness First UK: loiswoods / kris-williams1",
+   "«two photos return 80+ body measurements and body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Fitness First UK: tim-andrews-tja / matt-sharpe-188a2a103",
+   "«two photos return 80+ body measurements and body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Fitness First UK: matt-sharpe-188a2a103 / oliver-cox-1b8a7917b",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Fitness First UK: matt-sharpe-188a2a103 / gayaneghazaryan",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Fitness First UK: oliver-cox-1b8a7917b / gayaneghazaryan",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Fitness First UK: kris-williams1 / gayaneghazaryan",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "10XU: benwebber1 / amyfmcmillan",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "10XU: benwebber1 / charlotte-hammersley",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "10XU: kaleigh-frost / adam-wright-50617b122",
+   "«the member takes two photos on their own phone in…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "10XU: kaleigh-frost / charlotte-hammersley",
+   "«its members scan at onboarding and at the first p…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "10XU: amyfmcmillan / charlotte-hammersley",
+   "«two photos on their own phone return 80+ body mea…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "10XU: adam-wright-50617b122 / charlotte-hammersley",
+   "«a member takes two photos on their own phone, and…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Total Fitness: deanzweck / kevin-darley-85ab9026",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Total Fitness: deanzweck / david-tatton-61ba40103",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Total Fitness: deanzweck / sara-newton-6a9841238",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Total Fitness: deanzweck / sophielawler",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "same sentence at one company",
+   "Total Fitness: kevin-darley-85ab9026 / sophielawler",
+   "«A follow-along workout shows effort and cannot show the bod…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Total Fitness: kevin-darley-85ab9026 / david-tatton-61ba40103",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Total Fitness: kevin-darley-85ab9026 / sara-newton-6a9841238",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Total Fitness: sara-newton-6a9841238 / sophielawler",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Everyone Active: pete-williams-a2215012 / duncan-jefford-52b8a21a",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Everyone Active: pete-williams-a2215012 / stephanie-heath-98b5a2341",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Everyone Active: duncan-jefford-52b8a21a / david-greenwood-54b29b142",
+   "«a questionnaire at each you+ progress check-in re…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Everyone Active: david-greenwood-54b29b142 / stephanie-heath-98b5a2341",
+   "«two photos on the member's own phone return 80+ b…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Everyone Active: michael-dalton-b2376a46 / stephanie-heath-98b5a2341",
+   "«coach and member open the same timestamped scan,…»"
+  ],
+  [
+   "sentence opening repeated",
+   "Fitr ×6",
+   "«fitxpress adds a scan to…»: harry-frazer, iamphilsampson, katrinalincoln, leon-c-76774b2b"
+  ],
+  [
+   "sentence opening repeated",
+   "Fitr ×6",
+   "«a client takes two photos…»: harry-frazer, iamphilsampson, katrinalincoln, leon-c-76774b2b"
+  ],
+  [
+   "sentence opening repeated",
+   "Fitr ×3",
+   "«it provides structured body data…»: katrinalincoln, leon-c-76774b2b, ryanvir-singh"
+  ],
+  [
+   "sentence opening repeated",
+   "Fitr ×4",
+   "«i would value a call…»: harry-frazer, katrinalincoln, ryanvir-singh, theo-kilham-6a3646170"
+  ],
+  [
+   "sentence opening repeated",
+   "Fitness First UK ×3",
+   "«fitxpress returns one timestamped record…»: gayaneghazaryan, kris-williams1, marc-diaper-9757b64"
+  ],
+  [
+   "sentence opening repeated",
+   "Fitness First UK ×6",
+   "«it provides structured body data…»: gayaneghazaryan, kris-williams1, loiswoods, marc-diaper-9757b64"
+  ],
+  [
+   "sentence opening repeated",
+   "Fitness First UK ×4",
+   "«i would value a call…»: gayaneghazaryan, kris-williams1, loiswoods, marc-diaper-9757b64"
+  ],
+  [
+   "sentence opening repeated",
+   "10XU ×5",
+   "«it provides structured body data…»: adam-wright-50617b122, benwebber1, charlotte-hammersley, kaleigh-frost"
+  ],
+  [
+   "sentence opening repeated",
+   "Total Fitness ×4",
+   "«two photos on the member's…»: deanzweck, kevin-darley-85ab9026, sara-newton-6a9841238, sophielawler"
+  ],
+  [
+   "sentence opening repeated",
+   "Total Fitness ×5",
+   "«it provides structured body data…»: david-tatton-61ba40103, deanzweck, kevin-darley-85ab9026, sara-newton-6a9841238"
+  ],
+  [
+   "sentence opening repeated",
+   "Everyone Active ×3",
+   "«fitxpress adds a scan to…»: matt-hague-13a219204, pete-williams-a2215012, stephanie-heath-98b5a2341"
+  ],
+  [
+   "sentence opening repeated",
+   "Everyone Active ×5",
+   "«two photos on the member's…»: david-greenwood-54b29b142, duncan-jefford-52b8a21a, matt-hague-13a219204, pete-williams-a2215012"
+  ],
+  [
+   "sentence opening repeated",
+   "Everyone Active ×3",
+   "«fitxpress returns one timestamped record…»: david-greenwood-54b29b142, duncan-jefford-52b8a21a, pete-williams-a2215012"
+  ],
+  [
+   "sentence opening repeated",
+   "Everyone Active ×5",
+   "«it provides structured body data…»: david-greenwood-54b29b142, duncan-jefford-52b8a21a, matt-hague-13a219204, michael-dalton-b2376a46"
+  ],
+  [
+   "sentence opening repeated",
+   "Everyone Active ×5",
+   "«i would value a call…»: david-greenwood-54b29b142, duncan-jefford-52b8a21a, matt-hague-13a219204, pete-williams-a2215012"
+  ],
+  [
+   "sentence opening repeated",
+   "Total Fitness ×3",
+   "«fitxpress returns one timestamped record…»: kevin-darley-85ab9026, sara-newton-6a9841238, sophielawler"
+  ],
+  [
+   "sentence opening repeated",
+   "Total Fitness ×4",
+   "«i would value a call…»: david-tatton-61ba40103, kevin-darley-85ab9026, sara-newton-6a9841238, sophielawler"
+  ],
+  [
+   "sentence opening repeated",
+   "Fitness First UK ×4",
+   "«two photos on the member's…»: gayaneghazaryan, kris-williams1, matt-sharpe-188a2a103, oliver-cox-1b8a7917b"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "10XU ×2",
+   "«the withu app…»: benwebber1, vickie-scott-474842108"
+  ],
+  [
+   "M1 product sentence shared",
+   "10XU ×2",
+   "«two photos on the member's own…»: benwebber1, charlotte-hammersley"
+  ],
+  [
+   "M1 product sentence shared",
+   "10XU ×2",
+   "«x adds a scan to the…»: adam-wright-50617b122, benwebber1"
+  ],
+  [
+   "M1 product sentence shared",
+   "Everyone Active ×4",
+   "«two photos on the member's own…»: david-greenwood-54b29b142, matt-hague-13a219204, pete-williams-a2215012, stephanie-heath-98b5a2341"
+  ],
+  [
+   "M1 product sentence shared",
+   "Everyone Active ×3",
+   "«x adds a scan to that…»: matt-hague-13a219204, pete-williams-a2215012, stephanie-heath-98b5a2341"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Fitness First UK ×2",
+   "«the fitness first…»: charlie-philpott, matt-sharpe-188a2a103"
+  ],
+  [
+   "M1 product sentence shared",
+   "Fitness First UK ×4",
+   "«two photos on the member's own…»: gayaneghazaryan, kris-williams1, matt-sharpe-188a2a103, oliver-cox-1b8a7917b"
+  ],
+  [
+   "M1 product sentence shared",
+   "Fitness First UK ×2",
+   "«two photos return 80+ body measurements…»: loiswoods, tim-andrews-tja"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Fitr ×2",
+   "«coaches on fitr…»: ryanvir-singh, theo-kilham-6a3646170"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Fitr ×2",
+   "«the fitr client…»: clivebaker, tom-livings-b8049a50"
+  ],
+  [
+   "M1 product sentence shared",
+   "Fitr ×6",
+   "«a client takes two photos on…»: harry-frazer, iamphilsampson, katrinalincoln, leon-c-76774b2b"
+  ],
+  [
+   "M1 product sentence shared",
+   "Fitr ×5",
+   "«x adds a scan to the…»: harry-frazer, katrinalincoln, leon-c-76774b2b, ryanvir-singh"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Total Fitness ×2",
+   "«a blueprint session…»: david-tatton-61ba40103, deanzweck"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Total Fitness ×2",
+   "«total fitness members…»: kevin-darley-85ab9026, sophielawler"
+  ],
+  [
+   "M1 product sentence shared",
+   "Total Fitness ×4",
+   "«two photos on the member's own…»: deanzweck, kevin-darley-85ab9026, sara-newton-6a9841238, sophielawler"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×15",
+   "«on the member s own…»: benwebber1, charlotte-hammersley, david-greenwood-54b29b142, deanzweck"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×11",
+   "«for connected and digital fitness…»: david-greenwood-54b29b142, duncan-jefford-52b8a21a, kaleigh-frost, katrinalincoln"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×9",
+   "«only if they are met…»: adam-wright-50617b122, amyfmcmillan, charlotte-hammersley, deanzweck"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«30 days under the customer…»: charlie-philpott, clivebaker, paul-radbone, peterwilliams88"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«a comparable cohort on the…»: amyfmcmillan, harry-frazer, theo-kilham-6a3646170, tom-livings-b8049a50"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«behind a member s goal…»: adam-wright-50617b122, kaleigh-frost, kevin-darley-85ab9026, sophielawler"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«at onboarding and at the…»: adam-wright-50617b122, charlotte-hammersley, kaleigh-frost"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«day 30 and day 90…»: adam-wright-50617b122, charlotte-hammersley, deanzweck"
+  ],
+  [
+   "card question target as the question",
+   "campaign ×2",
+   "«contents of a scan record before the next programme block»: michael-dalton-b2376a46, tim-andrews-tja"
+  ]
+ ]
+}

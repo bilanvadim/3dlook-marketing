@@ -1,0 +1,895 @@
+{
+ "campaign": "2026-11-22-uk-connected-fitness",
+ "checked": 18,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "nuffield-health",
+ "generated": "2026-11-30T17:04:51",
+ "hard": [],
+ "soft": [
+  [
+   "detector: british_spelling",
+   "ashley-ladds-a4674475 M2",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "barry-briggs-b3b40358 M1",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "barry-briggs-b3b40358 M2",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "kat-errey-37789260 M1",
+   "programme"
+  ],
+  [
+   "call ask in Message 1?",
+   "kat-errey-37789260 M1",
+   "referral_call: the call belongs in Message 2"
+  ],
+  [
+   "detector: british_spelling",
+   "joanna-seldon-8a8060120 M1",
+   "personalised, programme"
+  ],
+  [
+   "detector: british_spelling",
+   "will-gale-2365201b4 M2",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "darran-kolodziej-po M2",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "paul-weighton-bb108b18 M1",
+   "programme"
+  ],
+  [
+   "detector: british_spelling",
+   "paul-weighton-bb108b18 M2",
+   "programme"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: ashley-ladds-a4674475 / gareth-hopkin-b2542778",
+   "«hi ashley, for nuffield health gym members the me…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: ashley-ladds-a4674475 / jacqsharper",
+   "«hi ashley, for nuffield health gym members the me…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: ashley-ladds-a4674475 / nicholas-fox-809b3896",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: ashley-ladds-a4674475 / alex-perry-2b7229",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: ashley-ladds-a4674475 / jag-jhagra-9b797236",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: ashley-ladds-a4674475 / danny-bellew",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: ashley-ladds-a4674475 / barry-briggs-b3b40358",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: ashley-ladds-a4674475 / minesh-shah-82405830",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: ashley-ladds-a4674475 / kat-errey-37789260",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: ashley-ladds-a4674475 / joanna-seldon-8a8060120",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: ashley-ladds-a4674475 / rach-backwell-27b5787b",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: ashley-ladds-a4674475 / alexander-n-lewis",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: ashley-ladds-a4674475 / lucia-farrance-b3860398",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: ashley-ladds-a4674475 / gurpreetgujral",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: ashley-ladds-a4674475 / will-gale-2365201b4",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: ashley-ladds-a4674475 / darran-kolodziej-po",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: ashley-ladds-a4674475 / paul-weighton-bb108b18",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: alex-perry-2b7229 / danny-bellew",
+   "«fitxpress adds a body check on the member's own p…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: alex-perry-2b7229 / barry-briggs-b3b40358",
+   "«fitxpress adds a body check on the member's own p…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: alex-perry-2b7229 / minesh-shah-82405830",
+   "«fitxpress adds a body check on the member's own p…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: alex-perry-2b7229 / kat-errey-37789260",
+   "«fitxpress adds a body check on the member's own p…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: alex-perry-2b7229 / joanna-seldon-8a8060120",
+   "«fitxpress adds a body check on the member's own p…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: alex-perry-2b7229 / rach-backwell-27b5787b",
+   "«fitxpress adds a body check on the member's own p…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: alex-perry-2b7229 / alexander-n-lewis",
+   "«fitxpress adds a body check on the member's own p…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: alex-perry-2b7229 / lucia-farrance-b3860398",
+   "«fitxpress adds a body check on the member's own p…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: alex-perry-2b7229 / gurpreetgujral",
+   "«fitxpress adds a body check on the member's own p…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: alex-perry-2b7229 / will-gale-2365201b4",
+   "«fitxpress adds a body check on the member's own p…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: alex-perry-2b7229 / darran-kolodziej-po",
+   "«fitxpress adds a body check on the member's own p…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: alex-perry-2b7229 / jacqsharper",
+   "«fitxpress adds a body check on the member's own p…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: alex-perry-2b7229 / jag-jhagra-9b797236",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: alex-perry-2b7229 / nicholas-fox-809b3896",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: alex-perry-2b7229 / gareth-hopkin-b2542778",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: alex-perry-2b7229 / paul-weighton-bb108b18",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: jag-jhagra-9b797236 / paul-weighton-bb108b18",
+   "«fitxpress would allow that member to scan on thei…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: jag-jhagra-9b797236 / danny-bellew",
+   "«two photos return 80+ body measurements and body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: jag-jhagra-9b797236 / barry-briggs-b3b40358",
+   "«two photos return 80+ body measurements and body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: jag-jhagra-9b797236 / alexander-n-lewis",
+   "«two photos return 80+ body measurements and body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: jag-jhagra-9b797236 / gurpreetgujral",
+   "«two photos return 80+ body measurements and body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: jag-jhagra-9b797236 / will-gale-2365201b4",
+   "«two photos return 80+ body measurements and body…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: jag-jhagra-9b797236 / minesh-shah-82405830",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: jag-jhagra-9b797236 / kat-errey-37789260",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: jag-jhagra-9b797236 / joanna-seldon-8a8060120",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: jag-jhagra-9b797236 / rach-backwell-27b5787b",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: jag-jhagra-9b797236 / nicholas-fox-809b3896",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: jag-jhagra-9b797236 / lucia-farrance-b3860398",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: jag-jhagra-9b797236 / gareth-hopkin-b2542778",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: jag-jhagra-9b797236 / darran-kolodziej-po",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: jag-jhagra-9b797236 / jacqsharper",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: danny-bellew / barry-briggs-b3b40358",
+   "«fitxpress fills it with a scan on the member's ow…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: danny-bellew / kat-errey-37789260",
+   "«fitxpress fills it with a scan on the member's ow…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: danny-bellew / joanna-seldon-8a8060120",
+   "«fitxpress fills it with a scan on the member's ow…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: danny-bellew / rach-backwell-27b5787b",
+   "«fitxpress fills it with a scan on the member's ow…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: danny-bellew / alexander-n-lewis",
+   "«fitxpress fills it with a scan on the member's ow…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: danny-bellew / lucia-farrance-b3860398",
+   "«fitxpress fills it with a scan on the member's ow…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: danny-bellew / gurpreetgujral",
+   "«fitxpress fills it with a scan on the member's ow…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: danny-bellew / will-gale-2365201b4",
+   "«fitxpress fills it with a scan on the member's ow…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: danny-bellew / gareth-hopkin-b2542778",
+   "«fitxpress fills it with a scan on the member's ow…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: danny-bellew / darran-kolodziej-po",
+   "«fitxpress fills it with a scan on the member's ow…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: danny-bellew / paul-weighton-bb108b18",
+   "«fitxpress fills it with a scan on the member's ow…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: danny-bellew / jacqsharper",
+   "«fitxpress fills it with a scan on the member's ow…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: danny-bellew / minesh-shah-82405830",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: danny-bellew / nicholas-fox-809b3896",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: barry-briggs-b3b40358 / will-gale-2365201b4",
+   "«hi barry, a personal best appointment gives a nuf…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: barry-briggs-b3b40358 / minesh-shah-82405830",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: barry-briggs-b3b40358 / kat-errey-37789260",
+   "«FitXpress adds a scan on the member's own phone inside the…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: barry-briggs-b3b40358 / joanna-seldon-8a8060120",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: barry-briggs-b3b40358 / rach-backwell-27b5787b",
+   "«FitXpress adds a scan on the member's own phone inside the…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: barry-briggs-b3b40358 / alexander-n-lewis",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: barry-briggs-b3b40358 / lucia-farrance-b3860398",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: barry-briggs-b3b40358 / gurpreetgujral",
+   "«FitXpress adds a scan on the member's own phone inside the…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: barry-briggs-b3b40358 / gareth-hopkin-b2542778",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: barry-briggs-b3b40358 / darran-kolodziej-po",
+   "«FitXpress adds a scan on the member's own phone inside the…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: barry-briggs-b3b40358 / paul-weighton-bb108b18",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: barry-briggs-b3b40358 / jacqsharper",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: barry-briggs-b3b40358 / nicholas-fox-809b3896",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: minesh-shah-82405830 / kat-errey-37789260",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: minesh-shah-82405830 / joanna-seldon-8a8060120",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: minesh-shah-82405830 / rach-backwell-27b5787b",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: minesh-shah-82405830 / alexander-n-lewis",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: minesh-shah-82405830 / lucia-farrance-b3860398",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: minesh-shah-82405830 / gurpreetgujral",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: minesh-shah-82405830 / will-gale-2365201b4",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: minesh-shah-82405830 / darran-kolodziej-po",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: minesh-shah-82405830 / nicholas-fox-809b3896",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: minesh-shah-82405830 / gareth-hopkin-b2542778",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: minesh-shah-82405830 / paul-weighton-bb108b18",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: minesh-shah-82405830 / jacqsharper",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: kat-errey-37789260 / joanna-seldon-8a8060120",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: kat-errey-37789260 / rach-backwell-27b5787b",
+   "«FitXpress adds a scan on the member's own phone inside the…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: kat-errey-37789260 / alexander-n-lewis",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: kat-errey-37789260 / lucia-farrance-b3860398",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: kat-errey-37789260 / gurpreetgujral",
+   "«FitXpress adds a scan on the member's own phone inside the…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: kat-errey-37789260 / will-gale-2365201b4",
+   "«FitXpress adds a scan on the member's own phone inside the…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: kat-errey-37789260 / gareth-hopkin-b2542778",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: kat-errey-37789260 / darran-kolodziej-po",
+   "«FitXpress adds a scan on the member's own phone inside the…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: kat-errey-37789260 / paul-weighton-bb108b18",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: kat-errey-37789260 / jacqsharper",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: kat-errey-37789260 / nicholas-fox-809b3896",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: joanna-seldon-8a8060120 / rach-backwell-27b5787b",
+   "«fitxpress puts a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: joanna-seldon-8a8060120 / alexander-n-lewis",
+   "«fitxpress puts a scan on the member's own phone i…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: joanna-seldon-8a8060120 / lucia-farrance-b3860398",
+   "«FitXpress puts a scan on the member's own phone inside the…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: joanna-seldon-8a8060120 / gurpreetgujral",
+   "«fitxpress puts a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: joanna-seldon-8a8060120 / will-gale-2365201b4",
+   "«fitxpress puts a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: joanna-seldon-8a8060120 / gareth-hopkin-b2542778",
+   "«fitxpress puts a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: joanna-seldon-8a8060120 / darran-kolodziej-po",
+   "«fitxpress puts a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: joanna-seldon-8a8060120 / paul-weighton-bb108b18",
+   "«fitxpress puts a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: joanna-seldon-8a8060120 / jacqsharper",
+   "«fitxpress puts a scan on the member's own phone i…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: joanna-seldon-8a8060120 / nicholas-fox-809b3896",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: rach-backwell-27b5787b / will-gale-2365201b4",
+   "«hi rach, personal best gives nuffield health gym…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: rach-backwell-27b5787b / alexander-n-lewis",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: rach-backwell-27b5787b / lucia-farrance-b3860398",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: rach-backwell-27b5787b / gurpreetgujral",
+   "«FitXpress adds a scan on the member's own phone inside the…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: rach-backwell-27b5787b / gareth-hopkin-b2542778",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: rach-backwell-27b5787b / darran-kolodziej-po",
+   "«FitXpress adds a scan on the member's own phone inside the…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: rach-backwell-27b5787b / paul-weighton-bb108b18",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: rach-backwell-27b5787b / jacqsharper",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: rach-backwell-27b5787b / nicholas-fox-809b3896",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: alexander-n-lewis / lucia-farrance-b3860398",
+   "«fitxpress adds a white-label scan on the member's…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: alexander-n-lewis / gurpreetgujral",
+   "«fitxpress adds a white-label scan on the member's…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: alexander-n-lewis / will-gale-2365201b4",
+   "«fitxpress adds a white-label scan on the member's…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: alexander-n-lewis / gareth-hopkin-b2542778",
+   "«fitxpress adds a white-label scan on the member's…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: alexander-n-lewis / darran-kolodziej-po",
+   "«fitxpress adds a white-label scan on the member's…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: alexander-n-lewis / paul-weighton-bb108b18",
+   "«fitxpress adds a white-label scan on the member's…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: alexander-n-lewis / jacqsharper",
+   "«fitxpress adds a white-label scan on the member's…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: alexander-n-lewis / nicholas-fox-809b3896",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: nicholas-fox-809b3896 / lucia-farrance-b3860398",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: nicholas-fox-809b3896 / gurpreetgujral",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: nicholas-fox-809b3896 / will-gale-2365201b4",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: nicholas-fox-809b3896 / gareth-hopkin-b2542778",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: nicholas-fox-809b3896 / darran-kolodziej-po",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: nicholas-fox-809b3896 / paul-weighton-bb108b18",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: nicholas-fox-809b3896 / jacqsharper",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: lucia-farrance-b3860398 / gurpreetgujral",
+   "«fitxpress puts a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: lucia-farrance-b3860398 / will-gale-2365201b4",
+   "«fitxpress puts a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: lucia-farrance-b3860398 / gareth-hopkin-b2542778",
+   "«fitxpress puts a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: lucia-farrance-b3860398 / darran-kolodziej-po",
+   "«fitxpress puts a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: lucia-farrance-b3860398 / paul-weighton-bb108b18",
+   "«fitxpress puts a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: lucia-farrance-b3860398 / jacqsharper",
+   "«fitxpress puts a scan on the member's own phone i…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: gurpreetgujral / will-gale-2365201b4",
+   "«FitXpress adds a scan on the member's own phone inside the…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: gurpreetgujral / gareth-hopkin-b2542778",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: gurpreetgujral / darran-kolodziej-po",
+   "«FitXpress adds a scan on the member's own phone inside the…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: gurpreetgujral / paul-weighton-bb108b18",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: gurpreetgujral / jacqsharper",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: will-gale-2365201b4 / gareth-hopkin-b2542778",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: will-gale-2365201b4 / darran-kolodziej-po",
+   "«FitXpress adds a scan on the member's own phone inside the…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: will-gale-2365201b4 / paul-weighton-bb108b18",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: will-gale-2365201b4 / jacqsharper",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: gareth-hopkin-b2542778 / jacqsharper",
+   "«Hi Gareth, Nuffield Health gym members get a measured body…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: gareth-hopkin-b2542778 / darran-kolodziej-po",
+   "«fitxpress offers an sdk and an api for a scan on…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: gareth-hopkin-b2542778 / paul-weighton-bb108b18",
+   "«two photos return 80+ body measurements and body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: darran-kolodziej-po / paul-weighton-bb108b18",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Nuffield Health: darran-kolodziej-po / jacqsharper",
+   "«fitxpress adds a scan on the member's own phone i…»"
+  ],
+  [
+   "same sentence at one company",
+   "Nuffield Health: paul-weighton-bb108b18 / jacqsharper",
+   "«FitXpress provides structured body data for coaching and pr…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "sentence opening repeated",
+   "Nuffield Health ×8",
+   "«fitxpress adds a scan on…»: ashley-ladds-a4674475, barry-briggs-b3b40358, darran-kolodziej-po, gurpreetgujral"
+  ],
+  [
+   "sentence opening repeated",
+   "Nuffield Health ×17",
+   "«two photos return 80+ body…»: alex-perry-2b7229, alexander-n-lewis, ashley-ladds-a4674475, barry-briggs-b3b40358"
+  ],
+  [
+   "sentence opening repeated",
+   "Nuffield Health ×18",
+   "«fitxpress provides structured body data…»: alex-perry-2b7229, alexander-n-lewis, ashley-ladds-a4674475, barry-briggs-b3b40358"
+  ],
+  [
+   "sentence opening repeated",
+   "Nuffield Health ×13",
+   "«i would value a call…»: alexander-n-lewis, ashley-ladds-a4674475, danny-bellew, darran-kolodziej-po"
+  ],
+  [
+   "sentence opening repeated",
+   "Nuffield Health ×7",
+   "«the page on this use…»: alexander-n-lewis, danny-bellew, darran-kolodziej-po, lucia-farrance-b3860398"
+  ],
+  [
+   "sentence opening repeated",
+   "Nuffield Health ×4",
+   "«i would be glad to…»: barry-briggs-b3b40358, nicholas-fox-809b3896, paul-weighton-bb108b18, rach-backwell-27b5787b"
+  ],
+  [
+   "sentence opening repeated",
+   "Nuffield Health ×4",
+   "«nuffield health gym members get…»: darran-kolodziej-po, gareth-hopkin-b2542778, jacqsharper, nicholas-fox-809b3896"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Nuffield Health ×4",
+   "«nuffield health gym…»: darran-kolodziej-po, gareth-hopkin-b2542778, jacqsharper, nicholas-fox-809b3896"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Nuffield Health ×2",
+   "«personal best gives…»: rach-backwell-27b5787b, will-gale-2365201b4"
+  ],
+  [
+   "M1 product sentence shared",
+   "Nuffield Health ×16",
+   "«two photos return 80+ body measurements…»: alex-perry-2b7229, alexander-n-lewis, barry-briggs-b3b40358, danny-bellew"
+  ],
+  [
+   "M1 product sentence shared",
+   "Nuffield Health ×8",
+   "«x adds a scan on the…»: ashley-ladds-a4674475, barry-briggs-b3b40358, darran-kolodziej-po, gurpreetgujral"
+  ],
+  [
+   "M1 product sentence shared",
+   "Nuffield Health ×2",
+   "«x puts a scan on the…»: joanna-seldon-8a8060120, lucia-farrance-b3860398"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×16",
+   "«member s own phone inside…»: alex-perry-2b7229, alexander-n-lewis, ashley-ladds-a4674475, barry-briggs-b3b40358"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«brand on the result screens…»: alex-perry-2b7229, joanna-seldon-8a8060120, lucia-farrance-b3860398"
+  ]
+ ]
+}
