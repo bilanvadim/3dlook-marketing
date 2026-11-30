@@ -1,0 +1,43 @@
+{
+  "bed": {
+    "licence": "CC BY 4.0",
+    "title": "Happy Beats / Business Moves Vol. 9",
+    "author": "Sascha Ende",
+    "source_url": "https://ende.app/en",
+    "file": "happy-beats-business-moves-vol-9-by-ende-dot-app.mp3",
+    "start_s": 71.71,
+    "beat_fit": {
+      "start_s": 71.71,
+      "tempo_bpm": 114.84,
+      "mean_miss_ms": 101,
+      "window_intensity": 0.9,
+      "miss_ms": {
+        "land@0.53": 119,
+        "whoosh@4.587": 27,
+        "tick@4.95": 198,
+        "pop@5.604": 67,
+        "pop@5.954": 251,
+        "pop@6.304": 99,
+        "pop@6.654": 73,
+        "whoosh@10.937": 4,
+        "pop@12.404": 116,
+        "pop@13.154": 111,
+        "pop@13.904": 184,
+        "whoosh@17.787": 7,
+        "pop@19.004": 168,
+        "pop@19.424": 77,
+        "pop@19.844": 37,
+        "whoosh@22.187": 193,
+        "ding@22.8": 239
+      }
+    }
+  },
+  "mix": {
+    "peak_dbfs": -1.01,
+    "true_peak_dbtp": -1.0,
+    "lufs_i": -14.2,
+    "limiter_max_db": 3.1
+  },
+  "cues": 17,
+  "file": "2026-11-28-katerina-pilot-cohort-feed-sound.mp4"
+}

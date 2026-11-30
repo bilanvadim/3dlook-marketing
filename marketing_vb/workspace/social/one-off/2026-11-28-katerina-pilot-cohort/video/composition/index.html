@@ -1,0 +1,331 @@
+<!doctype html>
+<!--
+  One-off video for Katerina Galich's FitXpress pilot-cohort post (2026-11-30).
+  1080×1350 (4:5, LinkedIn feed), 26 s. Built by ../build.sh into
+  ~/.cache/mvb-social-video/oneoff-2026-11-28-katerina-pilot-cohort/feed/ and rendered with
+  hyperframes@0.9.1 (same pin as scripts/social_video.py).
+
+  Every line on screen comes from post/post.md. The pilot design follows the live landing's Pilot block
+  (criteria agreed before the pilot; one cohort scans at onboarding and the first check-in, a comparable
+  cohort keeps the usual flow; random assignment where practical; day-30 and day-90 retention against the
+  comparison cohort) and its FAQ (onboarding completion is compared, scan completion is measured separately).
+  No result figures anywhere: the criteria card has no pass marks and the dots are members, not data.
+  Real capture UI is scene 4 (no units on screen, UK audience). Art direction: house stat-reel
+  (navy glow, measurement grid, Satoshi, one electric-blue accent, no bounce, DESIGN.md §9).
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1350" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Satoshi"; font-weight: 400; src: local("Satoshi Regular"), local("Satoshi-Regular"); }
+      @font-face { font-family: "Satoshi"; font-weight: 500; src: local("Satoshi Medium"), local("Satoshi-Medium"); }
+      @font-face { font-family: "Satoshi"; font-weight: 700; src: local("Satoshi Bold"), local("Satoshi-Bold"); }
+      @font-face { font-family: "Satoshi"; font-weight: 900; src: local("Satoshi Black"), local("Satoshi-Black"); }
+
+      :root {
+        --navy: #050F40;
+        --blue: #143DFF;
+        --blue-800: #08186B;
+        --blue-700: #0B2299;
+        --blue-400: #4F6DFF;
+        --blue-300: #8A9CFF;
+        --blue-200: #B1BDFF;
+        --blue-100: #D8DEFF;
+        --white: #FFFFFF;
+        --pad-x: 88px;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1350px; overflow: hidden; background: var(--navy); }
+      #root { width: 100%; height: 100%; position: relative; font-family: "Satoshi", sans-serif; color: var(--white); }
+
+      /* ground */
+      #ground { position: absolute; inset: 0; background: var(--navy); overflow: hidden; }
+      #glow {
+        position: absolute; left: 50%; top: 32%; width: 1500px; height: 1500px;
+        margin-left: -750px; margin-top: -750px; border-radius: 50%;
+        background: radial-gradient(circle at center, rgba(79,109,255,0.50) 0%, rgba(11,34,153,0.50) 28%, rgba(8,24,107,0.40) 48%, rgba(5,15,64,0) 70%);
+      }
+      #grid {
+        position: absolute; inset: 0;
+        background-image:
+          repeating-linear-gradient(0deg, rgba(177,189,255,0.07) 0 1px, transparent 1px 72px),
+          repeating-linear-gradient(90deg, rgba(177,189,255,0.07) 0 1px, transparent 1px 72px);
+        -webkit-mask-image: radial-gradient(ellipse at 50% 40%, #000 0%, rgba(0,0,0,0.6) 45%, transparent 80%);
+                mask-image: radial-gradient(ellipse at 50% 40%, #000 0%, rgba(0,0,0,0.6) 45%, transparent 80%);
+      }
+
+      /* furniture */
+      #logo { position: absolute; left: var(--pad-x); top: 96px; width: 300px; height: 44px; }
+      #logo img { width: 300px; height: 44px; display: block; }
+      #ruler { position: absolute; left: var(--pad-x); right: var(--pad-x); bottom: 96px; height: 22px; }
+      #ruler-ticks {
+        position: absolute; inset: 0;
+        background-image:
+          linear-gradient(rgba(177,189,255,0.35), rgba(177,189,255,0.35)),
+          repeating-linear-gradient(90deg, rgba(177,189,255,0.35) 0 2px, transparent 2px 36px);
+        background-size: 100% 2px, 100% 10px; background-position: 0 100%, 0 100%; background-repeat: no-repeat;
+      }
+      #ruler-fill { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: var(--blue-400); transform-origin: left center; }
+
+      /* scenes */
+      .scene { position: absolute; inset: 0; }
+      .abs { position: absolute; }
+      .eyebrow { font-size: 30px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--blue-300); }
+
+      /* 1 · hook + day 1 → day 90 timeline */
+      #s1 { display: flex; flex-direction: column; justify-content: center; padding: 216px var(--pad-x) 210px; }
+      #s1 .eyebrow { margin-bottom: 40px; }
+      .hook { font-size: 92px; font-weight: 700; line-height: 1.08; letter-spacing: -0.025em; max-width: 904px; }
+      .day-one { color: var(--blue-200); }
+      #tline { position: relative; margin-top: 72px; width: 904px; height: 92px; }
+      #tl-base { position: absolute; left: 14px; right: 14px; top: 12px; height: 4px; background: rgba(177,189,255,0.28); border-radius: 2px; }
+      #tl-fill { position: absolute; left: 14px; right: 14px; top: 12px; height: 4px; background: var(--blue-400); transform-origin: left center; border-radius: 2px; }
+      .tdot { position: absolute; top: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--navy); border: 4px solid var(--blue-300); }
+      #td1 { left: 0; background: var(--white); border-color: var(--white); }
+      #td2 { left: 292px; }
+      #td3 { left: 876px; }
+      .tlab { position: absolute; top: 46px; font-size: 30px; font-weight: 700; color: var(--blue-200); }
+      #tb1 { left: 0; color: var(--white); }
+      #tb2 { left: 262px; }
+      #tb3 { right: 0; }
+      #s1-sub { margin-top: 36px; font-size: 46px; font-weight: 500; line-height: 1.24; color: var(--blue-100); max-width: 904px; }
+
+      /* shared scene heads (2-3) */
+      .sc-eyebrow { left: var(--pad-x); top: 214px; }
+      .sc-head { left: var(--pad-x); top: 260px; width: 904px; font-size: 76px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.06; }
+
+      /* 2 · criteria card */
+      #s2-sub { left: var(--pad-x); top: 366px; width: 880px; font-size: 40px; font-weight: 500; line-height: 1.26; color: var(--blue-100); }
+      #card { left: var(--pad-x); top: 526px; width: 904px; height: 658px; border-radius: 36px; background: #FFFFFF; color: var(--navy); overflow: hidden; box-shadow: 0 34px 90px rgba(2,6,30,0.55); }
+      #card-title { padding: 36px 44px 24px; font-size: 44px; font-weight: 700; letter-spacing: -0.01em; }
+      .crow { margin: 0 44px; height: 103px; border-top: 1px solid #E1E5F2; display: flex; align-items: center; gap: 24px; font-size: 40px; font-weight: 500; color: #1B1F2E; }
+      .ck { width: 46px; height: 46px; border-radius: 50%; background: var(--blue); display: flex; align-items: center; justify-content: center; flex: 0 0 auto; }
+      .ck svg { width: 26px; height: 26px; display: block; }
+      #card-foot { position: absolute; left: 0; right: 0; bottom: 0; height: 116px; background: var(--blue); color: #FFF; font-size: 40px; font-weight: 700; display: flex; align-items: center; padding: 0 44px; }
+
+      /* 3 · two cohorts */
+      #s3-head { font-size: 70px; }
+      .panel { top: 372px; width: 440px; height: 350px; border-radius: 32px; border: 2px solid rgba(177,189,255,0.35); background: rgba(8,24,107,0.45); padding: 26px 32px; }
+      #pA { left: 88px; border-color: var(--blue-400); }
+      #pB { left: 552px; }
+      .panel b { display: block; font-size: 36px; font-weight: 700; }
+      .panel span { display: block; margin-top: 6px; font-size: 29px; font-weight: 500; line-height: 1.22; color: var(--blue-100); }
+      #dots { left: 0; top: 0; }
+      .m { position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--blue-100); }
+      #s3-rand { left: var(--pad-x); top: 738px; width: 904px; font-size: 30px; font-weight: 500; color: var(--blue-200); text-align: center; }
+      .mrow { left: var(--pad-x); width: 904px; height: 112px; border-radius: 26px; background: rgba(216,222,255,0.08); border: 1.5px solid rgba(177,189,255,0.28); display: flex; align-items: center; padding: 0 28px; }
+      .mtag { width: 138px; font-size: 30px; font-weight: 700; color: var(--blue-300); }
+      .mlab { flex: 1; font-size: 37px; font-weight: 700; letter-spacing: -0.01em; }
+      .ab { width: 60px; height: 60px; margin-left: 16px; border-radius: 50%; font-size: 30px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex: 0 0 auto; }
+      .ab.a { background: var(--blue); color: #FFF; }
+      .ab.b { background: var(--blue-100); color: var(--navy); }
+      .ab.no { background: transparent; border: 2px dashed rgba(177,189,255,0.45); }
+      #m1 { top: 806px; }
+      #m2 { top: 932px; }
+      #m3 { top: 1058px; background: var(--white); border-color: var(--white); color: var(--navy); }
+      #m3 .mtag { color: var(--blue-700); }
+
+      /* 4 · the product */
+      #s4-eyebrow { left: var(--pad-x); top: 236px; }
+      #s4-head { left: var(--pad-x); top: 282px; font-size: 72px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.05; }
+      #shot { left: 260px; top: 392px; width: 560px; height: 528px; border-radius: 32px; overflow: hidden; background: #fff; box-shadow: 0 34px 90px rgba(2,6,30,0.55); }
+      #shot img { width: 560px; height: 528px; display: block; }
+      #chips { left: var(--pad-x); right: var(--pad-x); top: 952px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+      .chip { display: inline-flex; align-items: center; gap: 14px; padding: 16px 28px; border-radius: 9999px; font-size: 31px; font-weight: 700; line-height: 1; background: rgba(216,222,255,0.08); border: 1.5px solid rgba(177,189,255,0.35); }
+      .chip .dot { width: 14px; height: 14px; border-radius: 9999px; background: var(--blue-400); box-shadow: 0 0 0 5px rgba(79,109,255,0.25); }
+      .chip.solid { background: var(--white); color: var(--navy); border-color: var(--white); }
+
+      /* 5 · close */
+      #s5 { display: flex; flex-direction: column; justify-content: center; padding: 216px var(--pad-x) 230px; }
+      #s5 .eyebrow { margin-bottom: 34px; }
+      .close { font-size: 96px; font-weight: 700; line-height: 1.05; letter-spacing: -0.025em; max-width: 904px; }
+      .close em { font-style: normal; color: var(--blue-200); }
+      .cta-row { margin-top: 58px; display: flex; }
+      .cta { display: inline-flex; align-items: center; gap: 16px; padding: 26px 44px; border-radius: 9999px; background: var(--white); color: var(--navy); font-size: 36px; font-weight: 700; line-height: 1; }
+      .cta svg { width: 28px; height: 28px; display: block; }
+      .url { margin-top: 30px; font-size: 31px; font-weight: 500; color: var(--blue-200); }
+      .foot { margin-top: 64px; font-size: 28px; font-weight: 500; color: var(--blue-300); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="26" data-width="1080" data-height="1350">
+
+      <div id="ground" class="clip" data-start="0" data-duration="26" data-track-index="0">
+        <div id="glow"></div>
+        <div id="grid"></div>
+      </div>
+
+      <!-- 1 · hook (0 – 4.4) -->
+      <div id="s1" class="scene clip" data-start="0" data-duration="4.4" data-track-index="1">
+        <div id="s1-eyebrow" class="eyebrow">Pilots in fitness apps</div>
+        <h1 id="s1-hook" class="hook">A new check-in<br>step shows its cost<br><span class="day-one">on day one.</span></h1>
+        <div id="tline">
+          <div id="tl-base"></div>
+          <div id="tl-fill"></div>
+          <div class="tdot" id="td1"></div>
+          <div class="tdot" id="td2"></div>
+          <div class="tdot" id="td3"></div>
+          <div class="tlab" id="tb1">Day 1</div>
+          <div class="tlab" id="tb2">Day 30</div>
+          <div class="tlab" id="tb3">Day 90</div>
+        </div>
+        <div id="s1-sub">Any effect on retention<br>takes until day 30 or 90 to show.</div>
+      </div>
+
+      <!-- 2 · criteria first (4.4 – 10.0) -->
+      <div id="s2" class="scene clip" data-start="4.4" data-duration="5.6" data-track-index="2">
+        <div id="s2-eyebrow" class="abs eyebrow sc-eyebrow">My rule for a pilot</div>
+        <div id="s2-head" class="abs sc-head">Set the pass criteria first.</div>
+        <div id="s2-sub" class="abs">Judge both on one number and you can’t tell<br>what the step did.</div>
+        <div id="card" class="abs">
+          <div id="card-title">Pilot pass criteria</div>
+          <div class="crow" id="k1"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="#FFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Onboarding completion</div>
+          <div class="crow" id="k2"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="#FFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Scan completion</div>
+          <div class="crow" id="k3"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="#FFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Day-30 retention</div>
+          <div class="crow" id="k4"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="#FFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Day-90 retention</div>
+          <div id="card-foot">Set before the first member scans</div>
+        </div>
+      </div>
+
+      <!-- 3 · two cohorts (10.0 – 17.6) -->
+      <div id="s3" class="scene clip" data-start="10" data-duration="7.6" data-track-index="3">
+        <div id="s3-eyebrow" class="abs eyebrow sc-eyebrow">Then run the pilot</div>
+        <div id="s3-head" class="abs sc-head">Two comparable cohorts.</div>
+        <div id="pA" class="abs panel"><b>Cohort A scans</b><span>At onboarding and<br>the first check-in</span></div>
+        <div id="pB" class="abs panel"><b>Cohort B</b><span>Keeps the usual<br>check-in flow</span></div>
+        <div id="dots" class="abs" data-layout-ignore></div>
+        <div id="s3-rand" class="abs">Where practical, assign members at random.</div>
+        <div id="m1" class="abs mrow"><div class="mtag">Early</div><div class="mlab">Onboarding completion</div><div class="ab a">A</div><div class="ab b">B</div></div>
+        <div id="m2" class="abs mrow"><div class="mtag">Early</div><div class="mlab">Scan completion</div><div class="ab a">A</div><div class="ab no"></div></div>
+        <div id="m3" class="abs mrow"><div class="mtag">Decide</div><div class="mlab">Day-30 and day-90 retention</div><div class="ab a">A</div><div class="ab b">B</div></div>
+      </div>
+
+      <!-- 4 · the product (17.6 – 22.0) -->
+      <div id="s4" class="scene clip" data-start="17.6" data-duration="4.4" data-track-index="4">
+        <div id="s4-eyebrow" class="abs eyebrow">FitXpress · in your app</div>
+        <div id="s4-head" class="abs">Two guided phone photos.</div>
+        <div id="shot" class="abs"><img src="assets/capture-person-and-phone.webp" alt="" /></div>
+        <div id="chips" class="abs">
+          <div class="chip" id="c1"><span class="dot"></span>80+ body measurements</div>
+          <div class="chip" id="c2"><span class="dot"></span>Body composition estimates</div>
+          <div class="chip solid" id="c3"><span class="dot"></span>Under 45 seconds</div>
+        </div>
+      </div>
+
+      <!-- 5 · close (22.0 – 26.0) -->
+      <div id="s5" class="scene clip" data-start="22" data-duration="4" data-track-index="5">
+        <div id="s5-eyebrow" class="eyebrow">FitXpress for fitness apps</div>
+        <h2 id="s5-line" class="close">Criteria first.<br><em>Then the first scan.</em></h2>
+        <div class="cta-row"><div id="cta" class="cta">See how a pilot runs<svg viewBox="0 0 24 24" fill="none" stroke="#050F40" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></div></div>
+        <div id="url" class="url">3dlook.ai/fitxpress/for-connected-and-digital-fitness</div>
+        <div id="foot" class="foot">FitXpress is not a medical device. It doesn’t replace a coach.</div>
+      </div>
+
+      <div id="logo" class="clip" data-start="0" data-duration="26" data-track-index="6"><img src="assets/3dlook-logo-white.svg" alt="3DLOOK" /></div>
+
+      <div id="ruler" class="clip" data-start="0" data-duration="26" data-track-index="7">
+        <div id="ruler-ticks"></div>
+        <div id="ruler-fill"></div>
+      </div>
+    </div>
+
+    <script>
+      // 36 members, seeded shuffle: half land in cohort A, half in cohort B (same assignment on every render)
+      const N = 36;
+      const dots = document.getElementById("dots");
+      const ms = [];
+      let seed = 20261130;
+      const rnd = () => ((seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296);
+      const order = [...Array(N).keys()];
+      for (let i = N - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
+      for (let i = 0; i < N; i++) {
+        const d = document.createElement("div");
+        d.className = "m";
+        d.id = "mm" + i;
+        dots.appendChild(d);
+        const slot = order[i];
+        const inA = slot < N / 2;
+        const k = inA ? slot : slot - N / 2;
+        ms.push({
+          sel: "#mm" + i, inA,
+          x0: 276 + (i % 12) * 45, y0: 570 + Math.floor(i / 12) * 46,
+          x1: (inA ? 138 : 602) + (k % 6) * 62, y1: 566 + Math.floor(k / 6) * 48,
+          dl: rnd() * 0.5
+        });
+      }
+
+      const TOTAL = 26;
+      const S = { s1: [0, 4.4], s2: [4.4, 10.0], s3: [10.0, 17.6], s4: [17.6, 22.0], s5: [22.0, 26.0] };
+      const tl = gsap.timeline({ paused: true });
+      const FROM = { opacity: 0, y: 40, filter: "blur(8px)" };
+      const IN = { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.7, ease: "power3.out" };
+      const out = (sels, end) => tl.to(sels, { opacity: 0, y: -24, duration: 0.42, ease: "power2.in" }, end - 0.5);
+
+      // ground, logo, ruler
+      tl.fromTo("#glow", { x: -60, y: 0, scale: 1 }, { x: 60, y: 90, scale: 1.12, duration: TOTAL, ease: "sine.inOut" }, 0);
+      tl.fromTo("#grid", { y: 0 }, { y: -72, duration: TOTAL, ease: "none" }, 0);
+      tl.fromTo("#ruler-fill", { scaleX: 0 }, { scaleX: 1, duration: TOTAL, ease: "none" }, 0);
+
+      // 1 · hook on screen from frame 0 (LinkedIn previews take the first frame); the timeline fills day 1 → day 90
+      tl.fromTo("#s1-hook", { scale: 1.0, transformOrigin: "0% 50%" }, { scale: 1.02, duration: 3.8, ease: "sine.inOut" }, 0);
+      tl.fromTo("#tl-fill", { scaleX: 0 }, { scaleX: 1, duration: 2.4, ease: "power1.inOut" }, 0.5);
+      tl.fromTo("#td1", { scale: 1 }, { scale: 1.25, duration: 0.3, yoyo: true, repeat: 1, ease: "sine.inOut" }, 0.5);
+      tl.fromTo("#s1-sub", FROM, { ...IN, duration: 0.6 }, 0.75);
+      tl.to("#td2", { backgroundColor: "#4F6DFF", borderColor: "#4F6DFF", duration: 0.25 }, 1.5);
+      tl.to("#td3", { backgroundColor: "#4F6DFF", borderColor: "#4F6DFF", duration: 0.25 }, 2.8);
+      out(["#s1-eyebrow", "#s1-hook", "#tline", "#s1-sub"], S.s1[1]);
+
+      // 2 · the criteria card is ticked row by row, then sealed
+      const s2 = S.s2[0];
+      tl.fromTo("#s2-eyebrow", FROM, { ...IN }, s2 + 0.1);
+      tl.fromTo("#s2-head", FROM, { ...IN }, s2 + 0.2);
+      tl.fromTo("#s2-sub", FROM, { ...IN }, s2 + 0.6);
+      tl.fromTo("#card", { opacity: 0, y: 60, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.8, ease: "power3.out" }, s2 + 0.5);
+      ["#k1", "#k2", "#k3", "#k4"].forEach((k, i) => {
+        tl.fromTo(k, { opacity: 0, x: -16 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, s2 + 1.1 + i * 0.35);
+        tl.fromTo(k + " .ck", { scale: 0.4 }, { scale: 1, duration: 0.35, ease: "power3.out" }, s2 + 1.2 + i * 0.35);
+      });
+      tl.fromTo("#card-foot", { yPercent: 100 }, { yPercent: 0, duration: 0.5, ease: "power3.out" }, s2 + 2.7);
+      out(["#s2-eyebrow", "#s2-head", "#s2-sub", "#card"], S.s2[1]);
+
+      // 3 · members split at random into two cohorts, then the three readings
+      const s3 = S.s3[0];
+      tl.fromTo("#s3-eyebrow", FROM, { ...IN }, s3 + 0.1);
+      tl.fromTo("#s3-head", FROM, { ...IN }, s3 + 0.15);
+      ms.forEach((m, i) => {
+        tl.fromTo(m.sel, { opacity: 0, x: m.x0, y: m.y0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, s3 + 0.2 + (i % 12) * 0.02);
+        tl.to(m.sel, { x: m.x1, y: m.y1, backgroundColor: m.inA ? "#4F6DFF" : "#D8DEFF", duration: 0.9, ease: "power3.inOut" }, s3 + 0.9 + m.dl);
+      });
+      tl.fromTo("#pA", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, s3 + 0.5);
+      tl.fromTo("#pB", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, s3 + 0.5);
+      tl.fromTo("#s3-rand", FROM, { ...IN, duration: 0.5 }, s3 + 1.2);
+      ["#m1", "#m2", "#m3"].forEach((m, i) => tl.fromTo(m, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.55, ease: "power3.out" }, s3 + 2.4 + i * 0.75));
+      out(["#s3-eyebrow", "#s3-head", "#pA", "#pB", "#s3-rand", "#m1", "#m2", "#m3"], S.s3[1]);
+      tl.to("#dots", { opacity: 0, duration: 0.42, ease: "power2.in" }, S.s3[1] - 0.5);
+
+      // 4 · the product: real capture UI, what comes back
+      const s4 = S.s4[0];
+      tl.fromTo("#s4-eyebrow", FROM, { ...IN }, s4 + 0.1);
+      tl.fromTo("#s4-head", FROM, { ...IN }, s4 + 0.2);
+      tl.fromTo("#shot", { opacity: 0, y: 50, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.8, ease: "power3.out" }, s4 + 0.35);
+      tl.fromTo("#shot img", { scale: 1.0, transformOrigin: "50% 50%" }, { scale: 1.05, duration: 3.6, ease: "sine.inOut" }, s4 + 0.35);
+      ["#c1", "#c2", "#c3"].forEach((c, i) => tl.fromTo(c, { opacity: 0, y: 26, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.55, ease: "power3.out" }, s4 + 1.4 + i * 0.42));
+      out(["#s4-eyebrow", "#s4-head", "#shot", "#chips"], S.s4[1]);
+
+      // 5 · close, held to the end
+      const s5 = S.s5[0];
+      tl.fromTo("#s5-eyebrow", FROM, { ...IN }, s5 + 0.1);
+      tl.fromTo("#s5-line", FROM, { ...IN, duration: 0.85 }, s5 + 0.25);
+      tl.fromTo("#cta", { opacity: 0, y: 24, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.6, ease: "power3.out" }, s5 + 0.65);
+      tl.fromTo("#url", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, s5 + 0.8);
+      tl.fromTo("#foot", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, s5 + 0.95);
+      tl.fromTo("#cta svg", { x: 0, y: 0 }, { x: 4, y: -4, duration: 0.5, ease: "sine.inOut", repeat: 2, yoyo: true }, s5 + 1.6);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
