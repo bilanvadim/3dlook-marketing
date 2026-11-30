@@ -1,5 +1,4 @@
-﻿Terminology & Language Guardrails
-General approaches
+﻿General approaches
 
 
 Subject
@@ -52,6 +51,26 @@ Subject
 	Replace internal planning terms with reader-facing language that identifies the concrete topic, question, workflow, or decision covered by the section.
 	Apply when terms such as bridge, hub, pillar, cluster, or supporting content describe the page’s role in the content architecture rather than a concept used by the intended audience.
 	Retain a term when it has an established meaning within the relevant industry or accurately describes a visible website feature. Example: replace “The GLP-1 bridge: current BMI, historical BMI, and documentation continuity” with “How does prior GLP-1 treatment affect BMI documentation at bariatric intake?”
+	English spelling variant (US or UK) 
+	Use US spelling in all 3DLOOK English content: organization, authorization, anonymized, program, center, color, randomized. 
+	Applies on every channel and in every market, including pages, articles and outbound aimed at UK, EU or Australian readers. One spelling across one domain reads as one company. A UK reader understands US spelling without effort, but mixed spelling across pages looks careless. 
+	Verbatim quotations keep the source's spelling, and so do proper names. The exception applies only inside quotation marks or a name.
+* Correct: The GPhC review asks pharmacies to "ensure familiarity with and adherence to GPhC standards" (the quote stays as written).
+* Correct: Medicines and Healthcare products Regulatory Agency (a proper name).
+* Wrong: "Each pharmacy sets its own authorisation rules" (our own sentence, so it should read "authorization").
+	Currency of prices on pages
+	State prices in USD, copied from the live /pricing/ page on the day of writing. 
+	Applies to any page that shows a price, whatever market it targets. /pricing/ is the only source for prices. A converted or local-currency price would be a new figure, so it needs Vadim's decision before it appears anywhere. 
+	There is no exception until /pricing/ publishes another currency.
+* Correct (UK landing): "Starter. $1,000 a month for 500 API requests."
+* Wrong: "about £790 a month" (a converted figure that isn't on /pricing/).
+	Prices in published content 
+	Show prices only on product and use-case landing pages and on /pricing/. Everywhere else, link to /pricing/ instead of stating a figure. 
+	Articles, social posts, outbound messages, decks and one-pagers state no price and imply none, for example by saying "affordable" or "low-cost" or by comparing cost with a named alternative. 
+	Landing pages may carry the plan block in /pricing/ wording, as the fitness, insurance and bariatric landings already do.
+* Correct (landing): "Pro. $1,500 a month for 1,000 API requests. See pricing →"
+* Correct (article): "Plans and request volumes are on the pricing page."
+* Wrong (article or outbound): "FitXpress starts at $1,000 a month."
 	
 
 Guardrails

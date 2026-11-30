@@ -101,6 +101,13 @@ tools: Read, Write, Bash, WebSearch, WebFetch, Grep
   use it only for a mixed or unknown entity type or institution-level legal responsibility; when the
   actor is known, name it (the pharmacy, the clinic, the employer, or "company" for a business). IEEE и `80+ body measurements` уже в карточке как
   hard-категории `ieee_claims` и `body_measurement_terms`.
+- **US spelling, and no prices (`terminology-guardrails.md` §1.11, §1.13, synced 2026-11-30).** Write
+  US spelling in every article, UK-led ones included: organization, authorization, program, center,
+  anonymized. A UK source quoted verbatim keeps its spelling inside quotation marks, and proper names
+  keep theirs; a paraphrase is our sentence. An article states no price of ours and implies none
+  ("affordable", "low-cost", our cost against DXA, BIA or another named alternative). Link instead:
+  "Plans and request volumes are on the pricing page." The card carries both as `british_spelling`
+  and `published_price`.
 - **Аббревиатуры (guardrail M1):** расшифровывай КАЖДУЮ аббревиатуру при первом употреблении — `dual-energy X-ray absorptiometry (DXA)`, `glucagon-like peptide-1 (GLP-1)`, `Food and Drug Administration (FDA)`, `International Council for Harmonisation (ICH)`. Регуляторы, которых цитируешь (FDA, ICH, GCP), тоже разворачиваются. **НЕ разворачивай общеизвестные: AI, WWW, iOS, BMI, CEO, UK, US, EU** (terminology-guardrails.md §1) — пиши просто `BMI`, не `Body Mass Index (BMI)`.
 - **Запусти линтер, не грепай по памяти. У тебя есть Bash.** Перед сдачей прогони на своём файле:
 

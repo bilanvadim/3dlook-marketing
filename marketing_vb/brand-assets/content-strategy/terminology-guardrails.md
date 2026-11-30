@@ -4,13 +4,13 @@
 > (internal title: *Terminology & Language Guardrails*), owner **Asselya** (`asselya@3dlook.me`).
 > Doc ID `1dPNXQL62t_y82MFJblBidEvRgwXjJxzADdapB7Pa214` ·
 > [open](https://docs.google.com/document/d/1dPNXQL62t_y82MFJblBidEvRgwXjJxzADdapB7Pa214/edit) ·
-> doc last modified **after 2026-09-14** (the export exposes no date; the change was first seen on
-> 2026-09-28) · synced into the repo **2026-09-28** · previous syncs 2026-09-14 and 2026-08-25.
-> The 2026-09-28 diff added one Part 2 row, **§2.14 "Organization"**, and reworded §1 ("in the
-> brackets" → "in brackets"), which does not change the rule.
+> doc last modified **2026-11-24** (Drive `modifiedTime`) · synced into the repo **2026-11-30** ·
+> previous syncs 2026-09-28, 2026-09-14 and 2026-08-25.
+> The 2026-11-30 diff added three Part 1 rows and changed nothing else: **§1.11 US spelling**,
+> **§1.12 currency of prices on pages**, **§1.13 prices in published content**.
 >
 > **Raw export:** `terminology-guardrails.source.txt` next to this file is the Doc's plain-text
-> export (`/export?format=txt`), byte for byte, as of the last sync. It is not a guard and no agent
+> export (Drive API, `text/plain`), byte for byte, as of the last sync. It is not a guard and no agent
 > reads it. The weekly sync diffs a fresh export against it, so a change in the Doc shows up as a
 > diff instead of being re-derived from this translation.
 >
@@ -41,13 +41,18 @@ than silently deleted, because published content was written under the old rule.
 | `about-me.md` **"Buyer framing"** (2026-07-06): *prefer "enterprise teams," "buyers," "insurers," "programs," "care teams"* | **Amended 2026-09-14** | §2.12: **buyer** only when the sentence is about procurement, buying criteria or vendor evaluation; **customer** only for an established contract, deployment responsibility or legal role. Otherwise name the actor. |
 | This file's own §2.12 "Use instead" list (2026-09-14), which led with **organization** as the default replacement for buyer / customer | **Amended 2026-09-28** | §2.14: **organization** only when the entity type is unknown, mixed or broader than a commercial company, or for institution-level governance, policy or legal responsibility. When the actor is known, name it; **company** is back for a commercial business or prospect. |
 | `proof-points.md` and `overview.md` IEEE rows: *"Winner, Retail Digital Transformation Grand Challenge"*, *"Member of Mobile Body Scanning Standards"* | **Corrected 2026-09-14** | §2.11: IEEE appears only in the Doc's two approved sentences, verbatim. |
+| Outbound convention (2026-10 and 2026-11 UK campaigns): *British English for `katerina`* ("programme", "personalised"); `outbound_pack.py` checked spelling for `nick` (US) only | **Superseded 2026-11-30** | §1.11: US spelling in every channel and market, outbound to UK, EU and Australian readers included. The gate hard-fails campaigns dated from 2026-11-30. Campaigns approved earlier get a note and are not rewritten. |
+| `about-me.md` **"Pricing. Never state or imply prices."** and, in the opposite direction, `page-builder` *"a price signal belongs on the page"* | **Reconciled 2026-11-30** | §1.13: both are right, in different places. Product and use-case landings and `/pricing/` carry prices. Articles, posts, outbound, decks and one-pagers state none and imply none. |
+| `pricing.md` messaging section: *use the range hint "~$1K to ~$10K/month"*, *give the exact tier price if asked* | **Superseded 2026-11-30 for written content** | §1.13: no figure in outbound or any other written content off a landing. Link to `/pricing/`, or take the question to the call. What sales says on a call is outside the Doc. |
+| `page-builder` price line *"Starter. $1,000 a month for **up to 500 scans**."* (fitness final, 2026-10-07) and *"never publish the per-request rates"* | **Corrected 2026-11-30** | §1.12 and §1.13: the plan block uses `/pricing/` wording, and `/pricing/` now counts **API requests** (500 and 1,000) and publishes the additional-request rates. Rates that are not on `/pricing/` stay internal. |
 
 Articles already published with `Body Mass Index (BMI)` on first use or with *"not positioned as a
 medical device"* are historical and are not retro-edited. New drafts follow the rules above. If a
 refresh touches such a sentence, bring it into line. The same applies to published pages carrying
 the old IEEE wording (the Feb 2021 news post
 `3dlook-is-a-member-of-the-mobile-body-scanning-standards-developed-by-ieee/`) or "80+ body metrics":
-they are flagged, not rewritten from here, and the decision on a live page is Vadim's.
+they are flagged, not rewritten from here, and the decision on a live page is Vadim's. The same
+applies to British spelling and to prices in content published or sent before 2026-11-30.
 
 > **Partial re-reversal, 2026-09-02 — medical-device wording only.** Review 1 on the Wellness
 > Platforms hub (Google Doc, tab "Review 1") names **"It is not positioned as a medical device."**
@@ -88,7 +93,8 @@ they are flagged, not rewritten from here, and the decision on a live page is Va
 
 # Part 1 — General approaches
 
-Ten construction rules. These are about how a sentence is built, not which word is banned.
+Thirteen rules. §1.1 to §1.10 are about how a sentence is built, not which word is banned. §1.11 to
+§1.13 (new in the Doc, synced 2026-11-30) set the spelling variant and where prices may appear.
 
 ### 1. Abbreviations
 
@@ -130,7 +136,7 @@ make"*, *"what most teams misunderstand"*, and their variants.
 
 ### 6. No casual language for a healthcare-enterprise tone
 
-Do not write about concepts by attributing behaviour, feelings, or effort to them.
+Do not write about concepts by attributing behavior, feelings, or effort to them.
 
 - Avoid: "Two properties do the heavy lifting across all of these."
 - Prefer: "Two properties matter across all of these workflows."
@@ -192,11 +198,80 @@ industry, or when it accurately describes a visible website feature (the site's 
 - Avoid: "The GLP-1 bridge: current BMI, historical BMI, and documentation continuity"
 - Prefer: "How does prior GLP-1 treatment affect BMI documentation at bariatric intake?"
 
+### 11. English spelling variant: US *(new in the Doc, synced 2026-11-30)*
+
+Use **US spelling in all 3DLOOK English content**: organization, authorization, anonymized, program,
+center, color, randomized.
+
+**Applies** on every channel and in every market, including pages, articles and outbound aimed at UK,
+EU or Australian readers. One spelling across one domain reads as one company. A UK reader
+understands US spelling without effort, but mixed spelling across pages looks careless.
+
+**Licensed exception:** verbatim quotations keep the source's spelling, and so do proper names. The
+exception applies **only inside quotation marks or a name**.
+
+- Correct: The GPhC review asks pharmacies to "ensure familiarity with and adherence to GPhC standards" (the quote stays as written).
+- Correct: Medicines and Healthcare products Regulatory Agency (a proper name).
+- Wrong: "Each pharmacy sets its own authorisation rules" (our own sentence, so it should read "authorization").
+
+> **Project notes (2026-11-30).** The detector fails British forms in every channel
+> (`british_spelling`) and skips text in double quotes, capitalized names, links and code. A
+> paraphrase of a UK source is our own sentence and takes US spelling. The title of a UK document is
+> a name: put it in quotation marks when it is not capitalized. Market and spelling are separate
+> decisions: a UK page still names UK regulators, and its schema still sets `areaServed` to the UK.
+
+### 12. Currency of prices on pages *(new in the Doc, synced 2026-11-30)*
+
+State prices in **USD, copied from the live `/pricing/` page on the day of writing**.
+
+**Applies** to any page that shows a price, whatever market it targets. `/pricing/` is the only source
+for prices. A converted or local-currency price would be a new figure, so it needs **Vadim's decision**
+before it appears anywhere.
+
+**No exception** until `/pricing/` publishes another currency.
+
+- Correct (UK landing): "Starter. $1,000 a month for 500 API requests."
+- Wrong: "about £790 a month" (a converted figure that isn't on `/pricing/`).
+
+> **Project note (2026-11-30).** The detector fails a non-USD price of ours on a page
+> (`local_price`). Whether the USD figure matches `/pricing/` is a fact check: open the live page the
+> same day and log the date in `fact-sheet.md`. `pricing.md` and `site-inventory.md` are not price
+> sources.
+
+### 13. Prices in published content *(new in the Doc, synced 2026-11-30)*
+
+Show prices **only on product and use-case landing pages and on `/pricing/`**. Everywhere else, link to
+`/pricing/` instead of stating a figure.
+
+**Applies:** articles, social posts, outbound messages, decks and one-pagers **state no price and imply
+none**, for example by saying "affordable" or "low-cost" or by comparing cost with a named alternative.
+
+**Licensed exception:** landing pages may carry the plan block in `/pricing/` wording, as the fitness,
+insurance and bariatric landings already do.
+
+- Correct (landing): "Pro. $1,500 a month for 1,000 API requests. See pricing →"
+- Correct (article): "Plans and request volumes are on the pricing page."
+- Wrong (article or outbound): "FitXpress starts at $1,000 a month."
+
+> **Project notes (2026-11-30).**
+> - The detector fails our own price, stated or implied, everywhere except the `page` channel
+>   (`published_price`). It looks for our product or plan and a price in the same sentence, so a
+>   comparison spread over two sentences is the editor's catch.
+> - Third-party prices (a GLP-1 list price, the cost of a DXA scan) are facts about the market and are
+>   allowed with a source. They become a violation when the text sets our cost against them.
+> - A landing's word choice is not covered: "affordable" on a landing is an unsupported claim
+>   (editorial guardrail #1), not a §1.13 violation.
+> - In outbound the pricing question goes to the call, and Message 1 carries no link at all. Where a
+>   link is allowed, `/pricing/` is the answer.
+> - **Open item for Vadim and Asselya:** "no integration fee" was cleared for pages, outbound and
+>   posts on 2026-09-30. It states no price and it is on `/pricing/`, so it stays allowed and the
+>   detector does not match it. The Doc's "imply none" could be read to cover it. Confirm.
+
 ---
 
 # Part 2 — Word and phrase guardrails
 
-Thirteen entries, in the Doc's order. "Condition" is when the rule is live; "Apply" is the narrow case
+Fourteen entries, in the Doc's order. "Condition" is when the rule is live; "Apply" is the narrow case
 where the word is allowed.
 
 ### 2.1 "Objective" — near-ban
@@ -317,7 +392,7 @@ where the word is allowed.
   backs our accuracy, our ISO compliance or a clinical-grade performance level, in either word order
   ("accuracy validated by IEEE" is the same claim).
 - "IEEE Grand Challenge" and "IEEE Retail Digital Transformation Grand Challenge" credit the
-  challenge to IEEE alone. The approved sentence names the 3D Retail Coalition as the organiser.
+  challenge to IEEE alone. The approved sentence names the 3D Retail Coalition as the organizer.
 - The logo ban is visual, so no detector can see it. It belongs to `page-builder`'s judge and to
   whoever briefs a deck or a one-pager.
 
@@ -357,7 +432,7 @@ where the word is allowed.
   2026-09-11): *"80+ body measurements and calculated metrics such as BMI"*.
 - **Open item for Vadim and Asselya, not a rule change:** the canonical accuracy sentence in
   `brand-assets/product-info/accuracy-formulations.md` reads *"approximately 96-97% across body
-  metrics, with a typical absolute error of 1.5-2.0 cm per measurement"*. An error in centimetres
+  metrics, with a typical absolute error of 1.5-2.0 cm per measurement"*. An error in centimeters
   describes body measurements, so under §2.13 "across body metrics" is arguably the wrong category.
   That sentence is verbatim from the live framework article and is not changed from here.
 
@@ -401,7 +476,7 @@ marked **soft** are reported by the detector as soft markers for the editor to j
 | "so" introducing a benefit | reducing…, helping to reduce…, which can reduce… | auto |
 | "positioned as" a product or regulatory boundary, **the medical-device sentence included** | state the boundary directly; for medical device use "FitXpress is not a medical device." | auto |
 | "what trips people up", "the mistake buyers make", "what most teams misunderstand" | name the components of the issue | auto |
-| "do the heavy lifting" and other attributed behaviour | "matter", "apply", plain verbs | auto |
+| "do the heavy lifting" and other attributed behavior | "matter", "apply", plain verbs | auto |
 | "IEEE-certified / -recognized / -validated / -backed", "certified / recognized / validated by IEEE", "IEEE Grand Challenge", "member of IEEE standards" | the two approved sentences in §2.11, verbatim | auto |
 | standalone IEEE logo in an award, certification, validation or recognition strip | remove the logo; the approved sentence carries the fact | judgment |
 | "80+ body metrics"; BMI, BMR or body composition listed as body measurements | "80+ body measurements"; calculated metrics; body composition estimates | auto |
@@ -409,6 +484,11 @@ marked **soft** are reported by the detector as soft markers for the editor to j
 | "buyer" / "customer" as an audience label or an assumed relationship | name the actor: program, provider, clinic, employer, operator, procurement team, decision-maker, person being screened; "organization" only if the type is unknown or mixed (§2.14) | judgment |
 | generic "organization" repeated where the actor is known, or swapped in for "company" / "customer" in product, sales or implementation copy | the specific actor (company, customer, provider, clinic, pharmacy, employer, program, operator, care team, research sponsor, public institution) | judgment |
 | "bridge", "hub", "pillar", "cluster", "supporting content" as a page-role label in a heading, anchor or sentence | the concrete topic, question, workflow or decision; "Content Hub" as the visible site section stays | soft |
+| British spelling in our own prose, any channel, any market (§1.11) | US spelling: organization, authorization, anonymized, program, center, color, randomized; quotations in quotation marks and proper names keep the source's | auto |
+| a price of ours outside a landing or `/pricing/`, stated or implied ("affordable", "low-cost", "cheaper than") (§1.13) | link to `/pricing/`: "Plans and request volumes are on the pricing page." | auto |
+| our cost compared with a named alternative across two sentences (§1.13) | cut the comparison, link to `/pricing/` | judgment |
+| a local-currency or converted price on a page (§1.12) | USD, from the live `/pricing/` on the day of writing | auto |
+| a USD figure on a landing that differs from the live `/pricing/` (§1.12) | re-read `/pricing/` the same day, use its wording (API requests) | judgment |
 | corrective negation "X, not Y" | lead with the recommended approach | judgment |
 | corrective "rather than" | state the characteristic, then the limitation separately | judgment |
 | "Body Mass Index (BMI)" | "BMI" — commonly known, do not expand | judgment |
@@ -427,13 +507,13 @@ marked **soft** are reported by the detector as soft markers for the editor to j
 | Stage | Owner | What runs |
 |---|---|---|
 | SEO planning | `seo-planner` | Reads this file with the strategy row. H2 titles name the topic or question, never the content-plan label (§1.10) |
-| SEO drafting | `seo-writer` | Hard bans only: em dash, banned words, "positioned as", presumed reaction, attributed behaviour, IEEE wording, "80+ body metrics". Judgment rows are the editor's. |
-| SEO editing | `seo-editor` | Pass 3c runs the detector; Pass 4 runs Part 1 and Part 2 as a checklist, including the `cluster_labels` soft markers, buyer / customer (§2.12) and organization (§2.14) |
-| SEO publish | `seo-publisher` | Terminology line in the final checklist |
-| Website pages | `page-builder` | Layer 0 detector, Layer 2 terminology, G-T gate, G-J scorecard (IEEE logo strips are a hard fail at the judge) |
+| SEO drafting | `seo-writer` | Hard bans only: em dash, banned words, "positioned as", presumed reaction, attributed behaviour, IEEE wording, "80+ body metrics", US spelling, no prices. Judgment rows are the editor's. |
+| SEO editing | `seo-editor` | Pass 3c runs the detector; Pass 4 runs Part 1 and Part 2 as a checklist, including the `cluster_labels` soft markers, buyer / customer (§2.12), organization (§2.14) and cost comparisons (§1.13) |
+| SEO publish | `seo-publisher` | Terminology and `spelling_prices` lines in the final checklist |
+| Website pages | `page-builder` | Layer 0 detector, Layer 2 terminology, G-T gate, G-J scorecard (IEEE logo strips, British spelling and a price that is not on the live `/pricing/` are hard fails at the judge) |
 | Social posts | `post-drafter` → `post-brand-checker` → `social-editor` | Self-check at draft, Pass 2b detector per post |
-| Outbound | `message-sequencer` | `--channel dm` sweep before the CSV. The soft conversational ask in Message 1/2 is written to the outbound templates; "so" and "plus" are still replaced. |
-| Any artefact | `brand-checker` | Check 3b (M1 with the commonly-known exception), 3c (detector), 4b (medical framing stated directly), 4d (IEEE wording, output vocabulary, actor naming incl. §2.14 organization, content-plan labels) |
+| Outbound | `message-sequencer` | `--channel dm` sweep before the CSV. The soft conversational ask in Message 1/2 is written to the outbound templates; "so" and "plus" are still replaced. US spelling in every market (§1.11), no price stated or implied (§1.13). |
+| Any artefact | `brand-checker` | Check 3b (M1 with the commonly-known exception), 3c (detector), 4b (medical framing stated directly), 4d (IEEE wording, output vocabulary, actor naming incl. §2.14 organization, content-plan labels), 4e (US spelling, prices) |
 
 ---
 

@@ -45,6 +45,13 @@ What is different from upstream:
     direct address per 1,000 words against `direct_address_budget`, "vs" in an H2+, and
     acronyms not expanded at first use (M1, scanned from the H1 down). They report under
     `house_rule_violations` and `style_metrics`; other channels' output is unchanged.
+  * Synced with the Doc again on 2026-11-30 (Doc edited 2026-11-24, three new Part 1 rules).
+    `british_spelling` (§1.11, US spelling in every channel and market) is HARD and skips text in
+    double quotes, proper names, links and code, because the Doc exempts quotations and names
+    only. `published_price` (§1.13) is HARD everywhere except `page`: our own price, or a word
+    that implies one, in the same sentence as our product. `local_price` (§1.12) is HARD on
+    pages: a price of ours in anything but USD. Whether a USD figure matches the live /pricing/
+    page is not mechanical and stays with page-builder's fact check.
 
 Usage:
     python3 detect-ai-tells.py path/to/draft.md --channel article --pretty
@@ -121,7 +128,7 @@ CARD = {
         "Name the components of the problem directly.",
     ),
     "anthropomorphism": (
-        "Behaviour or feeling attributed to a concept: \"two properties do the heavy lifting\".",
+        "Behavior or feeling attributed to a concept: \"two properties do the heavy lifting\".",
         "\"two properties matter\". Plain verbs.",
     ),
     "ieee_claims": (
@@ -137,6 +144,19 @@ CARD = {
         "composition listed as body measurements.",
         "body measurements = circumferences, lengths, widths; BMI and BMR = calculated metrics; "
         "body composition = estimates; body metrics = the umbrella.",
+    ),
+    "british_spelling": (
+        "British spelling, any channel, any market: `organisation`, `programme`, `centre`, "
+        "`anonymised`.",
+        "US spelling. Only text in quotation marks and proper names keep the source's.",
+    ),
+    "published_price": (
+        "Our price, stated or implied (`affordable`, `low-cost`, cheaper than X), off a landing.",
+        "\"Plans and request volumes are on the pricing page.\"",
+    ),
+    "local_price": (
+        "A price of ours on a page in any currency but USD.",
+        "USD, copied from the live /pricing/.",
     ),
     "reserved_words": (
         "`independent`, `third-party`, `validated`, `clinically validated`, `peer-reviewed` "
@@ -164,6 +184,42 @@ CARD = {
         "where the workflow or protocol allows.",
     ),
 }
+
+
+# ---------------------------------------------------------------------------
+# Building blocks for the 2026-11-24 Doc rules (terminology-guardrails.md 1.11-1.13).
+# ---------------------------------------------------------------------------
+
+# Explicit stems only: a pattern on "-ise" would hit exercise, franchise, enterprise, otherwise.
+# "utilise" is missing on purpose, banned_words owns both of its spellings.
+_ISE = (
+    r"(?:anonymi|apologi|amorti|authori|brutali|capitali|categori|centrali|characteri|civili|"
+    r"commerciali|computeri|conceptuali|containeri|contextuali|critici|crystalli|customi|"
+    r"decentrali|democrati|depersonali|digiti|digitali|disorgani|economi|emphasi|equali|externali|"
+    r"familiari|finali|formali|generali|globali|harmoni|hospitali|humani|hypothesi|immuni|"
+    r"incentivi|individuali|industriali|initiali|institutionali|internali|internationali|itemi|"
+    r"jeopardi|legali|legitimi|liberali|locali|marginali|materiali|maximi|mechani|medicali|memori|"
+    r"metaboli|minimi|mobili|moderni|modulari|moneti|nationali|neutrali|normali|operationali|"
+    r"optimi|organi|parameteri|penali|personali|polari|populari|prioriti|privati|professionali|"
+    r"pseudonymi|publici|randomi|rationali|reali|recogni|regulari|reorgani|scrutini|sensiti|"
+    r"seriali|speciali|stabili|standardi|sterili|subsidi|summari|symboli|synchroni|synthesi|"
+    r"systemati|theori|tokeni|unauthori|unrecogni|visuali|weaponi)"
+)
+# Inside one sentence or one table cell. The dot in "$1.50" does not end a sentence.
+_IN = r"(?:[^.!?\n|]|\.(?=\d))"
+_OURS = (r"\b(?:FitXpress|3DLOOK|Mobile\s+Tailor|(?:the|our)\s+(?:Starter|Pro|Basic|Premium)\s+plan|"
+         r"plans?\s+(?:start|begin)s?)\b")
+_AMT = (r"(?:[$€£]\s?\d+(?:[.,]\d+)*\s?k?|\b(?:USD|EUR|GBP|AUD|CAD)\s?\d+(?:[.,]\d+)*|"
+        r"\b\d+(?:[.,]\d+)*\s?(?:USD|EUR|GBP|AUD|CAD|dollars|euros|pounds)\b)")
+_PER = (r"(?:\s*(?:/|\ba\b|\bper\b|\beach\b)\s*(?:month|mo\b|year|yr\b|annum|week|request|call|"
+        r"scan|API|user|member|patient|seat))")
+_LEAD = (r"(?:start(?:s|ing)?\s+(?:at|from)|begin(?:s|ning)?\s+at|from|costs?|costing|priced\s+at|"
+         r"prices?\s+(?:of|at|from)|for\s+(?:only|just))\s+(?:about\s+|around\s+|only\s+|just\s+)?")
+_PRICE = rf"(?:{_LEAD}{_AMT}|{_AMT}{_PER})"
+_CHEAP = (r"\b(?:affordabl[ey]|affordability|low(?:er)?[- ]cost|inexpensive|budget[- ]friendly|"
+          r"cheap(?:er|est|ly)?|less\s+expensive|costs?\s+less|fraction\s+of\s+the\s+cost)\b")
+_LOCAL = (r"(?:(?:[€£]|A\$|AU\$|C\$|CA\$)\s?\d+(?:[.,]\d+)*\s?k?|\b(?:EUR|GBP|AUD|CAD)\s?\d+(?:[.,]\d+)*|"
+          r"\b\d+(?:[.,]\d+)*\s?(?:EUR|GBP|AUD|CAD|euros|pounds)\b)")
 
 
 HARD_EN = {
@@ -315,6 +371,54 @@ HARD_EN = {
         r"body\s+composition|lean\s+mass|fat\s+mass)\b",
         r"\b(?:BMI|BMR|basal\s+metabolic\s+rate|body[- ]fat(?:\s+percentage)?|body\s+composition)"
         r"(?:\s+estimates?)?\s+(?:and|or)\s+other\s+(?:body\s+)?measurements\b",
+    ],
+    # terminology-guardrails.md 1.11 (Doc synced 2026-11-30) — US spelling in all 3DLOOK English
+    # content, whatever the market. Matches are checked by `find_matches` against a masked copy of
+    # the text (quotations, links, code) and against `in_proper_name`: the Doc exempts text inside
+    # quotation marks and proper names, and nothing else. "analyses" is also the US plural noun
+    # and "catalogue" / "dialogue" are accepted US forms, so none of the three is listed.
+    "british_spelling": [
+        rf"\b{_ISE}s(?:e|ed|es|ing|er|ers|ation|ations|ational|ationally|able)\b",
+        r"\b(?:analys|catalys|paralys|hydrolys|dialys)(?:e|ed|ing|er|ers)\b",
+        r"\b(?:label|model|travel|cancel|signal|counsel|level|fuel|total|channel|panel|marshal|"
+        r"dial|equal|initial)l(?:ed|ing)\b",
+        r"\b(?:counsell|travell|modell|labell)(?:or|ors|er|ers)\b",
+        r"\b(?:behaviour|colour|favour|honour|flavour|neighbour|labour|humour|rigour|vigour|"
+        r"endeavour|harbour|tumour|odour|vapour|rumour|armour|savour|candour|valour|demeanour)"
+        r"(?:s|ed|ing|al|ally|able|ably|ite|ites|ful|less|hood|hoods|er|ers|y)?\b",
+        r"\b(?:programme|centre|litre|fibre|theatre|calibre|metre|centimetre|millimetre|kilometre|"
+        r"millilitre|decilitre|meagre)(?:s|d)?\b",
+        r"\b(?:defence|offence|pretence|licence)s?\b",
+        r"\bpractis(?:e|ed|es|ing)\b",
+        r"\b(?:enrol|fulfil|instil|distil)(?:s|ment|ments)?\b",
+        r"\b(?:instalments?|skilful(?:ly)?|wilful(?:ly)?)\b",
+        r"\b(?:ageing|artefacts?|judgements?|grey(?:s|ed|ing)?|jewellery|"
+        r"sceptic(?:s|al|ism|ally)?|manoeuvr(?:e|es|ed|ing|able)|aluminium|mould(?:s|ed|ing)?)\b",
+        # the medical set a health article reaches for
+        r"\b(?:paediatric(?:s|ian|ians)?|orthopaedic(?:s|ally)?|gynaecolog(?:y|ical|ist|ists)|"
+        r"anaesthe(?:tic|tics|sia|tist|tists)|anaemi(?:a|c)|haematolog(?:y|ical|ist|ists)|"
+        r"haemoglobin|haemorrhag(?:e|es|ic)|leukaemia|oestrogen|oedema|lymphoedema|diarrhoea|"
+        r"caesarean|foetal|foetus|oesophag(?:us|eal)|ischaemi(?:a|c)|"
+        r"(?:hypo|hyper)?glycaemi(?:a|c)|(?:dys|hyper)lipidaemi(?:a|c)|septicaemia|coeliac)\b",
+    ],
+    # terminology-guardrails.md 1.13 (Doc synced 2026-11-30) — prices live on product and use-case
+    # landings and on /pricing/. Everything else links to /pricing/ and states or implies no price
+    # of ours. Scoped to a sentence that names our product or our plans: a GLP-1 list price or the
+    # cost of a DXA scan is a third-party fact, and a customer's dollar saving is not a price.
+    # Muted on `page`.
+    "published_price": [
+        rf"{_OURS}{_IN}{{0,200}}?{_PRICE}",
+        rf"{_PRICE}{_IN}{{0,200}}?{_OURS}",
+        rf"{_AMT}{_PER}\s+for\s+(?:up\s+to\s+)?[\d,]+\s+(?:API\s+)?(?:requests|scans)\b",
+        rf"{_OURS}{_IN}{{0,160}}?{_CHEAP}",
+        rf"{_CHEAP}{_IN}{{0,160}}?{_OURS}",
+    ],
+    # terminology-guardrails.md 1.12 (Doc synced 2026-11-30) — a price on a page is in USD, from
+    # /pricing/. Muted on article / post / dm, where `published_price` already bans any price.
+    "local_price": [
+        rf"{_OURS}{_IN}{{0,200}}?{_LOCAL}",
+        rf"{_LOCAL}{_IN}{{0,200}}?{_OURS}",
+        rf"{_LOCAL}\s*(?:/|\ba\b|\bper\b|\beach\b)\s*(?:month|mo\b|request|call|scan|API)",
     ],
     # editorial-guardrails.md #3 — reserved words need a named external party
     "reserved_words": [
@@ -631,7 +735,7 @@ HARD_UK = {
 CHANNELS = {
     "article": {
         "label": "SEO / blog article",
-        "mute": ["outbound_cliches"],
+        "mute": ["outbound_cliches", "local_price"],
         "density_budget": 6.0,
         "structure_checks": ["em_dash", "bold", "title_case", "emoji", "uniform_rhythm", "list_ratio"],
         "hashtag_limit": None,
@@ -639,7 +743,7 @@ CHANNELS = {
     },
     "post": {
         "label": "social post",
-        "mute": ["outbound_cliches", "filler_phrases"],
+        "mute": ["outbound_cliches", "filler_phrases", "local_price"],
         "density_budget": 10.0,
         "structure_checks": ["em_dash", "emoji", "hashtags", "uniform_rhythm"],
         "hashtag_limit": 0,   # LinkedIn house rule: 0 hashtags
@@ -648,7 +752,7 @@ CHANNELS = {
     "dm": {
         "label": "outbound LinkedIn message",
         "mute": ["title_case", "bold_overuse", "shallow_participles", "challenges_template",
-                 "slogan_ending", "bare_percentage"],
+                 "slogan_ending", "bare_percentage", "local_price"],
         "density_budget": 12.0,
         "structure_checks": ["em_dash", "emoji", "wall_of_text"],
         "hashtag_limit": 0,
@@ -656,7 +760,8 @@ CHANNELS = {
     },
     "page": {
         "label": "landing / vertical page",
-        "mute": ["outbound_cliches"],
+        # Landings carry the /pricing/ plan block, so a USD price is allowed here (§1.13).
+        "mute": ["outbound_cliches", "published_price"],
         "density_budget": 6.0,
         # The last three came from Asselya's edits to the final insurance landing (2026-10-02):
         # too much "you" for an enterprise buyer, "vs" in an H2, and SDK / API / NDA / BAA left
@@ -773,6 +878,52 @@ def sentence_at(text: str, start: int, end: int) -> str:
     return text[cut + 1 if cut != -1 else 0: end + stop + 1]
 
 
+# Categories that read a copy of the text with quotations, links, code and markup blanked out.
+# Only `british_spelling`: its one exception is "inside quotation marks or a name" (§1.11), and a
+# URL slug or an HTML attribute is nobody's prose.
+LITERAL_MASKED = {"british_spelling"}
+_MASKS = [
+    r"```.*?```", r"<!--.*?-->", r"\]\([^)\n]*\)", r"`[^`\n]*`", r"(?:https?://|www\.)\S+",
+    r"<[A-Za-z/][^>\n]*>",
+    # a quotation may be hard-wrapped, so it can cross a line break but not a blank line
+    r"“(?:[^”\n]|\n(?!\s*\n))*”", r"«(?:[^»\n]|\n(?!\s*\n))*»",
+    r'"(?:[^"\n]|\n(?!\s*\n))*"',
+]
+
+
+def mask_literals(text: str) -> str:
+    """Same length, same line numbers, with every quotation, link, code span and tag blanked."""
+    for pat in _MASKS:
+        text = re.sub(pat, lambda m: re.sub(r"[^\n]", " ", m.group(0)), text, flags=re.DOTALL)
+    return text
+
+
+# Words that are capitalized because they open a sentence, not because they open a name.
+_NOT_A_NAME = (
+    r"(?!(?:The|A|An|This|That|These|Those|Each|Every|Any|All|Our|Your|Its|Their|His|Her|In|For|"
+    r"With|Without|And|But|Or|If|When|While|As|By|At|On|To|From|Under|What|How|Why|Which|Who|"
+    r"Where|Is|Are|Does|Do|Can|Most|Many|Some|No)\b)"
+)
+_NAME_LEFT = re.compile(rf"{_NOT_A_NAME}\b[A-Z][\w&’'-]*\s+(?:(?:for|of|and|the|&)\s+){{0,3}}$")
+_NAME_RIGHT = re.compile(r"\s+(?:(?:for|of|and|the|&)\s+){0,2}[A-Z]")
+
+
+def in_proper_name(text: str, start: int, end: int) -> bool:
+    """
+    True when a capitalized British form sits next to another capitalized word: "NZ Defence
+    Force", "International Council for Harmonisation". A capital that only opens a sentence
+    ("Programme discussions reference a trend") is not a name, and neither is a verb form.
+    """
+    word = text[start:end]
+    if not word[:1].isupper() or re.search(r"(?:s(?:e|ed|es|ing|able)|ll(?:ed|ing))$", word):
+        return False
+    line_start = text.rfind("\n", 0, start) + 1
+    line_end = text.find("\n", end)
+    left = text[line_start:start]
+    right = text[end: line_end if line_end != -1 else len(text)]
+    return bool(_NAME_LEFT.search(left) or _NAME_RIGHT.match(right))
+
+
 def find_matches(text: str, patterns: dict, line_offset: int = 0) -> dict:
     """
     Per-category list of (matched_string, line_number, line_excerpt).
@@ -785,8 +936,11 @@ def find_matches(text: str, patterns: dict, line_offset: int = 0) -> dict:
     for category, pattern_list in patterns.items():
         negation_aware = category in NEGATION_AWARE
         licenses = LICENSES.get(category, ())
+        haystack = mask_literals(text) if category in LITERAL_MASKED else text
         for pat in pattern_list:
-            for m in re.finditer(pat, text, re.IGNORECASE | re.MULTILINE):
+            for m in re.finditer(pat, haystack, re.IGNORECASE | re.MULTILINE):
+                if category == "british_spelling" and in_proper_name(text, m.start(), m.end()):
+                    continue
                 if negation_aware and (is_negated(text, m.start()) or in_question(text, m.start())):
                     continue
                 if licenses:

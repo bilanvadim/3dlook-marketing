@@ -160,18 +160,24 @@ handover for every new page: one card, in the body, on the parent.
 
 ## Pricing — what may appear on a page
 
-`/pricing/` is public and carried real figures on 2026-08-23:
+`/pricing/` is public and is **the only source for a price on a page** (terminology guardrails §1.12,
+synced 2026-11-30). USD only, copied on the day of writing, in its wording. The table is what it carried
+on 2026-11-30, for orientation and not for copying:
 
 | Product | Tiers as published |
 |---|---|
-| FitXpress | Starter $1,000/mo (up to 500 scans) · Pro $1,500/mo (up to 1,000 scans) · Personalized custom |
+| FitXpress | Starter $1,000/mo, 500 API requests (additional $2.00 each) · Pro $1,500/mo, 1,000 API requests (additional $1.50 each) · Personalized custom, above 1,000 requests · no integration fee |
 | Mobile Tailor | Basic $499/mo (up to 100 scans) · Premium $999/mo (up to 500 scans) · Enterprise custom |
 
 Rules:
 
 - A vertical page names the entry tier and links to `/pricing/`. Silence about money reads as
   "expensive and evasive" and loses the buyer before the form.
-- **Never** publish the internal per-request rates from `brand-assets/product-info/pricing.md`.
+- **Never** publish a rate from `brand-assets/product-info/pricing.md` that the live page does not
+  carry. The additional-request rates of Starter and Pro are public since the 2026-11 `/pricing/`; the
+  2,500 to 20,000 tiers are not.
+- **Prices stay on landings and `/pricing/`** (§1.13). A deck, one-pager, article, post or outbound
+  message made from a landing drops the plan block and links to `/pricing/`.
 - **Never** publish Mobile Tailor customer ARRs. They are sales-anchoring figures, full stop.
 - **Known conflict:** `pricing.md` states Mobile Tailor pricing is "custom (enterprise contract)"
   while `/pricing/` publishes $499 and $999 MT tiers, and its FitXpress volume table does not match

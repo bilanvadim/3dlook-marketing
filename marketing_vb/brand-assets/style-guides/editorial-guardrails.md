@@ -42,9 +42,13 @@ For intended-use boundaries, the standard sentence is: **"FitXpress does not dia
 
 > **Confirmed 2026-09-14.** The terminology Doc's §2.10 now spells out the pair itself: Avoid *"FitXpress is not positioned as a medical device."*, Prefer *"FitXpress is not a medical device."* The 2026-09-11 rule and its source agree. Nothing changes.
 
+> **Spelling inside this framing (2026-11-30, `terminology-guardrails.md` §1.11).** The boundary and regulatory sentences take US spelling in every market: *authorized*, *standardized*, *anonymized*. A regulator's own words keep their spelling only as a verbatim quotation inside quotation marks, and its name keeps its own. A paraphrase of UK guidance is our sentence and is written in US spelling.
+
 ## 7. Conditional language for boundaries
 
 > "FitXpress is not equivalent to DXA, BIA, or a calibrated scale **when the workflow, protocol, or regulatory standard requires those methods**."
+
+> **Cost is not a boundary (2026-11-30, `terminology-guardrails.md` §1.13).** A sentence that states where FitXpress stands against DXA, BIA or a calibrated scale compares role, workflow and protocol. It does not compare cost: outside a landing and `/pricing/`, setting our cost against a named alternative implies a price.
 
 > **DXA, not DEXA** (Vadim, 2026-09-02). The live framework article still writes DEXA and needs a CMS edit; new copy uses DXA and `article_lint.py` fails the old spelling.
 
@@ -85,6 +89,8 @@ Outside that list, first-use expansion is **universal** — it does not depend o
 
 A term that appears only inside a cited document's italicized title still needs its own gloss at its first standalone use.
 
+The expanded form takes US spelling (*randomized controlled trial (RCT)*) unless it is a proper name: *International Council for Harmonisation (ICH)* and *Medicines and Healthcare products Regulatory Agency (MHRA)* stay as the bodies write them (`terminology-guardrails.md` §1.11, 2026-11-30).
+
 > **Amended 2026-08-25** — M1 originally required expanding *every* acronym and named BMI as the canonical example of a term that feels obvious but must still be expanded. `brand-assets/content-strategy/terminology-guardrails.md` §1 (Asselya's Doc, 2026-08-13) lists BMI, CEO, UK, US and EU as commonly known, so they are now used bare. Everything else in M1 stands.
 
 ### M2. Prefer positive scoping over stacked negation
@@ -104,7 +110,15 @@ Keep exactly one clear negative statement of scope where a boundary must be stat
 
 ### M3. Construction rules live in the terminology guardrails
 
-`brand-assets/content-strategy/terminology-guardrails.md` Part 1 adds six construction rules at the same mechanical level as M1/M2, and they apply to all content: write relationships explicitly ("depends on", "varies by"); no presumed audience reaction ("what trips people up"); no behaviour attributed to concepts ("do the heavy lifting"); no corrective negation "X, not Y" outside a real boundary; no corrective "rather than"; and, since 2026-09-14, no internal content-cluster labels ("bridge", "hub", "pillar", "cluster", "supporting content") in headings, anchors or copy, where the section's topic, question or decision belongs. Part 2 holds the fourteen word-level rules, including three added on 2026-09-14: IEEE only in its two approved sentences, "buyer" / "customer" only in their procurement and contractual senses, and "80+ body measurements" with BMI and body composition kept out of the "body measurements" category. The fourteenth, added on 2026-09-28 (§2.14): "organization" is an umbrella for an unknown, mixed or non-commercial entity type, or for institution-level governance, policy or legal responsibility; when the actor is known, name it ("company" for a commercial business, "customer" for a contract, otherwise provider, clinic, pharmacy, employer, program, operator, care team, research sponsor, public institution). Run that file as its own pass, not from memory.
+`brand-assets/content-strategy/terminology-guardrails.md` Part 1 adds six construction rules and three spelling and pricing rules at the same mechanical level as M1/M2, and they apply to all content. The construction rules: write relationships explicitly ("depends on", "varies by"); no presumed audience reaction ("what trips people up"); no behavior attributed to concepts ("do the heavy lifting"); no corrective negation "X, not Y" outside a real boundary; no corrective "rather than"; and, since 2026-09-14, no internal content-cluster labels ("bridge", "hub", "pillar", "cluster", "supporting content") in headings, anchors or copy, where the section's topic, question or decision belongs. Part 2 holds the fourteen word-level rules, including three added on 2026-09-14: IEEE only in its two approved sentences, "buyer" / "customer" only in their procurement and contractual senses, and "80+ body measurements" with BMI and body composition kept out of the "body measurements" category. The fourteenth, added on 2026-09-28 (§2.14): "organization" is an umbrella for an unknown, mixed or non-commercial entity type, or for institution-level governance, policy or legal responsibility; when the actor is known, name it ("company" for a commercial business, "customer" for a contract, otherwise provider, clinic, pharmacy, employer, program, operator, care team, research sponsor, public institution). Run that file as its own pass, not from memory.
+
+### M4. US spelling and prices (2026-11-30)
+
+From the terminology Doc edited 2026-11-24 (`terminology-guardrails.md` §1.11-1.13). All three are mechanical and all three are gated by `detect-ai-tells.py`.
+
+- **US spelling in all English content**, every channel and market (`british_spelling`). Exceptions: text inside quotation marks, and proper names.
+- **Prices only on product and use-case landings and on `/pricing/`.** Everywhere else, link to `/pricing/`. State no price and imply none: no "affordable", no "low-cost", no cost comparison with a named alternative (`published_price`).
+- **A price on a page is in USD, copied from the live `/pricing/` on the day of writing** (`local_price`). A converted figure is a new figure: principle #2 applies, and it needs Vadim's decision.
 
 ---
 
@@ -114,9 +128,9 @@ Keep exactly one clear negative statement of scope where a boundary must be stat
 |-------|-------------|
 | Brief intake | Include this file (or a link to it) in the brief. Don't write a sentence without confirming none of the 11 are broken. |
 | Phase 1 fact-check | Run the 11 as an explicit checklist. Flag every #1, #2, #3, #4, #6 risk before approving the brief. |
-| Phase 3 writing | Enforce naскрізь — especially #1 (substantiation), #2 (one number everywhere), #3 (reserved words, IEEE wording), #4 (no bare percentages without methodology), #6 (medical framing stated directly), and **M1 (expand acronyms except the commonly known ones) / M2 (no stacked negation) / M3 (terminology guardrails as its own pass)**. |
-| Phase 4 self-critique | List any place a guardrail was bent. Per #11, surface to Open Items for Asselya, not a silent edit. Run a first-use scan for every acronym (M1), a stacked-negation scan (M2), and the terminology-guardrails pass plus the detector (M3). |
-| Phase 5 metrics | Add a "Guardrails audit" subsection — pass/fail for each of the 11 principles + M1/M2/M3. |
+| Phase 3 writing | Enforce naскрізь — especially #1 (substantiation), #2 (one number everywhere), #3 (reserved words, IEEE wording), #4 (no bare percentages without methodology), #6 (medical framing stated directly), and **M1 (expand acronyms except the commonly known ones) / M2 (no stacked negation) / M3 (terminology guardrails as its own pass) / M4 (US spelling, no prices off a landing)**. |
+| Phase 4 self-critique | List any place a guardrail was bent. Per #11, surface to Open Items for Asselya, not a silent edit. Run a first-use scan for every acronym (M1), a stacked-negation scan (M2), the terminology-guardrails pass plus the detector (M3), and the spelling and price check (M4). |
+| Phase 5 metrics | Add a "Guardrails audit" subsection — pass/fail for each of the 11 principles + M1/M2/M3/M4. |
 
 ## Related references
 

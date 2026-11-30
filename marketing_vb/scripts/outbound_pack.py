@@ -1893,6 +1893,16 @@ LABEL_LEADIN = re.compile(
     r"|(?i:\bthe scale so far\b|\bfor scale\b)", re.M)
 LABEL_OK = re.compile(r"(?i)calendar|book|slot|schedule|talk|call|chat|\btime\b")      # the call line may say "My calendar:"
 # British spelling in a US campaign, 2026-11-20: personalised ×3, standardised, white-labelled.
+# Every market since 2026-11-30 (terminology-guardrails.md §1.11): a hard fail for campaigns dated
+# from then, a note for the ones approved before.
+US_SPELLING_FROM = "2026-11-30"
+
+
+def us_spelling_binds(campaign: str) -> bool:
+    """True when British spelling fails this campaign, False when it is only a note."""
+    return campaign[:10] >= US_SPELLING_FROM
+
+
 # Explicit stems only: a pattern on "-ise" or "-lled" hits exercise, franchise, called, filled.
 BRITISH = re.compile(
     r"(?i)\b(?:personali|standardi|organi|optimi|recogni|prioriti|customi|reali|minimi|maximi|"
@@ -2078,10 +2088,14 @@ def run_check(cdir: Path, batch: str | None = None, quiet_ok: bool = False) -> i
                     soft.append(("label before a number or link", tag,
                                  f"«{clip(lm.group(0).strip(), 40)}»: say it in a sentence or drop it"))
                     break
-            if profile == "nick":
+            # US spelling in every market since the 2026-11-24 Doc (terminology-guardrails.md
+            # §1.11); it was a note for `nick` only. With the detector loaded its
+            # `british_spelling` hard fail reports it, so this is the fallback.
+            if not det:
                 bm = BRITISH.search(b)
                 if bm:
-                    soft.append(("British spelling in a US campaign", tag, f"«{bm.group(0)}»"))
+                    (hard if us_spelling_binds(cdir.name) else soft).append(
+                        ("British spelling", tag, f"«{bm.group(0)}»"))
             if len(b) > caps_of(fm)[n]:
                 hard.append(("too long", tag, f"{len(b)} / {caps_of(fm)[n]}"))
             lines = [x.strip() for x in b.splitlines() if x.strip()]
@@ -2150,7 +2164,11 @@ def run_check(cdir: Path, batch: str | None = None, quiet_ok: bool = False) -> i
                 r = det.analyze(DETECTOR_MASK.sub("the platform", b), "en", "dm", profile)
                 for hf in r.get("hard_fails", []):
                     marks = ", ".join(sorted({h["marker"] for h in hf["hits"]})[:3])
-                    hard.append((f"detector: {hf['category']}", tag, marks))
+                    # US spelling binds campaigns from US_SPELLING_FROM on. An earlier one may have
+                    # been approved in British English, and it is not retro-edited: a note only.
+                    sink = soft if (hf["category"] == "british_spelling"
+                                    and not us_spelling_binds(cdir.name)) else hard
+                    sink.append((f"detector: {hf['category']}", tag, marks))
                 for v in r.get("house_rule_violations", []):
                     hard.append(("detector: house rule", tag, clip(str(v), 90)))
         angle = (p.get("recommended_message_angle") or "").lower()

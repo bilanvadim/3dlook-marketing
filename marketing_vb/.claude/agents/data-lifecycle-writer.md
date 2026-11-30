@@ -49,6 +49,7 @@ Topics: Photos, Measurements & body composition data, 3D models & progress track
 ## Tone rules (CRITICAL)
 - Use: "The customer" only for the contractual, deployment or legal role ("the customer acts as controller", "the customer may retain photos in its own systems"); otherwise name the actor ("the program", "the provider", "the employer", "the pharmacy"); "the organization" only where the sentence covers mixed entity types or institution-level legal responsibility (§2.14, synced 2026-09-28). Along with "3DLOOK", "FitXpress", "The platform" (`brand-assets/content-strategy/terminology-guardrails.md` §2.12, synced 2026-09-14)
 - NEVER: "you", "your organization", "we", "our platform"
+- US spelling throughout, UK GDPR passages included: authorized, anonymized, organization, minimization (`brand-assets/content-strategy/terminology-guardrails.md` §1.11, synced 2026-11-30). Statute text quoted inside quotation marks and proper names keep theirs. No prices, stated or implied (§1.13)
 - Put direct answer FIRST, then qualification
 - Conditional: "may apply depending on", "varies by contract"
 - NO marketing superlatives: "best-in-class", "industry-leading", "military-grade"

@@ -43,6 +43,7 @@ category: ...              # рубрика блога
 - [x] distinct_intent: <1 строка>            # статья owns один поисковый интент
 - [x] vertical_boundary: <1 строка>          # границы вертикали из пака соблюдены
 - [x] terminology_actors: <1 строка>         # brand-assets/content-strategy/terminology-guardrails.md §2.12/§2.14: buyer/customer/organization only in their senses, actor named
+- [x] spelling_prices: <1 строка>            # terminology-guardrails.md §1.11/§1.13 (2026-11-30): US spelling in body, meta, alt and schema; no price of ours stated or implied, a /pricing/ link instead
 
 ## Meta variants
 

@@ -119,7 +119,14 @@ whoever runs X»). Без питча. Кампании, созданные до 
 4. **Имена клиентов и конкурентов** — как велят правила кампании в карточке. Обычно
    никак: обезличенно («one platform ran…»), без гео, если источник гео не даёт.
 5. **Никаких цен.** Ни числа, ни тарифа, ни «from $X», ни «free trial». Вопрос о цене
-   уходит в звонок.
+   уходит в звонок. Nothing that implies a price either: "affordable", "low-cost", our cost against
+   a named alternative (`terminology-guardrails.md` §1.13, synced 2026-11-30). The detector's
+   `published_price` fails it.
+5b. **US spelling in every market**, UK, EU and Australia included: program, center, personalized,
+   labeled, behavior (`brand-assets/content-strategy/terminology-guardrails.md` §1.11, synced
+   2026-11-30). A person's, company's or product's own name and a line quoted inside quotation marks
+   keep their spelling. Campaigns dated before 2026-11-30 follow their approved hypothesis, and the
+   gate only leaves a note there.
 6. **Лидируй с outcome, не с accuracy.** Anti-positioning — в карточке.
 7. **Compliance-строка** обязательна, если ICP — insurance, healthcare, clinical или
    online pharmacy: ровно одна, в одном из двух сообщений, дословно из секции

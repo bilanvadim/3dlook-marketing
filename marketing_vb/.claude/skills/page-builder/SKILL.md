@@ -314,8 +314,17 @@ attributed to the page, scroll depth.
   stays only where the entity type is genuinely mixed or for institution-level legal responsibility.
 - **One page, one job.** A page serving two intents serves neither.
 - **A price signal belongs on the page.** `/pricing/` is public with real tiers: link to it and name
-  the entry tier. Never publish the internal per-request rates from `pricing.md` — they contradict
-  the live page (see the conflict note in `references/site-inventory.md`).
+  the entry tier. Product and use-case landings and `/pricing/` are the only places a price may appear
+  (`terminology-guardrails.md` §1.13, synced 2026-11-30). Copy it in USD from the live `/pricing/` on
+  the day of writing, in its wording: "Starter. $1,000 a month for 500 API requests." A converted or
+  local-currency figure, on a UK page too, is a new figure and needs Vadim's decision (§1.12). Never
+  publish a rate from `pricing.md` that the live page does not carry (see the conflict note in
+  `references/site-inventory.md`).
+- **US spelling on every page, whatever its market** (`terminology-guardrails.md` §1.11, synced
+  2026-11-30): organization, authorization, anonymized, program, center, color, randomized. A UK
+  landing names UK regulators in US spelling. Only a verbatim quotation inside quotation marks and a
+  proper name keep the source's spelling. The detector fails the rest (`british_spelling`), and the
+  judge does not take points off a UK page for US spelling or USD prices: both are house rules.
 - **Say what you skipped.** A slot dropped for missing input is stated in the handover, not quietly
   shipped as a thinner page.
 - **Never grade your own page.** The Phase 5 score comes from a model that did not write the copy and

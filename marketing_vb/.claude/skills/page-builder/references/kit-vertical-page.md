@@ -45,7 +45,7 @@ product page plus the vertical's hub article in the content hub.
 **If G-I fails:** add a "For [vertical]" section to the product page, link it to the vertical's hub
 article, and record the decision with a date. Revisit when the second case lands. A G-I waiver is
 possible — Vadim's call, recorded in `gate-reports.md` with the reason and what stands in for the
-missing case (an approved reference call, a named pilot, an anonymised deployment).
+missing case (an approved reference call, a named pilot, an anonymized deployment).
 
 **Standing G-I waiver for every FitXpress vertical (Vadim, 2026-09-27).** Clients do not agree to public case studies (logos only), so FX vertical pages are built without the 2-case bar. What stands in for cases: customer logos; anonymised figures only from `proof-points.md` (a figure that could identify a client is cleared with Vadim first); the accuracy framework; the trust FAQ; the workflow itself. Never an invented or implied case. The logo row under the hero carries the logos of all 3DLOOK clients, captioned without implying they belong to the vertical (Vadim, 2026-10-06). The vertical's own clients go first, and only then may the caption name the vertical: "100+ clients have used 3DLOOK body scanning since 2016, including fitness teams." (fitness final, 2026-10-07; the fitness row opens with Zing Coach and verv, clients per Vadim 2026-10-07). With no client from the vertical in the row, the caption stops at "since 2016." Alt text is the client's name. The waiver for a vertical ends when its first approved case lands. The other G-I checks (use-case file, demand, 5 facts, 60% rule) still apply. Record `G-I: standing FX waiver 2026-09-27` in `gate-reports.md`.
 
@@ -245,8 +245,10 @@ for every FX use-case landing:
   Encryption ("Data is encrypted in transit and at rest.") · Model training. The trust-FAQ sentence
   then ends with "Privacy contact: privacy@3dlook.me". The procurement address `legal@3dlook.me` stays
   in the footer.
-- **One line per price tier.** "Starter. $1,000 a month for up to 500 scans." · "Pro. $1,500 a month
-  for up to 1,000 scans, adding 3D Body Progress tracking and 3D Goal Visualization." · "Both include
+- **One line per price tier, in `/pricing/` wording** (terminology guardrails §1.12-1.13, synced
+  2026-11-30; the unit was "up to 500 scans" until then). "Starter. $1,000 a month for 500 API
+  requests." · "Pro. $1,500 a month for 1,000 API requests, adding 3D Body Progress tracking and 3D
+  Goal Visualization." · USD only, whatever the page's market. · "Both include
   guided implementation support, with no integration fee. Custom plans cover higher volumes." Re-read
   the live `/pricing/` before shipping.
 - **The pilot is a controlled comparison.** "A comparable cohort keeps the usual check-in flow. Where
@@ -369,11 +371,11 @@ third-party integration answer ends on what it depends on ("Fitness final" above
 `/structured-body-data-for-telehealth-digital-health-programs/` (its schema, not its 13-question length).
 
 **14. Price signal** — name the entry tier and link to `/pricing/` (FitXpress from $1,000/mo,
-Mobile Tailor from $499/mo as published on 2026-08-23 — re-check before shipping). On FitXpress pages
+Mobile Tailor from $499/mo, both re-read live on 2026-11-30 — re-check on the day of writing, §1.12). On FitXpress pages
 the pilot block lists each tier on its own line and closes with "Custom plans cover higher volumes."
 ("Fitness final" above). FitXpress pages also say **"no integration fee"** (Vadim, 2026-09-30: true, and an advantage over competitors). No
-public trial: the action is always "Book a demo" (Vadim, 2026-09-27). Never the internal per-request
-rates from `pricing.md`.
+public trial: the action is always "Book a demo" (Vadim, 2026-09-27). USD only, in `/pricing/` wording.
+Never a rate from `pricing.md` that the live `/pricing/` does not carry.
 
 **15. Primary action + form** — one action, in the site's own language ("Book a demo" / "Talk to
 sales" / "Start a trial"), visible without scrolling and repeated at the end. Minimal fields, visible
@@ -463,6 +465,8 @@ principle #11. Medical, clinical or regulatory framing goes to Whitney before it
    IEEE appears only in the two approved sentences from `proof-points.md`, and never as a standalone
    logo in a recognition strip (terminology guardrail §2.11). Outputs are "80+ body measurements";
    BMI and BMR are calculated metrics and body composition is an estimate (§2.13).
+   US spelling on every page, UK, EU and Australian ones included; a regulator's words keep their
+   spelling only inside quotation marks, its name always does (§1.11, synced 2026-11-30).
    Name the vertical's actor: "the pharmacy", "the clinic", "the employer", "the insurer". A vertical
    page always knows who acts, so a generic "organization" is a miss here (§2.14, synced 2026-09-28).
 6. **Scope accuracy, never brag about it.** Every figure carries its reference and its limit, and the
@@ -488,7 +492,7 @@ principle #11. Medical, clinical or regulatory framing goes to Whitney before it
     1,000 words, every acronym expanded, no "vs" in headings, a named subject in every sentence, and a
     deduplication read across blocks.
 15. **Fact-check** every figure, customer name, framework and price against the sources before
-    handover, and write `fact-sheet.md` for the blind judge as you go.
+    handover (a price against the live `/pricing/`, opened the same day, date in `fact-sheet.md`), and write `fact-sheet.md` for the blind judge as you go.
 
 ---
 
@@ -558,7 +562,8 @@ their own URL and are never a copy of the vertical page.
 - [ ] 2+ cases from this vertical with numbers from `case-studies/`
 - [ ] Every figure traced to `proof-points.md` and identical everywhere it appears
 - [ ] Data-handling lines worded from `compliance.md`, plus the trust-FAQ link
-- [ ] Price signal ("no integration fee" on FitXpress) plus a link to `/pricing/`; no public trial, no internal rates, no MT ARRs
+- [ ] Price signal ("no integration fee" on FitXpress) plus a link to `/pricing/`; USD, matching the live `/pricing/` word for word that day; no converted figure, no public trial, no internal rates, no MT ARRs
+- [ ] US spelling throughout, quotations and proper names excepted (detector `british_spelling`)
 - [ ] Vertical FAQ narrow, plus FAQPage schema that validates
 - [ ] Links up, sideways to two siblings, to the hub article, to conversion
 - [ ] One primary action; analytics events verified manually

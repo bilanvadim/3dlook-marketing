@@ -139,7 +139,7 @@ an earlier form.
 mistake buyers make", "what most teams misunderstand", "where teams get it wrong". Name the
 components of the issue instead of narrating what the reader is assumed to think.
 
-**Behaviour attributed to concepts** (`terminology-guardrails.md` §1.6) — "two properties do the
+**Behavior attributed to concepts** (`terminology-guardrails.md` §1.6) — "two properties do the
 heavy lifting", "the model wants", "the data knows". Too casual for a healthcare-enterprise register.
 Plain verbs: "matter", "apply", "determine".
 
@@ -161,6 +161,22 @@ anthropometric dimensions: circumferences, lengths, widths. BMI and BMR are calc
 composition values are estimates, and "body metrics" is the umbrella for several output types. The
 detector fails the two unambiguous shapes (`body_measurement_terms`); a looser swap of the two terms
 elsewhere is the editor's call.
+
+**British spelling** (`terminology-guardrails.md` §1.11, synced 2026-11-30) — US spelling in all
+3DLOOK English content, on every channel and in every market, UK, EU and Australian readers included:
+organization, authorization, anonymized, program, center, color, randomized. A page that mixes
+variants reads as careless, and mixing is what an assistant does when half its sources are British.
+Only a verbatim quotation inside quotation marks and a proper name keep the source's spelling. The
+detector fails the rest (`british_spelling`) and skips quotations, capitalized names, links and code.
+A paraphrase of UK guidance is our sentence. Do not add quotation marks to dodge the gate.
+
+**Prices** (`terminology-guardrails.md` §1.12 and §1.13, synced 2026-11-30) — our price appears only on
+product and use-case landings and on `/pricing/`. Articles, posts, DMs, decks and one-pagers link to
+`/pricing/` (*"Plans and request volumes are on the pricing page."*) and imply no price: no
+"affordable", no "low-cost", no cost set against a named alternative. The detector fails our product
+or plan in one sentence with a figure or a cheapness word (`published_price`, muted on `page`). A
+third-party price is a fact and passes. On a landing the price is in USD, copied from the live
+`/pricing/` that day; a pound or euro figure fails (`local_price`).
 
 **Corrective contrast** — corrective negation "X, not Y" and corrective "rather than" ("arrives as a
 report rather than a live data feed"). Both are judgment calls, not mechanical bans: they are licensed
@@ -288,7 +304,7 @@ Full before/after examples for each: the upstream skill's `references/patterns_e
 Stripping tells produces sterile copy, which is its own tell. The pass finishes only when these are
 true as well:
 
-- [ ] **Specific over abstract.** "15,500 scans a year across a distributed uniform programme" beats
+- [ ] **Specific over abstract.** "15,500 scans a year across a distributed uniform program" beats
       "significant deployment experience".
 - [ ] **Varied rhythm.** Short sentences next to long ones, deliberately.
 - [ ] **An opinion exists.** Not just facts arranged in order — a position on what teams should

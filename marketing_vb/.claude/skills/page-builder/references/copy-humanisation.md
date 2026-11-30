@@ -93,13 +93,15 @@ Asselya's word-level rules. Grep the page for each of these:
 | "so" (introducing a benefit) | reducing…, helping to reduce…, which can reduce… |
 | "positioned as" (product, intended use, regulatory status) | state the boundary directly: "FitXpress is not a medical device" |
 | "what trips people up", "the mistake buyers make", "what most teams misunderstand" | name the components of the issue |
-| "do the heavy lifting" and other behaviour attributed to concepts | "matter", "apply", "determine" |
+| "do the heavy lifting" and other behavior attributed to concepts | "matter", "apply", "determine" |
 | corrective negation "X, not Y" | lead with the recommended approach and its purpose |
 | corrective "rather than" ("a report rather than a live feed") | state the characteristic, then the limitation in its own sentence |
 | "Body Mass Index (BMI)" | "BMI" — commonly known, never expanded |
 | "IEEE-certified", "recognized / validated / backed by IEEE", "IEEE Grand Challenge", "member of IEEE standards", a standalone IEEE logo in a trust strip | the two approved sentences in `proof-points.md`, verbatim (§2.11) |
 | "80+ body metrics"; BMI, BMR or body composition called body measurements | "80+ body measurements"; BMI and BMR are calculated metrics; body composition is an estimate (§2.13) |
 | generic "organization" where the actor is known, or as a formal swap for "company" / "customer" in product, sales or implementation copy | the specific actor: company, customer, provider, clinic, pharmacy, employer, program, operator, care team, research sponsor, public institution. "Organization" only for a mixed or unknown entity type, or institution-level governance, policy or legal responsibility (§2.14) |
+| British spelling, whatever the page's market: organisation, authorisation, anonymised, programme, centre, labelled | US spelling (§1.11, synced 2026-11-30). Quotations inside quotation marks and proper names keep the source's |
+| a price in pounds, euros or any converted figure; a price that differs from the live `/pricing/` | USD, copied from `/pricing/` on the day of writing, in its wording: "$1,000 a month for 500 API requests" (§1.12). A new figure needs Vadim |
 | "hub", "cluster", "pillar", "bridge", "supporting content" as a page-role label in a heading, anchor or sentence | the concrete topic, question, workflow or decision; "Content Hub" as the visible site section stays (§1.10) |
 
 Five construction rules on the same page, from Part 1 of the guardrails:
@@ -113,7 +115,7 @@ Five construction rules on the same page, from Part 1 of the guardrails:
   to what is being compared"*; prefer *"the historical records required depend on the type of
   comparison"*.
 - **No presumed audience reaction.** Define the issue and name its components.
-- **No behaviour attributed to concepts.** Two properties *matter*; they do not *do the heavy lifting*.
+- **No behavior attributed to concepts.** Two properties *matter*; they do not *do the heavy lifting*.
 - **Anchor every citation.** Links go on the meaningful phrase, and third-party sources are
   high-quality neutral sites. No vendor blogs, ours or a competitor's.
 
@@ -219,7 +221,7 @@ API" either.
 Stripping tells produces sterile copy, which is its own tell. The pass finishes only when these are
 also true:
 
-- [ ] **Specific over abstract.** "15,500 scans a year across a distributed uniform programme" beats
+- [ ] **Specific over abstract.** "15,500 scans a year across a distributed uniform program" beats
       "significant deployment experience".
 - [ ] **Varied rhythm.** Short sentences next to long ones, on purpose.
 - [ ] **The buyer's own words**, from the use-case file, `audience.md` and real calls — not internal

@@ -32,7 +32,7 @@
 - **Что делает:** verified BMI / body composition / measurements для compliance, retention, eligibility screening
 - **Ценность:** anti-fraud (AI Smart Scales detects mismatch), engagement (3D goal visualization, side-by-side progress), workflow efficiency
 - **Live customers:** UK Meds (online pharmacy BMI verification), Yazen (weight loss, 34K сканов/год), Healthyr (patient profile)
-- **Pricing tiers:** $1K / 500 req, $1.5K / 1K req, $3.1K / 2.5K req, $5K / 5K req, $7.5K / 10K req, $10K / 20K req. Триала без контракта нет: демо-звонок → демо-страница → контракт → первый месяц бесплатно на интеграцию и тесты → план. Слово «free trial» не используем. Публично путь описывать можно, но без цифр: sales держит длительность и количество сканов гибкими, внутренние цифры только в `pricing.md` (Вадим, 2026-10-14).
+- **Pricing tiers** (internal table; published prices appear only on landings and `/pricing/`, §6)**:** $1K / 500 req, $1.5K / 1K req, $3.1K / 2.5K req, $5K / 5K req, $7.5K / 10K req, $10K / 20K req. Триала без контракта нет: демо-звонок → демо-страница → контракт → первый месяц бесплатно на интеграцию и тесты → план. Слово «free trial» не используем. Публично путь описывать можно, но без цифр: sales держит длительность и количество сканов гибкими, внутренние цифры только в `pricing.md` (Вадим, 2026-10-14).
 
 ### Product 2: Mobile Tailor (Apparel & Uniforms)
 - **Целевые рынки:** made-to-measure apparel, on-demand manufacturing, uniform companies (PPE, medical, public safety), bridal/formalwear, custom alterations
@@ -130,7 +130,7 @@
 
 ## 6. Tone of Voice
 
-> **Канонические источники (читать перед любой задачей на письмо):** `about-me.md` (корень репо) — голос и claims discipline FitXpress; `audience.md` — для кого пишем: 7 health-сегментов, hook и «what NOT to say»; **`brand-assets/content-strategy/terminology-guardrails.md`** — выбор слов и построение фразы, офлайн-копия Doc Ассель (synced 2026-09-28), действует на ВЕСЬ корпоративный контент, канальных исключений нет. При конфликте: `about-me.md` выигрывает по голосу и claims discipline, `terminology-guardrails.md` — по словам и построению фразы, фактура (числа, кейсы) всегда из `brand-assets/product-info/`. **История синков и переопределений правил — `docs/language-guardrails.md`.**
+> **Канонические источники (читать перед любой задачей на письмо):** `about-me.md` (корень репо) — голос и claims discipline FitXpress; `audience.md` — для кого пишем: 7 health-сегментов, hook и «what NOT to say»; **`brand-assets/content-strategy/terminology-guardrails.md`** — выбор слов и построение фразы, офлайн-копия Doc Ассель (synced 2026-11-30), действует на ВЕСЬ корпоративный контент, канальных исключений нет. При конфликте: `about-me.md` выигрывает по голосу и claims discipline, `terminology-guardrails.md` — по словам и построению фразы, фактура (числа, кейсы) всегда из `brand-assets/product-info/`. **История синков и переопределений правил — `docs/language-guardrails.md`.**
 
 **Что мы:**
 - Экспертные, опираемся на данные (96-97% accuracy, ±3.5%, 45 sec, 80+ measurements) — формулировки точности дословно из `brand-assets/product-info/accuracy-formulations.md`, не пересобранные из чисел
@@ -164,7 +164,7 @@
 
 > **Операционный источник для агента — сгенерированная карточка** `brand-assets/style-guides/hard-bans-card.md` (`scripts/bans-card.py` рендерит её из паттернов детектора, `--check` падает с exit 1 при расхождении). Таблица ниже — резюме для человека и может отстать. Гейты: `scripts/article_lint.py`, `scripts/post-lint.py`, `scripts/outbound_pack.py check-messages`.
 
-**Language guardrails — hard bans (`terminology-guardrails.md`, Doc Ассель, синк 2026-09-14):**
+**Language guardrails — hard bans (`terminology-guardrails.md`, Doc Ассель, синк 2026-09-14, re-synced 2026-11-30):**
 
 | Запрещено | Чем заменить |
 |---|---|
@@ -181,6 +181,9 @@
 | поведение/чувства, приписанные понятиям: «two properties do the heavy lifting» | «two properties matter» |
 | **IEEE:** `IEEE-certified` / `-recognized` / `-validated` / `-backed`, `certified / recognized by IEEE`, `IEEE Grand Challenge`, `member of IEEE standards`, логотип IEEE отдельно в полосе наград/сертификаций (синк 2026-09-14) | только две утверждённые фразы, дословно (они же строки `proof-points.md`): «Winner, 2019 Retail Digital Transformation Grand Challenge, run by the 3D Retail Coalition with Kalypso and IEEE.» · «Participant in the IEEE 3D Body Processing working group, which is developing standards for mobile body scanning.» |
 | `80+ body metrics`; BMI / BMR / body composition как «body measurements» (синк 2026-09-14) | `80+ body measurements`; body measurements = обхваты, длины, ширины; BMI и BMR = calculated metrics; body composition = estimates; body metrics = зонтичный термин |
+| **British spelling** in our own text, any channel and any market, UK / EU / Australia included (§1.11, synced 2026-11-30) | US spelling: organization, authorization, anonymized, program, center, color, randomized. Only text inside quotation marks and proper names keep the source's spelling |
+| **our price, stated or implied** ("affordable", "low-cost", cost compared with a named alternative), in articles, posts, outbound, decks, one-pagers (§1.13, synced 2026-11-30) | link to `/pricing/`: «Plans and request volumes are on the pricing page.» Prices live only on product / use-case landings and on `/pricing/` |
+| a price on a page in any currency but USD, or one not on the live `/pricing/` (§1.12, synced 2026-11-30) | USD, copied from `/pricing/` on the day of writing, in its wording («$1,000 a month for 500 API requests»). A converted figure needs Vadim's decision |
 | corrective negation «X, not Y» и corrective «rather than» | сначала рекомендуемый подход, ограничение — отдельной фразой. **Исключение (Doc §1.8):** продуктовая, клиническая, юридическая или регуляторная граница, один раз — например «HIPAA is a regulatory framework, not a certification» (trust-FAQ, 2026-09-18) |
 
 Судейские (не механические): `we / our` — только когда речь о claim of ownership; `you` — на лендингах и в практических блоках, не в нейтрально-образовательных; **`buyer`** — только про закупку, критерии выбора, оценку вендора, **`customer`** — только про действующий договор, ответственность за деплой или юридическую роль (GDPR controller), иначе называй актора: program, provider, clinic, employer, operator, procurement team, decision-maker, person being screened; **`organization`** (§2.14, synced 2026-09-28) — only as an umbrella when the entity type is unknown, mixed or broader than a commercial company, or for institution-level governance, policy or legal responsibility; never as a detached swap for "company" or "customer" in product, sales or implementation copy, and never when the actor is known (use company, customer, provider, clinic, pharmacy, employer, program, operator, care team, research sponsor, public institution); **ярлыки контент-плана** (bridge, hub, pillar, cluster, supporting content) не идут в заголовки, анкоры и текст — называй тему, вопрос или решение (исключение: устоявшийся отраслевой термин или видимая фича сайта, например Content Hub; детектор отдаёт их soft-категорией `cluster_labels`).
@@ -363,7 +366,7 @@ top_issue: [1 sentence] | none
 4. **Тон 2026** (measured, hedged, stats-first, workflow-framed), не индустриальный тон статей 2024 года.
 5. **`editorial-guardrails.md`, 11 принципов, от начала до конца.** Жёстче всего: #1 substantiation, #2 одно число везде одинаково, #3 reserved words без доказательства нельзя, #4 никаких голых «>X%», #6 medical framing («FitXpress is not a medical device.»). Отступление выносится в Open Items, молча не правится.
 6. **Phase 0: тема сверяется с `brand-assets/content-strategy/content-plan.md` ДО всего остального** (FitXpress health). Дальше идёт только `Create net-new` без условия в Recommendations; условие (`Condition: …`) или `Create if validated` → вопрос Вадиму; `published`, все `Refresh / …`, `Merge (301)`, `Section-first`, `Review / decide`, `Review + publish draft`, `Create net-new tool` (калькулятор, делает разработчик) и lead magnet → рекомендация и STOP (лист v3.0, 15 значений, легенда в шапке плана). Темы без строки в плане → STOP и вопрос. Перед тем как верить приоритету, проверь дату `Last synced from source:`; таблица выигрывает по приоритету и action type, репо — по тому, что опубликовано.
-7. **`terminology-guardrails.md` отдельным проходом.** Писатель держит в голове hard bans, полный проход делает редактор (`seo-editor` Pass 4 + Pass 3c, `social-editor` Pass 2b, `page-builder` Layer 2).
+7. **`terminology-guardrails.md` отдельным проходом** (since 2026-11-30 it includes US spelling §1.11 and no prices in articles §1.13)**.** Писатель держит в голове hard bans, полный проход делает редактор (`seo-editor` Pass 4 + Pass 3c, `social-editor` Pass 2b, `page-builder` Layer 2).
 
 **Founder voice:** статьи за подписью Katerina Galich (CEO) — только thought leadership, личные эксперименты, стратегический комментарий, рефлексии после конференций. Бриф неоднозначен → спроси Вадима.
 

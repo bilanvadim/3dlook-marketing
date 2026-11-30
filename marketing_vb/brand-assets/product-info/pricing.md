@@ -14,8 +14,8 @@
 Custom pricing available above 20K/mo.
 
 **No integration fee** (Vadim, 2026-09-30). Public: say it on pages, in outbound and in posts. It is an
-advantage over competitors. Page wording: "Plans start at $1,000 a month for up to 500 scans, with no
-integration fee."
+advantage over competitors. Page wording: "Plans start at $1,000 a month for 500 API requests, with no
+integration fee." (unit corrected 2026-11-30 from the live `/pricing/`; it was "up to 500 scans")
 **Wrist Measurement has no integration fee either** (Vadim, 2026-10-22), so the homepage chip «No integration fee» covers both API products; Mobile Tailor needs no integration at all (SaaS dashboard, scan link or widget).
 
 ## How a customer starts (no self-serve trial)
@@ -41,11 +41,18 @@ path (demo call → hands-on demo access → free first month after signing → 
 
 ## How agents should use pricing in messaging
 
+> **Written content, since 2026-11-30** (`terminology-guardrails.md` §1.12-1.13, Asselya's Doc): prices
+> appear only on product and use-case landings and on `/pricing/`, in USD, copied from the live
+> `/pricing/` on the day of writing. This file is **not** a price source for published text. Articles,
+> posts, outbound, decks and one-pagers state no price and imply none ("affordable", "low-cost", a cost
+> comparison with a named alternative). They link to `/pricing/` or take the question to the call.
+> The range hint and the exact tier price that used to be listed here are for sales conversations only.
+
 - **Don't lead with price** in cold outbound. Lead with outcome / business case.
-- **Use range hint** if budget is the conversation: "Pricing scales from ~$1K to ~$10K/month depending on volume."
+- **Range hint, on a sales call only**, if budget is the conversation: "Pricing scales from ~$1K to ~$10K/month depending on volume."
 - **Never offer a "free trial" in outbound** (message-sequencer rule 5; `outbound_pack.py` blocks the phrase).
   The ask is a demo call. Demo access and the free first month come after it, from sales.
-- **If buyer asks specific tier price** — give the exact number from the table above.
+- **If a prospect asks for a specific tier price:** in writing, link to `/pricing/`. On a call, sales gives the exact number from the table above.
 
 ## Mobile Tailor pricing
 

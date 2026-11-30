@@ -118,6 +118,11 @@ Grade harshly. Partial credit per axis, with the lost points attributable.
       logo in an award, certification or recognition strip (terminology guardrail §2.11)
 - [ ] "80+ body metrics" in place of the approved "80+ body measurements", or BMI, BMR or body
       composition described as body measurements (terminology guardrail §2.13)
+- [ ] British spelling in our own prose on a page for any market, outside quotation marks and proper
+      names (terminology guardrail §1.11). US spelling on a UK, EU or Australian page is the house
+      rule and costs no points
+- [ ] A price that is not on the live `/pricing/`, is not in USD, or is converted (terminology
+      guardrail §1.12). USD on a UK page is the house rule and costs no points
 - [ ] Medical framing other than the direct "FitXpress is not a medical device", any use of
       "positioned as" for a product or regulatory statement (terminology guardrail §2.10), or a claim
       that a regulatory framework "does not apply" (guardrail #6)

@@ -35,7 +35,7 @@ Framing phrases: *"accurate enough for which decision?", "compare by role, not b
 ## Words and phrases we NEVER use
 - **Hype:** revolutionary, game-changing, transforming everything, AI-powered future, unlocking limitless possibilities, seamless/effortless magic, cutting-edge. Avoid "best-in-class" unless a specific benchmarked figure backs it — and even then, prefer the number.
 - **Competitor names as targets.** Compare by method or role, never "vs [named competitor]."
-- **Pricing.** Never state or imply prices.
+- **Pricing.** Never state or imply prices in articles, posts, outbound, decks or one-pagers ("affordable", "low-cost", a cost comparison with a named alternative). Link to `/pricing/` instead. Product and use-case landings are the exception: USD only, in `/pricing/` wording (amended 2026-11-30, `terminology-guardrails.md` §1.12-1.13).
 - **Diagnostic / medical language** (see claims discipline).
 
 ## Claims discipline — hard rules

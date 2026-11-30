@@ -61,7 +61,7 @@ product confirms more (Real-Time Pose Validation "gives pose and framing guidanc
 "Processing status and timestamps"); the platform, not FitXpress, links each scan ID to its user; the
 white-label boundary (the capture layer stays fixed); five data lines including encryption, then the
 privacy contact; one line per price tier and "Custom plans cover higher volumes."; a pilot against a
-comparison cohort, randomised where practical, with an evaluate step before rollout; "See a sample record
+comparison cohort, randomized where practical, with an evaluate step before rollout; "See a sample record
 in the demo"; the comparison as cards on mobile; the vertical's own client logos first in the logo row.
 
 **The schema benchmark:** `/structured-body-data-for-telehealth-digital-health-programs/` (July 2026)
@@ -103,6 +103,9 @@ IEEE only in the two approved sentences from `proof-points.md`, with no standalo
 or certification strip, and "80+ body measurements", never "80+ body metrics" (terminology guardrails
 §2.11 and §2.13, synced 2026-09-14);
 `DESIGN.md` decides every token; a price signal and a link to `/pricing/` on every commercial page
-(FitXpress: from $1,000/mo, no integration fee, no public trial).
+(FitXpress: from $1,000/mo, no integration fee, no public trial), in USD and in the wording of the live `/pricing/` read on
+the day of writing ("$1,000 a month for 500 API requests"), never a converted or local-currency figure; US spelling on
+every page, UK, EU and Australian ones included, with quotations and proper names as the only exception (terminology
+guardrails §1.11-1.13, synced 2026-11-30).
 
 **Forms and tracking on FitXpress pages (Vadim, 2026-09-29).** Articles bring the traffic and link to their vertical's landing; the landing converts. Every FX page embeds one shared HubSpot form `FX | LP | Demo` (anchor `#demo`), and GTM fills the hidden `fx_vertical` from the page path. No per-page forms. Hub articles link to the landing above 30% depth and from "Book a demo" to `…/#demo`; GA4 tracks that hop as `article_cta_click`. Spec: `workspace/research/seo-fitxpress-2026-09/2026-09-27-tz-tracking-hubspot-ga4.md`.

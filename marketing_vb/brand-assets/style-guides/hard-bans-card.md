@@ -3,21 +3,18 @@
 # Hard bans, the whole list, one screen
 
 Every rule here is **mechanically enforced** by
-`brand-assets/style-guides/scripts/detect-ai-tells.py`, so a hit is a fix regardless of
-density and regardless of how good the sentence is otherwise. Run the gate, do not
-trust memory:
+`brand-assets/style-guides/scripts/detect-ai-tells.py`: a hit is a fix at any density.
+Run the gate, do not trust memory:
 
 ```
 python3 scripts/article_lint.py <your-file>.md
 ```
 
-This card is generated from the detector's own pattern tables. It cannot drift from
-what is enforced, which is the point: read it instead of `ai-tells-sweep.md` (18 KB) and
-`terminology-guardrails.md` (16 KB). Those two stay canonical for the **judgment** rows
-no regex can decide (corrective negation, corrective "rather than", `we/our`, `you`,
-vendor blogs as citations) and for the reasoning behind each rule.
+Generated from the detector's own pattern tables, so it cannot drift from what is
+enforced. Read it instead of `ai-tells-sweep.md` and `terminology-guardrails.md`, which
+stay canonical for the **judgment** rows and the reasoning behind each rule.
 
-**14 hard categories, 93 patterns.**
+**17 hard categories, 113 patterns.**
 
 ### banned_words
 
@@ -65,7 +62,7 @@ Telling the audience what it thinks or gets wrong: "what trips people up", "the 
 
 ### anthropomorphism
 
-Behaviour or feeling attributed to a concept: "two properties do the heavy lifting".
+Behavior or feeling attributed to a concept: "two properties do the heavy lifting".
 
 **Instead:** "two properties matter". Plain verbs.
 
@@ -80,6 +77,24 @@ IEEE wording the terminology Doc retires after IEEE raised it with 3DLOOK: `IEEE
 `80+ body metrics` (the approved claim is `80+ body measurements`), and BMI, BMR or body composition listed as body measurements.
 
 **Instead:** body measurements = circumferences, lengths, widths; BMI and BMR = calculated metrics; body composition = estimates; body metrics = the umbrella.
+
+### british_spelling
+
+British spelling, any channel, any market: `organisation`, `programme`, `centre`, `anonymised`.
+
+**Instead:** US spelling. Only text in quotation marks and proper names keep the source's.
+
+### published_price
+
+Our price, stated or implied (`affordable`, `low-cost`, cheaper than X), off a landing.
+
+**Instead:** "Plans and request volumes are on the pricing page."
+
+### local_price
+
+A price of ours on a page in any currency but USD.
+
+**Instead:** USD, copied from the live /pricing/.
 
 ### reserved_words
 
@@ -109,19 +124,17 @@ Literal terms: `diagnose`
 
 ### Channel differences
 
-- `article`: mutes outbound_cliches
-- `post`: mutes outbound_cliches, filler_phrases
-- `dm`: mutes title_case, bold_overuse, shallow_participles, challenges_template, slogan_ending, bare_percentage
-- `page`: mutes outbound_cliches
+- `article`: mutes outbound_cliches, local_price
+- `post`: mutes outbound_cliches, filler_phrases, local_price
+- `dm`: mutes title_case, bold_overuse, shallow_participles, challenges_template, slogan_ending, bare_percentage, local_price
+- `page`: mutes outbound_cliches, published_price
 - `any`: mutes nothing
 
 ### The judgment rows this card does NOT cover
 
-A regex cannot tell a real product boundary from a slight, so these stay human:
-corrective negation (`X, not Y`), corrective `rather than`, `we / our` beyond a claim of
-ownership, `you` in neutral educational prose, `buyer` / `customer` as an audience label,
-content-plan labels (hub, cluster, bridge) in headings, an IEEE logo in an award strip, a
-vendor blog used as a citation, and a compressed relationship where `depends on` or
-`varies by` is meant. The editor owns these. See
-`brand-assets/content-strategy/terminology-guardrails.md` Part 3, rows not marked `auto`.
+Corrective negation (`X, not Y`), corrective `rather than`, `we / our` beyond a claim of
+ownership, `you` in neutral prose, `buyer` / `customer` as an audience label, content-plan
+labels (hub, cluster, bridge) in headings, an IEEE logo in an award strip, a vendor blog as
+a citation, a compressed relationship. The editor owns these:
+`terminology-guardrails.md` Part 3, rows not marked `auto`.
 
