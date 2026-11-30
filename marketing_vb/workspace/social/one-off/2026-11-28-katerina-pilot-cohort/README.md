@@ -5,7 +5,8 @@ Slack DM on 2026-11-28 (D0CC6GESJ90, announced in ts 1795877553.517059, text in 
 Vadim (11-30): «подивись що там гліб нового писав в слак і візьми в роботи якщо щось є».
 
 Status: text sent to Hlib on 2026-11-30 (Vadim «глібу тільки пост відправ»): DM ts 1796028422.797319 (ru review +
-final text in a code block). The video has NOT been sent to Hlib; it is in Vadim's Telegram (msg 6867, text 6868).
+final text in a code block). The sound video followed the same day (Vadim «так»): F0CMYD3HV1Q, ts 1796030006.775219, video/mp4.
+Both went to Vadim's Telegram first (video 6867, text 6868).
 Hlib publishes from the profile owner's account.
 
 ## Files
