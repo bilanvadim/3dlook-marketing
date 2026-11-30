@@ -30,3 +30,9 @@
 - 2026-10-16, v2 judged three times by fresh blind subagents: 71 / 71 / 71 (gate 85 not taken; hard fail
   left = logo placeholder). Final fixes applied after round 3 without rescoring. `TODO.md` lists the three
   blockers (pricing unit, API weight limit, Smart Scales beta).
+- 2026-11-30, the Trello HTML is byte-identical to page-v2-2026-10-16.html. The design came back for approval; review
+  sent to Vadim only, the design is not ready for dev. Open until Nika confirms: the shorter H1.
+- 2026-11-30, Vadim: all figures, in images and text, go to US units; accuracy data stays metric.
+  `page-us-units-2026-11-30.html` = v2 with units and dates only (no copy edits); mock 262.4 → 223.5 lb,
+  waist 51.8 → 46.5 in, 8.1 kg → 17.9 lb. Per-screen list for the designer: `us-units-2026-11-30.md`.
+  Mock height 5 ft 6 in, so BMI 36.1. Not yet in Trello.
