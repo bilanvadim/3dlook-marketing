@@ -4,7 +4,9 @@ Hlib Hlazovyi wrote a LinkedIn post for Katerina Galich (`linkedin-katerina`, CE
 Slack DM on 2026-11-28 (D0CC6GESJ90, announced in ts 1795877553.517059, text in ts 1795877660.009299), with no image.
 Vadim (11-30): «подивись що там гліб нового писав в слак і візьми в роботи якщо щось є».
 
-Status: draft, with Vadim for review. Nothing has been sent to Hlib yet.
+Status: text sent to Hlib on 2026-11-30 (Vadim «глібу тільки пост відправ»): DM ts 1796028422.797319 (ru review +
+final text in a code block). The video has NOT been sent to Hlib; it is in Vadim's Telegram (msg 6867, text 6868).
+Hlib publishes from the profile owner's account.
 
 ## Files
 
