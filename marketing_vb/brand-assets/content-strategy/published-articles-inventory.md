@@ -1,5 +1,6 @@
 # Published Articles Inventory — 3DLOOK Content Hub
 
+> Update 2026-12-01: +2 net-new, `mobile-body-scanning-software-wellness-apps/` (post 45690) and `what-is-a-biometric-screening/` (post 45726); `body-fat-percentage/` now 301s to `body-fat-percentage-men-women-ai-3d-scanning-goals/`. The totals below were not recounted.
 > Last updated: 2026-09-21 (+1 net-new: row 15, the occupational-health intake comparison; canonical-defect status)
 > Source: `https://3dlook.ai/post-sitemap.xml` (Yoast SEO — authoritative)
 > Total: **157 published articles** (155 in the 2026-08-18 sitemap snapshot, +1 published 2026-08-21 and registered by hand before the next sitemap pull). The 2026-08-24 `online-pharmacy-bmi-verification` rewrite and the 2026-08-28 `glp-1-market` hub refresh **do not change the count** — both were republished at their existing URLs. **+1 net-new on 2026-09-04** — `remote-body-measurement-online-fitness-coaching` (Hub #4, Digital Coaching cluster), live-verified 2026-09-10, which takes the count from 156 to 157. **+2 net-new on 2026-09-14/16** — the Wellness Platforms hub `ai-body-data-wellness-platforms` and the trust FAQ `fitxpress-data-privacy-security-regulatory-faq`; the Bariatrics hub was republished in place 2026-09-15 and does not change the count. **Recount 2026-09-17 against the live sitemap: 160** — `post-sitemap.xml` lists 158 posts, and two live posts are missing from it because their canonical tag points at `glp-1-market` (coaching 09-04, Wellness hub 09-14; see the 2026-09-17 note below). 158 + 2 = 160, one more than the running tally, so the tally had drifted by one somewhere since 2026-08-18. Since the canonical fix on 09-17/18, `post-sitemap.xml` lists all 160 (re-checked 2026-09-21). **+1 net-new on 2026-09-21** — `manual-vs-digital-intake-occupational-health-screening` (Hub #11, comparison cluster), live-verified the same morning: **161**, and `post-sitemap.xml` lists 161.
@@ -123,7 +124,7 @@ Each working directory now carries a `FINAL-PUBLISHED.md` marker with the live U
 | 5 | AI in Telehealth | P0 hub + P1/P2 | ✅ Aug 7 | Patient Engagement (Aug 14), **Telehealth BMI verification — shipped Aug 24 as a section of the Pharmacy BMI article, not a page** | Hub refreshed & live Aug 7, 2026; BMI-verification row closed; remaining P1/P2 clusters pending |
 | 6 | GLP-1 Market | P0 hub + P1/P2 | ✅ **Hub refreshed Aug 28, 2026** | Pharmacy BMI (**rewritten Aug 24**), GLP-1 Compliance, Visual Progress, Weight Loss Industry, Weight Loss Clinic Tips, Body Scanning for Weight Loss, Beyond BMI, Body Composition Tools listicle (Aug 21) | Hub is current — P1/P2 cluster rows unblocked |
 | 7 | Insurance Underwriting | **P1 - published** (v2.0, was P0) | ✅ existing hub | — | Refresh only if insurance becomes an active campaign. v2.0 corrected the hub's page to `mobile-body-scanning-insurance-underwriting` (v1.0 listed the pharmacy article) |
-| 8 | Wellness Platforms | P0 | ✅ **New hub Sep 14, 2026** (`ai-body-data-wellness-platforms`), canonical fixed 09-17 but not indexed yet on 09-21 (awaiting recrawl); Wellness Rewards (Mar 30) stays the employer/insurer sub-hub | — | **P0** supporting listicle not published (Top Mobile Body Scanning Software, pencilled Oct 2026) — the only open P0 in the plan |
+| 8 | Wellness Platforms | P0 | ✅ **New hub Sep 14, 2026** (`ai-body-data-wellness-platforms`), canonical fixed 09-17 but not indexed yet on 09-21 (awaiting recrawl); Wellness Rewards (Mar 30) stays the employer/insurer sub-hub | — | ✅ **P0** supporting listicle live Dec 1, 2026 (`mobile-body-scanning-software-wellness-apps`); Biometric Screening (P1) live (`what-is-a-biometric-screening`) |
 | 9 | Bariatric | P0 | ✅ **Refreshed & republished Sep 15, 2026** (re-dated; Jun 5 original, Jul 27 expansion) | — | Refresh closed. 5 P1 cluster articles not published |
 | 10 | Clinical Trials | P0 | ✅ Jul 17 | — | 4 P1 supporting articles not published |
 | 11 | Occupational Health | P0 | ✅ Jul 10 | **Manual vs Digital Intake comparison (Sep 21, 2026)** | Return-to-work supporting article (P1 since v2.0) not started |
@@ -190,8 +191,8 @@ Each working directory now carries a `FINAL-PUBLISHED.md` marker with the live U
 ### Body Composition / Health Education
 - `visible-abs-myths-measurable-outcomes-ai-driven-3d-body-scanning/` — **Visible Abs: Myths & Measurable Outcomes** — Jan 2026
 - `body-composition-activities-exercises-training-aesthetics-future-mobile-progress-tracking/` — **Body Composition: Activities, Exercises, Training** — Mar 2026
-- `body-fat-percentage-men-women-ai-3d-scanning-goals/` — **Body Fat Percentage: Men & Women** — Feb 2026
-- `body-fat-percentage/` — **Body Fat Percentage** — pre-2026
+- `body-fat-percentage-men-women-ai-3d-scanning-goals/` — **What Different Body Fat Percentages Look Like** — Feb 2026, refreshed Nov 29, 2026 (restored Dec 1, 2026)
+- `body-fat-percentage/` — **301** to the article above since Nov 28, 2026 (restored Dec 1, 2026); post 42444 is a draft
 - `how-to-measure-body-composition/` — **How to Measure Body Composition** — Jul 2025
 - `lean-body-mass-vs-muscle-mass/` — **Lean Body Mass vs Muscle Mass** — Aug 2025
 - `skinny-fat-body-type/` — **Skinny Fat Body Type** — Sep 2025
@@ -462,7 +463,7 @@ Main Health Hub (ai-body-data-health-hub) — Jul 24, 2026
 
 | Article | Hub | Action |
 |---------|-----|--------|
-| Top Mobile Body Scanning Software for Wellness Apps | #8 Wellness | Create net-new listicle — not started; **pencilled October 2026**. Angle is "what wellness apps should look for," not "top software in general" |
+| ~~Top Mobile Body Scanning Software for Wellness Apps~~ ✅ | #8 Wellness | **DONE Dec 1, 2026** — `mobile-body-scanning-software-wellness-apps/` |
 | ~~Data, Privacy, Security & Regulatory FAQ~~ ✅ | #3 Trust Assets | **DONE Sep 16, 2026** — `fitxpress-data-privacy-security-regulatory-faq/`, indexed |
 | ~~Bariatric hub refresh~~ ✅ | #9 Bariatric | **DONE Sep 15, 2026** — republished in place, re-dated |
 | ~~Wellness Platforms hub~~ ✅ | #8 Wellness | **DONE Sep 14, 2026** — `ai-body-data-wellness-platforms/` (canonical fixed 09-17, not indexed yet on 09-21) |
