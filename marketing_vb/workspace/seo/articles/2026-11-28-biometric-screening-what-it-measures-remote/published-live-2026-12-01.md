@@ -3,8 +3,8 @@ slug: what-is-a-biometric-screening
 title: "What Is a Biometric Screening? What It Measures and What a Phone Can Capture"
 status: published
 published_url: https://3dlook.ai/content-hub/what-is-a-biometric-screening/
-article_published_time: 2026-12-01T13:05:32+00:00
-article_modified_time: 2026-12-01T13:05:33+00:00
+article_published_time: 2026-12-01T16:42:36+00:00
+article_modified_time: 2026-12-01T16:42:37+00:00
 captured_from_live: 2026-12-01
 capture_method: "scripts/capture-live.py — curl of the live page, body converted to markdown; images, eBook CTA and author bio dropped"
 source_of_truth: live page

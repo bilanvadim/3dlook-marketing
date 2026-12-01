@@ -1,8 +1,11 @@
 ---
 slug: 2026-11-28-biometric-screening-what-it-measures-remote
 product: fitxpress
-status: ready_for_review
-rollback_note: "live 2026-11-29 (post 45713) and 2026-12-01 (post 45726), removed by both site rollbacks of 2026-12-01; republish with a new post"
+status: published
+published_url: https://3dlook.ai/content-hub/what-is-a-biometric-screening/
+published_date: 2026-12-01
+wp_post_id: 45712
+rollback_note: "live 2026-11-29 (post 45713) and 2026-12-01 (post 45726), removed by both site rollbacks of 2026-12-01; republished 2026-12-01 16:42 UTC with identical text"
 created: 2026-11-28
 generated_by: scripts/article_package.py (mechanics) + seo-publisher meta.md (judgment)
 source_final: "final.md (2214 prose words, lint PASS)"

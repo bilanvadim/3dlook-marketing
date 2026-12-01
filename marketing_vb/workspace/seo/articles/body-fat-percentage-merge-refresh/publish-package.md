@@ -1,9 +1,11 @@
 ---
 slug: body-fat-percentage-merge-refresh
 product: fitxpress
-status: ready_for_review
+status: published
+published_url: https://3dlook.ai/content-hub/body-fat-percentage-men-women-ai-3d-scanning-goals/
+published_date: 2026-11-29
 wp_post_id: 43434
-rollback_note: "refresh live 2026-11-29 and 2026-12-01, removed by both site rollbacks of 2026-12-01; redo the refresh, the 301 and the 3 relinks"
+rollback_note: "removed by both site rollbacks of 2026-12-01; refresh, 301 and 3 relinks redone 2026-12-01 with identical text"
 created: 2026-11-28
 generated_by: scripts/article_package.py (mechanics) + seo-publisher meta.md (judgment)
 source_final: "final.md (2389 prose words, lint PASS)"
