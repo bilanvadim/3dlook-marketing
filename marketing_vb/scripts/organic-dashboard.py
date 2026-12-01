@@ -45,7 +45,8 @@ SOURCES AND DEFINITIONS
     Inbound contact = created in the window with a first conversion, minus Mobile Tailor app forms
     (they are counted as MT sign-ups instead), careers and job seekers, the newsletter, 3DLOOK's own
     domains and outbound-sourced meetings. Work email = not a consumer domain.
-    Product of a work-email contact: the form (FX…/MT…/WM…), else the handraisers classifier
+    Product of a work-email contact: the form (FX…/MT…/WM…), for e-books the title (fixed 2026-12-01:
+    fashion e-books used to count as FitXpress), else the handraisers classifier
     (message text, company, domain, first page; overrides in ~/.hermes/handraisers-overrides.json),
     so the split matches hubspot-handraisers.py.
     MT self-serve sign-ups come from mt-selfserve-report.py (product_signed_up_in, sign-up date
@@ -541,7 +542,14 @@ MT_APP_FORM = re.compile(r"MTM|MT log in form|MT Trial Sign up|^\.(signup-form|l
 CAREERS = re.compile(r"career|^HR \|", re.I)
 NEWSLETTER = re.compile(r"newsletter|subscribe", re.I)
 FORM_FX = re.compile(r"^FX\b|FX Starter|FX Pricing|FX Pro\b|Telehealth & Weight Loss|Connected & Digital Fitness|"
-                     r"Health & Fitness LP|Downloadable content", re.I)
+                     r"Health & Fitness LP", re.I)
+# E-books: the title decides. Until 2026-12-01 every "Downloadable content" form counted as FitXpress, so
+# the fashion e-books (39 work-email contacts, Dec 2024 - Nov 2025) inflated the FX series. An e-book with
+# neither title below goes through the shared classifier, like the Contact us form.
+EBOOK_FX = re.compile(r"Next big leap in health|Digital Health Revolution|FX \| Ebook", re.I)
+EBOOK_MT = re.compile(r"Downloadable content.*(eGuide Returns|e-?commerce|Virtual try-?on|personali[sz]|AI advantage|"
+                      r"Black Friday|Burlington|fashion|retail)|(fashion|retail|e-?commerce|Virtual try-?on).*"
+                      r"Downloadable content", re.I)
 FORM_MT = re.compile(r"^MT\b|Pricing page \(Entreprise|Enterprise plan", re.I)
 FORM_WM = re.compile(r"^WM\b|\bWM Landing|wrist", re.I)
 WRIST_TEXT = re.compile(r"wrist|watch|bracelet", re.I)
@@ -589,7 +597,9 @@ def collect_hubspot(start: _dt.date, end: _dt.date) -> dict:
                 product = {"FX": "FitXpress", "MT": "Mobile Tailor"}[overrides[dom]]
             elif FORM_WM.search(form):
                 product = "Wrist Measurement"
-            elif FORM_FX.search(form):
+            elif EBOOK_MT.search(form):
+                product = "Mobile Tailor"
+            elif FORM_FX.search(form) or EBOOK_FX.search(form):
                 fx, mt = hr.lean(p)
                 product = "Mobile Tailor" if mt > fx else "FitXpress"
             elif FORM_MT.search(form):
@@ -1248,9 +1258,10 @@ ABOUT = [
                          "outbound. Work email = not a consumer domain (Gmail, Yahoo, Outlook …). Organic = HubSpot "
                          "original source Organic Search or AI Referrals."],
     ["Product of a contact", "Work-email contacts only. The form decides when it is product-specific (FX…, MT…, "
-                             "WM…). For the shared Contact us form, the popup, meetings and eBooks, the message "
-                             "text, company and email domain decide (the same rules as the hand-raisers KR), then "
-                             "the first page seen. Not assigned = no signal, spam or vendors."],
+                             "WM…). E-books: the title decides (health e-books = FitXpress, fashion and retail "
+                             "e-books = Mobile Tailor). For the shared Contact us form, the popup and meetings, the "
+                             "message text, company and email domain decide (the same rules as the hand-raisers KR), "
+                             "then the first page seen. Not assigned = no signal, spam or vendors."],
     ["MT self-serve sign-ups", "Mobile Tailor app accounts (self-serve and enterprise sign-up), test and internal "
                                "accounts excluded; the same definition as the “Mobile Tailor self-serve sign-ups” "
                                "sheet. Accounts the app created through its integration show HubSpot source "
