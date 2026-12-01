@@ -5,6 +5,7 @@ status: published
 published_url: https://3dlook.ai/content-hub/body-fat-percentage-men-women-ai-3d-scanning-goals/
 published_date: 2026-11-29
 wp_post_id: 43434
+restored: "2026-12-01: the refresh, the 301 and the 3 relinks were lost in the site rollback and redone with identical text"
 created: 2026-11-28
 generated_by: scripts/article_package.py (mechanics) + seo-publisher meta.md (judgment)
 source_final: "final.md (2389 prose words, lint PASS)"
