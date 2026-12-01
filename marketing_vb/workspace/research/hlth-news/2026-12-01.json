@@ -1,0 +1,98 @@
+{
+ "generated": "2026-12-01T05:40:13+00:00",
+ "items": [
+  {
+   "id": "6b5f5da3-d2ce-4070-a7bc-416aca39c6ef",
+   "title": "UNSW Partners With ANDHealth to Accelerate Digital Health Innovation and Commercialization",
+   "date": "2026-11-30",
+   "tags": [
+    "Investments and Partnerships",
+    "Association, Non Profit & Academia",
+    "Digital Medicine",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/unsw-partners-with-andhealth-to-accelerate-digital-health-innovation-and-commercialization"
+  },
+  {
+   "id": "e11e0ab5-6fd3-4b8c-bdbe-af21be2497d6",
+   "title": "Ant Group Launches Open-Weight Medical AI Models and Expands Digital Health Services",
+   "date": "2026-11-30",
+   "tags": [
+    "Telehealth / Virtual Care / Remote Patient Monitoring",
+    "Digital Medicine",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/ant-group-launches-open-weight-medical-ai-models-and-expands-digital-health-services"
+  },
+  {
+   "id": "dbea2fdb-c253-4595-b16a-ee2a023ef56a",
+   "title": "RMIT-Backed Lubdub Begins Clinical Trial of Wearable Heart Monitor",
+   "date": "2026-11-30",
+   "tags": [
+    "Telehealth / Virtual Care / Remote Patient Monitoring",
+    "Clinical Trial Solutions",
+    "Startup",
+    "Diagnostics",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/rmit-backed-lubdub-begins-clinical-trial-of-wearable-heart-monitor"
+  }
+ ],
+ "analyses": {
+  "6b5f5da3-d2ce-4070-a7bc-416aca39c6ef": {
+   "id": "6b5f5da3-d2ce-4070-a7bc-416aca39c6ef",
+   "score": 0,
+   "segment": "—",
+   "what": "UNSW Sydney стала першим core partner ANDHealth у New South Wales: дослідники отримають доступ до акселераторів, регуляторної підтримки та мережі з понад 1 480 digital health компаній.",
+   "why": "Партнерство про комерціалізацію академічних розробок (precision medicine, AI-діагностика); покупця FitXpress або Mobile Tailor і тригера тут немає.",
+   "play": "none",
+   "companies": [
+    "UNSW Sydney",
+    "UNSW",
+    "ANDHealth",
+    "Tyree Institute of Health Engineering"
+   ],
+   "campaign": {},
+   "caveat": "",
+   "_date": "2026-11-30"
+  },
+  "e11e0ab5-6fd3-4b8c-bdbe-af21be2497d6": {
+   "id": "e11e0ab5-6fd3-4b8c-bdbe-af21be2497d6",
+   "score": 1,
+   "segment": "—",
+   "what": "Ant Group випустила медичні AI-моделі LingSante й оновила застосунок Afu (відеоконсультації, інтеграції з wearables). У тому ж огляді: AsiaMedic і Eternami (Сінгапур) запустили AI-сервіс персонального health management, що включає weight management.",
+   "why": "Дотичний лише сервіс AsiaMedic/Eternami (превентивний скринінг і weight management), але Сінгапур не покриває жоден профіль, а решта новини про клінічний AI в Азії.",
+   "play": "none",
+   "companies": [
+    "Ant Group",
+    "Nihin Media",
+    "Bhashini",
+    "AsiaMedic",
+    "Eternami"
+   ],
+   "campaign": {},
+   "caveat": "Азія поза гео профілів і поза гео ICP.",
+   "_date": "2026-11-30"
+  },
+  "dbea2fdb-c253-4595-b16a-ee2a023ef56a": {
+   "id": "dbea2fdb-c253-4595-b16a-ee2a023ef56a",
+   "score": 0,
+   "segment": "—",
+   "what": "Австралійський стартап Lubdub почав клінічне випробування носимого ECG-патча на 100 учасниках у Перті. У вересні 2026 він залучив A$6 млн seed, першу подачу до FDA планує приблизно на середину 2027.",
+   "why": "Це кардіомоніторинг (ECG), де порівнюють якість сигналу з Holter; вимірювання тіла, BMI та антропометрія в статті не згадуються.",
+   "play": "none",
+   "companies": [
+    "Lubdub",
+    "RMIT University",
+    "RMIT",
+    "Midlands Medical Specialists"
+   ],
+   "campaign": {},
+   "caveat": "",
+   "_date": "2026-11-30"
+  }
+ },
+ "posts": []
+}
