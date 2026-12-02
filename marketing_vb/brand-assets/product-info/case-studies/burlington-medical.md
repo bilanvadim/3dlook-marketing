@@ -16,9 +16,10 @@ Custom-fit radiation apron production. Measurement consistency to avoid remakes,
 - 80+ measurements feed apron customization
 
 ## Why this matters (positioning)
-Radiation aprons that don't fit can compromise protection. Measurement precision is not just commercial — it's safety-critical. Strong story for medical device / safety-equipment outbound.
+Radiation aprons that don't fit can compromise protection. Measurement precision is not just commercial — it's safety-critical. Strong story for safety-critical custom fit.
 
 ## How agents should use
-- **In outbound to medical device / PPE manufacturers**: highlight Burlington's 64-month retention as evidence that the workflow integration is sticky.
+- **Do not target other radiation-protection apparel makers.** Contractual restrictions (2026-12-02); details in the private repo, `ops/customer-success-playbook/`.
+- **In outbound to uniform, workwear and healthcare-uniform companies**: highlight Burlington's 64-month retention as evidence that the workflow integration is sticky.
 - **In SEO articles**: example of safety-critical custom fit.
 - **Never disclose ARR publicly.**

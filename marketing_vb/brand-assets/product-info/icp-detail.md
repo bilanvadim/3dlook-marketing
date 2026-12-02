@@ -536,6 +536,8 @@
 
 **Examples (existing customers — исключить из outbound):** Safariland (PPE, custom-fit), Burlington Medical (radiation aprons).
 
+**Не таргетить (contractual restrictions, 2026-12-02):** поставщики PPE / бронезащиты для государственных конечных пользователей (law enforcement, public safety, fire and rescue, medical, military) и производители радиационно-защитной одежды. Детали — приватный репо, `ops/customer-success-playbook/`. При сомнении по компании — вопрос Вадиму до включения в список.
+
 **Examples to target (verify status before outreach):** The Scrub Life, Unisync, Lakeland Industries, Cintas, Aramark, UniFirst.
 
 **KPIs:** fitting event time / cost, alteration rate, time from order to delivery for groups.

@@ -21,7 +21,8 @@ Custom-fit PPE production. Measurement consistency to avoid remakes and reduce m
 - Sustained 5+ year partnership
 
 ## How agents should use this
-- **In outbound to other PPE / uniform companies**: cite as "We power custom fit at Safariland and Burlington Medical."
+- **In outbound to uniform, workwear and rental companies**: cite as "We power custom fit at Safariland and Burlington Medical."
+- **Do not target other PPE / body-armor suppliers to government end users** (law enforcement, public safety, fire and rescue, medical, military). Contractual restrictions (2026-12-02); details in the private repo, `ops/customer-success-playbook/`.
 - **In SEO articles** about uniform fitting at scale: lead anecdote.
 - **Never disclose ARR** publicly. Use scan volume only when relevant.
 - **Never invent specific outcome numbers** — confirm with Vadim before publishing %s like "reduced returns by X%".

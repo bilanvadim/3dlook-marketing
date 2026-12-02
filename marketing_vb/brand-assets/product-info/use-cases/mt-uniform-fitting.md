@@ -10,7 +10,9 @@ Measure large groups remotely. Each member of the group scans on their own phone
 Measure large groups remotely to reduce fitting events, alterations, and order-to-delivery time.
 
 ## ICP
-Uniform companies, PPE manufacturers, workwear suppliers, healthcare uniform vendors, public safety / defense outfitters.
+Uniform companies, workwear suppliers, industrial PPE and safety-apparel makers, healthcare uniform vendors.
+
+**Not a target (contractual restrictions, 2026-12-02):** PPE / body-armor suppliers to government end users (law enforcement, public safety, fire and rescue, medical, military) and radiation-protection apparel makers. Details in the private repo, `ops/customer-success-playbook/`.
 **Buyers:** VP Operations, Director of Procurement, Head of Customer Solutions.
 
 ## Reference customers
