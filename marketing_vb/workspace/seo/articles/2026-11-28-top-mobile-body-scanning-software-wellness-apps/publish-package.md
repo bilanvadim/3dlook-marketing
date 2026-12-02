@@ -1,8 +1,11 @@
 ---
 slug: 2026-11-28-top-mobile-body-scanning-software-wellness-apps
 product: fitxpress
-status: ready_for_review
-rollback_note: "live 2026-12-01 as post 45690, removed by the second site rollback the same day; republish with a new post"
+status: published
+published_url: https://3dlook.ai/content-hub/mobile-body-scanning-software-wellness-apps/
+published_date: 2026-12-02
+wp_post_id: 45729
+republish_note: "first live 2026-12-01 as post 45690, removed by the second site rollback the same day; republished by Asselya 2026-12-02"
 created: 2026-11-28
 generated_by: scripts/article_package.py (mechanics) + seo-publisher meta.md (judgment)
 source_final: "final.md (2268 prose words, lint PASS)"

@@ -1,7 +1,7 @@
 3DLOOK Health Content Strategy: Updated Planning Notes,,
 ,,
 Action Type,Count,Notes
-Published / maintain,22,"Live page. Monitor, interlink, update only if a row below names this page."
+Published / maintain,23,"Live page. Monitor, interlink, update only if a row below names this page."
 Create net-new,19,Write a new page. The intent is not owned by any live page.
 Create if validated,6,"Write only when the condition at the start of Recommendations is met (sales, search or campaign)."
 Create net-new tool,4,"Interactive tool page (calculator), built by a developer, with a short explainer."
@@ -14,7 +14,7 @@ Merge (301),1,"Move the useful parts into the named page, then 301 this URL."
 Section-first,18,Add as a section of the named hub or page; standalone only if the stated condition is met.
 Review / decide,8,"Decide the format (page, section, lead magnet, defer) before any writing."
 Lead magnet / sales asset,8,Checklist or guide for download or embedding; not a thin indexed page.
-Review + publish draft,3,"A draft exists. Asselya reviews it against the current rules, then it is published; no new writing."
+Review + publish draft,2,"A draft exists. Asselya reviews it against the current rules, then it is published; no new writing."
 ,,
 Main recommendations across the strategy,Applies to,Operational meaning
 Refresh before creating,"AI Fitness, AI Telehealth, GLP-1, Insurance, Wellness Rewards, Bariatrics",The strongest existing assets should become hubs or expanded sections before publishing near-duplicate articles.

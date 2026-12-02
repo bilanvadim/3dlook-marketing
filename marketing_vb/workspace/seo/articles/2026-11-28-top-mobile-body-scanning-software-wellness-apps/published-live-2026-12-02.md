@@ -3,9 +3,9 @@ slug: mobile-body-scanning-software-wellness-apps
 title: "Mobile Body Scanning Software for Wellness Apps: What to Look For"
 status: published
 published_url: https://3dlook.ai/content-hub/mobile-body-scanning-software-wellness-apps/
-article_published_time: 2026-12-01T12:10:58+00:00
-article_modified_time: 2026-12-01T12:27:57+00:00
-captured_from_live: 2026-12-01
+article_published_time: 2026-12-02T10:17:37+00:00
+article_modified_time: 2026-12-02T10:20:40+00:00
+captured_from_live: 2026-12-02
 capture_method: "scripts/capture-live.py — curl of the live page, body converted to markdown; images, eBook CTA and author bio dropped"
 source_of_truth: live page
 ---
@@ -16,7 +16,7 @@ Compare mobile body scanning software with eight criteria, five solution types, 
 
 [By Asselya Sekerova](https://3dlook.ai/author/asselya-sekerova/)
 
-Published: December 1, 2026
+Published: December 2, 2026
 
 ## What a wellness app needs from body scanning software
 
