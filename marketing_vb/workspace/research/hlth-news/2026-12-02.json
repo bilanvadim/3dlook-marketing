@@ -1,0 +1,87 @@
+{
+ "generated": "2026-12-02T05:40:22+00:00",
+ "items": [
+  {
+   "id": "d68ea9fa-c821-4332-b196-51ddf51cde51",
+   "title": "Qure.ai Secures Two FDA Clearances to Expand AI-Powered Chest Imaging",
+   "date": "2026-12-01",
+   "tags": [
+    "Cancer Care",
+    "Diagnostics",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/qure-ai-secures-two-fda-clearances-to-expand-ai-powered-chest-imaging"
+  },
+  {
+   "id": "2ac66e33-c115-4c7b-a70d-d47a79b5a3af",
+   "title": "Johnson & Johnson Receives FDA Approval for Atrial Fibrillation Treatment Platform",
+   "date": "2026-12-01",
+   "tags": [
+    "Life Sciences (Pharma & Biotech)",
+    "Diagnostics",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services",
+    "Policy and Regulation"
+   ],
+   "url": "https://hlth.com/insights/news/johnson-and-johnson-receives-fda-approval-for-atrial-fibrillation-treatment-platform"
+  },
+  {
+   "id": "d0e33472-31aa-455c-aee9-dd65de0af59b",
+   "title": "NIHR Awards £39M to Expand NHS Clinical Trial Capacity Across England",
+   "date": "2026-12-01",
+   "tags": [
+    "Life Sciences (Pharma & Biotech)",
+    "Government",
+    "Health Equity / SDoH",
+    "Health System & Health Provider",
+    "Clinical Trial Solutions",
+    "Policy and Regulation"
+   ],
+   "url": "https://hlth.com/insights/news/nihr-awards-39m-to-expand-nhs-clinical-trial-capacity-across-england"
+  }
+ ],
+ "analyses": {
+  "d68ea9fa-c821-4332-b196-51ddf51cde51": {
+   "id": "d68ea9fa-c821-4332-b196-51ddf51cde51",
+   "score": 0,
+   "segment": "—",
+   "what": "Qure.ai отримала два FDA 510(k) допуски для AI-аналізу КТ: qCT Lung (легеневі вузли) і qCT CAC (коронарний кальцій). Компанія працює з 20+ системами охорони здоров'я США.",
+   "why": "Радіологія та онкодіагностика за КТ не мають стосунку до вимірювань тіла зі смартфона.",
+   "play": "none",
+   "companies": [
+    "Qure.ai"
+   ],
+   "_date": "2026-12-01"
+  },
+  "2ac66e33-c115-4c7b-a70d-d47a79b5a3af": {
+   "id": "2ac66e33-c115-4c7b-a70d-d47a79b5a3af",
+   "score": 0,
+   "segment": "—",
+   "what": "Johnson & Johnson отримала FDA approval на VARIPULSE Pro, платформу pulsed field ablation з AI-картуванням серця для лікування AFib.",
+   "why": "Інтервенційна кардіологія не стосується жодного ICP-сегмента 3DLOOK.",
+   "play": "none",
+   "companies": [
+    "Johnson & Johnson",
+    "NVIDIA",
+    "Amazon Web Services"
+   ],
+   "_date": "2026-12-01"
+  },
+  "d0e33472-31aa-455c-aee9-dd65de0af59b": {
+   "id": "d0e33472-31aa-455c-aee9-dd65de0af59b",
+   "score": 1,
+   "segment": "FitXpress §7 Clinical Trials",
+   "what": "NIHR виділив £39M капітального фінансування 39 NHS trusts і 54 організаціям первинної ланки в Англії на обладнання (MRI, УЗД, моніторинг пацієнтів) та розширення комерційних клінічних досліджень. 58% коштів іде в первинну ланку.",
+   "why": "Тренд переносу досліджень у первинну ланку лише дотичний: це державні капітальні гранти на обладнання, без згадки про obesity-дослідження чи антропометрію. Конкретного акаунта для outbound немає, максимум тема для UK-контенту.",
+   "play": "content_only",
+   "companies": [
+    "National Institute for Health and Care Research (NIHR)",
+    "NHS"
+   ],
+   "caveat": "Гроші йдуть на обладнання через NHS-закупівлі. CRO та спонсори в статті не названі, кампанії для сегмента Clinical Trials у нас ще не було.",
+   "_date": "2026-12-01"
+  }
+ },
+ "posts": []
+}
