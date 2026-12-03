@@ -13,6 +13,8 @@ Regulators (especially UK GPhC, US FDA monitoring) are scrutinizing online weigh
 1. **Standardized photos, faster review.** The SDK's Real-Time Pose Validation and anti-fraud live human validation make every submission a standardized photo set: same pose, framing and distance, taken live by a person in the capture flow. The prescriber reviewing the photos compares like with like, which cuts the time spent on each review. No time-saving number exists: say it qualitatively.
 2. **A weight estimate to check the declared weight.** Smart Scales predicts weight from the photos and the entered height; page wording "approximately 3.5% mean absolute error under evaluated conditions" (`proof-points.md`). The pharmacy sets its mismatch threshold.
 
+**GPhC guardrail (Vadim, 2026-12-03):** the regulator's requirement is vague («регулятор дає розмиті вимоги»), so never say or imply that a FitXpress scan counts as, meets or replaces GPhC verification. Say what it adds (standardized live photos, a weight estimate) and that the pharmacy decides how to use it.
+
 **Two integration options (Vadim, 2026-12-03):** the capture SDK only (the pharmacy needs only the standardized photos and stores them itself; pricing agreed on the demo call) or the full FitXpress solution (`pricing.md`, «Two integration options»). Either one; SDK-only is not a mandatory first step.
 
 ## Hero message

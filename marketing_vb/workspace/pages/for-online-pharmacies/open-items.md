@@ -36,7 +36,7 @@ blocking first, then product, then register, then risks and findings.
   - Re-order card: "A two-photo check adds fresh evidence at each re-order without a separate request."
   - Under the 11% figure: capture in the SDK flow "without a camera roll picker, which reduces the opportunity to edit
     an image before submission" (published compliance-guide wording).
-  - **Clothing (form-fitting) instruction: still open for Whitney** (Clothing Detector not Live; nothing on the page).
+  - **Clothing (form-fitting) instruction: CLOSED 2026-12-03 (Vadim): nothing on the page, no Whitney check.**
 - **[8] Anti-fraud live human validation: ADDED** (roadmap row 17 Live 2026-12-03; public name exactly that, never
   "liveness"). Problem block: "In the iOS and Android SDKs, anti-fraud live human validation adds a prompted action
   during capture, helping indicate that a live person took the photos in that session. It does not confirm the
@@ -96,6 +96,8 @@ arguments», «Two integration options»), `pricing.md` («Two integration optio
   only. If argument 1 should lead: "FitXpress for online pharmacies: standardized photos and a weight check before
   weight-loss prescribing" (fits slot 2: product + audience + outcome). Not changed without his word.
 - **[8a] stays:** anti-fraud live human validation in the web SDK.
+
+> **2026-12-03, Vadim closed the Whitney items:** (17) «регулятор дає розмиті вимоги і стверджувати що це зараховується ми не можемо» — the page must never say or imply that FitXpress counts as GPhC verification; current framing (the scan adds a source, the pharmacy decides) stays, no Whitney sign-off needed. (19 / clothing) «на сторінці ми нічого такого не пишемо про облягаючий одяг» — nothing on the page, closed. Asel is no longer told to wait for Whitney.
 
 > **2026-12-03, Vadim decided H1 / title / FAQ (items 2, 3, 2a):** H1 «FitXpress for online pharmacies: standardized photos and a weight check before weight-loss prescribing»; title «Standardized Weight Checks for Online Pharmacies | FitXpress»; consultation FAQ replaced by «How can online pharmacies check weight before prescribing GLP-1 treatments?». CLOSED.
 
@@ -221,7 +223,7 @@ arguments», «Two integration options»), `pricing.md` («Two integration optio
     "could be through a video consultation, in person, from the person's clinical records or by contacting another
     healthcare provider such as the person's GP". A photo-based weight estimate is not among the examples (the list is
     not exhaustive). The page never says FitXpress counts as independent verification; the scope sentence leaves that judgement to
-    the pharmacy, and the comparison names video consultations and clinical records as the manual route. Whitney to confirm this framing; sales should
+    the pharmacy, and the comparison names video consultations and clinical records as the manual route. CLOSED 2026-12-03 (Vadim): no claim that it counts, framing stays, no Whitney sign-off; sales should
     expect the question.
 
 18b. **[PARTLY CLOSED 2026-12-03: no MHRA; CQC angle written without naming the CQC, see §0] No MHRA or CQC context (round-2 judge).** Neither regulator is in the canon sources for this page; the page

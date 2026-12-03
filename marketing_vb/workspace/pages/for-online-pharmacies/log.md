@@ -202,3 +202,5 @@ Vadim: «сдк нічого не відправляє. ми тільки рах
 - SEO title → «Standardized Weight Checks for Online Pharmacies | FitXpress» (60/60; drops «Order-Flow», which the round-5 judge read as e-commerce); keyphrase unchanged and still inside the title. WebPage schema name synced.
 - FAQ «Can the scan run during an online consultation?» replaced by «How can online pharmacies check weight before prescribing GLP-1 treatments?» (GPhC, Great Britain, guidance examples, FitXpress alongside them, during or straight after a consultation). Step 1 keeps the consultation placement. FAQPage JSON-LD = visible text (4/4 checked).
 - Detector `--channel page`: only the accepted «independently verif» hit. Screenshots re-rendered (1280×10306, 375×15619); hero button above the fold at 375.
+- Vadim closed the Whitney items: GPhC framing stays as is (never claim the scan counts as GPhC verification; «регулятор дає розмиті вимоги»), clothing not on the page. Checked page.md: no counts-as / meets-GPhC claim; line 105 leaves the judgement to the pharmacy.
+- 2026-12-03 16:22 sent to Asel (DM top-level ts 1796314889.130789 + 3 files in thread), read back OK.
