@@ -1,0 +1,90 @@
+{
+ "generated": "2026-12-03T05:40:18+00:00",
+ "items": [
+  {
+   "id": "9f2f7aae-e323-42dd-acb5-45a3a767b2b0",
+   "title": "Chemistry Launches $500M Second Venture Fund Targeting AI and Biology",
+   "date": "2026-12-02",
+   "tags": [
+    "Investor & Accelerator",
+    "Investments and Partnerships",
+    "Artificial Intelligence / Machine Learning"
+   ],
+   "url": "https://hlth.com/insights/news/chemistry-launches-500m-second-venture-fund-targeting-ai-and-biology"
+  },
+  {
+   "id": "a1002d33-71a0-42a5-b9a5-5937b4ea1705",
+   "title": "Carrot Launches Evidence-Graded AI Agent for Pregnancy and Postpartum Care",
+   "date": "2026-12-02",
+   "tags": [
+    "Women's Health",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/carrot-launches-evidence-graded-ai-agent-for-pregnancy-and-postpartum-care"
+  },
+  {
+   "id": "160da1f0-0c73-47ef-9ce0-f83cc26df6d3",
+   "title": "GE HealthCare and DeepHealth Expand AI Collaboration Across X-ray and Ultrasound Imaging",
+   "date": "2026-12-02",
+   "tags": [
+    "Life Sciences (Pharma & Biotech)",
+    "Operational Efficiency",
+    "Diagnostics",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/ge-healthcare-and-deephealth-expand-ai-collaboration-across-x-ray-and-ultrasound-imaging"
+  }
+ ],
+ "analyses": {
+  "9f2f7aae-e323-42dd-acb5-45a3a767b2b0": {
+   "id": "9f2f7aae-e323-42dd-acb5-45a3a767b2b0",
+   "score": 0,
+   "segment": "—",
+   "what": "VC-фонд Chemistry запустив другий фонд на $500M (AI, physical AI, біологія). У його healthcare-портфелі є Assort Health (AI-агенти для запису та intake пацієнтів), Yuzu Health (адміністрування health plan) і drug discovery (Fathom Therapeutics, Warp).",
+   "why": "Новина про запуск VC-фонду. Портфельні компанії займаються адмініструванням, claims і drug discovery, жоден робочий процес не пов'язаний з даними тіла.",
+   "play": "none",
+   "companies": [
+    "Chemistry",
+    "Assort Health",
+    "Yuzu Health",
+    "Fathom Therapeutics",
+    "Warp",
+    "Index Ventures",
+    "Andreessen Horowitz",
+    "Bessemer Venture Partners"
+   ],
+   "_date": "2026-12-02"
+  },
+  "a1002d33-71a0-42a5-b9a5-5937b4ea1705": {
+   "id": "a1002d33-71a0-42a5-b9a5-5937b4ea1705",
+   "score": 0,
+   "segment": "—",
+   "what": "Carrot (платформа для fertility і family care) запустив Good Answers. Це AI-агент, який дає доказові відповіді щодо вагітності та післяпологового періоду.",
+   "why": "Це AI-чатбот для медичної інформації. У статті немає ні верифікації, ні трекінгу тіла, ні weight-програм.",
+   "play": "none",
+   "companies": [
+    "Carrot",
+    "Carrot Intelligence",
+    "CDC"
+   ],
+   "_date": "2026-12-02"
+  },
+  "160da1f0-0c73-47ef-9ce0-f83cc26df6d3": {
+   "id": "160da1f0-0c73-47ef-9ce0-f83cc26df6d3",
+   "score": 0,
+   "segment": "—",
+   "what": "GE HealthCare і DeepHealth (дочірня компанія RadNet) розширюють співпрацю в AI для рентгену, УЗД і мамографії. Йдеться про on-device AI, Thyroid Suite і віддалене УЗД.",
+   "why": "Це AI для радіології та медичної візуалізації в лікарнях, і жоден сегмент ICP 3DLOOK його не покриває.",
+   "play": "none",
+   "companies": [
+    "GE HealthCare",
+    "DeepHealth",
+    "RadNet"
+   ],
+   "_date": "2026-12-02"
+  }
+ },
+ "posts": []
+}
