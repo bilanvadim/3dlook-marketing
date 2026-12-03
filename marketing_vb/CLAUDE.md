@@ -42,7 +42,7 @@
 - **Lifetime metrics:** 4 legacy MT клиентов с 5+ лет retention
 - **Не таргетим (contractual restrictions, 2026-12-02):** поставщиков PPE / бронезащиты для государственных конечных пользователей (law enforcement, public safety, fire and rescue, medical, military) и производителей радиационно-защитной одежды. Обычные uniform / workwear / rental / MTM не затронуты. Детали только в приватном репо (`ops/customer-success-playbook/`); при сомнении по компании — вопрос Вадиму.
 
-**Статус фич и продуктовый роадмап:** `brand-assets/product-info/roadmap.md` (из квартального апдейта Q3 2026, прочитан 2026-11-11). Как доступное описываем только то, что там в колонке Live; готовое к релизу, в тестах и запланированное (Clothing Detector в API, anti-fraud, MT localization, публичный wrist SDK, fingers, head) — нет. Height verification и DEXA — 2027.
+**Статус фич и продуктовый роадмап:** `brand-assets/product-info/roadmap.md` (из квартального апдейта Q3 2026, прочитан 2026-11-11). Как доступное описываем только то, что там в колонке Live; готовое к релизу, в тестах и запланированное (Clothing Detector в API, anti-fraud ratio validation, MT localization, публичный wrist SDK, fingers, head) — нет. Anti-fraud live human validation — Live с 2026-12-03, публично называть именно так (не «liveness»). Height verification и DEXA — 2027.
 
 **Когда какой продукт:** в каждой outbound-кампании / SEO-статье / посте — указывай явно `product: fitxpress | mobile_tailor` в frontmatter артефакта. Агенты используют разный ICP и фактуру в зависимости от продукта.
 

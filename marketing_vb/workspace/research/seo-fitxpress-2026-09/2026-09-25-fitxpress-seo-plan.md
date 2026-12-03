@@ -281,6 +281,8 @@ status: v3 — 2026-09-27 утверждены иерархия /fitxpress/, о�
 - Старые body-composition посты (BIA, InBody, Fit3D, DEXA, body fat) собрать в хаб «Body composition measurement methods».
 - 60 постов-сирот (на них ссылается только `/sitemap/`): по 2–3 контекстные ссылки из хабов и статей, сначала на 11 health/body-comp постов. Список и порядок — ТЗ, P1-6. Пагинацию и фильтры не делаем: `/sitemap/` уже даёт Google путь ко всем постам (перепроверено 2026-10-19).
 
+> **Статус 03.12.2026, первый подпункт (хабы)** (обход 198 страниц sitemap 03.12 + GSC 02.09–30.11; ТЗ для Асели: `2026-12-03-hub-interlinking-1-5-tz.html`, правки с проверкой «было» по живому тексту: `2026-12-03-hub-interlinking-1-5.json`, Doc 17Nr9ojhNfvSn_AAw9B147ozUjFaOzwJIdODGlHvEaOU). Формулировка расширена: хабов теперь 8 (+ Insurance, Bariatric, Clinical trials, Occupational health), поэтому «главный хаб ↔ все 8 вертикальных хабов и pharmacy-гайд + соседние хабы между собой». Главный хаб (44864) ссылался на Insurance, Bariatric, Clinical trials, Occ health и лендинги Fitness/Telehealth/BMI, но не на хабы Fitness, Telehealth, GLP-1, Wellness и pharmacy-гайд — пункт из сентября не был сделан. Вверх на главный не ссылались Fitness, Telehealth, Insurance, Clinical trials, Occ health. ТЗ: 17 ссылок на 8 постах (A1–A6 главный хаб, B1–B5 вверх, C1–C4 соседи) + по желанию D1 (главный хаб → /for-insurance-underwriting/) и D2 (снять ссылку «…trials» → /for-bmi-verification/ в clinical trials). Body-comp хаб — вместе с его рефрешем (строка 93); новые лендинги — по мере выхода.
+
 **1.6. Каннибализация**
 - Главная держит «ai body scanner», `3d-body-scanning` — «3d body scan / analysis». Развести title, H1 и анкоры.
 - `3d-body-scanning` и `virtual-body-measurements`: развести или склеить.

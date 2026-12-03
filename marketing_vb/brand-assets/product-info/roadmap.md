@@ -9,12 +9,12 @@ release", "in testing" or "planned" is either left out or phrased as coming ("is
 "in development"), never in the present tense as a capability. When a status changes, update
 this file in the same commit as the copy that uses it.
 
-## Feature status as of 2026-10-21 (MT rows corrected by Vadim 2026-11-27)
+## Feature status as of 2026-10-21 (MT rows corrected by Vadim 2026-11-27; anti-fraud live human validation Live 2026-12-03)
 
 | Area | Feature | Status | How to write about it |
 |---|---|---|---|
 | FitXpress | Admin panel: photo-deletion date, failed-scan messages | Live | OK as a capability |
-| FitXpress | Anti-fraud live human validation (iOS/Android SDK) | Ready for release. Vadim 11-11: live before the BMI-verification page ships. Vadim 11-18: «вона буде готова до того часу» (Katerina's London meetings 23–25.11); described as a feature in the London GLP-1 outbound (`2026-11-17-uk-london-glp1-*`), only in the live guide's approved liveness sentence | On the BMI page it may be described as a capability (not "coming soon") once product confirms the release before publishing; this reverses item 4 of the BMI-page review of 2026-11-09. Elsewhere, until that release: "coming soon" |
+| FitXpress | Anti-fraud live human validation (iOS/Android SDK) | **Live** (Vadim 2026-12-03: «лайвнес є, можна додавати»). History: ready for release on 10-21; Vadim 11-11 and 11-18 said it would be live before the BMI-verification page ships | OK as a capability in the present tense. **Public name: "anti-fraud live human validation"** (Vadim 2026-12-03: «краще назвати її анті фрод лайв хʼюман»), not "liveness" or "prompted-action liveness". The BMI page drops «Coming soon» from this card. Web SDK coverage is not confirmed: the row names iOS/Android, so do not say it runs in web flows until product confirms |
 | FitXpress | Anti-fraud ratio validation | Planned Q4 2026 | Don't claim |
 | FitXpress | Clothing Detector / clothes detection in the API | Retrain + API planned Q4 2026. Vadim 11-11: live by the conference | Keep the 2026-10-07 safer wording from `tech-spec.md` until release is confirmed; no payload flags, classes or "prompts the user" |
 | FitXpress | Android SDK on devices without a gyroscope | Planned Q4 2026 | Don't promise "any Android device" beyond the current wording |

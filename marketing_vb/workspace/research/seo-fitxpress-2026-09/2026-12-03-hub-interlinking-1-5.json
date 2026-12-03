@@ -1,0 +1,181 @@
+{
+ "main": [
+  {
+   "id": "A1",
+   "page": "/content-hub/ai-body-data-health-hub/",
+   "post": 44864,
+   "where": "Раздел «Explore verified body data by health program», абзац «Connected and digital fitness», последняя фраза",
+   "before": "See FitXpress for connected and digital fitness.",
+   "after": "See FitXpress for connected and digital fitness. How body data supports progress tracking and coaching is covered in [[AI in fitness|/content-hub/ai-in-fitness-industry/]].",
+   "target": "/content-hub/ai-in-fitness-industry/",
+   "kind": "add"
+  },
+  {
+   "id": "A2",
+   "page": "/content-hub/ai-body-data-health-hub/",
+   "post": 44864,
+   "where": "Тот же раздел, абзац «Telehealth», последняя фраза",
+   "before": "See FitXpress for telehealth and digital health.",
+   "after": "See FitXpress for telehealth and digital health, and the wider picture of [[AI in telehealth|/content-hub/the-potential-of-ai-in-telehealth/]].",
+   "target": "/content-hub/the-potential-of-ai-in-telehealth/",
+   "kind": "add"
+  },
+  {
+   "id": "A3",
+   "page": "/content-hub/ai-body-data-health-hub/",
+   "post": 44864,
+   "where": "Тот же раздел, абзац «GLP-1 and weight-loss programs», в конец абзаца",
+   "before": "FitXpress captures changes in composition between visits and gives the clinician a structured baseline for review.",
+   "after": "FitXpress captures changes in composition between visits and gives the clinician a structured baseline for review. For market context, see [[GLP-1 market growth and patient progress tracking|/content-hub/glp-1-market/]].",
+   "target": "/content-hub/glp-1-market/",
+   "kind": "add"
+  },
+  {
+   "id": "A4",
+   "page": "/content-hub/ai-body-data-health-hub/",
+   "post": 44864,
+   "where": "Тот же раздел, абзац «BMI verification», в конец абзаца",
+   "before": "See FitXpress for BMI verification.",
+   "after": "See FitXpress for BMI verification. For how this step works in online pharmacy checkouts, see the [[online pharmacy BMI verification guide|/content-hub/online-pharmacy-bmi-verification-a-2026-compliance-guide/]].",
+   "target": "/content-hub/online-pharmacy-bmi-verification-a-2026-compliance-guide/",
+   "kind": "add"
+  },
+  {
+   "id": "A5",
+   "page": "/content-hub/ai-body-data-health-hub/",
+   "post": 44864,
+   "where": "Тот же раздел: НОВЫЙ абзац перед абзацем «Wellness rewards» (оформить так же: название жирным)",
+   "before": "Wellness rewards. Employers and health plans carry an administrative burden",
+   "after": "**Wellness platforms.** In a wellness program, scale weight can stay flat while waist, hip, or chest measurements change. FitXpress adds dated body measurements to the member’s progress view, which keeps that change visible without clinical framing. See [[AI body data for wellness platforms|/content-hub/ai-body-data-wellness-platforms/]].",
+   "target": "/content-hub/ai-body-data-wellness-platforms/",
+   "kind": "new_paragraph"
+  },
+  {
+   "id": "A6",
+   "page": "/content-hub/ai-body-data-health-hub/",
+   "post": 44864,
+   "where": "FAQ (блок Yoast FAQ), ответ на «Where can verified body measurement support healthcare workflows?» — без ссылки, только список",
+   "before": "insurance underwriting, wellness rewards, bariatric pre-qualification",
+   "after": "insurance underwriting, wellness platforms, wellness rewards, bariatric pre-qualification",
+   "target": null,
+   "kind": "text"
+  },
+  {
+   "id": "B1",
+   "page": "/content-hub/ai-in-fitness-industry/",
+   "post": 40629,
+   "where": "Самый первый абзац «Scope note», второе предложение (одна фраза, 4 ссылки)",
+   "before": "Body data also supports clinical weight-loss programs, telehealth, and insurance workflows; those use cases are covered in their respective hubs.",
+   "after": "Body data also supports [[wellness platforms|/content-hub/ai-body-data-wellness-platforms/]], [[GLP-1 and other clinical weight-loss programs|/content-hub/glp-1-market/]], [[AI in telehealth|/content-hub/the-potential-of-ai-in-telehealth/]] workflows, and insurance underwriting; [[AI body data across health programs|/content-hub/ai-body-data-health-hub/]] gives the full map.",
+   "target": [
+    "/content-hub/ai-body-data-wellness-platforms/",
+    "/content-hub/glp-1-market/",
+    "/content-hub/the-potential-of-ai-in-telehealth/",
+    "/content-hub/ai-body-data-health-hub/"
+   ],
+   "kind": "rewrite"
+  },
+  {
+   "id": "B2",
+   "page": "/content-hub/the-potential-of-ai-in-telehealth/",
+   "post": 40682,
+   "where": "Раздел «Related resources»: НОВЫЙ первый пункт списка (оформить как остальные: начало жирным)",
+   "before": "Understand the technology. See how two photos become structured body data",
+   "after": "**See all health programs.** For how the same body-data layer supports fitness, GLP-1, bariatric, wellness, insurance, occupational health, and clinical trial programs, start with [[verified body data across health programs|/content-hub/ai-body-data-health-hub/]].",
+   "target": "/content-hub/ai-body-data-health-hub/",
+   "kind": "new_bullet"
+  },
+  {
+   "id": "B3",
+   "page": "/content-hub/mobile-body-scanning-insurance-underwriting/",
+   "post": 43908,
+   "where": "Раздел «Conclusion», в конец второго абзаца («The business value is straightforward…»)",
+   "before": "In a competitive market shaped by digital expectations, that is a meaningful operational advantage.",
+   "after": "In a competitive market shaped by digital expectations, that is a meaningful operational advantage. Underwriting is one of several programs that use the same body-data layer; the others are mapped in [[verified body data across health programs|/content-hub/ai-body-data-health-hub/]].",
+   "target": "/content-hub/ai-body-data-health-hub/",
+   "kind": "add"
+  },
+  {
+   "id": "B4",
+   "page": "/content-hub/clinical-trial-anthropometric-measurement-software-obesity-trials/",
+   "post": 44644,
+   "where": "Раздел «Conclusion», в конец второго абзаца («Scan-based capture is one operational answer…»)",
+   "before": "What it changes is the consistency, friction, and documentation posture of the measurement step that surrounds the protocol.",
+   "after": "What it changes is the consistency, friction, and documentation posture of the measurement step that surrounds the protocol. Beyond clinical research, the same capture layer can support GLP-1, telehealth, bariatric, and occupational health programs; see [[AI body data across health programs|/content-hub/ai-body-data-health-hub/]].",
+   "target": "/content-hub/ai-body-data-health-hub/",
+   "kind": "add"
+  },
+  {
+   "id": "B5",
+   "page": "/content-hub/occupational-health-screening-software/",
+   "post": 44557,
+   "where": "Раздел «Who uses FitXpress for occupational health screening?»: НОВЫЙ абзац сразу после списка из 4 пунктов (перед H2 «More than body scanning…»)",
+   "before": "The buyer profile here parallels the employer-side underwriting use case, where the value is structured remote evidence collection at scale.",
+   "after": "Occupational health is one of several programs built on the same body-data layer. For the others, from insurance underwriting to clinical trials, see [[body data across health programs|/content-hub/ai-body-data-health-hub/]].",
+   "target": "/content-hub/ai-body-data-health-hub/",
+   "kind": "new_paragraph_after"
+  },
+  {
+   "id": "C1",
+   "page": "/content-hub/the-potential-of-ai-in-telehealth/",
+   "post": 40682,
+   "where": "Раздел «How mobile body scanning fits into telehealth», последний абзац, первое предложение",
+   "before": "Weight-management telehealth is one of several use cases.",
+   "after": "Weight-management telehealth, including [[GLP-1 programs|/content-hub/glp-1-market/]], is one of several use cases.",
+   "target": "/content-hub/glp-1-market/",
+   "kind": "rewrite"
+  },
+  {
+   "id": "C2",
+   "page": "/content-hub/glp-1-market/",
+   "post": 40736,
+   "where": "Раздел «How the GLP-1 Care Ecosystem Is Evolving», абзац «Telehealth programs», в конец абзаца",
+   "before": "The capture method, therefore, needs to work outside a clinic and provide records that authorized care teams can access.",
+   "after": "The capture method, therefore, needs to work outside a clinic and provide records that authorized care teams can access. For where AI fits in these remote workflows more broadly, see [[AI in telehealth|/content-hub/the-potential-of-ai-in-telehealth/]].",
+   "target": "/content-hub/the-potential-of-ai-in-telehealth/",
+   "kind": "add"
+  },
+  {
+   "id": "C3",
+   "page": "/content-hub/glp-1-market/",
+   "post": 40736,
+   "where": "Тот же раздел, абзац «In-person and hybrid clinics», в конец абзаца",
+   "before": "These programs may use professional measurements during clinic visits and an appropriate remote method between appointments.",
+   "after": "These programs may use professional measurements during clinic visits and an appropriate remote method between appointments. Bariatric programs follow a similar pattern before and after surgery; see [[bariatric pre-qualification and patient progress tracking|/content-hub/bariatric-pre-qualification-mobile-3d-body-scanning/]].",
+   "target": "/content-hub/bariatric-pre-qualification-mobile-3d-body-scanning/",
+   "kind": "add"
+  },
+  {
+   "id": "C4",
+   "page": "/content-hub/online-pharmacy-bmi-verification-a-2026-compliance-guide/",
+   "post": 43998,
+   "where": "Раздел «How FitXpress supports this workflow», последнее предложение (там уже 3 ссылки, добавляется четвёртая между двумя хабами)",
+   "before": "Programs evaluating this workflow can see how FitXpress fits into telehealth and digital health programs, as well as the wider AI in Telehealth and AI Body Data for Health hubs.",
+   "after": "Programs evaluating this workflow can see how FitXpress fits into telehealth and digital health programs, as well as the wider AI in Telehealth, [[GLP-1 market and progress tracking|/content-hub/glp-1-market/]], and AI Body Data for Health hubs.",
+   "target": "/content-hub/glp-1-market/",
+   "kind": "rewrite"
+  }
+ ],
+ "optional": [
+  {
+   "id": "D1",
+   "page": "/content-hub/ai-body-data-health-hub/",
+   "post": 44864,
+   "where": "Главный хаб, абзац «Insurance underwriting», последняя фраза: добавить живой лендинг (он вышел 21.10, с главного хаба на него ссылки нет)",
+   "before": "See mobile body scanning for insurance underwriting.",
+   "after": "See mobile body scanning for insurance underwriting and our [[accelerated underwriting|/for-insurance-underwriting/]] page.",
+   "target": "/for-insurance-underwriting/",
+   "kind": "add"
+  },
+  {
+   "id": "D2",
+   "page": "/content-hub/clinical-trial-anthropometric-measurement-software-obesity-trials/",
+   "post": 44644,
+   "where": "Clinical trials, раздел «Built for sponsors, CROs, research networks, and DCT platforms», пункт «Pharma sponsors»: ссылка ведёт на /for-bmi-verification/, а анкор про исследования. Снять ссылку, текст оставить",
+   "before": "Pharma sponsors running obesity, GLP-1, cardiometabolic, and weight-loss trials use FitXpress",
+   "after": "Pharma sponsors running obesity, GLP-1, cardiometabolic, and weight-loss trials use FitXpress (без ссылки)",
+   "target": null,
+   "kind": "unlink"
+  }
+ ]
+}
