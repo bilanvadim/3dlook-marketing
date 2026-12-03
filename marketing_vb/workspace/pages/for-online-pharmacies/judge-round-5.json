@@ -1,0 +1,42 @@
+{
+  "scores": {
+    "Proof of belonging to the vertical": 12,
+    "Claims discipline": 11,
+    "Sales argument": 10,
+    "Uniqueness against the parent": 7,
+    "Conversion": 8,
+    "Copy in the buyer's language": 7,
+    "Human copy": 7,
+    "Search and AI visibility": 6,
+    "Place in the site and technical layer": 3
+  },
+  "total": 71,
+  "hard_fails": [],
+  "lowest": "Search and AI visibility",
+  "one_fix": "Replace FAQ 2 ('Can the scan run during an online consultation?', already answered in How it works step 1 and the comparison intro) with the keyword map's GEO question on the GPhC weight rule, e.g. 'How can online pharmacies check weight before prescribing GLP-1 treatments?'. Open the answer with what FitXpress adds: two live standardized photos and a Smart Scales estimate compared with the declared weight. Close it by saying that whether this meets the prescribing protocol is the pharmacy's decision. Mirror the new question and answer in the FAQPage schema.",
+  "points_lost": {
+    "Proof of belonging to the vertical": "The page has no figure from this vertical: no anonymised proof-points.md volume or KPI for the online-pharmacy client, so the hero rests on the generic 100+ clients and the under-45-second timing; the accuracy block carries one figure where the kit asks for two or three; and no UK body beyond the GPhC appears, not even the CQC that registers the third-party prescribing services the page itself raises.",
+    "Claims discipline": "Time-saving outcomes are stated flat, with no internal figure and no 'may' hedge, in three places: 'spends less time on each review', 'Photos taken to one standard are quicker to review' and the meta's 'for faster prescriber review'; BMI is also first used unexpanded in the patient-block link label (M1).",
+    "Sales argument": "The visible copy runs about 1,690 words against the 1,600 budget; the H1 names a mechanism ('a live weight check') instead of what the pharmacy pays for; the value block opens on RTPV and anti-fraud mechanics; the record is six bullets instead of an output/what-it-changes table, with no benefit given for Standardized photos or Admin Panel; and the page has three value cards with no intro line and a three-row comparison.",
+    "Uniqueness against the parent": "The problem block restates the GPhC guidance and the review figures that are the hub compliance guide's core material, and the page targets the same weight/BMI-check intent as /for-bmi-verification/, which it links twice.",
+    "Conversion": "None of the analytics events (generate_lead, demo_click, meeting_booked) has been verified as firing.",
+    "Copy in the buyer's language": "'Checkout', 'order' and 'Order-Flow' describe prescription-only weight-loss supply as e-commerce, which is the choose-before-consultation pattern GPhC distance-selling guidance pushes against, so a superintendent pharmacist reads it as a retail tool; the regulator's 'weight management' wording also gives way to 'weight-loss order'.",
+    "Human copy": "No detector output or 'what still reads as machine-written?' self-check was supplied, which caps the axis at 8; the copy also recycles phrases ('same pose, framing and distance' three times, 'order flow' about eight times, 'straight after' twice in one FAQ answer), stacks hedges and uses a cleft 'What it changes is...', so it reads as a filled template.",
+    "Search and AI visibility": "The FAQ H3s are product objections rather than buyer or GEO phrasings; FAQs 2 and 3 repeat How it works steps 1 and 3; no FAQ answers the query an AI engine will receive about checking weight for GLP-1 under GPhC guidance; and the focus keyphrase is missing from the lede that the frontmatter says carries it.",
+    "Place in the site and technical layer": "The page has no link up to the product page; related pages are a text line, one of them a feature page, instead of two sibling-vertical cards; the URL is temporary and will 301 to /fitxpress/for-online-pharmacies/; and performance, the 1440 px viewport, schema validation and a full keyboard tab-through are all unchecked."
+  },
+  "_meta": {
+    "round": 5,
+    "date": "2026-12-03",
+    "judge": "fresh `claude -p` session (Opus, no tools, no session persistence, empty working directory); not a fork of the building session",
+    "inputs": [
+      "page.md (builder HTML comments and status line removed)",
+      "page type",
+      "kit-vertical-page.md: 'Length and order' + 'Slots: the 17 ingredients'",
+      "references/gates-and-scorecard.md",
+      "fact-sheet.md (decision notes removed)"
+    ],
+    "context": "after Vadim's second set of 2026-12-03 decisions (two arguments, weight figure back, Admin Panel on every plan, two integration options) and the round-4 judge fixes",
+    "visible_words_comparison_once": 1683
+  }
+}

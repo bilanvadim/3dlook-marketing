@@ -18,6 +18,17 @@ advantage over competitors. Page wording: "Plans start at $1,000 a month for 500
 integration fee." (unit corrected 2026-11-30 from the live `/pricing/`; it was "up to 500 scans")
 **Wrist Measurement has no integration fee either** (Vadim, 2026-10-22), so the homepage chip «No integration fee» covers both API products; Mobile Tailor needs no integration at all (SaaS dashboard, scan link or widget).
 
+## Two integration options: capture SDK only, or the full FitXpress solution
+
+Vadim, 2026-12-03 («старт не тільки с сдк. можна або інтегрувати тільки сдк або повністю все рішення фітекспрес»). A customer chooses one of two:
+
+1. **Capture SDK only.** For a customer that needs only the photos: the capture flow (Real-Time Pose Validation, anti-fraud live human validation) produces standardized photos, and the customer stores them in its own system. **Pricing is separate and agreed on the demo call**: no public number, the tier table above does not apply. Not a trial and not a mandatory first step.
+2. **The full FitXpress solution** (measurements, body composition, Smart Scales weight estimate, 3D model, API): the tier table above.
+
+Public wording: "Pharmacies can integrate the capture SDK on its own, when they need only the standardized photos, or the full FitXpress solution. Pricing for the SDK-only option is agreed on the demo call." First offered to online pharmacies. Data flow (Vadim, 2026-12-03): **the capture SDK sends no photos to 3DLOOK**; 3DLOOK only counts the number of photos (for billing). Page wording: "the photos are not sent to 3DLOOK, which counts only the number of photos."
+
+**Admin Panel:** an option on every plan (Vadim, 2026-12-03), not a Starter-or-above feature.
+
 ## How a customer starts (no self-serve trial)
 
 Vadim, 2026-10-14. There is no trial before the contract.

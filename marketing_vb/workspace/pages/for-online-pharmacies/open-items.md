@@ -2,8 +2,8 @@
 product: fitxpress
 type: open-items
 vertical: online-pharmacies
-page: page.md / page.html (2026-11-23). GATE NOT TAKEN: 75/85 after three blind rounds (73, 71, 75); post-round-3
-  correctness fixes unscored. Publishing requires Vadim's explicit decision.
+page: page.md / page.html (2026-11-23; edited 2026-12-03 on Vadim's decisions, re-judged as round 4 — see README.md).
+  Publishing requires Vadim's explicit decision.
 ---
 
 # Open items: FitXpress for online pharmacies
@@ -11,9 +11,99 @@ page: page.md / page.html (2026-11-23). GATE NOT TAKEN: 75/85 after three blind 
 Every bent guardrail and every claim that needs a decision or a confirmation (editorial principle #11). Ordered:
 blocking first, then product, then register, then risks and findings.
 
+## 0. Vadim's decisions, 2026-12-03 (applied the same day)
+
+- **[1] Weight-accuracy figure: OFF the page** («давай без цифр точності поки»). *(Superseded the same day: back on the page, §0b.)* The 3.5% tile, the figure sentence
+  and the internal-study/NDA method sentence are gone; the accuracy H2 became "How should the prescriber read the
+  weight estimate, and how is patient data handled?" and the intro uses the replacement text from [1]. The Kit asks
+  for 2-3 figures in that block; the block now has none (the judge may deduct; accepted). [10] and [16b] fall away.
+- **[2, 3] H1 and title confirmed** as they stand. Keyphrase unchanged.
+- **Asel's 11-24 review applied** («вносимо»):
+  - GPhC quotation now verbatim with the regulator's word: the prescriber "independently verifies the person's
+    weight, height and/or body mass index", plus the guidance's own definition of "independently" (re-read in the
+    February 2025 PDF on 2026-12-03). **[17a] closed:** the detector's reserved-word hit on "independently verif"
+    inside a verbatim regulator quotation is an accepted exception (the only hit left; detector otherwise clean).
+  - "The GPhC regulates pharmacies in Great Britain" (Northern Ireland is outside the GPhC; source: the GPhC review's
+    own "regulator for ... pharmacies in Great Britain").
+  - No MHRA. **CQC angle:** written without naming the CQC, on the GPhC review's own inspection finding
+    ("inadequate assurance of safety and safe processes when working with third-party prescribing services"): "Where a
+    third-party service prescribes, the dated record gives the pharmacy its own evidence of the weight check behind
+    each order." **Open for Asel/Whitney:** whether to name the CQC as well (not in canon sources for this page).
+  - Comparison reframed: no "worse" column for the regulator's own examples. H2 "How the scan works alongside a video
+    consultation or a records check"; columns "FitXpress scan in the order flow" / "Video consultation or clinical
+    records"; rows What it adds / When it runs / Where it fits; "the scan can run during or straight after a video
+    consultation" moved up into the intro. Supersedes [11] and the comparison part of [18a].
+  - Re-order card: "A two-photo check adds fresh evidence at each re-order without a separate request."
+  - Under the 11% figure: capture in the SDK flow "without a camera roll picker, which reduces the opportunity to edit
+    an image before submission" (published compliance-guide wording).
+  - **Clothing (form-fitting) instruction: still open for Whitney** (Clothing Detector not Live; nothing on the page).
+- **[8] Anti-fraud live human validation: ADDED** (roadmap row 17 Live 2026-12-03; public name exactly that, never
+  "liveness"). Problem block: "In the iOS and Android SDKs, anti-fraud live human validation adds a prompted action
+  during capture, helping indicate that a live person took the photos in that session. It does not confirm the
+  patient's identity." Step 2: "with anti-fraud live human validation in the iOS and Android SDKs".
+  **New product item [8a]:** confirm whether it also runs in the web SDK (if yes, drop "In the iOS and Android SDKs"),
+  and that "prompted action" describes it correctly.
+- Length: visible copy about the same as before the edits (extractor count 1,847 vs 1,854); the pilot step lost
+  "Where practical, orders are assigned randomly", and two comparison rows (record keeps / at a re-order) were cut
+  because the record tile and the value card already say it.
+
+## 0b. Vadim's decisions, 2026-12-03, second set (round 5)
+
+Vadim: «у нас 2 аргумента для аптек ... давай точність предікта повернемо. адмінка доступна опційно на всіх планах.
+можемо інтегрувати сдк тільки ...» and the correction «старт не тільки с сдк. можна або інтегрувати тільки сдк або
+повністю все рішення фітекспрес». Canon updated by the coordinator: `use-cases/fx-online-pharmacy-bmi.md` («The two
+arguments», «Two integration options»), `pricing.md` («Two integration options»), `roadmap.md` weight row,
+`tech-spec.md` Admin Panel.
+
+- **Two arguments, in this order.** (1) Standardized photos, faster review: RTPV (spelled out at first use in the
+  record block, `tech-spec.md` wording) and anti-fraud live human validation make every submission the same pose,
+  framing and distance, taken live; the prescriber compares like with like and spends less time on each review
+  (qualitative, no figure). (2) The Smart Scales weight estimate as a check on the declared weight. Carried by: lede,
+  strip ("2 standardized photos"), problem takeaway + bridge, record block (H2 "Each order reaches the prescriber with
+  standardized photos and a weight check", new first tile "Standardized photos"), comparison.
+- **Comparison now contrasts the incumbent** (round-4 judge): "FitXpress capture in the order flow" vs "Photos the
+  patient uploads" (where the photos come from · pose, framing and distance · live person check). The regulator's own
+  examples (video consultation, clinical records) stay out of the contrast column, as Asel asked; the intro says the
+  scan runs alongside either.
+- **[1] Weight figure back** in the `proof-points.md` page wording, tile + method sentence "The figure comes from
+  internal validation. Peer review and third-party clinical certification are not part of that record, and the full
+  methodology is available under a non-disclosure agreement (NDA)." (the detector's own recommended wording; settles
+  [16b] in favour of the insurance landing). Height: weight tile and FAQ 1 unchanged.
+- **[7] closed:** Admin Panel "available on every plan" (as an option).
+- **Two integration options**, either one, not a trial and not a first step: "Pharmacies can integrate the capture
+  SDK on its own, when they need only the standardized photos, or the full FitXpress solution." (pricing block,
+  `pricing.md` public wording), "Capture SDK only. Pricing for this option is agreed on the demo call.", then the
+  USD tiers under "Full FitXpress solution". Step 3 and FAQ 3 say what changes per option. Strip: "full-solution
+  plans from $1,000 a month".
+- **Round-4 judge fixes:** a bold one-line takeaway after the 1,307 / 11% figures; the «prescriber / pharmacy decides»
+  disclaimer down to two placements (problem bridge, record-block closing); FAQ 2 keeps «during or straight after»
+  and answers conditionally ("If the call app holds the phone's camera, the patient takes the two photos straight
+  after the call"); a button in the accuracy block ("Ask for the methodology on a demo call") closes the 2,500 px
+  gap; the form intro names 3DLOOK instead of "We".
+- **Cut for length:** patient card "A short confirmation screen", the comparison row "What the prescriber reviews",
+  the "Recommended setup" line (replaced by the options sentence in the pricing block), the anti-fraud clause in
+  step 2 (the record block and the comparison carry it). Visible copy about 1,680 words: over the 1,100-1,600 budget,
+  under the 1,700 line where the scorecard deducts.
+
+**New open items from round 5:**
+- **[4b] Product: what an SDK-only integration sends to 3DLOOK** (anything at all? photos for processing, logs?).
+  The data lines ("FitXpress deletes photos immediately after processing ...") describe the full solution; if
+  SDK-only sends nothing, a line in the data block or FAQ can say so. Nothing is claimed today (`pricing.md`).
+- **[4c] Product: how the prescriber sees the photos in the full solution** (kept by the pharmacy app from the SDK,
+  or returned by the API?). The page says each order "reaches the prescriber with standardized photos", following
+  Vadim's argument; it does not say where the photos are stored.
+- **[2a] Vadim: H1.** The confirmed H1 ("a live weight check before weight-loss prescribing") carries argument 2
+  only. If argument 1 should lead: "FitXpress for online pharmacies: standardized photos and a weight check before
+  weight-loss prescribing" (fits slot 2: product + audience + outcome). Not changed without his word.
+- **[8a] stays:** anti-fraud live human validation in the web SDK.
+
+> **2026-12-03, Vadim decided H1 / title / FAQ (items 2, 3, 2a):** H1 «FitXpress for online pharmacies: standardized photos and a weight check before weight-loss prescribing»; title «Standardized Weight Checks for Online Pharmacies | FitXpress»; consultation FAQ replaced by «How can online pharmacies check weight before prescribing GLP-1 treatments?». CLOSED.
+
+> **2026-12-03, Vadim's product answers:** 4b CLOSED (SDK-only sends no photos to 3DLOOK; only the number of photos is counted). 5 CLOSED (no threshold in FitXpress; values returned via API, the pharmacy applies its own threshold; page updated). 6 CLOSED (every request is counted; a re-order scan = one request). 8a OPEN (web SDK: «не знаю»). 6a OPEN (same-phone capture during a video call: «думаю можна», wording stays hedged). 7a OPEN (height dependence: «думаю що залежить»).
+
 ## A. Blocking before publish (Vadim)
 
-1. **Weight-accuracy figure: two canon files disagree.** The page states "Smart Scales estimates weight with
+1. **[CLOSED 2026-12-03: removed, then restored the same day in the proof-points wording, see §0b] Weight-accuracy figure: two canon files disagree.** The page states "Smart Scales estimates weight with
    approximately 3.5% mean absolute error under evaluated conditions" (accuracy H2, figure tile, method sentence).
    For it: `proof-points.md` (page wording approved 2026-10-02), the live `/for-insurance-underwriting/`, Asel's BMI
    page v7 (asked for in our 11-09 review), Kit slot 9 ("where weight matters to the vertical"). Against it:
@@ -52,7 +142,7 @@ blocking first, then product, then register, then risks and findings.
 6. **Re-order check.** G-I fact 4 asked for product's OK before re-orders go on the page. The page frames it as the
    pharmacy running the same scan at a re-order (scan entry point "trigger from any flow", `tech-spec.md`), with no
    comparison to earlier scans. Confirm, and confirm each re-order scan is one API request.
-7. **Admin Panel.** Tile: "supports monitoring and export, showing compliance staff failed-scan messages and
+7. **[CLOSED 2026-12-03: an option on every plan, see §0b] Admin Panel.** Tile: "supports monitoring and export, showing compliance staff failed-scan messages and
    photo-deletion dates for past scans" (`roadmap.md`: Live; `tech-spec.md`: canonical "monitoring and exporting
    results"). Confirm the panel is available on Starter.
 6a. **Scan during an online consultation (Vadim, 2026-11-23).** Step 1, the comparison closing line and a new FAQ say
@@ -65,7 +155,7 @@ blocking first, then product, then register, then risks and findings.
     input). Product to say how sensitive the estimate is to a wrong entered height. If it is strongly dependent, the
     "second weight source" wording (record H2) and the mismatch-flag logic need a sentence on what a false height does
     to the flag.
-8. **Liveness left out.** Anti-fraud live human validation is "coming soon" outside the BMI page (`roadmap.md`). When
+8. **[CLOSED 2026-12-03: added, see §0] Liveness left out.** Anti-fraud live human validation is "coming soon" outside the BMI page (`roadmap.md`). When
    product confirms release, one line can go into step 2 or a FAQ; until then nothing on this page implies a liveness
    check. Clothing Detector also left out (Q4 2026).
 
@@ -105,7 +195,7 @@ blocking first, then product, then register, then risks and findings.
 16a. **Spelling.** The page keeps US house spelling (anonymized, authorization), as on the fitness page, for site-wide
     consistency. The judge marked it down on a UK-targeted page. Question for Asel: keep US spelling site-wide, or
     use UK spelling on UK-led landings?
-16b. **Method wording.** "The figure comes from an internal study" replaces the insurance landing's "internal
+16b. **[CLOSED 2026-12-03: "internal validation", as on the insurance landing, see §0b] Method wording.** "The figure comes from an internal study" replaces the insurance landing's "internal
     validation" (reserved word without an external party). The two live pages would then describe the same 3.5% figure
     differently; one wording for both is Asel's call.
 16c. **Roles.** Pilot criteria are "agreed with the superintendent pharmacist and compliance lead"; (until 2026-11-23
@@ -120,7 +210,7 @@ blocking first, then product, then register, then risks and findings.
     the February 2025 guidance), then the cost sentence and the scope sentence ("FitXpress adds one input to that
     check … Whether that estimate, alone or with other checks, meets the pharmacy's process is the pharmacy's
     decision.").
-17a. **Regulator quotation vs the reserved-word gate (Asel).** The guidance's own word is "independently";
+17a. **[CLOSED 2026-12-03: verbatim quote kept, accepted exception] Regulator quotation vs the reserved-word gate (Asel).** The guidance's own word is "independently";
     `detect-ai-tells.py` hard-fails "independently verif" even inside a quotation, so the page uses the guidance's
     definition of the word instead. Decide whether a verbatim regulator quotation is exempt.
 18. FAQ 1 was removed on 2026-11-23 (the problem block's scope sentence answers it, and the online-consultation FAQ
@@ -134,7 +224,7 @@ blocking first, then product, then register, then risks and findings.
     the pharmacy, and the comparison names video consultations and clinical records as the manual route. Whitney to confirm this framing; sales should
     expect the question.
 
-18b. **No MHRA or CQC context (round-2 judge).** Neither regulator is in the canon sources for this page; the page
+18b. **[PARTLY CLOSED 2026-12-03: no MHRA; CQC angle written without naming the CQC, see §0] No MHRA or CQC context (round-2 judge).** Neither regulator is in the canon sources for this page; the page
     names only the GPhC, whose guidance and review were read in full. Whitney and Asel to decide whether a line on the
     MHRA (medicines advertising, the joint enforcement notice the GPhC review cites) or the CQC (independent online
     doctor services in England) belongs on a UK pharmacy landing.

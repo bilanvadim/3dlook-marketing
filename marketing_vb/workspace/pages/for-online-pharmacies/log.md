@@ -143,3 +143,62 @@
 - Pricing conclusion shortened to "Each scan is one API request, which means the plan follows the number of checks
   run."; comparison line tightened. Visible copy 1,596 words; detector CLEAN; md/html in sync; screenshots replaced.
 - Updated README.md, TODO.md, wordpress-notes.md, fact-sheet.md, open-items.md, gate-reports.md.
+
+## 2026-12-03 — Vadim's decisions applied, judge round 4
+
+- Vadim: (1) «давай без цифр точності поки»; (2) H1 and title confirmed; (3) apply Asel's 11-24 review; (4) add
+  anti-fraud live human validation (roadmap row 17 Live 2026-12-03).
+- Accuracy block: 3.5% tile, figure sentence and internal-study/NDA sentence removed; H2 "How should the prescriber
+  read the weight estimate, and how is patient data handled?"; replacement text from open item [1].
+- Asel's review: GPhC quote verbatim with "independently" + definition (re-read in the Feb 2025 PDF); "regulates
+  pharmacies in Great Britain"; third-party prescribing assurance sentence in the record block (GPhC review finding,
+  CQC not named); comparison reframed as complements (video consultation or clinical records), "during or straight
+  after a video consultation" moved into the intro, two repeating rows cut; re-order card "adds fresh evidence at each
+  re-order without a separate request"; no-camera-roll sentence under the 11% figure. Clothing left for Whitney.
+- Anti-fraud live human validation in the problem block and step 2, iOS/Android SDKs only, "does not confirm the
+  patient's identity". Product item 8a: web SDK.
+- Length trims: value card 3, pilot step 2 ("assigned randomly" cut), problem bridge. Extractor count 1,854 → 1,847.
+- Detector: one accepted hit (verbatim GPhC quotation); SDK expanded at first use. FAQ JSON-LD unchanged and identical;
+  md/html word diff clean. Re-rendered at 1280 and 375 (Playwright MCP), no horizontal scroll, screenshots replaced.
+- Judge round 4: 70/85, no hard fails, lowest Sales argument; one_fix (restore the figure) declined.
+- Updated README.md, TODO.md, fact-sheet.md, open-items.md, gate-reports.md, wordpress-notes.md (status).
+
+## 2026-12-03 — round 5: Vadim's second set of decisions
+
+- Vadim: two arguments for pharmacies (standardized photos via RTPV + anti-fraud → faster prescriber review; the
+  weight estimate as a check on the declared weight); weight figure back; Admin Panel optional on every plan; two
+  integration options, either one (capture SDK only, price on the demo call; or the full FitXpress solution on the
+  USD tiers), corrected from a "start with the SDK" framing before anything was written. Canon updated by the
+  coordinator (use-case file, pricing.md, roadmap.md, tech-spec.md); read before editing.
+- Copy: lede, meta description (143), strip, problem takeaway + bridge, record block rebuilt (H2, RTPV spelled out
+  per tech-spec, six tiles with "Standardized photos" first, Admin Panel on every plan), step 2/3, comparison
+  rebuilt (capture vs photos the patient uploads), accuracy block restored (3.5% tile, "internal validation" method
+  sentence) plus a methodology button, pricing block with the two options, FAQ 2 conditional, FAQ 3 per option,
+  form intro without "We". Disclaimers down to two. Service JSON-LD description and FAQ answers synced; md and html
+  JSON-LD identical.
+- Cuts for length: patient card 3, comparison row 4, recommended-setup line, anti-fraud clause in step 2. Visible
+  copy about 1,680 (comparison once).
+- Detector: one accepted hit (verbatim GPhC quotation). md/html word diff clean. Rendered at 1280 and 375: no
+  horizontal scroll, hero button above the fold (591 / 527 px); screenshots replaced.
+- Docs: fact-sheet.md, open-items.md (§0b; 7 and 16b closed; new 4b, 4c, 2a), TODO.md, README.md, gate-reports.md,
+  wordpress-notes.md.
+- Judge round 5: 71/85, no hard fails, lowest Search and AI visibility; one_fix (new GEO FAQ instead of the
+  consultation FAQ) not applied. After scoring: three time-saving lines hedged (claims discipline); meta now
+  "... to each order for the prescriber to review." (142). Screenshots re-rendered.
+
+## 2026-12-03, after round 5: Vadim's product answers (main session, unscored)
+
+Vadim: «сдк нічого не відправляє. ми тільки рахуємо кількість фото. веб сдк не знаю. поріг наче не задається… ми по АПІ передаємо значення. фітекспрес рахує кожен реквест. думаю можна знімати… не знаю про зріст. але думаю що залежить».
+- Threshold moved to the pharmacy side everywhere: hero timeline row «Estimate compared with declared weight, order flagged (pharmacy rule)»; record tile «Mismatch check» (FitXpress returns the estimate through the API, the pharmacy's system compares it with the declared weight against its own threshold); accuracy intro; Service schema description and offer item.
+- Step 3, SDK-only: «the photos are not sent to 3DLOOK, which counts only the number of photos.»
+- Unchanged on purpose: anti-fraud scoped to iOS/Android (web unknown); «during or straight after» a consultation; the entered-height sentence.
+- Detector `--channel page`: only the accepted «independently verif» hit inside the verbatim GPhC quote. Backups: scratchpad gphc/page.{md,html}.r5.
+- Closed open items: 4b (SDK-only data flow), 5 (threshold), 6 (re-order = one request). Still open: 8a web SDK, 6a same-phone video call, 7a height dependence.
+- Screenshots re-rendered after the product-answer edits (headless Chrome, full page trimmed): 1280×10306, 375×15564.
+
+## 2026-12-03, Vadim's «1. так 2. так 3. так» (main session, unscored)
+
+- H1 → «FitXpress for online pharmacies: standardized photos and a weight check before weight-loss prescribing» (both arguments; judge round 5 item 2a).
+- SEO title → «Standardized Weight Checks for Online Pharmacies | FitXpress» (60/60; drops «Order-Flow», which the round-5 judge read as e-commerce); keyphrase unchanged and still inside the title. WebPage schema name synced.
+- FAQ «Can the scan run during an online consultation?» replaced by «How can online pharmacies check weight before prescribing GLP-1 treatments?» (GPhC, Great Britain, guidance examples, FitXpress alongside them, during or straight after a consultation). Step 1 keeps the consultation placement. FAQPage JSON-LD = visible text (4/4 checked).
+- Detector `--channel page`: only the accepted «independently verif» hit. Screenshots re-rendered (1280×10306, 375×15619); hero button above the fold at 375.

@@ -2,14 +2,17 @@
 product: fitxpress
 type: handoff-readme
 vertical: online-pharmacies
-status: gate-not-taken-75
-date: 2026-11-23
+status: gate-not-taken-71-r5, Vadim's decisions 12-03 applied
+date: 2026-11-23 (edited 2026-12-03)
 ---
 
 # FitXpress for online pharmacies: handoff
 
-> **Gate not taken: 75/85 after 3 blind rounds (73, 71, 75), weakest axis Sales argument. Publishing requires Vadim's
-> explicit decision.** Fixes made after round 3 (claims accuracy, schema, length) were not re-scored.
+> **Gate not taken: 71/85 in round 5 (2026-12-03); earlier 73, 71, 75, 70; weakest axis Search and AI visibility; no
+> hard fails. Publishing requires Vadim's explicit decision.** Round 5 scored the page after Vadim's second set of
+> 2026-12-03 decisions: two arguments (standardized photos for faster review, then the weight check), weight figure
+> back, Admin Panel on every plan, two integration options (`open-items.md` §0b). After round 5, unscored: three
+> time-saving lines hedged ("can cut", "can be quicker", meta without "faster"), a claims-discipline correction.
 > After round 3, at Vadim's request (2026-11-23), the scan-record block was moved before How it works (value before
 > mechanics; this matches round 1's one_fix), and the scan was added as an option during or straight after an online
 > consultation. Neither change was re-scored.
@@ -39,24 +42,32 @@ No `assets/` folder: the page uses no new images. Client logos load from the liv
 (`/wp-content/themes/3dlook/assets/img/bmi-evidence/trusted/`), and the hero mock is HTML, captioned "Illustrative
 example".
 
-## Page structure (value first: the scan record before How it works, Vadim 2026-11-23)
+## Page structure (round 5, 2026-12-03: two arguments, standardized photos first, then the weight check)
 
-1. Hero: H1, lede, "Book a demo", "See what the prescriber receives →", four-fact strip, order-timeline mock; logo
-   row with UK Meds first
-2. For patients: four cards, link to the BMI feature page, button "See the patient flow in the demo"
-3. The problem: GPhC guidance (quoted), two GPhC review figures, scope sentence, link to the compliance guide
-4. The scan record (`#record`): five tiles, boundary sentence, button "See a sample record in the demo"
-5. How it works: three steps (checkout, re-order or an online consultation · RTPV capture · PMR / prescriber
-   dashboard / order management), recommended setup, "Book a demo"
-6. Comparison: FitXpress in the order flow compared with manually reviewed evidence (cards under 960 px), button "See
-   the order flow in the demo"
-7. Accuracy and data handling: 3.5% weight-estimate figure (open item), method and population limitation, five data
-   lines, trust-FAQ link
-8. Pilot and pricing: Starter and Pro from the live `/pricing/`, three steps, tracking list, "Book a demo"
+1. Hero: H1 (unchanged), lede with both arguments, "Book a demo", "See what the prescriber receives →", strip
+   (2 standardized photos · under 45 sec · order and re-order · no integration fee), order-timeline mock; logo row
+2. For patients: three cards, link to the BMI feature page, button "See the patient flow in the demo"
+3. The problem: GPhC (Great Britain) guidance quoted verbatim with "independently" and its definition, the 1,307 / 11%
+   figures, a bold one-line takeaway (camera-roll photos reviewed by eye), the bridge to both arguments, scope
+   sentence, link to the compliance guide
+4. What the prescriber receives (`#record`): RTPV + anti-fraud live human validation → like-for-like review; six
+   tiles (standardized photos, weight estimate, mismatch flag, calculated BMI, status and timestamps, Admin Panel on
+   every plan); third-party assurance sentence; boundary sentence; button "See a sample record in the demo"
+5. How it works: three steps (placement · RTPV capture · result per integration option), "Book a demo"
+6. Comparison: FitXpress capture in the order flow vs photos the patient uploads, three rows; the scan runs alongside
+   a video consultation or clinical records (cards under 960 px); button "See the order flow in the demo"
+7. Accuracy and data handling: 3.5% weight figure in the `proof-points.md` wording, tile, "internal validation"
+   method sentence, population limitation, five data lines, trust-FAQ link, button "Ask for the methodology on a demo
+   call"
+8. Integration, pilot and pricing: two integration options (capture SDK only, price on the demo call · full FitXpress
+   solution on Starter / Pro from the live `/pricing/`), three pilot steps, tracking list, "Book a demo"
 9. FAQ: four questions (FAQPage schema), related-pages line
 10. Form (`#demo`, alias `#form`): shared HubSpot form `FX | LP | Demo`
 
-Visible copy: 1,596 words. Detector (`detect-ai-tells.py --channel page`): CLEAN.
+Visible copy: about 1,680 words in round 5 (comparison counted once; hero mock, logos, form excluded); budget
+1,100-1,600, the scorecard deducts above 1,700.
+Detector (`detect-ai-tells.py --channel page`): one reserved-word hit, "independently verif" inside the verbatim GPhC
+quotation, accepted as an exception (open item 17a); otherwise clean.
 
 ## Yoast
 
@@ -109,6 +120,6 @@ siblings as a text line; performance, analytics and a keyboard tab-through not v
   Vadim's template requirement; after round 3 Vadim asked for the record first (value before mechanics). The live
   fitness page still has the opposite order; the same change could be proposed there.
 - **Not measured:** performance, 1440 px, a full keyboard tab-through, validator.schema.org, analytics firing.
-- **Not on the page by decision:** liveness (coming soon outside the BMI page), Clothing Detector (Q4), MHRA and CQC
-  (not in canon sources), GBP prices (none published), body measurements and composition (GLP-1 and fitness
+- **Not on the page by decision:** Clothing Detector (Q4; clothing
+  instruction open for Whitney), MHRA, the CQC by name (the assurance angle is written on the GPhC review's finding), GBP prices (none published), body measurements and composition (GLP-1 and fitness
   territory).

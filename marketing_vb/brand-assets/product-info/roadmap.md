@@ -18,7 +18,7 @@ this file in the same commit as the copy that uses it.
 | FitXpress | Anti-fraud ratio validation | Planned Q4 2026 | Don't claim |
 | FitXpress | Clothing Detector / clothes detection in the API | Retrain + API planned Q4 2026. Vadim 11-11: live by the conference | Keep the 2026-10-07 safer wording from `tech-spec.md` until release is confirmed; no payload flags, classes or "prompts the user" |
 | FitXpress | Android SDK on devices without a gyroscope | Planned Q4 2026 | Don't promise "any Android device" beyond the current wording |
-| FitXpress | Weight-prediction accuracy baseline | Q4 2026 (R&D) | No weight-accuracy numbers until R&D publishes the baseline (see `accuracy-formulations.md`) |
+| FitXpress | Weight-prediction accuracy baseline | Q4 2026 (R&D) | **Overridden by Vadim 2026-12-03 («давай точність предікта повернемо»):** the weight figure may be published in the approved page wording from `proof-points.md`, "approximately 3.5% mean absolute error under evaluated conditions". No other weight numbers; when R&D publishes the baseline, this row changes again |
 | FitXpress | Body-composition validation vs a reference device (EU research lab, 100+ people) | Lab opening; first report Dec 2026 | Lab story needs the CEO's OK; no fat % until the report |
 | FitXpress | Clinical validation study | Not started | Don't mention as running |
 | FitXpress | Height verification, DEXA reference data | Moved to 2027 | Don't claim or imply |

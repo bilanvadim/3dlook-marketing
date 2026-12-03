@@ -349,3 +349,63 @@ swapped-block button a gap of about 1,900 or 2,860 px would open, so both stay, 
 
 Visible copy 1,596 words. Detector CLEAN on page.md and the visible copy. page.md and page.html in sync (scripted word
 diff). Re-rendered at 375 and 1280: no horizontal scroll; hero button above the fold at both; screenshots replaced.
+
+## Changes on Vadim's decisions, 2026-12-03 (round 4)
+
+Vadim, 2026-12-03: (1) no weight-accuracy figures for now; (2) H1 and title confirmed; (3) apply Asel's 11-24 review;
+(4) add anti-fraud live human validation (roadmap row 17, Live 2026-12-03).
+
+- **Claims (guardrails).** 3.5% tile, figure sentence and internal-study/NDA sentence removed; replacement text from
+  open item [1]. The GPhC quotation now carries "independently verifies the person's weight, height and/or body mass
+  index" and the guidance's definition of "independently", both re-read in the February 2025 PDF (2026-12-03).
+  Northern Ireland excluded by "regulates pharmacies in Great Britain" (GPhC review, p. 1). Third-party assurance
+  sentence sourced to the GPhC review's key findings and Standards 1.1/4.2 themes. Anti-fraud live human validation:
+  present tense, iOS and Android SDKs only, "helping indicate" (compliance-guide wording), plus "It does not confirm
+  the patient's identity". No claim that it stops fraud or meets the guidance. No-camera-roll sentence from the
+  compliance guide ("reduces the opportunity to edit the image before submission").
+- **Comparison.** The regulator's own examples are no longer a "worse" column: columns are the scan and "Video
+  consultation or clinical records", rows What it adds / When it runs / Where it fits; "can run during or straight
+  after a video consultation" moved to the block intro. Two rows that repeated the record tile and the value card cut.
+- **Detector** (`--channel page --summary`, page.md and the extracted visible copy): one hard fail, reserved word
+  "independently verif" inside the verbatim GPhC quotation, accepted exception (17a closed); acronym check clean after
+  expanding SDK at first use (problem block) and shortening the How it works line to "web and mobile SDKs".
+- **Schema.** FAQ answers unchanged and text-identical to the page; Service description has no figure; JSON parses.
+- **md/html sync.** Scripted word diff of page.md against the visible HTML copy: only the expected differences
+  (Yoast/front matter and schema in md, mobile comparison cards and the form mock in HTML).
+- **Render.** Chromium (Playwright MCP) at 1280 and 375: no horizontal scroll; screenshots replaced.
+
+**G-J round 4 (2026-12-03):** fresh `claude -p` session (Opus, no tools), given page.md without builder comments, the
+page type, the Kit slot list, the scorecard and the fact sheet without decision notes. **70/85, no hard fails**,
+lowest Sales argument (9/15). Scores: belonging 11, claims 12, sales 9, uniqueness 6, conversion 8, buyer's language 8,
+human copy 7, search/AI 6, site/technical 3 (`judge-round-4.json`). one_fix = restore the 3.5% figure with the method
+sentence: **declined** (Vadim 2026-12-03, no accuracy figures). Not acted on: FAQ 2 "Yes" read as unqualified (it says
+"during or straight after"; product item 6a stays open). Other points listed in TODO.md 1(g).
+
+## Round 5, 2026-12-03 (Vadim's second set of decisions)
+
+Canon read first: `use-cases/fx-online-pharmacy-bmi.md` («The two arguments», «Two integration options»),
+`pricing.md` («Two integration options», public wording), `roadmap.md` weight row (overridden for the
+`proof-points.md` page wording only), `tech-spec.md` (Admin Panel on every plan; RTPV wording).
+
+- **Claims.** Weight figure verbatim from `proof-points.md`, with tile and the "internal validation" method sentence.
+  Faster review stated qualitatively only (no time figure exists). RTPV spelled out at first use in the `tech-spec.md`
+  wording. Anti-fraud: iOS/Android only, "helps indicate", "does not confirm identity". SDK-only option: public
+  wording from `pricing.md`; no price; nothing said about data sent to 3DLOOK (product item 4b). Admin Panel "available
+  on every plan". Comparison contrast column = photos the patient uploads, sourced to the compliance guide and the GPhC
+  review; no competitor named.
+- **Detector** (`--channel page --summary`, page.md and visible copy): only the accepted reserved-word hit inside the
+  verbatim GPhC quotation; acronyms clean.
+- **Schema.** FAQ 2 and 3 answers and the Service description re-synced; the JSON-LD in page.md and page.html parse to
+  the same graph; FAQ answers text-identical to the page.
+- **Render.** 1280×800 and 375×667: no horizontal scroll; hero button bottom 591 / 527 px. Button positions at 1280:
+  543, 1,636, 3,870, 4,798, 5,755, 7,378, 8,361, 9,779 px; the comparison-to-pilot gap fell from about 2,500 to 1,620 px
+  (new accuracy-block button); the longest gap is now about 2,230 px (patient button to the record button, across the
+  problem block).
+
+**G-J round 5 (2026-12-03):** fresh `claude -p` session (Opus, no tools), same input set as round 4. **71/85, no hard
+fails**, lowest Search and AI visibility (6/10). Scores: belonging 12, claims 11, sales 10, uniqueness 7, conversion 8,
+buyer's language 7, human copy 7, search/AI 6, site/technical 3 (`judge-round-5.json`). one_fix (replace the
+consultation FAQ with a GPhC/GLP-1 GEO question) not applied: one round only, and the brief kept that FAQ. Applied
+after scoring, unscored: claims discipline asked for a hedge on the three time-saving lines ("which can cut the time
+spent on each review", "can be quicker to review", meta without "faster"); detector unchanged, JSON-LD re-synced,
+screenshots re-rendered. Other points: TODO.md 1(h).

@@ -1,0 +1,42 @@
+{
+  "scores": {
+    "Proof of belonging to the vertical": 11,
+    "Claims discipline": 12,
+    "Sales argument": 9,
+    "Uniqueness against the parent": 6,
+    "Conversion": 8,
+    "Copy in the buyer's language": 8,
+    "Human copy": 7,
+    "Search and AI visibility": 6,
+    "Place in the site and technical layer": 3
+  },
+  "total": 70,
+  "hard_fails": [],
+  "lowest": "Sales argument",
+  "one_fix": "In the block under 'How should the prescriber read the weight estimate, and how is patient data handled?', replace the opening sentence with an answer that carries the approved weight figure ('approximately 3.5% mean absolute error under evaluated conditions', traced to proof-points.md). Follow it with the method-and-limit sentence from accuracy-formulations.md: internal validation; peer review and third-party clinical certification are not part of that record; methodology available under a non-disclosure agreement (NDA). Then add one conclusion sentence telling the prescriber what that error means when the pharmacy sets its mismatch threshold.",
+  "points_lost": {
+    "Proof of belonging to the vertical": "The GPhC context is strong, but the waiver's substitutes are only half used: there is no anonymised vertical figure from proof-points.md, the accuracy-framework link sits under a block with no weight-accuracy figure, and seven of the eight logos are not pharmacies.",
+    "Claims discipline": "The proof block tells the pharmacy to set its threshold 'with the estimate's error in mind' without stating that error or its reference, and FAQ 2 gives an unqualified 'Yes' and 'in the same session' for in-call capture, which the fact sheet itself says product has not confirmed.",
+    "Sales argument": "The H1 names a function ('a live weight check') rather than what the pharmacy pays for, and the accuracy question H2 is answered with zero figures. The problem block also pitches liveness and the camera-roll control while the record block adds a second problem (third-party prescribers), the 1,307 and 11% figures get no conclusion after them, and the three-row comparison leaves out the incumbent the GPhC review flags: patient-uploaded photos reviewed by staff.",
+    "Uniqueness against the parent": "Nothing measures the 60% rule against /for-bmi-verification/, which the page itself calls 'the feature behind the check', and the verbatim GPhC guidance paragraph very likely duplicates the core of the linked compliance guide.",
+    "Conversion": "Analytics events were never fired, and the stretch from the comparison button to the pilot button runs about 2,500 px, over three screens at 800 px with no call to action.",
+    "Copy in the buyer's language": "'Weight check' is a coined frame where pharmacy teams and the GPhC say BMI verification. The incumbent photo-upload review is never named, CQC and the Summary Care Record are absent, and the form block slips to 'We' and a conversational 'Not ready for a call?'.",
+    "Human copy": "No detector output or self-check was supplied, which caps the axis at 8. The 'the prescriber decides / the pharmacy's decision / the pharmacy judges' disclaimer recurs five times with matching semicolon antitheses, which flattens the rhythm, and 'helping indicate' is a participial tail.",
+    "Search and AI visibility": "The focus keyphrase is a coined low-demand phrase, and the buyer's actual query 'BMI verification' appears only in link labels. The FAQ H3s are product questions rather than vertical GEO phrases, and two of the four (consultation placement, checkout connection) restate step 1, the comparison intro and step 3.",
+    "Place in the site and technical layer": "Performance was not measured, 1440 was not checked, the schema was not run through a validator and no full keyboard tab-through was done. The page also ships at a URL already scheduled for a 301 and has no link up."
+  },
+  "_meta": {
+    "round": 4,
+    "date": "2026-12-03",
+    "judge": "fresh `claude -p` session (Opus, no tools, no session persistence, empty working directory); not a fork of the building session",
+    "inputs": [
+      "page.md (builder HTML comments and status line removed)",
+      "page type",
+      "kit-vertical-page.md: 'Length and order' + 'Slots: the 17 ingredients'",
+      "references/gates-and-scorecard.md",
+      "fact-sheet.md (decision notes removed)"
+    ],
+    "context": "after Vadim's 2026-12-03 decisions (no accuracy figure, Asel's 11-24 review, anti-fraud live human validation)",
+    "visible_words_extractor": 1847
+  }
+}

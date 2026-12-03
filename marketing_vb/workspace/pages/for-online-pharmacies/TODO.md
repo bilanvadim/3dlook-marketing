@@ -2,45 +2,65 @@
 product: fitxpress
 type: handoff-todo
 vertical: online-pharmacies
-status: gate-not-taken-75
-date: 2026-11-23
+status: gate-not-taken-71-r5
+date: 2026-12-03
 ---
 
 # TODO: FitXpress for online pharmacies
 
-> **Gate not taken: 75/85 after 3 blind rounds (73, 71, 75), weakest axis Sales argument. Publishing requires Vadim's
-> explicit decision.** Details for every item: `open-items.md` (numbers in brackets).
+> **Gate not taken: 71/85 in round 5 (2026-12-03; earlier 73, 71, 75, 70), weakest axis Search and AI visibility, no
+> hard fails. Publishing requires Vadim's explicit decision.** Details for every item: `open-items.md` (numbers in
+> brackets; 2026-12-03 decisions in §0 and §0b there).
 > Block order: value first (the scan record before How it works), applied after round 3 at Vadim's request
 > 2026-11-23; matches round 1's one_fix; not re-scored.
 
 ## 1. Blocking
 
-**(a) Vadim: weight-accuracy figure vs `roadmap.md` [1].** The page states "approximately 3.5% mean absolute error under
-evaluated conditions" (accuracy H2, figure tile, method sentence). `roadmap.md` (2026-11-11) says no weight-accuracy
-numbers until R&D publishes its baseline; `proof-points.md`, the live insurance landing and the BMI page v7 use the
-figure. If it goes: delete the tile and the method sentence and use the qualitative replacement text in [1].
+**(a) DONE 2026-12-03 — weight figure [1]:** removed in round 4, restored in round 5 in the `proof-points.md` page
+wording with the "internal validation" method sentence (Vadim: «давай точність предікта повернемо»).
 
-**(b) Vadim: H1, title and focus keyphrase [2, 3, 16d].** H1 "FitXpress for online pharmacies: a live weight check
-before weight-loss prescribing"; title "Order-Flow Weight Checks for Online Pharmacies | FitXpress"; keyphrase "weight
-checks for online pharmacies" (zero measured demand; the round-3 judge called it unnatural). "BMI verification" stays
-out of H1, H2s, title and meta (non-competition).
+**(b) H1 and title [2, 3, 2a].** Confirmed by Vadim 2026-12-03 before the two-arguments decision. The H1 carries
+argument 2 only; alternative for his call: "FitXpress for online pharmacies: standardized photos and a weight check
+before weight-loss prescribing".
 
-**(c) Product confirmations [4-8, 7a].**
-- Live capture in every SDK, web included (the page says photos are taken live in the order flow).
+**(c) Product confirmations [4, 4b, 4c, 5, 6, 6a, 7a, 8a].**
+- What an SDK-only integration sends to 3DLOOK, if anything (privacy wording depends on it) [4b].
+- How the prescriber sees the photos in the full solution (pharmacy app keeps them from the SDK, or the API returns
+  them) [4c].
+- Live capture without a camera roll picker in every SDK, web included [4].
+- Anti-fraud live human validation in the web SDK; if yes, drop "In the iOS and Android SDKs" [8a].
 - How much the Smart Scales estimate depends on the height the patient enters [7a].
 - Where the mismatch threshold lives: configured in FitXpress or applied by the pharmacy's system [5].
 - A re-order scan counts as one API request [6].
-- The Admin Panel (failed-scan messages, photo-deletion dates) is available on Starter [7].
-- Whether the SDK capture can run on the same phone while the patient is on a video call (the call app holds the
-  camera), or needs a second device or a step straight after the call [6a]. The page says "during or straight after
-  an online consultation" until product answers.
+- Whether the SDK capture can run on the same phone while the patient is on a video call [6a]; FAQ 2 now answers
+  conditionally either way.
+- ~~Admin Panel on Starter [7]~~: closed, an option on every plan.
 
-**(d) Whitney and Asel: regulatory framing [17, 17a, 18, 18a, 18b].**
-- The GPhC wording: two verbatim phrases from the February 2025 guidance, the cost sentence, the scope sentence.
-- The guidance's own examples (video consultation, in person, clinical records, the GP) do not include a photo-based
-  estimate; the page never says FitXpress counts as that verification [18a].
-- Whether MHRA or CQC context belongs on a UK pharmacy landing [18b].
-- Whether a verbatim regulator quotation may carry "independently" despite the reserved-word gate [17a].
+**(d) Whitney and Asel: regulatory framing [17, 18, 18a, 18b, §0].**
+- The GPhC paragraph quotes "independently verifies…" verbatim plus the definition (Asel 11-24); Whitney to confirm.
+- The comparison contrasts FitXpress capture with photos the patient uploads; the regulator's own examples (video
+  consultation, clinical records) are named as what the scan runs alongside [18a].
+- Third-party prescribing assurance sentence (Asel's CQC angle, on the GPhC review's finding): name the CQC as well,
+  or not [18b, §0].
+- Clothing (form-fitting) instruction for the capture: Whitney (Clothing Detector not Live; nothing on the page).
+
+**(g) Round-4 judge points:** applied in round 5 (takeaway line, incumbent contrast in the comparison, disclaimers
+down to two, conditional FAQ 2, a button in the accuracy block, "We" in the form block). Not applied: "BMI
+verification" stays out of headings (non-competition with `/for-bmi-verification/`); the keyphrase stays.
+
+**(h) Round-5 judge points to weigh (not applied; one round only):**
+- one_fix: replace FAQ 2 (consultation, already in step 1 and the comparison intro) with a GEO question on the
+  GPhC weight rule, e.g. "How can online pharmacies check weight before prescribing GLP-1 treatments?", answered with
+  the two photos + the Smart Scales estimate, ending on "the pharmacy's decision"; mirror in FAQPage. Conflicts
+  with the coordinator's round-5 brief to keep the consultation FAQ; Vadim's call.
+- No vertical figure (no anonymised online-pharmacy volume or KPI in `proof-points.md`); accuracy block has one figure.
+- "Checkout" / "order" / "Order-Flow" read as e-commerce to a superintendent pharmacist; the regulator says "weight
+  management". Affects the title and keyphrase Vadim confirmed.
+- H1 names a mechanism; the record block opens on RTPV mechanics; tiles 1 and 6 carry no benefit line.
+- About 1,690 words against the 1,600 budget; "same pose, framing and distance" three times, "order flow" about eight.
+- CQC not named (open 18b); no up-link to `/fitxpress/` (not live).
+- Applied after scoring (unscored): the three time-saving lines hedged.
+- Not applied: BMI unexpanded in the patient-block link (BMI stays bare by the house acronym list).
 
 **(e) Asel: spelling and pricing [16a, 24a].** US house spelling on a UK-led page; USD prices (the live `/pricing/` is
 USD only).

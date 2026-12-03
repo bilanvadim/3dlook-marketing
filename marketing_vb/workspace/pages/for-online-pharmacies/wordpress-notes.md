@@ -2,7 +2,7 @@
 product: fitxpress
 type: wordpress-notes
 vertical: online-pharmacies
-status: gate-not-taken-75
+status: gate-not-taken-71-r5
 date: 2026-11-23
 ---
 
@@ -24,7 +24,7 @@ date: 2026-11-23
 | Field | Value |
 |---|---|
 | SEO title | `Order-Flow Weight Checks for Online Pharmacies \| FitXpress` (58 / 60) |
-| Meta description | `Weight checks for online pharmacies: FitXpress adds a weight estimate from photos taken live at checkout, for the prescriber to review before supplying.` (152 / 155) |
+| Meta description | `Weight checks for online pharmacies: FitXpress adds standardized live photos and a weight estimate to each order for the prescriber to review.` (142 / 155) |
 | Focus keyphrase | `weight checks for online pharmacies` (Yoast will flag it missing from the introduction; known, open item 16d) |
 | Canonical | `https://3dlook.ai/for-online-pharmacies/` |
 | Breadcrumb title | FitXpress for Online Pharmacies |
@@ -80,7 +80,7 @@ announced by the browser. The integration answer links the FitXpress API documen
 | Event | Fires on |
 |---|---|
 | `generate_lead` (`form_name = fx_lp_demo`, `fx_vertical = online-pharmacies`) | successful form submission |
-| `demo_click` | each demo button; `data-cta` values in the prototype: `hero`, `patient-flow`, `sample`, `how-it-works`, `order-flow`, `pilot`, `form` |
+| `demo_click` | each demo button; `data-cta` values in the prototype: `hero`, `patient-flow`, `sample`, `how-it-works`, `order-flow`, `methodology` (accuracy block, round 5), `pilot`, `form` |
 | `meeting_booked` | HubSpot Meetings booking after submission |
 
 Check: a test submission shows in GA4 DebugView with the right `fx_vertical`, and the HubSpot contact carries the same

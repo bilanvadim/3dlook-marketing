@@ -24,7 +24,7 @@
 
 ### FitXpress Admin Panel
 
-- **Canonical wording (Vadim, 2026-09-23):** the FitXpress Admin Panel is an optional, complementary interface for monitoring and exporting results. It does not replace API/SDK integration, which stays the primary delivery route (FXS-DELIVERY).
+- **Canonical wording (Vadim, 2026-09-23):** the FitXpress Admin Panel is an optional, complementary interface for monitoring and exporting results. **Available as an option on every plan (Vadim, 2026-12-03).** It does not replace API/SDK integration, which stays the primary delivery route (FXS-DELIVERY).
 
 **Key recommendation we always make:** integrate the SDK, not just API. Pose / tilt validation in the SDK is the single biggest factor in measurement accuracy. Customers who roll their own camera capture see meaningfully worse accuracy.
 
@@ -146,3 +146,10 @@ For best results (note in onboarding instructions):
 3. **White-label flexibility** — you own the UX
 4. **Privacy by design** — face obfuscation, photo deletion, no PII processing
 5. **Production reliability** — 9+ years of training data, drift monitoring
+
+### Answers from Vadim, 2026-12-03 (online-pharmacy landing)
+
+- **Capture SDK only:** sends no photos to 3DLOOK; 3DLOOK only counts the number of photos. The customer stores the photos.
+- **Smart Scales mismatch threshold:** not configured in FitXpress. FitXpress returns the values through the API; the customer can apply its own threshold in its system. Do not write "FitXpress flags orders above a threshold".
+- **Requests:** FitXpress counts every request; a re-order scan is one request.
+- **Unknown / unconfirmed:** whether anti-fraud live human validation runs in the web SDK (Vadim: «не знаю»); capture on the same phone during a video call (Vadim: «думаю можна», keep "during or straight after"); how much the weight estimate depends on the entered height (Vadim: «думаю що залежить», keep "calculated with the height the patient enters; FitXpress does not verify height").
