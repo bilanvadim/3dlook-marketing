@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>ТЗ: каннибализация, п. 1.6</title>
+<style>
+body{font-family:Arial,sans-serif;font-size:11pt}
+table{border-collapse:collapse;width:100%}
+td,th{border:1px solid #999;padding:4pt;vertical-align:top}
+th{background:#eeeeee;text-align:left}
+code{font-family:'Courier New',monospace}
+</style></head><body>
+
+<h1>ТЗ: каннибализация из п. 1.6 — что сделать на сайте</h1>
+<p>03.12.2026. Ответ на вопрос, что из п. 1.6 плана ещё актуально. Данные: Search Console за 90 дней (02.09–30.11.2026) против предыдущих 90 дней, живые страницы, обход всех 208 страниц из sitemap (кто на что ссылается).</p>
+
+<h2>Коротко</h2>
+<table>
+<tr><th>#</th><th>Пункт 1.6</th><th>Решение</th><th>Что делаешь ты</th></tr>
+<tr><td>1</td><td>Главная держит «ai body scanner», 3d-body-scanning держит «3d body scan / analysis»</td><td>Актуально, но по-другому. По спецификации новой главной (21.10) главная держит «3d body scan / scanner / scanning», а «ai body scanner» перейдёт на /fitxpress/, когда выйдет новая главная. Главную сейчас не трогаем.</td><td>Задача 1: статья 3d-body-scanning становится информационной (title, meta, H1, один H2, одна ссылка) + 2 входящих анкора</td></tr>
+<tr><td>2</td><td>3d-body-scanning и virtual-body-measurements: развести или склеить</td><td>Разводим, не склеиваем</td><td>Отдельной работы нет: всё входит в задачу 1. virtual-body-measurements не трогаешь</td></tr>
+<tr><td>3</td><td>body-scanner-machines-vs-mobile → 301 в body-scanning-technology-comparison</td><td>Делаем. Только comparison уже не «растущая»: −52% показов</td><td>Задача 2: перенести 2 куска, поправить 2 ссылки, 301, пост в Draft</td></tr>
+<tr><td>4</td><td>«body scanning technology» держит apparel-статья</td><td>Актуально. Новую health-страницу не делаем, переориентируем comparison</td><td>Задача 3: H1 и первая фраза comparison, 3 ссылки. Apparel-статью пока не трогаем</td></tr>
+</table>
+<p><b>Порядок:</b> задача 1 → задача 3 → задача 2 (301 последним, когда comparison уже с новым H1 и текстом). Всё можно сделать за один заход.</p>
+
+<h2>Цифры, на которых это основано</h2>
+<table>
+<tr><th>Что</th><th>Сейчас (90 дней)</th><th>Предыдущие 90 дней</th></tr>
+<tr><td>Главная по запросам с «ai body scanner»</td><td>позиция ~6, 71 клик</td><td>позиция 6, 190 кликов</td></tr>
+<tr><td>«3d body scanner»: главная / 3d-body-scanning</td><td>823 показа, позиция 23 / 2 показа, позиция 80</td><td>—</td></tr>
+<tr><td>«3d body analysis»: главная / 3d-body-scanning</td><td>позиция 30 / позиция 64</td><td>—</td></tr>
+<tr><td>3d-body-scanning (вся страница)</td><td>9,8K показов, 67 кликов. Реально ранжируется по «3d body measurement(s)», «body measurement 3d» (позиции 7–16)</td><td>19,4K показов, 89 кликов</td></tr>
+<tr><td>virtual-body-measurements (вся страница)</td><td>10,3K показов, 360 кликов. В истории 39 контактов и 4 сделки</td><td>15,9K, 630 кликов</td></tr>
+<tr><td>Пересечение 3d-body-scanning и virtual-body-measurements</td><td>106 общих запросов, ~0,9K показов из ~4K, почти всё «3d body measurement(s)»</td><td>в плане было 1,2K</td></tr>
+<tr><td>body-scanner-machines-vs-mobile</td><td>1,8K показов, 12 кликов, позиция 15,6</td><td>3,8K показов, 10 кликов</td></tr>
+<tr><td>body-scanning-technology-comparison</td><td>2,6K показов, 27 кликов</td><td>5,5K показов, 20 кликов</td></tr>
+<tr><td>Запрос «body scanning technology»</td><td>6,7K показов. Apparel-статья: позиция 10, 5 кликов. Comparison: 0,4K показов</td><td>5,8K. Comparison: 1,2K показов</td></tr>
+</table>
+
+<h2>Задача 1. 3d-body-scanning → информационная статья</h2>
+<p>Страница: <a href="https://3dlook.ai/content-hub/3d-body-scanning/">https://3dlook.ai/content-hub/3d-body-scanning/</a>, пост <b>41829</b>.<br>
+Зачем: главная держит «3d body scan / scanner / scanning», а статья по ним всё равно на 64–80 позиции. Информационный заголовок («что это и как работает») перестаёт спорить с главной и отделяет статью от virtual-body-measurements: та остаётся про одежду и онлайн-замеры.</p>
+
+<h3>1.1. Title, meta, H1, H2</h3>
+<table>
+<tr><th>Где</th><th>Было</th><th>Стало</th></tr>
+<tr><td>SEO title (Yoast)</td><td>3D Body Scanning: Advanced Measurement for Health Insights</td><td><b>What Is 3D Body Scanning? How It Works for Health and Fitness</b></td></tr>
+<tr><td>Meta description (Yoast)</td><td>Discover 3D body-scanning technologies from 3DLOOK. Generate a precise 3D body model from photos &amp; get accurate body measurements for health.</td><td><b>What 3D body scanning is, how two smartphone photos become body data, and how fitness and health programs use it to track progress over time.</b></td></tr>
+<tr><td>H1</td><td>3D Body Scanning: Advanced Measurement Technology for Comprehensive Health Insights</td><td><b>What Is 3D Body Scanning and How Does It Work?</b></td></tr>
+<tr><td>Первый H2</td><td>3D Body Scanning</td><td><b>3D Body Scanning: A Definition</b></td></tr>
+</table>
+<p>URL не меняем. Текст статьи не трогаем. Подзаголовок под H1 на сайте — это и есть meta description Yoast, он поменяется сам.</p>
+<p><b>Yoast → вкладка Social:</b> очистить поля Social title и Social description (Facebook и X). Сейчас там, похоже, стоят свои старые значения: og:description на странице отличается от meta. Пустые поля сами возьмут новый title и meta. Иначе в превью соцсетей останется старый заголовок.</p>
+<p>После Update: WP Rocket → Clear and Preload.</p>
+
+<h3>1.2. Новая ссылка на virtual-body-measurements</h3>
+<p>В разделе «3D Body Scanning: A Definition», в конце первого абзаца (он начинается с «3D body scanning technology captures, processes, and reproduces the human body…»), добавить отдельным предложением:</p>
+<p><i>In apparel, the same kind of capture is used for sizing and custom fit: see <a href="https://3dlook.ai/content-hub/virtual-body-measurements/">3D body measurements for clothing</a>.</i></p>
+<p>Анкор: <code>3D body measurements for clothing</code> → https://3dlook.ai/content-hub/virtual-body-measurements/. Так Google видит, какая из двух статей отвечает за «3d body measurements».</p>
+
+<h3>1.3. Два входящих анкора</h3>
+<p>Сейчас на статью ведут два контекстных анкора с «3D body scanning» без пояснения. Делаем их «как это работает».</p>
+<table>
+<tr><th>Страница</th><th>Было</th><th>Стало</th></tr>
+<tr><td><a href="https://3dlook.ai/content-hub/mobile-body-scanning-insurance-underwriting/">mobile-body-scanning-insurance-underwriting</a>, пост 43908</td><td>[Mobile 3D body scanning] provides a practical support for addressing this evidence gap. Using a guided smartphone scan, insurers can collect structured body-related data remotely and use it as supporting evidence within accelerated underwriting, applicant verification, and underwriter review workflows.<br>(ссылка на словах «Mobile 3D body scanning»)</td><td>Убрать ссылку с «Mobile 3D body scanning» (текст оставить). В конце этого абзаца добавить: <i>For the basics, see <a href="https://3dlook.ai/content-hub/3d-body-scanning/">how 3D body scanning works</a>.</i></td></tr>
+<tr><td><a href="https://3dlook.ai/content-hub/wellness-rewards-verification-employers-insurers-using-ai-3d-body-scanning/">wellness-rewards-verification-employers-insurers-using-ai-3d-body-scanning</a>, пост 43663</td><td>[AI-driven 3D body scanning] can help verify eligibility and progress in a wellness rewards program.<br>(ссылка на словах «AI-driven 3D body scanning»)</td><td>Убрать ссылку с «AI-driven 3D body scanning» (текст оставить). Сразу после этого предложения добавить: <i>See <a href="https://3dlook.ai/content-hub/3d-body-scanning/">how 3D body scanning works</a>.</i></td></tr>
+</table>
+
+<h3>1.4. Что НЕ трогаем</h3>
+<ul>
+<li><b>Главная.</b> Пока /fitxpress/ редиректит на главную, она и есть страница FitXpress и держит «ai body scanner». Title и H1 по спецификации новой главной («3DLOOK: 3D Body Scanning From Two Smartphone Photos») ставим вместе с её запуском, тогда же анкор «AI body scanner» ведём на /fitxpress/.</li>
+<li><b>virtual-body-measurements.</b> Не склеиваем: она про одежду и онлайн-замеры, даёт в 5 раз больше кликов и исторически приносила сделки.</li>
+</ul>
+
+<h2>Задача 3. Comparison забирает «body scanning technology»</h2>
+<p>Страница: <a href="https://3dlook.ai/content-hub/body-scanning-technology-comparison/">https://3dlook.ai/content-hub/body-scanning-technology-comparison/</a>, пост <b>43950</b>. SEO title уже правильный («Body Scanning Technology: 2-Photo vs Video vs Hardware»), его не меняем.</p>
+
+<h3>3.1. H1 и первая фраза</h3>
+<table>
+<tr><th>Где</th><th>Было</th><th>Стало</th></tr>
+<tr><td>H1</td><td>2-Photo vs Video vs Hardware Body Scanning</td><td><b>Body Scanning Technology Compared: 2-Photo vs Video vs Hardware</b></td></tr>
+<tr><td>Первый абзац, в самом начале</td><td>Not every body measurement workflow needs a scanner booth. Some businesses need…</td><td><b>Body scanning technology turns a physical body into digital body measurements, a 3D model, or both.</b> Not every body measurement workflow needs a scanner booth. Some businesses need…</td></tr>
+</table>
+<p>Добавленная фраза взята из раздела «What Is Body Scanning Technology?» этой же статьи, поэтому определение в начале и в разделе совпадает.</p>
+
+<h3>3.2. Ссылки с анкором «body scanning technology»</h3>
+<table>
+<tr><th>Страница</th><th>Было</th><th>Стало</th></tr>
+<tr><td><a href="https://3dlook.ai/content-hub/on-demand-clothing-manufacturing/">on-demand-clothing-manufacturing</a>, пост 38746, абзац «One of the key challenges in on-demand production…»</td><td>Many fashion brands are leveraging AI [body scanning technology] to address this situation.<br>(ссылка ведёт на body-scanning-technology-for-apparel)</td><td>Ту же ссылку перевести на <b>https://3dlook.ai/content-hub/body-scanning-technology-comparison/</b>. Текст не меняется.</td></tr>
+<tr><td>Там же, абзац «Solutions like 3DLOOK’s Mobile Tailor…»</td><td>Leveraging precise 3D body models through [body scanning technology], this solution enables them…<br>(ссылка ведёт на apparel-статью)</td><td>Leveraging precise 3D body models through <a href="https://3dlook.ai/content-hub/body-scanning-technology-for-apparel/">3D body scanning for apparel</a>, this solution enables them…<br>(ссылка остаётся на apparel-статью, меняется только анкор)</td></tr>
+<tr><td><a href="https://3dlook.ai/content-hub/body-scanning-technology-for-apparel/">body-scanning-technology-for-apparel</a>, пост 38076, раздел Final Thoughts</td><td>…Further reading: Virtual Body Measurements: Unlocking the Power of Mobile Body Scanning Technology</td><td>Под этой строкой добавить ещё одну: <i>Further reading: <a href="https://3dlook.ai/content-hub/body-scanning-technology-comparison/">Body Scanning Technology Compared: 2-Photo vs Video vs Hardware</a></i></td></tr>
+</table>
+
+<h3>3.3. Apparel-статью пока не трогаем</h3>
+<p>Title и H1 body-scanning-technology-for-apparel оставляем. Проверим Search Console <b>14.01.2027</b>. Если comparison к тому времени не обгонит apparel-статью по «body scanning technology», уберём эту фразу из title apparel-статьи (например, «3D Body Scanning for Apparel: Fit, Sizing and the Fashion Industry»). Сразу не делаем: apparel-статья пока единственная, кто держит запрос на 10-й позиции.</p>
+
+<h2>Задача 2. body-scanner-machines-vs-mobile → 301 в comparison</h2>
+<p>Склеиваемая страница: <a href="https://3dlook.ai/content-hub/body-scanner-machines-vs-mobile-3d-body-scan/">https://3dlook.ai/content-hub/body-scanner-machines-vs-mobile-3d-body-scan/</a>, пост <b>41875</b> (правка 04.02.2026).<br>
+Куда: comparison, пост 43950. Почти всё из machines в comparison уже есть (стоимость, масштаб, где hardware нужен). Переносим два куска, которых там нет.</p>
+<p><b>Не переносить</b> цифры точности, времени скана, цен и рынка из machines («1.5–2.2 cm», «within 3 cm», «under 30 seconds», цену установки «10,000–200,000+ долларов», «subscription model», «USD 1,587.81 billion»). Они не сходятся с нашими текущими формулировками и с таблицей в comparison.</p>
+
+<h3>2.1. Перенести в comparison</h3>
+<table>
+<tr><th>Куда в comparison</th><th>Что сделать</th></tr>
+<tr><td>Раздел «For health, fitness, and weight-loss programs», после абзаца, который заканчивается на «Hardware is rarely viable outside of in-clinic settings.»</td><td>Добавить новый абзац:<br><i>Booth scanners also break the remote care model. Patients in weight-management or bariatric programs, and members with limited mobility, would have to travel to the device for every check-in, so repeat measurements get skipped. Some people also prefer not to be measured in person, especially early in a weight-loss program. A scan at home on their own phone lowers that barrier.</i></td></tr>
+<tr><td>Раздел «For controlled, single-site environments», первое предложение</td><td>Было: Some workflows genuinely justify hardware: research labs, anthropometric studies, high-end bespoke ateliers, and military programs that require archived geometric records.<br>Стало: Some workflows genuinely justify hardware: research labs, anthropometric studies, <b>prosthetic design, elite sports testing,</b> high-end bespoke ateliers, and military programs that require archived geometric records.</td></tr>
+</table>
+
+<h3>2.2. Ссылки на machines</h3>
+<table>
+<tr><th>Страница</th><th>Было</th><th>Стало</th></tr>
+<tr><td>comparison, пост 43950, под таблицей «2-Photo vs Video vs Hardware at a Glance»</td><td>Строка-ссылка «Body Scanner Machines vs Mobile 3D Body Scan &gt;&gt;&gt;»</td><td><b>Удалить строку целиком</b> (после 301 она вела бы на эту же страницу)</td></tr>
+<tr><td><a href="https://3dlook.ai/content-hub/top-7-remote-body-composition-tools-glp-1-clinics/">top-7-remote-body-composition-tools-glp-1-clinics</a>, пост 45001</td><td>For how hardware scanners and mobile capture differ, see [body scanner machines vs mobile 3D body scan].</td><td>For how hardware scanners and mobile capture differ, see <a href="https://3dlook.ai/content-hub/body-scanning-technology-comparison/">how body scanning technologies compare</a>.</td></tr>
+</table>
+<p>Других ссылок на machines в тексте статей нет (проверено обходом sitemap). Страница /sitemap/ уберёт её сама, когда пост уйдёт в Draft.</p>
+
+<h3>2.3. 301</h3>
+<p>Так же, как с body-fat 28.11:</p>
+<ol>
+<li>Tools → Redirection → Add new. Source URL: <code>/content-hub/body-scanner-machines-vs-mobile-3d-body-scan/</code>. Target URL: <code>/content-hub/body-scanning-technology-comparison/</code>. Тип <b>301</b>. Группа <b>Redirections</b> (форма по умолчанию ставит «Modified Posts», поменять). В настройках правила: ignore case, ignore trailing slash, ignore all parameters.</li>
+<li>Пост 41875 → <b>Draft</b> (не удалять).</li>
+<li>Очистить кэш WP Rocket. Без этого закэшированная страница отдаётся в обход Redirection.</li>
+<li>Проверить в инкогнито: старый адрес открывает comparison, в адресной строке новый URL.</li>
+</ol>
+
+<h2>После правок</h2>
+<ul>
+<li>Напиши Вадиму, когда закончишь. Мы проверим все страницы curl’ом (тексты, ссылки, 301) и запросим переиндексацию в Search Console: 3d-body-scanning, comparison, старый URL machines.</li>
+<li>Строки 7, 8 и 9 контент-плана уже обновлены под это ТЗ. Когда сделаешь, поменяй в них Action Type на «Published / maintain» или скажи, мы поменяем.</li>
+<li>Проверка результата: 14.01.2027 (Search Console, те же запросы).</li>
+</ul>
+
+<h2>Заметили, но вне этого ТЗ</h2>
+<p>В 3d-body-scanning есть формулировки, которые не совпадают с текущими правилами по точности и продукту («to millimeter precision», «Our Patented Technology», «more than 80 different body measurements… in under 60 seconds», прогнозы будущих результатов). Сейчас меняем только заголовки и ссылки. Текст поправим отдельной задачей.</p>
+
+</body></html>

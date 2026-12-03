@@ -287,6 +287,8 @@ status: v3 — 2026-09-27 утверждены иерархия /fitxpress/, о�
 - `body-scanner-machines-vs-mobile` склеить 301 в растущую `body-scanning-technology-comparison`.
 - Под «body scanning technology» (9,2K показов) сделать health-страницу или переориентировать comparison, чтобы запрос не держала apparel-статья.
 
+> **Статус 03.12.2026** (сверено с GSC за 02.09–30.11, ТЗ для Асели: `2026-12-03-cannibalization-1-6-tz.html`, Doc 1-vGVBNARQFmJ5QQYpQ1V6Os-7L8OhXOHDLDJdEAe9eE). Первый пункт перевёрнут спецификацией новой главной (21.10): главная держит «3d body scan / scanner / scanning», «ai body scanner» уходит на `/fitxpress/` с запуском новой главной; `3d-body-scanning` становится информационной («What Is 3D Body Scanning…»). `3d-body-scanning` и `virtual-body-measurements` разводим, не склеиваем (пересечение ~0,9K показов). 301 machines → comparison в силе, хотя comparison уже не растёт (−52% показов). «body scanning technology» (6,7K показов за 90 дней) забирает comparison через H1 и анкоры, новую страницу не делаем; apparel-статью не трогаем до проверки 14.01.2027. Строки 7–9 контент-плана обновлены.
+
 ### Фаза 2. Техническая гигиена (недели 1–3, параллельно)
 
 - **FAQ JSON-LD (переписано 2026-10-28):** Google снял FAQ rich results 07.05.2026, цель теперь валидная разметка, а не сниппет. FAQ-статьи: один FAQPage блоком Custom HTML, делает маркетинг (ТЗ, P1-2). Обычные статьи с FAQ внизу: блок FAQ Yoast. Проверка — validator.schema.org. Отдельный schema-плагин не берём (28.10).
