@@ -49,3 +49,9 @@ workspace/outbound/campaigns/2026-09-01-uk-erakulis-similar/_hermes-improvised-2
 # working record of the outbound pipeline and he wants them versioned with everything
 # else. The per-profile registries above stay ignored — that is a separate, older call
 # about the aggregate, and this does not reopen it.
+
+# Outbound learnings data-*.md quote prospects' LinkedIn replies next to title, company and
+# campaign (section 9). This remote is PUBLIC: the .md stays local for the campaign-analyzer,
+# and scripts/outbound-learnings.py build commits a copy to the private repo
+# (~/3dlook-marketing-private/outbound/learnings/). The .json has no reply text and stays tracked.
+workspace/outbound/learnings/data-*.md

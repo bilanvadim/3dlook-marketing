@@ -32,6 +32,9 @@ DATA
 USAGE
     outbound-learnings.py build [--snapshot PATH] [--min-age 21]
         → workspace/outbound/learnings/data-YYYY-MM-DD.md + .json
+        The .md is gitignored here (section 9 quotes prospects' LinkedIn replies and this
+        repo is public); a copy is committed to ~/3dlook-marketing-private/outbound/learnings/
+        (Vadim, 2026-12-03). The .json carries no reply text and stays tracked.
     outbound-learnings.py monthly [--notify] [--dry-run]
         cron, the 1st of the month: build, then enqueue `/outbound learnings <data date>`
     outbound-learnings.py check [--proposals FILE]
@@ -57,6 +60,8 @@ MVB = HERE.parent
 CAMPAIGNS = MVB / "workspace" / "outbound" / "campaigns"
 OUT_DIR = MVB / "workspace" / "outbound" / "learnings"
 LEARNINGS = MVB / "workspace" / "outbound" / "learnings.md"
+PRIVATE_REPO = Path.home() / "3dlook-marketing-private"
+PRIVATE_DIR = PRIVATE_REPO / "outbound" / "learnings"
 MVB_RUN = Path(os.environ.get("OUTBOUND_DAILY_MVB_RUN")
                or Path.home() / "3dlook-marketing" / "hermes_agent" / "ops" / "mvb-run.py")
 LOG = Path.home() / ".hermes" / "logs" / "outbound-learnings.log"
@@ -509,6 +514,31 @@ def render(snap: dict, units: list[dict], people: list[dict], missing: list[str]
     return "\n".join(L) + "\n"
 
 
+def keep_private(md_path: Path) -> None:
+    """Copy the .md to the private repo and commit only that file there. Best effort: a git
+    failure is printed and does not fail the build (the local copy is what the analyzer reads)."""
+    if not (PRIVATE_REPO / ".git").exists():
+        print(f"! private repo not found at {PRIVATE_REPO}; {md_path.name} stays local only")
+        return
+    PRIVATE_DIR.mkdir(parents=True, exist_ok=True)
+    dest = PRIVATE_DIR / md_path.name
+    dest.write_bytes(md_path.read_bytes())
+    rel = str(dest.relative_to(PRIVATE_REPO))
+    git = ["git", "-C", str(PRIVATE_REPO)]
+    try:
+        subprocess.run([*git, "add", "--", rel], check=True, capture_output=True, text=True)
+        if subprocess.run([*git, "diff", "--cached", "--quiet", "--", rel]).returncode == 0:
+            print(f"✓ private copy unchanged: {rel}")
+            return
+        subprocess.run([*git, "commit", "-q", "-m", f"outbound learnings: {md_path.name}", "--", rel],
+                       check=True, capture_output=True, text=True)
+        push = subprocess.run([*git, "push", "-q", "origin", "HEAD"], capture_output=True, text=True)
+        print(f"✓ private copy committed: {rel}" + ("" if push.returncode == 0 else
+              f" (push failed, commit stays local: {(push.stderr or '').strip()[:200]})"))
+    except subprocess.CalledProcessError as e:
+        print(f"! private copy written but not committed: {(e.stderr or e.stdout or '').strip()[:200]}")
+
+
 def cmd_build(args) -> int:
     path = Path(args.snapshot) if args.snapshot else latest_snapshot()
     snap = json.loads(path.read_text(encoding="utf-8"))
@@ -519,6 +549,7 @@ def cmd_build(args) -> int:
     stem = OUT_DIR / f"data-{as_of}"
     md = render(snap, units, people, missing, args.min_age)
     stem.with_suffix(".md").write_text(md, encoding="utf-8")
+    keep_private(stem.with_suffix(".md"))
     keep = ("campaign", "cohort", "segment", "profile", "lane", "priority", "seniority",
             "function", "m1_chars", "m1_question", "replied", "first_step", "positive", "category")
     stem.with_suffix(".json").write_text(json.dumps({
