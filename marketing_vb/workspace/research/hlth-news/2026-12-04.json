@@ -1,0 +1,101 @@
+{
+ "generated": "2026-12-04T05:40:22+00:00",
+ "items": [
+  {
+   "id": "f99f7699-6701-4187-9dcb-50de5a7eb65d",
+   "title": "Gilead Expands Genesis Molecular AI Pact With Up to $1.3B in Milestones",
+   "date": "2026-12-03",
+   "tags": [
+    "Life Sciences (Pharma & Biotech)",
+    "Investments and Partnerships",
+    "Drug Discovery / Pharma / Biotech",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/gilead-expands-genesis-molecular-ai-pact-with-up-to-1-3b-in-milestones"
+  },
+  {
+   "id": "15dbd708-d134-4a38-8649-e55aec6be5ab",
+   "title": "DEA Finalizes Telehealth Rule for Prescribing Controlled Substances",
+   "date": "2026-12-03",
+   "tags": [
+    "Mental & Behavioral Health",
+    "Telehealth / Virtual Care / Remote Patient Monitoring",
+    "Government",
+    "Health Tech, Solutions & Services",
+    "Policy and Regulation"
+   ],
+   "url": "https://hlth.com/insights/news/dea-finalizes-telehealth-rule-for-prescribing-controlled-substances"
+  },
+  {
+   "id": "47c37840-ecca-4ce9-982c-fb64183a7576",
+   "title": "Legion Health Raises $17M for AI-Assisted Psychiatric Prescription Renewals",
+   "date": "2026-12-03",
+   "tags": [
+    "Mental & Behavioral Health",
+    "Investments and Partnerships",
+    "Startup",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/legion-health-raises-17m-for-ai-assisted-psychiatric-prescription-renewals"
+  }
+ ],
+ "analyses": {
+  "f99f7699-6701-4187-9dcb-50de5a7eb65d": {
+   "id": "f99f7699-6701-4187-9dcb-50de5a7eb65d",
+   "score": 0,
+   "segment": "—",
+   "what": "Gilead Sciences розширює AI-партнерство з Genesis Molecular AI у drug discovery: тепер 5 таргетів, $25M upfront і до $1.3B у milestones.",
+   "why": "AI для пошуку малих молекул. До даних про тіло, BMI чи посадки одягу стосунку немає.",
+   "play": "none",
+   "companies": [
+    "Gilead Sciences",
+    "Genesis Molecular AI",
+    "Incyte",
+    "Andreessen Horowitz",
+    "NVIDIA",
+    "Menlo Ventures",
+    "Fidelity",
+    "T. Rowe Price"
+   ],
+   "_date": "2026-12-03"
+  },
+  "15dbd708-d134-4a38-8649-e55aec6be5ab": {
+   "id": "15dbd708-d134-4a38-8649-e55aec6be5ab",
+   "score": 1,
+   "segment": "—",
+   "what": "DEA затвердила остаточне правило про телемедичне призначення контрольованих речовин (Schedule II–V), яке набуває чинності 1 січня 2027. Тепер це дозволено через спеціальні реєстрації в кожному штаті.",
+   "why": "Загальний регуляторний тренд у US-телемедицині. Стаття про психіатрію та паліативну допомогу і не згадує weight-loss, GLP-1 чи BMI, тож конкретного приводу для FitXpress немає.",
+   "play": "none",
+   "caveat": "Будь-який зв'язок із weight-loss препаратами Schedule III–V — це наше припущення: у статті його немає, тож будувати на цьому кут для outreach не варто.",
+   "companies": [
+    "Drug Enforcement Administration (DEA)",
+    "American Telemedicine Association (ATA)",
+    "ATA Action",
+    "Alliance for Connected Care"
+   ],
+   "_date": "2026-12-03"
+  },
+  "47c37840-ecca-4ce9-982c-fb64183a7576": {
+   "id": "47c37840-ecca-4ce9-982c-fb64183a7576",
+   "score": 0,
+   "segment": "—",
+   "what": "Legion Health (віртуальна психіатрія) залучила $17M Series A на чолі з Nava Ventures. До кінця 2026 запускає в Utah пілот AI-поновлення рецептів на психіатричні препарати.",
+   "why": "Психіатрична допомога та поновлення рецептів. Даних про тіло, BMI чи body progress тут немає, тож для FitXpress це не ICP.",
+   "play": "none",
+   "companies": [
+    "Legion Health",
+    "Nava Ventures",
+    "Y Combinator",
+    "Alumni Ventures",
+    "Doctronic",
+    "Utah Office of Artificial Intelligence Policy",
+    "Utah Division of Professional Licensing",
+    "Utah Medical Licensing Board"
+   ],
+   "_date": "2026-12-03"
+  }
+ },
+ "posts": []
+}
