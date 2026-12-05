@@ -1,0 +1,91 @@
+{
+ "generated": "2026-12-05T05:40:40+00:00",
+ "items": [
+  {
+   "id": "92271068-7644-4e81-9736-aa917e0a377b",
+   "title": "BioIntelliSense Gains FDA Clearance for BioButton Pro Wearable",
+   "date": "2026-12-04",
+   "tags": [
+    "Telehealth / Virtual Care / Remote Patient Monitoring",
+    "Diagnostics",
+    "Health Tech, Solutions & Services",
+    "Policy and Regulation"
+   ],
+   "url": "https://hlth.com/insights/news/biointellisense-gains-fda-clearance-for-biobutton-pro-wearable"
+  },
+  {
+   "id": "cad79e42-b255-4c3c-a653-d1d759b2a0a5",
+   "title": "Zocdoc Brings Real-Time Appointment Booking to Meta’s Muse AI Agent",
+   "date": "2026-12-04",
+   "tags": [
+    "Patient Engagement / Experience",
+    "Care Coordination / Navigation / Care Access",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/zocdoc-brings-real-time-appointment-booking-to-meta-s-muse-ai-agent"
+  },
+  {
+   "id": "c30a0b19-cfb8-42ba-93c4-d55952eb2115",
+   "title": "Antidote Health Raises $200M at $1.2B Valuation for AI-Native Insurance",
+   "date": "2026-12-04",
+   "tags": [
+    "Payer (Insurer)",
+    "Telehealth / Virtual Care / Remote Patient Monitoring",
+    "Investments and Partnerships",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/antidote-health-raises-200m-at-1-2b-valuation-for-ai-native-insurance"
+  }
+ ],
+ "analyses": {
+  "92271068-7644-4e81-9736-aa917e0a377b": {
+   "id": "92271068-7644-4e81-9736-aa917e0a377b",
+   "score": 0,
+   "segment": "—",
+   "what": "BioIntelliSense отримала FDA 510(k) clearance для носимого сенсора BioButton Pro: до попередніх показників додано ECG і SpO2 (усього 9 параметрів), моніторинг у лікарні та вдома. Комерційний запуск у США очікується в першій половині 2027.",
+   "why": "Це сенсор для моніторингу серця, дихання й температури в лікарнях: тут немає ні ваги, ні BMI, ні вимірювань тіла, а виробник пристрою не є покупцем FitXpress.",
+   "play": "none",
+   "companies": [
+    "BioIntelliSense"
+   ],
+   "_date": "2026-12-04"
+  },
+  "cad79e42-b255-4c3c-a653-d1d759b2a0a5": {
+   "id": "cad79e42-b255-4c3c-a653-d1d759b2a0a5",
+   "score": 0,
+   "segment": "—",
+   "what": "Zocdoc підключився до Muse, AI-агента від Meta: пацієнти записуються до лікаря в розмові, а Muse перевіряє страховку й залишок deductible. За даними Zocdoc, кількість записів через AI-агентів подвоюється приблизно кожні 12 днів.",
+   "why": "Це запис на прийом і пошук лікаря, жодного зв'язку з даними про тіло чи сегментами FitXpress і Mobile Tailor.",
+   "play": "none",
+   "companies": [
+    "Zocdoc",
+    "Meta",
+    "Google",
+    "Amazon",
+    "Yelp",
+    "Healthgrades",
+    "Blue Shield of California",
+    "WellHive",
+    "eMarketer"
+   ],
+   "_date": "2026-12-04"
+  },
+  "c30a0b19-cfb8-42ba-93c4-d55952eb2115": {
+   "id": "c30a0b19-cfb8-42ba-93c4-d55952eb2115",
+   "score": 1,
+   "segment": "FitXpress §4 Health Plans / Employer Wellness",
+   "what": "Antidote Health, AI-native страховик із власними лікарями та безкоштовним virtual primary care, залучила $200M (Series B плюс кредитні лінії) за оцінки $1.2B. Гроші підуть на ріст в Ohio та Arizona і вихід у Georgia та Texas у 2027, зокрема зі small group coverage для роботодавців у Texas.",
+   "why": "Страховик із грошима й virtual care, але в статті немає ні wellness- чи rewards-програми, ні weight-loss чи GLP-1, ні underwriting, тож зачепки для FitXpress немає; варто стежити, і якщо з'явиться obesity-програма, компанію можна додати до 2026-10-16-us-employer-obesity-care.",
+   "play": "none",
+   "companies": [
+    "Antidote Health",
+    "Flint Capital",
+    "KFF"
+   ],
+   "_date": "2026-12-04"
+  }
+ },
+ "posts": []
+}
