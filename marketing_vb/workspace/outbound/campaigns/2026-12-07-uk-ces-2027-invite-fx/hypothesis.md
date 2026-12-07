@@ -437,6 +437,13 @@ Recorded by the coordinator from Vadim's reply at the hypothesis checkpoint, 202
 6. **Katerina's headline** (Open question 9, «зміню»): Vadim changes it himself (booth 55630). Copy does not rely on it; every Message 2 still names the booth on its own.
 7. **Timing** is the Rules (Timing) scheme, the one Vadim read at the checkpoint, shared with the MT sibling: Message 2 goes 4 days after a Message 1 sent before December 22, and 2 days after a Message 1 sent on or after December 22. No Message 1 after January 5, with one exception: people who accept on January 6 to 9 get Message 1 and a call-only Message 2. The booth line comes out of every Message 2 sent on or after January 8. Nobody gets a Message 1 after January 9.
 
+## Vadim's decisions 2026-12-07 (messages checkpoint)
+
+1. **Messages approved** («все ок»), together with the coordinator's calls listed at the checkpoint: prospect booth numbers (FX: only Signsbeat 60643), Nuvatech on partner framing (MT), Paris Carey on `referral` (FX), Willy Barnett OUT (MT), Bromely IN.
+2. **CES app channel: Katerina sends from her own CES app account** («слати будемо з епки Каті»), so `messages/app-text.md` stays in her first person. Dec 22 and Jan 4: the coordinator pulls the people whose LinkedIn invite is still pending from Closely and hands Katerina the list with the text.
+3. **WEAK people stay out** and nobody is added at Delta (the defaults offered at the checkpoint). Any of them can come in later as a widening.
+4. Greetings as written: Lew Hon Kean (Signsbeat) as "Hon Kean"; Chingwei Chang (IMOTEK) imported with the export's LinkedIn URL.
+
 ## Validation criteria (Step 2 will check)
 
 - **Company list:** done (CES directory, 2026-12-02; Vadim's assignment). Step 2 does not re-research it. The coordinator sets Nuvilab to Exclude, and adds Resmed (Medium, resmed.com, United States) and Paris Carey from `app-attendees.csv` after the Apollo search.

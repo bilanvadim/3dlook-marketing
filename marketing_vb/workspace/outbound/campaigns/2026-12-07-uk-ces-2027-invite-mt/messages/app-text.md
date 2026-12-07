@@ -1,6 +1,6 @@
 # CES app meeting request, Mobile Tailor invite (for people whose LinkedIn invite is still pending)
 
-Slots: {first_name}, {company}. Written in Katerina's first person: it is her invitation. Whose app account sends it is Vadim's call (Dec 22 and Jan 4 lists).
+Slots: {first_name}, {company}. Sent from Katerina's own CES app account (Vadim 2026-12-07), on the Dec 22 and Jan 4 lists.
 
 Hi {first_name},
 

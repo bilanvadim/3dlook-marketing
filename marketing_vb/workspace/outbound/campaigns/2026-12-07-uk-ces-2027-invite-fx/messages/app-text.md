@@ -1,6 +1,6 @@
 # CES app meeting request — 2026-12-07-uk-ces-2027-invite-fx
 
-Sent in the CES app by whoever Vadim names (Asel's E6 task by default) on December 22 and January 4, only to people whose LinkedIn invite from Katerina is still pending. Nobody who accepted gets it. Signed Katerina.
+Sent from Katerina's own CES app account (Vadim 2026-12-07) on December 22 and January 4, only to people whose LinkedIn invite from Katerina is still pending. Nobody who accepted gets it. Signed Katerina.
 
 `{company}` takes the brand form from the Account facts, never the legal entity: DeerRun, UREVO, AEKE, HaloScape, ALICE Pro, maihub, OPH Health, OneStep, DRESIO, IMOTEK, MORPHEUS, LightWeight, Velocity AI, ViiRaa, Qalzy, IGNIA, JODY, SickGPT, Signsbeat. Never Hangzhou Ruze, Zhile Holdings, Qudong Future or RealWorks Teknoloji A.S.
 

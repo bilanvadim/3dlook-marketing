@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-07",
   "companies": {
     "safariland": {
       "covered_by_profile": null,
@@ -4570,6 +4570,214 @@
       "campaign_id": "2026-11-22-uk-connected-fitness",
       "product": "fitxpress",
       "date": "2026-11-22",
+      "status": "active"
+    },
+    "alice-pro": {
+      "display_name": "ALICE Pro Inc.",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-fx",
+      "product": "fitxpress",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "dresio": {
+      "display_name": "DRESIO Limited",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-fx",
+      "product": "fitxpress",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "hangzhou-ruze-electronic-commerce": {
+      "display_name": "Hangzhou Ruze Electronic Commerce Co., Ltd.",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-fx",
+      "product": "fitxpress",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "ignia": {
+      "display_name": "IGNIA",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-fx",
+      "product": "fitxpress",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "imotek": {
+      "display_name": "IMOTEK Inc.",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-fx",
+      "product": "fitxpress",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "jody": {
+      "display_name": "JODY",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-fx",
+      "product": "fitxpress",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "lightweight": {
+      "display_name": "LightWeight Inc",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-fx",
+      "product": "fitxpress",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "maihub": {
+      "display_name": "Maihub",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-fx",
+      "product": "fitxpress",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "morpheus": {
+      "display_name": "MORPHEUS Co.,Ltd.",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-fx",
+      "product": "fitxpress",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "onestep": {
+      "display_name": "OneStep",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-fx",
+      "product": "fitxpress",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "oph-health": {
+      "display_name": "OPH Health Pte. Ltd.",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-fx",
+      "product": "fitxpress",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "qalzy": {
+      "display_name": "Qalzy",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-fx",
+      "product": "fitxpress",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "qudong-future-technology": {
+      "display_name": "Qudong Future   Technology Co. , Ltd.",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-fx",
+      "product": "fitxpress",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "realworks-teknoloji-a-s": {
+      "display_name": "RealWorks Teknoloji A.S.",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-fx",
+      "product": "fitxpress",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "resmed": {
+      "display_name": "Resmed",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-fx",
+      "product": "fitxpress",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "sickgpt": {
+      "display_name": "SickGPT Inc.",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-fx",
+      "product": "fitxpress",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "signsbeat": {
+      "display_name": "Signsbeat Pte Ltd",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-fx",
+      "product": "fitxpress",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "velocity-ai": {
+      "display_name": "Velocity AI",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-fx",
+      "product": "fitxpress",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "viiraa": {
+      "display_name": "ViiRaa Inc.",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-fx",
+      "product": "fitxpress",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "zhile": {
+      "display_name": "Zhile Holdings Group   Limited",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-fx",
+      "product": "fitxpress",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "bromely-sports": {
+      "display_name": "Bromely Sports",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-mt",
+      "product": "mobile_tailor",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "bytesize": {
+      "display_name": "BYTESIZE",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-mt",
+      "product": "mobile_tailor",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "comfo-labs": {
+      "display_name": "Comfo Labs",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-mt",
+      "product": "mobile_tailor",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "myant": {
+      "display_name": "Myant Corp.",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-mt",
+      "product": "mobile_tailor",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "nuvatech": {
+      "display_name": "Nuvatech Limited",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-mt",
+      "product": "mobile_tailor",
+      "date": "2026-12-07",
+      "status": "active"
+    },
+    "taelor": {
+      "display_name": "Taelor Inc.",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-07-uk-ces-2027-invite-mt",
+      "product": "mobile_tailor",
+      "date": "2026-12-07",
       "status": "active"
     }
   }

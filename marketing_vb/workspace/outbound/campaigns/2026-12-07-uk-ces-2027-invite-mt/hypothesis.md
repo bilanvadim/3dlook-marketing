@@ -348,6 +348,13 @@ Recorded by the coordinator from Vadim's reply at the hypothesis checkpoint, 202
 4. **Katerina's headline** (Open question 8, «зміню»): Vadim changes it himself (booth 55630). Copy does not rely on it; every Message 2 still names the booth on its own.
 5. **Timing** (Open question 9) follows the FX sibling, the scheme Vadim read at the checkpoint (one scheme for both siblings): Message 2 goes 4 days after a Message 1 sent before December 22, and 2 days after a Message 1 sent on or after December 22. No Message 1 after January 5, with one exception: people who accept on January 6 to 9 get Message 1 and a call-only Message 2. The booth line comes out of every Message 2 sent on or after January 8. Nobody gets a Message 1 after January 9. This replaces the earlier January 7 and January 9 cut-offs.
 
+## Vadim's decisions 2026-12-07 (messages checkpoint)
+
+1. **Messages approved** («все ок»), together with the coordinator's calls listed at the checkpoint: prospect booth numbers (FX: only Signsbeat 60643), Nuvatech on partner framing (MT), Paris Carey on `referral` (FX), Willy Barnett OUT (MT), Bromely IN.
+2. **CES app channel: Katerina sends from her own CES app account** («слати будемо з епки Каті»), so `messages/app-text.md` stays in her first person. Dec 22 and Jan 4: the coordinator pulls the people whose LinkedIn invite is still pending from Closely and hands Katerina the list with the text.
+3. **WEAK people stay out** and nobody is added at Delta (the defaults offered at the checkpoint). Any of them can come in later as a widening.
+4. Greetings as written: Lew Hon Kean (Signsbeat) as "Hon Kean"; Chingwei Chang (IMOTEK) imported with the export's LinkedIn URL.
+
 ## Validation criteria (Step 2 will check)
 
 - **Company list:** fixed by Vadim (7 exhibitors and Delta); the 30-company minimum of the generic template does not apply. Step 2 only applies the verdicts above: the coordinator adds Delta Air Lines to `companies.csv` (Medium, `uniform program`, delta.com) after the Apollo search, and sets Maison Ruiz to Exclude if it is ever added.
