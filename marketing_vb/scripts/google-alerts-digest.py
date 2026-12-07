@@ -44,6 +44,15 @@ Legal & regulatory (Kondakova 2026-11-12: «Лене страшно надо п�
 online prescribing. The section goes into the shared digest, and a legal-only email goes to
 --legal-email / $GOOGLE_ALERTS_LEGAL_EMAIL_TO (Olena Chorna, legal).
 
+Old news (Kondakova 2026-12-07, thread under the Dec 7 digest: «2 articles from 2023, let's set
+up only fresh news»): Google Alerts fires when Google indexes a page, not when it was written,
+so an old article that was updated or re-shared comes back as a new result. That day it was a
+Legal 500 piece of May 2023 and NDTV's story on Meta's 11,000 layoffs (November 2022). Two
+checks now: the filter knows today's date and drops news it can tell is old, and for every
+kept item the code reads the page's publish date (URL, meta tags, JSON-LD) and drops it if it
+is older than MAX_AGE_DAYS. Many news sites refuse a script (403), so the filter's rule is
+the only check for those.
+
 Posted = processed. Without --post the script prints and marks nothing. Analyses are cached in
 the state file, so a retry after a failed post does not pay twice.
 
@@ -74,7 +83,9 @@ import subprocess
 import sys
 import time
 import urllib.parse
-from datetime import datetime, timedelta, timezone
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -96,6 +107,8 @@ FALLBACK_MODEL = "opus"
 OWN_HOSTS = ("3dlook.ai", "3dlook.me")
 KEEP_DAYS = 60                                       # state pruning
 SILENT_DAYS = 7                                      # no alert mail this long = alerts broken
+MAX_AGE_DAYS = int(os.environ.get("GOOGLE_ALERTS_MAX_AGE_DAYS", "30"))   # older article = old news
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 # {"alerts": [[category, query, hl], ...], "watch": "filter line(s) for those clients"}
 PRIVATE_ALERTS = Path(os.environ.get("GOOGLE_ALERTS_PRIVATE") or os.path.expanduser(
     "~/3dlook-marketing-private/ops/google-alerts-digest/private-alerts.json"))
@@ -358,6 +371,15 @@ border control, banking KYC or workplace time clocks unless the item sets a rule
 apps or health data.
 
 ## Rules
+Today is {today}.
+- Old article: Google Alerts also fires when an old page is updated or re-indexed, so the \
+article itself can be months or years old. If the text or URL shows the article was written \
+more than a month before today (an old date or year in it, or it reports as new an event you \
+know for certain is older, e.g. Meta cutting 11,000 jobs, November 2022), keep=false with \
+drop_reason "old article". This is about the article's age only: a recent article on an \
+older case (a settlement being paid out, an appeal, a follow-up) is not old, judge it by the \
+other rules. When you cannot tell, treat the article as recent: the code also checks the \
+page date.
 - keep=true only if the item is really about a watched entity, or is a concrete market \
 development (launch, funding, partnership, regulation, study, notable case) in the areas above, \
 or a concrete legal development in the legal scope above.
@@ -415,6 +437,7 @@ def analyze(items: list[dict], model: str) -> dict[str, dict]:
                           f"text: {i['text']}" for i in items)
     watch = private_alerts()["watch"]
     prompt = TASK.format(overview=OVERVIEW.read_text(encoding="utf-8"), items=listing,
+                         today=now_utc().strftime("%B %-d, %Y"),
                          private_watch=f"\n{watch}" if watch else "")
     last = None
     for attempt, m in enumerate([model, model, FALLBACK_MODEL]):
@@ -432,6 +455,69 @@ def analyze(items: list[dict], model: str) -> dict[str, dict]:
             last = e
             log(f"analysis attempt {attempt + 1} ({m}) failed: {type(e).__name__}: {str(e)[:300]}")
     raise RuntimeError(f"analysis failed after 3 attempts: {last}")
+
+
+# ------------------------------------------------------------------------- page date
+
+PUB_KEYS = {"article:published_time", "og:published_time", "og:article:published_time",
+            "datepublished", "pubdate", "publishdate", "publish-date", "publish_date",
+            "parsely-pub-date", "sailthru.date", "dc.date", "dc.date.issued", "dcterms.created",
+            "citation_publication_date", "article.published"}
+META_TAG = re.compile(r"<meta\b[^>]*>", re.I)
+META_ATTR = re.compile(r'([\w:.-]+)\s*=\s*(?:"([^"]*)"|\'([^\']*)\')')
+LD_DATE = re.compile(r'"datePublished"\s*:\s*"([^"]+)"')
+ISO_DATE = re.compile(r"((?:19|20)\d\d)-(\d\d)-(\d\d)")
+URL_DATE = re.compile(r"/((?:19|20)\d\d)[/-](\d\d)(?:[/-](\d\d))?(?=/|-|$)")
+
+
+def _date(y: str, m: str, d: str | None) -> date | None:
+    try:
+        return date(int(y), int(m), int(d or 1))
+    except ValueError:
+        return None
+
+
+def published(url: str) -> tuple[date | None, str]:
+    """The article's publish date and where it was found, or (None, why not). A date in the
+    URL path wins; otherwise the page's meta tags, then JSON-LD datePublished. dateModified
+    is ignored on purpose: an updated old article is exactly what re-surfaces in alerts."""
+    m = URL_DATE.search(urllib.parse.urlparse(url).path)
+    if m and (d := _date(*m.groups())):
+        return d, "url"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "en"})
+        with urllib.request.urlopen(req, timeout=12) as r:
+            page = r.read(2_000_000).decode("utf-8", "replace")
+    except Exception as e:  # noqa: BLE001  most news sites 403 a script
+        return None, f"{type(e).__name__} {getattr(e, 'code', '')}".strip()
+    for tag in META_TAG.findall(page):
+        attrs = {k.lower(): a or b for k, a, b in META_ATTR.findall(tag)}
+        key = (attrs.get("property") or attrs.get("name") or attrs.get("itemprop") or "").lower()
+        if key in PUB_KEYS and (m := ISO_DATE.search(attrs.get("content", ""))) and (d := _date(*m.groups())):
+            return d, f"meta {key}"
+    if (m := LD_DATE.search(page)) and (m := ISO_DATE.search(m.group(1))) and (d := _date(*m.groups())):
+        return d, "json-ld"
+    return None, "no date"
+
+
+def drop_old(items: list[dict], an: dict[str, dict]) -> int:
+    """Kept items whose page is older than MAX_AGE_DAYS become drops ("old article, <date>").
+    A page with no readable date stays as the filter judged it. Returns the number dropped."""
+    kept = [i for i in items if an[i["key"]]["keep"]]
+    if not kept:
+        return 0
+    with ThreadPoolExecutor(6) as ex:
+        dates = list(ex.map(lambda i: published(i["url"]), kept))
+    today, n = now_utc().date(), 0
+    for i, (d, how) in zip(kept, dates):
+        an[i["key"]]["_published"] = d.isoformat() if d else ""
+        if d and d <= today and (today - d).days > MAX_AGE_DAYS:
+            an[i["key"]].update(keep=False, drop_reason=f"old article, {d.isoformat()} ({how})")
+            log(f"old article dropped: {d} via {how} · {i['url'][:120]}")
+            n += 1
+    log(f"page dates: {len(kept)} kept, {sum(1 for d, _ in dates if d)} dated, {n} older than "
+        f"{MAX_AGE_DAYS}d dropped")
+    return n
 
 
 # ------------------------------------------------------------------------- render
@@ -601,6 +687,7 @@ def cmd_run(a) -> int:
                     tg(f"⚠️ Google Alerts → Slack: аналіз не вдався ({str(e)[:200]}). "
                        "Листи не втрачено, повторю завтра.")
                 return 1
+            drop_old(todo, fresh)
             for i in todo:
                 st["analyses"][i["key"]] = {**fresh[i["key"]], "_date": day}
             if a.post:
