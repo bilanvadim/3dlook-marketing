@@ -4,7 +4,7 @@ profile: katerina
 market: global (CES 2027 exhibitors)
 geo: any
 created: 2026-12-07
-status: draft
+status: approved
 use_case: mt-made-to-measure
 cap_per_group: 50
 message_max_chars: 600/550
@@ -22,12 +22,12 @@ banned_terms: [UK Meds, Yazen, Healthyr, Safariland, Burlington Medical, Jim's F
 - **Owner and sender:** Katerina Galich, CEO, profile `katerina`. Every message ends with `Katerina` alone on the last line.
 - **Event:** CES 2027, Las Vegas, Wednesday January 6 to Saturday January 9, 2027. 3DLOOK booth 55630, Venetian Expo. At the booth: a live body scan on a smartphone.
 - **List:** fixed, not researched here. Katerina's 7 Mobile Tailor exhibitors from the CES directory (`ces-targets.csv`, built 2026-12-02, assigned to her by Vadim) and 4 people from the CES app (`app-attendees.csv`). People: Hlib's Sales Navigator pull (`sales-nav-raw/export-1.csv`, 27 rows), with an Apollo top-up for the gaps.
-- **Status:** draft. Vadim reads this hypothesis and, later, the messages; the Opus QC runs after each stage.
+- **Status:** approved 2026-12-07 (see Vadim's decisions 2026-12-07, hypothesis checkpoint). Vadim's next checkpoint is the messages; the Opus QC runs after each stage.
 
 > **Read this first.**
 > 1. **One idea.** These companies will be at CES and so will Katerina. Each of them sells, makes or designs something whose value depends on how it fits a body: rental menswear, smart garments, EMS training suits, custom team wear, AI-generated patterns, ergonomic products, an airline's new uniform collection. Mobile Tailor gives them a measuring step that runs on the wearer's own phone: 2 photos, 80+ body measurements and a 3D model per person, before the garment is chosen, made or shipped. Message 1 shows that for their product and asks one question; Message 2 invites them to try the scan at booth 55630 during CES, or to a 15-minute call.
 > 2. **8 IN accounts, 1 OUT.** 7 CES exhibitors and Delta Air Lines (CES attendees, conditional on one person's role). Maison Ruiz is OUT (not identified). 15 people IN (one of them conditional), 16 OUT (table in «Company shortlist and exclusions»).
-> 3. **Coremovement has nobody yet.** Apollo search with the titles block; enrich at most 5 credits for this campaign (Coremovement up to 3, BYTESIZE up to 2).
+> 3. **Coremovement has nobody yet.** Apollo search with the titles block; enrichment per Vadim's decisions 2026-12-07 (hypothesis checkpoint): Coremovement up to 5, BYTESIZE and Bromely up to 3 more each.
 > 4. **No wrist or finger measurement, no client names, no accuracy claim, no price.** Myant and Coremovement copy is about garment and suit size only: no sensors, electrodes, contact or health outcome.
 > 5. **Dates are hard limits.** No Message 1 after Thursday January 7; a Message 2 sent on or after Saturday January 9 loses its booth line and keeps the call and the link.
 
@@ -241,7 +241,7 @@ Not written yet. Filled before step 5 by a separate fresh round: one bullet per 
 - **First contact.** They have not met Katerina. One short clause says who she is (CEO of 3DLOOK). Never imply an earlier conversation, meeting or contact, and never explain how she found them beyond CES.
 - **Message 1: one clause and four parts in about five sentences, at most 600 characters, no link and no call ask.** First one short clause on who Katerina is. (1) A context line that could only be written to this company: what it makes, rents or designs, from its Account facts bullet, and that it exhibits at CES 2027 (Delta: its new uniform collection, and that its team will be at CES; never "exhibiting"). (2) The pain from the company angle, about the method, in one sentence. (3) The fix in one or two sentences: each wearer, member or employee takes 2 photos on their own phone, and the company gets 80+ body measurements and a 3D model per person for its own size table, pattern or system. (4) One question, the company's question target; never "who owns X?" alone. Everything else waits for Message 2: RTPV, the web flow, the scan link, the SDK, the scale lines, 3DLOOK being at CES and the booth.
 - **Message 2, the booth or a call.** One or two value points Message 1 did not use, from the lane notes, in fresh words. Then a self-contained booth line: meet Katerina at booth 55630 at the Venetian Expo during CES, January 6 to 9, and try a scan on a phone. Then a 15-minute call as the alternative. Then `https://3dlook.ai/meet-us/` alone on the last line before the signature: plain, no UTM, no query string, nothing touching it. At most one question. Not a repeat and not a "following up".
-- **Timing.** No Message 1 goes out after Thursday January 7, 2027. A Message 2 that goes out on or after Saturday January 9 loses its booth line (Vadim removes it), and the message must still read whole with the call and the link.
+- **Timing.** Message 2 goes 4 days after a Message 1 sent before December 22, and 2 days after a Message 1 sent on or after December 22. No Message 1 after January 5, with one exception: people who accept on January 6 to 9 get Message 1 and a call-only Message 2. The booth line comes out of every Message 2 sent on or after January 8. Nobody gets a Message 1 after January 9. The booth line is removed by whoever runs the send (the coordinator gives Vadim and Hlib the dates), and the message must still read whole with the call and the link (Vadim's decisions 2026-12-07, hypothesis checkpoint).
 - **Dates and place.** Write "January 6 to 9" or "Wednesday January 6 to Saturday January 9", never with a hyphen or a dash. Our booth is "booth 55630 at the Venetian Expo" in Las Vegas; never describe the hall, area or pavilion, never promise a time slot and never name who else is on the booth. A prospect's booth number is optional and goes only into its own copy, only where its Account facts bullet confirms the booth is its own. Shared pavilion booths are never named: as of 2026-12-02 that is 50262 (BYTESIZE, Coremovement), 62501 (Taelor) and 63312 (Comfo Labs); their copy says only that the company exhibits at CES.
 - **What the scan is (both messages; which parts and in what order varies by lane).** 2 photos (front and side) on the wearer's own phone; 80+ body measurements; a 3D model; Real-Time Pose Validation (RTPV), spelled out at first use, which gives pose and framing guidance during capture; the Mobile Tailor web flow (the person enters gender, height and weight, scans alone or with a friend, stands the phone on a table with an on-screen guide and a live pose overlay, confirms clothing before capture); a scan link the company sends by email with its own logo; "Scan now" from the admin panel, pre-filled fields; API and web and mobile SDKs, including supported iOS and Android integrations; the company decides where the step sits and how its onboarding looks. A single label such as "a sizing app" is never enough.
 - **Not in copy (`roadmap.md`, or not what Mobile Tailor does).** The widget in other languages, welcome-screen customization, data-deletion settings, voice guidance, any automatic clothing check, "2.0", any measurement of feet, hands, wrists, fingers or the head, and any claim that 3DLOOK picks the size or runs a size recommendation engine (it returns measurements; the company's own size table, grading or stylists decide). No wrist or finger measurement in this campaign, in any form.
@@ -313,10 +313,20 @@ Relayed by the coordinator on 2026-12-07; Vadim's own words in «».
 1. **Sender for every country.** «Усім пише Катя»: Katerina writes to every country on this list. `geo: any` switches the one-profile-one-market rule off for this campaign; `market: global (CES 2027 exhibitors)`. `-uk-` in the slug is only the profile label.
 2. **Product.** Mobile Tailor (`product: mobile_tailor`), split from Hlib's CES list for Katerina; FitXpress goes to the sibling campaign.
 3. **Booking.** Message 2 books on `https://3dlook.ai/meet-us/` (a booth slot at CES or a call), plain, with no UTM or query string (`calendar_link` in the frontmatter).
-4. **Checkpoints.** Vadim reads this hypothesis and later the messages; the Opus QC runs after each stage. `status: draft`.
-5. **Apollo.** A top-up for companies where Hlib found nobody, at most 30 credits across both sibling campaigns; the titles block drives `apollo-pull.py search`.
+4. **Checkpoints.** Vadim reads this hypothesis and later the messages; the Opus QC runs after each stage. Approved at the hypothesis checkpoint (below).
+5. **Apollo.** A top-up for companies where Hlib found nobody, at most 30 credits across both sibling campaigns; the titles block drives `apollo-pull.py search`. The cap was lifted at the hypothesis checkpoint (below).
 6. **Myant.** Buyers only among its people.
 7. **No wrist or finger measurement** in this campaign (Whitney's CES track; every wrist mention needs her review).
+
+## Vadim's decisions 2026-12-07 (hypothesis checkpoint)
+
+Recorded by the coordinator from Vadim's reply at the hypothesis checkpoint, 2026-12-07 (one reply for both siblings): «гіпотези ок. ресмед залишай. шістьь компаній ок. аполо можна і більше добирати 5. а чому ні? ми в додатку напишемо тим хто не додався в лн в друзі. 6. зміню». Where a row, rule or default above disagrees, this block wins.
+
+1. **Hypothesis approved** («гіпотези ок»). Every Open question not named here follows its default: Delta IN as a uniform program with Willy Barnett only if his title fits and David Fogle OUT; Maison Ruiz OUT; Nuvatech, Comfo Labs and BYTESIZE IN; Comfo Labs at most 2 people; Bromely IN as custom team wear; no connection note.
+2. **Apollo** (Open question 6, «аполо можна і більше добирати»): the 30-credit cap is lifted. `apollo-pull.py search` (free) runs on the titles block at every IN company with a website. Enrichment takes up to 5 people at each IN company with nobody yet and up to 3 more at an IN company that has 1 or 2 people; the validator still judges every one. Both siblings together stay under 100 credits; above that the coordinator names the number to Vadim before `enrich`. Here: Coremovement up to 5; BYTESIZE and Bromely up to 3 more each (BYTESIZE's CEO first). Comfo Labs and Delta get no Apollo; Nuvatech has no website in `companies.csv`, so Apollo skips it.
+3. **CES app as the second channel** (Open question 10 of the FX sibling reversed: «а чому ні? ми в додатку напишемо тим хто не додався в лн в друзі»). People on this list who have not accepted Katerina's LinkedIn invite get a CES app meeting request instead. On December 22 and January 4 the coordinator takes from Closely the people whose invite is still pending and hands that list to whoever sends in the app (Asel's E6 task in the CES plan, unless Vadim names someone else), with one short meeting-request text per campaign (a company-name slot; booth 55630, January 6 to 9, the scan, the call alternative). The message-sequencer writes that text with the messages, in the same rules, and Vadim reads it at the messages checkpoint. People who accepted get no app request. A person who replies in either channel gets nothing more in the other. OUT and HOLD people get nothing in either channel.
+4. **Katerina's headline** (Open question 8, «зміню»): Vadim changes it himself (booth 55630). Copy does not rely on it; every Message 2 still names the booth on its own.
+5. **Timing** (Open question 9) follows the FX sibling, the scheme Vadim read at the checkpoint (one scheme for both siblings): Message 2 goes 4 days after a Message 1 sent before December 22, and 2 days after a Message 1 sent on or after December 22. No Message 1 after January 5, with one exception: people who accept on January 6 to 9 get Message 1 and a call-only Message 2. The booth line comes out of every Message 2 sent on or after January 8. Nobody gets a Message 1 after January 9. This replaces the earlier January 7 and January 9 cut-offs.
 
 ## Validation criteria (Step 2 will check)
 
@@ -347,7 +357,7 @@ Katerina's baseline (learnings HYP-2): accepted 282/940 (30.0%), replied 50/282 
 
 ## Open questions for Vadim
 
-Each question carries the default the run follows unless Vadim says otherwise.
+Answered 2026-12-07: see Vadim's decisions 2026-12-07 (hypothesis checkpoint). The numbers stay so that references hold. Each question carries the default the run follows unless Vadim says otherwise.
 
 1. **Delta Air Lines.** Default: IN as a uniform program (not an exhibitor; people from the CES app), with Willy Barnett IN only if his LinkedIn title puts him in uniforms, procurement, supply chain or the leadership of a uniformed workforce, and David Fogle OUT. The coordinator adds the Delta row after the Apollo search; no Apollo at Delta. HubSpot shows a 2021 deal with Delta (other people, five years ago, not a customer), so Delta is not excluded and copy never refers to it.
 2. **Maison Ruiz.** Default: OUT (one web check found no such company). If you know the company, it comes back with Armando Ruiz in `leadership`.

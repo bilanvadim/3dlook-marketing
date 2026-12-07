@@ -4,7 +4,7 @@ profile: katerina
 market: global (CES 2027 exhibitors)
 geo: any
 created: 2026-12-07
-status: draft
+status: approved
 use_case: fx-digital-fitness
 cap_per_group: 50
 message_max_chars: 700/600
@@ -21,14 +21,14 @@ banned_terms: [UK Meds, UK-Meds, UKMeds, Yazen, Healthyr, Safariland, Burlington
 
 - **Campaign:** `2026-12-07-uk-ces-2027-invite-fx`. Sibling: `2026-12-07-uk-ces-2027-invite-mt` (Mobile Tailor rows, same frame, written separately). `-uk-` in the slug is only the profile label: this campaign has no market rule (`geo: any`, Vadim's decision 1 below).
 - **Owner and sender:** Katerina Galich, CEO, profile `katerina`. Every message ends with `Katerina` alone on the last line.
-- **Status:** draft. Vadim's checkpoints are this hypothesis and the messages; the Opus QC runs after each stage.
+- **Status:** approved 2026-12-07 (see Vadim's decisions 2026-12-07, hypothesis checkpoint). Vadim's next checkpoint is the messages; the Opus QC runs after each stage.
 - **List:** built before this hypothesis, not by `company-researcher`. 23 FitXpress exhibitors Vadim assigned to Katerina from the CES exhibitor directory (export 2026-12-02, `ces-targets.csv`), plus 7 people Hlib found from the CES app attendee list (`app-attendees.csv`). This file gives the IN/OUT call per company and per app person.
 - **People:** Hlib's Sales Navigator pull (`sales-nav-raw/export-1.csv`, 44 people at 18 of the companies, 12 countries), the app attendees judged below, and Apollo for the five companies with nobody found (Vadim's decision 4).
 
 > **Read this first.**
 > 1. **One idea.** These companies will be at CES 2027 and so will Katerina. Each of them records what a person does (training loads, steps, food, movement, health data), and the body change behind it is a weight from a scale, a typed number or a clinic visit. A FitXpress scan adds that body record from two phone photos inside their own product. Katerina shows it live at booth 55630, January 6 to 9.
 > 2. **Message 1 asks, Message 2 invites.** Message 1: a line written for that company, the pain about the method, how FitXpress fixes it and what they get, one question; no link, no meeting ask. Message 2: meet at booth 55630 at CES, January 6 to 9, or a 15-minute call, with https://3dlook.ai/meet-us/ alone as the last line before `Katerina`.
-> 3. **22 IN accounts** (exhibitors) in six lanes; **Nuvilab OUT**; **Resmed (app list) on HOLD** until Vadim answers Open question 7; **5 of 7 app people OUT**.
+> 3. **22 IN accounts** (exhibitors) in six lanes; **Nuvilab OUT**; **Resmed (app list) IN** on the non-screening framing (Vadim, hypothesis checkpoint); **5 of 7 app people OUT**.
 > 4. **Never in copy:** wrist or finger measurement (Whitney's CES track), client names, prices, accuracy figures, medical claims, one prospect's name in another prospect's message.
 
 ---
@@ -50,8 +50,8 @@ Katerina's 23 FitXpress rows of the CES 2027 exhibitor directory (export 2026-12
 | `strength-gym` | Connected strength equipment and coaching software for gyms, coaches and athletes | 3 |
 | `home-fitness` | Smart treadmills, walking pads and home gyms with a companion app | 4 |
 | `nutrition-coaching` | Nutrition, calorie and weight-habit apps | 3 |
-| `health-platform` | Health data, longevity and coaching platforms | 4 |
-| `care-platform` | Telemedicine and chronic-care platforms with clinicians in the loop | 2 (Resmed on HOLD) |
+| `health-platform` | Health data, longevity and coaching platforms | 5 (Resmed included) |
+| `care-platform` | Telemedicine and chronic-care platforms with clinicians in the loop | 2 |
 | `camera-partner` | Camera or smartphone analysis of movement, posture or the face; partners more than buyers | 6 |
 
 ## Use case (1 sentence)
@@ -184,7 +184,7 @@ Head of Business Development
 
 ## Company shortlist and exclusions (2026-12-07)
 
-Company list of record: `companies.csv` (23 rows, built by the coordinator from `ces-targets.csv`). This hypothesis adds the IN/OUT call. **IN: 22 exhibitors. OUT: Nuvilab. HOLD: Resmed (CES app list) until Vadim answers Open question 7.** The coordinator sets Nuvilab's `icp_fit` to Exclude. Resmed gets a `companies.csv` row (website resmed.com, HQ United States) and Paris Carey's row in `sales-nav-raw/` only if Vadim takes it IN. Booth 50423 is shared by LightWeight, HUMANICS and MORPHEUS (most likely a pavilion): copy never cites it.
+Company list of record: `companies.csv` (23 rows, built by the coordinator from `ces-targets.csv`). This hypothesis adds the IN/OUT call. **IN: 22 exhibitors and Resmed (CES app list; Vadim's decisions 2026-12-07, hypothesis checkpoint). OUT: Nuvilab.** The coordinator sets Nuvilab's `icp_fit` to Exclude. Resmed gets a `companies.csv` row (website resmed.com, HQ United States) and Paris Carey's row in `sales-nav-raw/`. Booth 50423 is shared by LightWeight, HUMANICS and MORPHEUS (most likely a pavilion): copy never cites it.
 
 | Company (name forms for copy) | HQ | CES booth | Lane | People in export | Why | Verdict |
 |---|---|---|---|---|---|---|
@@ -211,13 +211,13 @@ Company list of record: `companies.csv` (23 rows, built by the coordinator from 
 | Snailcle (Xiamen) Technology (Snailcle) | China | 55223 | `home-fitness` | 0 (Apollo priority 3) | Fitness machine brand with connected content; body progress beside the training record | IN |
 | Velocity AI (Velocity Training AI) | United States | 60657 | `strength-gym` | 2 (founder; co-founder CTO) | Adaptive strength training platform with an AI coach for athletes, coaches and gyms | IN |
 | Zhile Holdings Group (UREVO) | China (US entity on LinkedIn) | 54653 | `home-fitness` | 1 (co-founder and CEO) | Walking pads and smart treadmills with an app | IN |
-| Resmed (from the CES app list) | United States | not an exhibitor | none until Vadim decides | 1 (Paris Carey, senior product manager; not in the export) | Sleep-health company. The angle first proposed (neck size and BMI that sleep questionnaires ask for) is screening in substance and is dropped. A non-screening alternative is in Open question 7 | **HOLD** |
+| Resmed (from the CES app list) | United States | not an exhibitor | `health-platform` | 1 (Paris Carey, senior product manager; not in the export) | Sleep-health company. The angle first proposed (neck size and BMI that sleep questionnaires ask for) is screening in substance and is dropped. Vadim took it IN on the non-screening alternative of Open question 7 (decisions 2026-12-07, hypothesis checkpoint) | **IN** |
 
 ### CES app attendees (7 people)
 
 | Person | Company | Verdict | Why |
 |---|---|---|---|
-| Paris Carey | Resmed | **HOLD** (Open question 7) | Product role at a sleep-health company and a medical-device maker. The sleep-questionnaire angle (neck size and BMI) is screening in substance and is dropped; no message until Vadim decides. Context only: https://pubmed.ncbi.nlm.nih.gov/26378880/ |
+| Paris Carey | Resmed | **IN**, `health-platform` (Vadim's decisions 2026-12-07, hypothesis checkpoint) | Product role at a sleep-health company and a medical-device maker. The sleep-questionnaire angle (neck size and BMI) is screening in substance and is dropped; her pair uses the non-screening framing only. Context only: https://pubmed.ncbi.nlm.nih.gov/26378880/ |
 | Alexander Ying | DRESIO | **IN**, same person as the export row (one person, one pair) | Founder and CEO of an exhibitor on the list; he is also registered in the CES app |
 | Wendy Dowd | The Hartford, Y-Risk | **OUT** | Y-Risk is The Hartford's property and casualty unit for the sharing economy (commercial auto, liability, cyber; https://www.thehartford.com/y-risk, https://www.insurancejournal.com/news/national/2018/12/03/510834.htm). It has no body-metric underwriting step; group life and disability is a different business |
 | Mark Zorko | Nu Skin | **OUT** | Board member: not a route to a product decision. If Vadim wants Nu Skin, a separate pull of its product and digital leads |
@@ -275,7 +275,7 @@ Every person gets exactly one lane, spelled as below. Lane notes are instruction
 | Signsbeat | `health-platform` | Partners on the protocol collect body data with whatever device or form each has | One body-measurement module partners can switch on through the API |
 | OPH Health | `care-platform` | Between capsule-clinic visits, body measurements in a remote consult are what the patient says | A home scan whose record the doctor reviews before the consult |
 | SickGPT | `care-platform` | Between clinic visits, weight and waist in the diet log are self-reported | Measurements, BMI and composition estimates at home as a record its clinicians review |
-| Resmed | HOLD | No angle until Vadim decides (Open question 7) | none |
+| Resmed | `health-platform` | Its consumer app shows what a person tracks; body change is not part of that record (Account facts confirm her product) | A scan in that app: 80+ body measurements and body composition estimates as a progress record, linked to no condition, questionnaire or eligibility |
 | OneStep | `camera-partner` | Gait and motion analysis on a smartphone (CES directory); its body-data capture is *to confirm* | 80+ body measurements, BMI and composition estimates from the same phone, as a module for its clinic partners (health boundary) |
 | DRESIO | `camera-partner` (channel) | Balance, gait and range of motion from one camera, sold to insurers, employers and clinics through an SDK (HKSTP, InvestHK); its body-data capture is *to confirm* | Body measurements and composition estimates in the same session through both SDKs, carried to its insurer and employer clients (health boundary) |
 | AISION | `camera-partner` | Posture assessment and exercise coaching for fitness centers (CES directory); its body-data capture is *to confirm* | Measurements and composition estimates next to its posture assessment for fitness centers |
@@ -373,13 +373,25 @@ Relayed by the coordinator on 2026-12-07; Vadim's words in «».
 1. **«Усім пише Катя».** Katerina writes to every country on this list, the UK and all others: `geo: any` in the frontmatter (no geo routing for this campaign; `.claude/commands/outbound.md`, «Кампания вне рынка профиля…»). `market: global (CES 2027 exhibitors)`.
 2. **The list.** Katerina's 23 FitXpress rows of the CES exhibitor directory and her FitXpress picks from the CES app list («запусти по Каті Галіч»). Mobile Tailor rows go to the sibling campaign.
 3. **Booking link.** Message 2 books on https://3dlook.ai/meet-us/ (a booth slot at CES or a call), plain, with no UTM and no query string: `calendar_link` in the frontmatter.
-4. **Apollo top-up** for companies where Hlib found nobody, at most 30 credits across both sibling campaigns. Proposed share here: up to 15, three people at most per company, in the order AEKE (Qudong Future), AISION, Snailcle, HUMANICS, MORPHEUS (Open question 5).
-5. **Checkpoints.** Vadim reads this hypothesis and later the messages; the Opus QC runs after each stage. Status: draft.
+4. **Apollo top-up** for companies where Hlib found nobody, at most 30 credits across both sibling campaigns. Proposed share here: up to 15, three people at most per company, in the order AEKE (Qudong Future), AISION, Snailcle, HUMANICS, MORPHEUS (Open question 5). The cap was lifted at the hypothesis checkpoint (below).
+5. **Checkpoints.** Vadim reads this hypothesis and later the messages; the Opus QC runs after each stage. Approved at the hypothesis checkpoint (below).
 6. **Booth demo.** The booth shows the body scan on a smartphone; product facts only from `brand-assets/product-info/` and the Live column of `roadmap.md`; accuracy wording only verbatim from `accuracy-formulations.md`, or none. No wrist or finger measurement in this campaign.
+
+## Vadim's decisions 2026-12-07 (hypothesis checkpoint)
+
+Recorded by the coordinator from Vadim's reply at the hypothesis checkpoint, 2026-12-07: «гіпотези ок. ресмед залишай. шістьь компаній ок. аполо можна і більше добирати 5. а чому ні? ми в додатку напишемо тим хто не додався в лн в друзі. 6. зміню». Where a row, rule or default above disagrees, this block wins.
+
+1. **Hypothesis approved** («гіпотези ок»). Every Open question not named here follows its default.
+2. **Resmed is IN** (Open question 7, «ресмед залишай»), on the non-screening alternative only: lane `health-platform`, Paris Carey alone, no Apollo at Resmed. Her pair frames 80+ body measurements and body composition estimates as a progress record inside the consumer app she works on. It links them to no sleep measure, condition, questionnaire, therapy, device or eligibility, and every `banned_terms` entry (screening, apnea, CPAP, masks and the rest) holds. The Account facts round confirms which consumer product she works on; if it cannot, her pair uses `referral` (what the scan is, one question about her own work) under the same limits. The coordinator adds Resmed to `companies.csv` (Medium, resmed.com, United States) after the Apollo search and her row from `app-attendees.csv`.
+3. **Camera and motion companies** (Open question 6, «шість компаній ок»): the default holds. OneStep, AISION, IMOTEK, HUMANICS and MORPHEUS are IN as partners, each going to HOLD if the Account facts round finds it already captures body dimensions; DRESIO is IN as a channel partner.
+4. **Apollo** (Open question 5, «аполо можна і більше добирати»): the 30-credit cap is lifted. `apollo-pull.py search` (free) runs on the titles block at every IN company with a website. Enrichment takes up to 5 people at each IN company with nobody yet and up to 3 more at an IN company that has 1 or 2 people; the validator still judges every one. Both siblings together stay under 100 credits; above that the coordinator names the number to Vadim before `enrich`. Here the companies with nobody are AEKE (Qudong Future), AISION, Snailcle, HUMANICS and MORPHEUS. Resmed gets no Apollo.
+5. **CES app as the second channel** (Open question 10 reversed: «а чому ні? ми в додатку напишемо тим хто не додався в лн в друзі»). People on this list who have not accepted Katerina's LinkedIn invite get a CES app meeting request instead. On December 22 and January 4 the coordinator takes from Closely the people whose invite is still pending and hands that list to whoever sends in the app (Asel's E6 task in the CES plan, unless Vadim names someone else), with one short meeting-request text per campaign (a company-name slot; booth 55630, January 6 to 9, the scan, the call alternative). The message-sequencer writes that text with the messages, in the same rules, and Vadim reads it at the messages checkpoint. People who accepted get no app request. A person who replies in either channel gets nothing more in the other. OUT and HOLD people get nothing in either channel.
+6. **Katerina's headline** (Open question 9, «зміню»): Vadim changes it himself (booth 55630). Copy does not rely on it; every Message 2 still names the booth on its own.
+7. **Timing** is the Rules (Timing) scheme, the one Vadim read at the checkpoint, shared with the MT sibling: Message 2 goes 4 days after a Message 1 sent before December 22, and 2 days after a Message 1 sent on or after December 22. No Message 1 after January 5, with one exception: people who accept on January 6 to 9 get Message 1 and a call-only Message 2. The booth line comes out of every Message 2 sent on or after January 8. Nobody gets a Message 1 after January 9.
 
 ## Validation criteria (Step 2 will check)
 
-- **Company list:** done (CES directory, 2026-12-02; Vadim's assignment). Step 2 does not re-research it. The coordinator sets Nuvilab to Exclude. Resmed stays out of `companies.csv` and `sales-nav-raw/` until Vadim answers Open question 7.
+- **Company list:** done (CES directory, 2026-12-02; Vadim's assignment). Step 2 does not re-research it. The coordinator sets Nuvilab to Exclude, and adds Resmed (Medium, resmed.com, United States) and Paris Carey from `app-attendees.csv` after the Apollo search.
 - **Registry:** checked 2026-12-07; no IN company or person is registered to any profile. Nothing to waive.
 - **People (step 3):** `extract-people --dry-run` with `geo: any` keeps the 18 companies that have people; Apollo `search` (free) runs on the titles block, and `enrich` runs only for the five gap companies, within the credits Vadim names.
 - **People (step 4):** each row at an IN company gets a lane or a FAIL by the People-level rules; the company lane comes from the shortlist table; `technical-integration` at most two per company; Alp Işık and Martin C. checked for current role. Camera-partner companies get no message until Account facts confirm they do not capture body dimensions.
@@ -404,13 +416,13 @@ Katerina's baseline (HYP-2): accepted 282/940 (30.0%), replied 50/282 (17.7%), p
 3. **Busy exhibitors.** Founders staff their own booths; the call alternative and the 15-minute length are the answer.
 4. **LinkedIn reach in mainland China** is lower; DeerRun, UREVO, AEKE and Snailcle may accept less.
 5. **Partners can be competitors.** OneStep, DRESIO, HUMANICS, IMOTEK, AISION and MORPHEUS work with cameras and bodies; copy describes what the scan returns, never how it works.
-6. **Two channels for one person.** Asel's CES app meeting requests (E6) could reach the same people (Open question 10).
+6. **Two channels for one person.** The CES app is the second channel for people who do not accept on LinkedIn (Vadim's decisions 2026-12-07, hypothesis checkpoint); a person who replies in one channel gets nothing more in the other.
 7. **Compliance in new markets.** Korea, China, Hong Kong, Singapore, Taiwan, Turkey and Malaysia are not on the list of markets cleared for health data (`icp-detail.md`, universal exclusions); an invite is fine, a deal needs Vadim's check first (Open question 2).
 8. **Small, early-stage companies** may have no budget: the meeting is the goal; qualification happens at the booth.
 
 ## Open questions for Vadim
 
-Each question carries the default the run follows unless Vadim says otherwise.
+Answered 2026-12-07: see Vadim's decisions 2026-12-07 (hypothesis checkpoint). The numbers stay so that references hold. Each question carries the default the run follows unless Vadim says otherwise.
 
 1. **Revenue floors.** Most companies are startups below the ICP floors ($1M+ fitness, $2M+ health). Default: all stay IN for this event invite, as assigned.
 2. **New markets.** Default: invites go to every country (decision 1); no compliance claim in copy outside JODY and Qalzy; any deal in Korea, China, Hong Kong, Singapore, Taiwan, Turkey or Malaysia goes through Vadim's compliance check before a contract.
