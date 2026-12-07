@@ -231,6 +231,31 @@ if mutate "validate fixture sub-segment edit" "$CAMP/$V/hypothesis.md" '^## Sub-
   grep_check "names the scope change" "hypothesis scope changed after this list was built" $VC --in aligned.csv
 fi
 
+# `geo: any` (Vadim 2026-12-07, CES 2027 invitations from Katerina to every country): the
+# same US and Korean rows that the UK profile routes out stay in, and the run says why.
+G=_test-geo-any; TMP_CAMPAIGNS+=("$G"); mkdir -p "$CAMP/$G"
+printf -- '---\nstatus: approved\ngeo: any\n---\n\n## Vertical\nCES exhibitors.\n\n## Sub-segment\nAny HQ.\n\n## Anti-cases\nNone.\n' > "$CAMP/$G/hypothesis.md"
+python3 $S/outbound-pipeline.py hypothesis-gate --campaign $G --stamp >/dev/null 2>&1 \
+  || { printf '  ✗ could not stamp the geo-any fixture\n'; fail=$((fail+1)); }
+cat > "$CAMP/$G/world.csv" <<'EOF2'
+company_name,website,hq_country,icp_fit,verification,source_url
+OneStep,https://www.onestep.co/,United States,High,verified-live,https://www.onestep.co/
+LightWeight,https://www.lightweight.kr/,South Korea,High,verified-live,https://www.lightweight.kr/
+Qalzy,https://qalzy.com/,United Kingdom,High,verified-live,https://qalzy.com/
+EOF2
+GV="python3 $S/outbound-pipeline.py validate-companies --campaign $G --profile katerina"
+check "geo: any keeps US + Korea on katerina -> 0" 0 $GV --in world.csv
+grep_check "geo: any is announced" "geo: any" $GV --in world.csv
+grep_check "geo: any routes nobody out" "routed out / dropped +0" $GV --in world.csv
+cp "$CAMP/$G/world.csv" "$CAMP/$V/world.csv"
+check "same rows without geo: any -> routed (1)" 1 $VC --in world.csv
+
+# `calendar_link:` in the frontmatter names the campaign's own booking page (2026-12-07, CES
+# booth slots on 3dlook.ai/meet-us/); without it Message 2 keeps the profile's calendar.
+CL='import importlib.util as u, sys; s=u.spec_from_file_location("p","scripts/outbound_pack.py"); m=u.module_from_spec(s); s.loader.exec_module(m); print(m.calendar_link("katerina", {"calendar_link": sys.argv[1]} if len(sys.argv) > 1 else {}))'
+grep_check "calendar_link: the campaign's booking page wins" "^https://3dlook.ai/meet-us/$" python3 -c "$CL" https://3dlook.ai/meet-us/
+grep_check "calendar_link: without it, the profile's calendar" "meetings.hubspot.com/katerina-galich" python3 -c "$CL"
+
 echo "== extract-people =="
 check "dry-run writes nothing -> 0" 0 \
   python3 $S/outbound-pipeline.py extract-people --campaign 2026-08-07-us-digital-fitness --dry-run

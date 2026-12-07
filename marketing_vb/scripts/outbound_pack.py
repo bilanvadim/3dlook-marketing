@@ -243,7 +243,13 @@ def profile_of(cdir: Path, fm: dict | None = None) -> str:
     return (fm.get("profile") or REG.infer_profile(cdir.name) or "").strip()
 
 
-def calendar_link(profile: str) -> str:
+def calendar_link(profile: str, fm: dict | None = None) -> str:
+    # A campaign can name its own booking page: `calendar_link:` in the hypothesis
+    # frontmatter (2026-12-07, CES 2027 invitations book booth slots on 3dlook.ai/meet-us/,
+    # not the sender's own calendar). Without it, the profile's calendar from the template.
+    own = str((fm or {}).get("calendar_link") or "").strip()
+    if own.startswith(("http://", "https://")):
+        return own
     t = ROOT / "brand-assets" / "product-info" / "outbound-message2-template.md"
     if not t.exists():
         return ""
@@ -634,7 +640,7 @@ def cmd_sales_nav_query(args) -> int:
     rows = []
     for r in shortlist(cdir):
         owner = PIPE.geo_profile(pick(r, "hq_country", "country", "hq"))
-        if profile and owner and owner != profile:
+        if profile and owner and owner != profile and not PIPE.geo_waived(cdir):
             continue
         f = PIPE.fit_of(r)
         if f and f not in PIPE.FIT_OK:
@@ -821,7 +827,7 @@ def cmd_compact(args) -> int:
         pid = p.get("person_id") or pid_of(pick(p, "person_linkedin_url", "linkedin_url"))
         r = raw.get(pid, {})
         grp = group_of(p, gmap)
-        flags = person_flags(p, r, profile, grp, urls)
+        flags = person_flags(p, r, "" if PIPE.geo_waived(cdir) else profile, grp, urls)
         ex = checked.get(pid, {})
         if (ex.get("exclusion_flag") or "").strip():
             flags.append("registry:" + clip(ex.get("exclusion_reason", "excluded"), 40))
@@ -962,7 +968,7 @@ def build_card(cdir: Path, stage: str) -> str:
            f"- sending profile: **{profile}** ({OWNER.get(profile, '?')})", ""]
 
     if stage == "messages":
-        link = calendar_link(profile)
+        link = calendar_link(profile, fm)
         out += ["## Sender", "",
                 f"- signature: exactly `{OWNER.get(profile, '?')}` on its own last line",
                 "- language: English",
@@ -1483,7 +1489,8 @@ def cmd_promote(args) -> int:
         if not (a["angle"] or r.get("recommended_message_angle")):
             problems.append(f"{r['full_name']}: no angle given and none on the row")
             continue
-        flags = person_flags(r, raw.get(r["person_id"], {}), profile, group_of(r, gmap), urls)
+        flags = person_flags(r, raw.get(r["person_id"], {}), "" if PIPE.geo_waived(cdir) else profile,
+                             group_of(r, gmap), urls)
         hard = [f for f in flags if f.startswith(("other-company-page", "empty-profile",
                                                   "not-in-raw-export"))]
         if hard and not args.force:
@@ -2043,7 +2050,7 @@ def run_check(cdir: Path, batch: str | None = None, quiet_ok: bool = False) -> i
     gmap = group_map(cdir)
     gforms = group_name_forms(cdir)
     owner = OWNER.get(profile, "")
-    link = calendar_link(profile)
+    link = calendar_link(profile, fm)
     banned = fm.get("banned_terms") or []
     banned = [banned] if isinstance(banned, str) else banned
     clients = [c for c in client_names()]

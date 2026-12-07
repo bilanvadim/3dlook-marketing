@@ -112,6 +112,21 @@ PROFILE_GEO: dict[str, tuple[str, ...]] = {
 _TOKEN_ONLY = {"uk", "us", "eu", "gb", "u.s."}
 
 
+def geo_waived(cdir: Path) -> bool:
+    """`geo: any` in the hypothesis frontmatter switches the market rule off for ONE campaign.
+
+    Vadim 2026-12-07 («Усім пише Катя»): the CES 2027 booth invitations go out from Katerina
+    (CEO, booth host) to exhibitors from every country, not only her UK market. Every geo
+    check (validate-companies, extract-people, sales-nav-query, Apollo targets, person flags)
+    asks this first. Default is off: a hypothesis without the line keeps the rule.
+    """
+    p = Path(cdir) / "hypothesis.md"
+    if not p.exists():
+        return False
+    m = re.match(r"---\n(.*?)\n---", p.read_text(encoding="utf-8"), re.S)
+    return bool(m and re.search(r"(?m)^geo:\s*any\s*$", m.group(1)))
+
+
 def geo_profile(country: str) -> str | None:
     """Which sending profile owns this HQ country. None when it cannot be decided."""
     c = (country or "").strip().lower()
@@ -289,7 +304,9 @@ def cmd_validate_companies(args) -> int:
         return 2
 
     profile = args.profile or infer_profile(args.campaign)
-    print(f"→ {rel(src)}: {len(rows)} rows | profile: {profile or '(undetermined)'}\n")
+    geo_any = geo_waived(campaign_dir(args.campaign))
+    print(f"→ {rel(src)}: {len(rows)} rows | profile: {profile or '(undetermined)'}"
+          f"{' | geo: any (market rule off for this campaign)' if geo_any else ''}\n")
 
     errors: list[str] = []
     warnings: list[str] = []
@@ -386,12 +403,12 @@ def cmd_validate_companies(args) -> int:
         owner = geo_profile(country)
         r["_slug"] = slug
         r["_fit"] = fit_of(r)
-        if profile and owner and owner != profile:
+        if profile and owner and owner != profile and not geo_any:
             r["routed_to_profile"] = owner
             r["routed_reason"] = f"HQ {country!r} belongs to `{owner}`, campaign runs `{profile}`"
             routed.append(r)
             continue
-        if profile and not owner:
+        if profile and not owner and not geo_any:
             warnings.append(f"line {i}: {name} HQ {country!r} maps to no profile — decide manually")
 
         if r["_fit"] and r["_fit"] not in FIT_OK:
@@ -628,6 +645,7 @@ def cmd_extract_people(args) -> int:
         return 2
 
     profile = args.profile or infer_profile(args.campaign)
+    geo_any = geo_waived(cdir)
     companies = read_csv(companies_src)
 
     # Shortlist = only rows that pass fit + geo. This is the filter whose absence let
@@ -641,7 +659,7 @@ def cmd_extract_people(args) -> int:
         if not name:
             continue
         owner = geo_profile(pick(r, "hq_country", "country", "hq"))
-        if profile and owner and owner != profile:
+        if profile and owner and owner != profile and not geo_any:
             dropped_geo += 1
             continue
         f = fit_of(r)

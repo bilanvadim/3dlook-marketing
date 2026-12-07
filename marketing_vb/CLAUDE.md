@@ -125,7 +125,7 @@
 | `katya` | Kateryna Boichuk (BD) | South America (з 2026-10-05) + Mexico (з 2026-10-19); Israel завершено |
 | `vadim` | Vadim Bilan (Marketing) | Australia |
 
-Гіпотеза й список компаній кампанії мають відповідати ринку профілю (гео-дисципліна). Деталі — `runners/outbound-runner.md`.
+Гіпотеза й список компаній кампанії мають відповідати ринку профілю (гео-дисципліна). Деталі — `runners/outbound-runner.md`. Виняток — `geo: any` у frontmatter гіпотези, лише за рішенням Вадима для конкретної кампанії (перший раз 2026-12-07, CES-запрошення від Катерини; `.claude/commands/outbound.md`).
 
 ---
 
