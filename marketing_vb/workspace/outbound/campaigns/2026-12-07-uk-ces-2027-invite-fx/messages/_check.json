@@ -1,0 +1,435 @@
+{
+ "campaign": "2026-12-07-uk-ces-2027-invite-fx",
+ "checked": 49,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": null,
+ "generated": "2026-12-07T18:13:36",
+ "hard": [],
+ "soft": [
+  [
+   "greeting",
+   "lew-honkean-99304721 M1",
+   "«Hi Hon Kean,» has no «lew»"
+  ],
+  [
+   "greeting",
+   "lew-honkean-99304721 M2",
+   "«Hi Hon Kean,» has no «lew»"
+  ],
+  [
+   "label before a number or link",
+   "yuval-naveh M2",
+   "«FitXpress runs at volume:»: say it in a sentence or drop it"
+  ],
+  [
+   "same sentence at one company",
+   "Qalzy: kostas-koukoravas / michaelmichelis",
+   "«At the Venetian Expo, Digital Health area, booth 55630, Jan…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "ViiRaa Inc.: evangan / leizhaostone",
+   "«Visit booth 55630, Digital Health area, Venetian Expo, Janu…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "ViiRaa Inc.: evangan / yuxinchen06",
+   "«Visit booth 55630, Digital Health area, Venetian Expo, Janu…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "ViiRaa Inc.: leizhaostone / yuxinchen06",
+   "«Visit booth 55630, Digital Health area, Venetian Expo, Janu…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hangzhou Ruze Electronic Commerce Co., Ltd.: tex-yang-9a03a011 / amber-qiu-aa168a2a4",
+   "«inside pitpat, a fitxpress body scan from two pho…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hangzhou Ruze Electronic Commerce Co., Ltd.: tex-yang-9a03a011 / zoey-teng-283b99201",
+   "«A live body scan on a smartphone is on show at booth 55630,…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hangzhou Ruze Electronic Commerce Co., Ltd.: zoey-teng-283b99201 / amber-qiu-aa168a2a4",
+   "«A live body scan on a smartphone is on show at booth 55630,…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "OneStep: rachel-lissak-2a734a45 / yuval-naveh",
+   "«fitxpress adds a separate two-photo step in the s…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "OneStep: rachel-lissak-2a734a45 / frank-vickory",
+   "«it would be a module onestep offers its clinic pa…»"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: rachel-lissak-2a734a45 / iddobz",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: rachel-lissak-2a734a45 / yuvalbg",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: rachel-lissak-2a734a45 / rona-admi",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: rachel-lissak-2a734a45 / tomer-shussman-3958ba9b",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: rachel-lissak-2a734a45 / shahardavidson",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "OneStep: iddobz / shahardavidson",
+   "«fitxpress is an sdk with an api: two photos, with…»"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: iddobz / yuvalbg",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: iddobz / frank-vickory",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: iddobz / yuval-naveh",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: iddobz / rona-admi",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: iddobz / tomer-shussman-3958ba9b",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: yuvalbg / frank-vickory",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: yuvalbg / yuval-naveh",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: yuvalbg / rona-admi",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: yuvalbg / tomer-shussman-3958ba9b",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: yuvalbg / shahardavidson",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: frank-vickory / yuval-naveh",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: frank-vickory / rona-admi",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: frank-vickory / tomer-shussman-3958ba9b",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: frank-vickory / shahardavidson",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: yuval-naveh / rona-admi",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: yuval-naveh / tomer-shussman-3958ba9b",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: yuval-naveh / shahardavidson",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: rona-admi / tomer-shussman-3958ba9b",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: rona-admi / shahardavidson",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OneStep: tomer-shussman-3958ba9b / shahardavidson",
+   "«Booth 55630 is mine, in the Digital Health area of the Vene…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "DRESIO Limited: alexanderying / curtiswongjy",
+   "«Come by booth 55630 in the Digital Health area, Venetian Ex…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Maihub: hyuck-yang-468b97116 / alex-park-0a26631b0",
+   "«On January 6 to 9 I am at the Venetian Expo, Digital Health…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Maihub: hyuck-yang-468b97116 / ethan-park-9266bb210",
+   "«On January 6 to 9 I am at the Venetian Expo, Digital Health…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Maihub: hyuck-yang-468b97116 / 태선-이-8751772a2",
+   "«On January 6 to 9 I am at the Venetian Expo, Digital Health…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Maihub: alex-park-0a26631b0 / ethan-park-9266bb210",
+   "«On January 6 to 9 I am at the Venetian Expo, Digital Health…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Maihub: alex-park-0a26631b0 / 태선-이-8751772a2",
+   "«On January 6 to 9 I am at the Venetian Expo, Digital Health…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Maihub: ethan-park-9266bb210 / 태선-이-8751772a2",
+   "«On January 6 to 9 I am at the Venetian Expo, Digital Health…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "OPH Health Pte. Ltd.: venus-c-2a4968b6 / eric-yang-a10056299",
+   "«fitxpress adds a two-photo scan at home: 80+ body…»"
+  ],
+  [
+   "same sentence at one company",
+   "OPH Health Pte. Ltd.: venus-c-2a4968b6 / jasper-ching-678965362",
+   "«You can meet me at booth 55630 in the Digital Health area o…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OPH Health Pte. Ltd.: eric-yang-a10056299 / jasper-ching-678965362",
+   "«You can meet me at booth 55630 in the Digital Health area o…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "ALICE Pro Inc.: jongwook / sukchan-sean-hong-08549a10b",
+   "«I will be at booth 55630, Digital Health area, Venetian Exp…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "ALICE Pro Inc.: jongwook / 동운-권-05b1593a3",
+   "«I will be at booth 55630, Digital Health area, Venetian Exp…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "ALICE Pro Inc.: sukchan-sean-hong-08549a10b / 동운-권-05b1593a3",
+   "«I will be at booth 55630, Digital Health area, Venetian Exp…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Zhile Holdings Group   Limited: canny-zhou-79aab5102 / kevin-wu-2468131bb",
+   "«At booth 55630 in the Digital Health area of the Venetian E…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Zhile Holdings Group   Limited: canny-zhou-79aab5102 / yvonne-chen-bb4a0b1b3",
+   "«At booth 55630 in the Digital Health area of the Venetian E…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Zhile Holdings Group   Limited: kevin-wu-2468131bb / yvonne-chen-bb4a0b1b3",
+   "«At booth 55630 in the Digital Health area of the Venetian E…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "RealWorks Teknoloji A.S.: eemreyucel / batuhang%c3%bcndo%c4%9fdu",
+   "«My booth is 55630, in the Digital Health area of the Veneti…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "RealWorks Teknoloji A.S.: eemreyucel / aishwarya-ganesh-03369468",
+   "«My booth is 55630, in the Digital Health area of the Veneti…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "RealWorks Teknoloji A.S.: batuhang%c3%bcndo%c4%9fdu / aishwarya-ganesh-03369468",
+   "«My booth is 55630, in the Digital Health area of the Veneti…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "sentence opening repeated",
+   "ViiRaa Inc. ×3",
+   "«visit booth 55630 digital health…»: evangan, leizhaostone, yuxinchen06"
+  ],
+  [
+   "sentence opening repeated",
+   "Hangzhou Ruze Electronic Commerce Co., Ltd. ×3",
+   "«a live body scan on…»: amber-qiu-aa168a2a4, tex-yang-9a03a011, zoey-teng-283b99201"
+  ],
+  [
+   "sentence opening repeated",
+   "OneStep ×3",
+   "«80+ body measurements and body…»: rachel-lissak-2a734a45, yuval-naveh, yuvalbg"
+  ],
+  [
+   "sentence opening repeated",
+   "OneStep ×8",
+   "«booth 55630 is mine in…»: frank-vickory, iddobz, rachel-lissak-2a734a45, rona-admi"
+  ],
+  [
+   "sentence opening repeated",
+   "OneStep ×8",
+   "«15 minutes and a live…»: frank-vickory, iddobz, rachel-lissak-2a734a45, rona-admi"
+  ],
+  [
+   "sentence opening repeated",
+   "Maihub ×4",
+   "«on january 6 to 9…»: alex-park-0a26631b0, ethan-park-9266bb210, hyuck-yang-468b97116, 태선-이-8751772a2"
+  ],
+  [
+   "sentence opening repeated",
+   "OPH Health Pte. Ltd. ×3",
+   "«you can meet me at…»: eric-yang-a10056299, jasper-ching-678965362, venus-c-2a4968b6"
+  ],
+  [
+   "sentence opening repeated",
+   "OPH Health Pte. Ltd. ×3",
+   "«i will run a live…»: eric-yang-a10056299, jasper-ching-678965362, venus-c-2a4968b6"
+  ],
+  [
+   "sentence opening repeated",
+   "ALICE Pro Inc. ×3",
+   "«i will be at booth…»: jongwook, sukchan-sean-hong-08549a10b, 동운-권-05b1593a3"
+  ],
+  [
+   "sentence opening repeated",
+   "ALICE Pro Inc. ×3",
+   "«in 15 minutes i can…»: jongwook, sukchan-sean-hong-08549a10b, 동운-권-05b1593a3"
+  ],
+  [
+   "sentence opening repeated",
+   "Zhile Holdings Group   Limited ×3",
+   "«at booth 55630 in the…»: canny-zhou-79aab5102, kevin-wu-2468131bb, yvonne-chen-bb4a0b1b3"
+  ],
+  [
+   "sentence opening repeated",
+   "OneStep ×3",
+   "«a 15 minute call is…»: rona-admi, shahardavidson, yuval-naveh"
+  ],
+  [
+   "sentence opening repeated",
+   "RealWorks Teknoloji A.S. ×3",
+   "«my booth is 55630 in…»: aishwarya-ganesh-03369468, batuhang%c3%bcndo%c4%9fdu, eemreyucel"
+  ],
+  [
+   "sentence opening repeated",
+   "RealWorks Teknoloji A.S. ×3",
+   "«i will show a live…»: aishwarya-ganesh-03369468, batuhang%c3%bcndo%c4%9fdu, eemreyucel"
+  ],
+  [
+   "M1 product sentence shared",
+   "OneStep ×2",
+   "«x is an sdk with an…»: iddobz, shahardavidson"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "RealWorks Teknoloji A.S. ×3",
+   "«haloscape from realworks…»: aishwarya-ganesh-03369468, batuhang%c3%bcndo%c4%9fdu, eemreyucel"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Zhile Holdings Group   Limited ×2",
+   "«the urevo app…»: canny-zhou-79aab5102, kevin-wu-2468131bb"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×27",
+   "«expo january 6 to 9…»: aishwarya-ganesh-03369468, alexanderying, amber-qiu-aa168a2a4, batuhang%c3%bcndo%c4%9fdu"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×22",
+   "«digital health area venetian expo…»: alexanderying, amber-qiu-aa168a2a4, clément-draghi-952943105, curtiswongjy"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×17",
+   "«booth 55630 digital health area…»: amber-qiu-aa168a2a4, clément-draghi-952943105, dev-seunghyun, devinbjames"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×12",
+   "«area venetian expo january 6…»: alexanderying, amber-qiu-aa168a2a4, curtiswongjy, evangan"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×11",
+   "«15 minutes and a live…»: chingwei-chang-19b39b236, faisal-a-ahmed, frank-vickory, iddobz"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×8",
+   "«6 to 9 15 minutes…»: frank-vickory, iddobz, rachel-lissak-2a734a45, rona-admi"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×7",
+   "«30 days under the customer…»: curtiswongjy, devinbjames, iddobz, jasper-ching-678965362"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«6 to 9 for 15…»: alexanderying, chingwei-chang-19b39b236, curtiswongjy, martincvk"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«decides on new app features…»: amber-qiu-aa168a2a4, batuhang%c3%bcndo%c4%9fdu, paris-carey-8a5859166"
+  ],
+  [
+   "card question target as the question",
+   "campaign ×2",
+   "«body measurements collected between clinic visits today»: eric-yang-a10056299, myeongju-j-kim"
+  ],
+  [
+   "card question target as the question",
+   "campaign ×2",
+   "«the record format partners need for body data»: ethan-park-9266bb210, kiki-xia-b546581aa"
+  ]
+ ]
+}

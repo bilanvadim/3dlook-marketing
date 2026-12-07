@@ -1,0 +1,50 @@
+{
+ "campaign": "2026-12-07-uk-ces-2027-invite-mt",
+ "checked": 17,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "all",
+ "generated": "2026-12-07T18:08:57",
+ "hard": [],
+ "soft": [
+  [
+   "M1 opener repeated",
+   "campaign ×5",
+   "«i'm the ceo of 3dlook.»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Myant Corp.: steve-quintin / andrea-ferrone-phd-23b30230",
+   "«mobile tailor adds a step on the wearer's phone:…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Myant Corp.: andrea-ferrone-phd-23b30230 / brianchesser",
+   "«we can go through the flow in a 15-minute call: k…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Myant Corp.: eric-robert-77b363a8 / brianchesser",
+   "«mobile tailor takes 2 photos on the buyer's phone…»"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×17",
+   "«55630 at the venetian expo…»: amish-raza-980a6931b, andrea-ferrone-phd-23b30230, anyacheng, brianchesser"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×12",
+   "«at booth 55630 at the…»: andrea-ferrone-phd-23b30230, anyacheng, brianchesser, ji-soo-yoon-0395034"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«january 6 to 9 and…»: eric-robert-77b363a8, ji-soo-yoon-0395034, melissa-slavick, qasim-malik-593083aa"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«ces 2027 innovation awards honoree…»: eric-robert-77b363a8, tonychahine, wonsuplee"
+  ]
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "campaign": "2026-12-07-uk-ces-2027-invite-fx",
+ "checked": 15,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "mixed-2",
+ "generated": "2026-12-07T18:13:34",
+ "hard": [],
+ "soft": [
+  [
+   "greeting",
+   "lew-honkean-99304721 M1",
+   "«Hi Hon Kean,» has no «lew»"
+  ],
+  [
+   "greeting",
+   "lew-honkean-99304721 M2",
+   "«Hi Hon Kean,» has no «lew»"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×11",
+   "«digital health area venetian expo…»: clément-draghi-952943105, dev-seunghyun, devinbjames, faisal-a-ahmed"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×11",
+   "«on january 6 to 9…»: auroredeligny, clément-draghi-952943105, devinbjames, jin-su-kim-ab673992"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×8",
+   "«booth 55630 digital health area…»: clément-draghi-952943105, dev-seunghyun, devinbjames, faisal-a-ahmed"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«15 minutes and a live…»: chingwei-chang-19b39b236, faisal-a-ahmed, martincvk"
+  ]
+ ]
+}
