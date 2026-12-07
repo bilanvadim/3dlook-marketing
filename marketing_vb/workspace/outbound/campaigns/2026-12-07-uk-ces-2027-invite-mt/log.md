@@ -1,0 +1,9 @@
+# log — 2026-12-07-uk-ces-2027-invite-mt
+
+- 2026-12-07 Created from Hlib's CES list for Katerina (Sheet 1IQjUo3Xhe9nxXp4rSomOVW6ulbA3d1SNtdxEQ3sHexc, 71 people), split by product: MT here, FX in `2026-12-07-uk-ces-2027-invite-fx`. Vadim: «запусти по Каті Галіч»; «Усім пише Катя» (`geo: any`), checkpoints = hypothesis + messages, Apollo top-up ≤ 30 credits.
+- Targets: `ces-targets.csv` = Katerina's 7 MT rows of `3dlook-marketing-private/events/ces-2027/outreach/exhibitors-targets.csv`; `app-attendees.csv` = her MT picks from the CES app (Taelor, Delta Air Lines ×2, Maison Ruiz).
+- Raw export edits (our copy): Qasim Malik `Company_name` Sialkot International Airport Limited → Bromely Sports (headline: Managing Partner, BromelySports Pakistan).
+- 2026-12-07 `check_restrictions.py` (wrist repo) on all targets of both siblings: 0 matches.
+- 2026-12-07 HubSpot by domain: none of the 7 MT exhibitors has a record. Delta Air Lines: one 2021 deal with a sourcing contact (other people, five years ago, last contact 2021-05). Not a customer, so not excluded; never mentioned in copy.
+- 2026-12-07 hypothesis.md written (status: draft): 8 IN accounts (7 exhibitors + Delta Air Lines, conditional), Maison Ruiz OUT; 16 people IN (1 conditional), 15 OUT; Apollo top-up for Coremovement and BYTESIZE, at most 5 credits; 10 open questions for Vadim.
+- 2026-12-07 QC 17/20 fixes applied to hypothesis.md (status still draft): Myant and Coremovement angles = size and exchanges only (electrode, contact words banned); shared pavilion booths 50262, 62501, 63312 never named in copy; Bromely moved to on-demand team wear (company row: 15 people, custom sports and team wear); Comfo Labs capped at 2 (Hochan Lee OUT); designer titles dropped; M1 cap settled 600/550; meetings target ≥ 1. Now 15 IN (1 conditional), 16 OUT.
