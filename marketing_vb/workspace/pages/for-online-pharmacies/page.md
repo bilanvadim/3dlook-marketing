@@ -2,7 +2,7 @@
 product: fitxpress
 type: use-case
 vertical: online-pharmacies
-status: gate-not-taken-71-r5 (H1/title/FAQ + product answers applied 12-03, unscored)
+status: gate-not-taken (Asel review 2026-12-04 applied, items 1, 2, 4-7; judge round 6 pending)
 url: https://3dlook.ai/for-online-pharmacies/
 canonical: self
 moves_to: https://3dlook.ai/fitxpress/for-online-pharmacies/ (301 when /fitxpress/ ships)
@@ -14,19 +14,21 @@ focus_keyphrase: weight checks for online pharmacies
 structure_benchmark: live /fitxpress/for-connected-and-digital-fitness/ (block order captured 2026-11-23) + page-final-2026-10-07.html (components)
 register_benchmark: workspace/pages/for-insurance-underwriting/page-final-2026-10-02.md
 facts: fact-sheet.md
-date: 2026-11-23 (edited 2026-12-03)
+date: 2026-11-23 (edited 2026-12-08)
 ---
 
 <!-- Builder notes are in HTML comments; the copy is everything else. page.html is the prototype of the
      same copy in the fitness template. If the two differ, this file wins until design takes over.
      Round 2 (2026-11-23): judge round 1 = 73, fixes per the coordinator's rulings; block order unchanged.
-     Round 3 (2026-11-23): judge round 2 = 71, fixes per the coordinator's rulings; one anchor #demo. -->
+     Round 3 (2026-11-23): judge round 2 = 71, fixes per the coordinator's rulings; one anchor #demo.
+     Round 6 (2026-12-08): Asel's 2026-12-04 review, items 1, 2, 4, 5, 6, 7 (options box, SDK-only scope notes,
+     repetition cut, five in-page buttons, copy fixes, schema). Item 3 (ten blocks to eight) is a separate commit. -->
 
 ## Yoast
 
 | Field | Value | Length |
 |---|---|---|
-| SEO title | `Standardized Weight Checks for Online Pharmacies \| FitXpress` | 60 / 60 |
+| SEO title | `Standardized Weight Checks for Online Pharmacies \| FitXpress` | 60 / 60 · 562 px of 600 (Arial 20 px, measured 2026-12-08) |
 | Meta description | `Weight checks for online pharmacies: FitXpress adds standardized live photos and a weight estimate to each order for the prescriber to review.` | 142 / 155 |
 | Focus keyphrase | `weight checks for online pharmacies` (title, meta description, lede) | |
 | Canonical | `https://3dlook.ai/for-online-pharmacies/` (self) | |
@@ -39,8 +41,9 @@ date: 2026-11-23 (edited 2026-12-03)
 
 # FitXpress for online pharmacies: standardized photos and a weight check before weight-loss prescribing
 
-Each weight-loss order can reach the prescriber with two standardized photos, taken live on the patient's own
-phone, and a weight estimate to check against the declared weight. FitXpress adds both to the order flow, and the pharmacy keeps a dated record for inspections and concerns.
+Weight checks for online pharmacies start with the weight the patient declares. With FitXpress, each
+weight-loss order can also reach the prescriber with two standardized photos, taken live on the patient's own
+phone, and a weight estimate to compare with the declared weight. The pharmacy keeps a dated record for inspections and concerns.
 
 **Primary:** [Book a demo](#demo) · **Secondary:** [See what the prescriber receives →](#record)
 
@@ -57,7 +60,7 @@ to the pharmacy's system; FitXpress returns the scan status, timestamps and the 
 
 | 2 standardized photos | Under 45 sec | Order and re-order | No integration fee |
 |---|---|---|---|
-| same pose, framing and distance, taken live | from the photos to structured results | the same check at both steps | full-solution plans from $1,000 a month |
+| taken live, checked before each shot | from the photos to structured results | the same check at both steps | full-solution plans from $1,000 a month |
 
 **[LOGOS] row:** caption "100+ clients have used 3DLOOK body scanning since 2016, including an online
 pharmacy." UK Meds first (logo approved 2026-10-21; no name or metric in the copy), then the shared
@@ -77,7 +80,6 @@ client strip of the live use-case pages. Alt text = client name.
 
 The feature behind the check: [remote BMI verification →](https://3dlook.ai/for-bmi-verification/)
 
-**Button:** [See the patient flow in the demo](#demo)
 
 ---
 
@@ -102,7 +104,7 @@ Source for both: [General Pharmaceutical Council, "Weight management medicines a
 **Where intake relies on a declared weight and photos the patient picks from a camera roll, each order depends
 on a reviewer spotting a problem by eye.**
 
-FitXpress changes both: photos taken live in its software development kit (SDK) capture flow, to one standard, and a weight estimate that checks the declared weight. Whether that meets the pharmacy's process is the pharmacy's decision.
+FitXpress changes both: photos taken live in its software development kit (SDK) capture flow, to one standard, and a weight estimate to compare with the declared weight. Whether that meets the pharmacy's process is the pharmacy's decision.
 
 GPhC guidance in depth:
 [Online pharmacy BMI verification: a 2026 compliance guide →](https://3dlook.ai/content-hub/online-pharmacy-bmi-verification-a-2026-compliance-guide/)
@@ -114,13 +116,13 @@ GPhC guidance in depth:
 
 ## Each order reaches the prescriber with standardized photos and a weight check
 
-Real-Time Pose Validation (RTPV) checks each patient's position and framing against the capture requirements before each photo. In the iOS and Android SDKs, anti-fraud live human validation helps indicate that a live person took the photos; it does not confirm identity. The prescriber compares like with like, which can cut the time spent on each review.
+Each order arrives with the same evidence, captured to one standard. The prescriber compares like with like, which can cut the time spent on each review. The pilot measures time from order to prescriber decision.
 
 - **Standardized photos.** Two photos per order, taken live in the same pose, framing and distance for every
   patient.
 - **Weight estimate.** FitXpress Smart Scales estimates weight from the photos and the entered height. The
   prescriber reads it beside the declared weight.
-- **Mismatch check.** FitXpress returns the estimate through the API. The pharmacy's system can compare it
+- **Mismatch check.** FitXpress returns the estimate through the application programming interface (API). The pharmacy's system can compare it
   with the declared weight against the pharmacy's own threshold and flag the orders prescribers open first.
 - **Calculated BMI.** FitXpress returns BMI already calculated from the estimate and the entered height.
 - **Status and timestamps.** Every record carries processing status and timestamps, which show when the check
@@ -128,7 +130,9 @@ Real-Time Pose Validation (RTPV) checks each patient's position and framing agai
 - **Admin Panel.** The optional FitXpress Admin Panel, available on every plan, shows compliance staff
   failed-scan messages and photo-deletion dates.
 
-GPhC inspectors also report inadequate assurance where pharmacies work with third-party prescribing services. Where one prescribes, the dated record is the pharmacy's own evidence of the weight check behind each order.
+The weight estimate, BMI, timestamps and Admin Panel come with the full FitXpress solution.
+
+GPhC inspectors also report inadequate assurance where pharmacies work with third-party prescribing services. Where a third-party service prescribes, the dated record is the pharmacy's own evidence of the weight check behind each order.
 
 FitXpress is not a medical device. It adds evidence to the order; the prescriber decides whether to supply.
 
@@ -146,9 +150,10 @@ iOS and Android integrations.
 
 1. **The patient scans where the pharmacy places the check.** That can be checkout, a re-order, or during or
    straight after an online consultation, with consent and instruction screens in the pharmacy's own wording.
-2. **RTPV guides the capture.** Patients follow on-screen pose and framing guidance while they take both photos live.
+2. **Real-Time Pose Validation (RTPV) guides the capture.** It checks each patient's position and framing against the capture
+   requirements before each photo, and patients follow the on-screen guidance while they take both photos live.
 3. **The result reaches the prescriber with the order.** With the full FitXpress solution, the pharmacy's system
-   pulls the record through the FitXpress application programming interface (API) into its patient medication record (PMR) or order management, linked by scan identifier to the order. With the capture SDK only, the pharmacy stores the photos in its own system: the photos are not sent to 3DLOOK, which counts only the number of photos.
+   pulls the record through the FitXpress API into its patient medication record (PMR) or order management, linked by scan identifier to the order. With the capture SDK only, the photos stay in the pharmacy's own system and are not sent to 3DLOOK, and no weight estimate is returned. The integration options below compare the two.
 
 **Button:** [Book a demo](#demo)
 
@@ -165,11 +170,10 @@ The GPhC guidance names a video consultation and the person's clinical records a
 |---|---|---|
 | Where the photos come from | Taken live in the SDK capture flow, with no camera roll picker | Chosen by the patient, including from the camera roll |
 | Pose, framing and distance | The same for every patient, checked by RTPV before each photo | Set by the patient |
-| Live person check | Anti-fraud live human validation in the iOS and Android SDKs | Left to the reviewer |
+| Live person check | Anti-fraud live human validation in the iOS and Android SDKs; web capture relies on RTPV and live capture | Left to the reviewer |
 
-Photos taken to one standard can be quicker to review, and every order carries the same dated evidence.
+Photos taken to one standard can be quicker to review, which the pilot measures, and every order carries the same dated evidence.
 
-**Button:** [See the order flow in the demo](#demo)
 
 ---
 
@@ -193,6 +197,9 @@ FitXpress was not specifically trained on data representing people with physical
 performance has not been established for this population. Those patients follow the pharmacy's
 alternative route.
 [Body scanning accuracy: an enterprise framework →](https://3dlook.ai/content-hub/mobile-body-scanning-accuracy/)
+
+These terms apply to the full FitXpress solution. With the capture SDK only, photos stay in the pharmacy's own systems
+under its own policies.
 
 - **Photos.** FitXpress deletes photos immediately after processing or within 30 days under a
   customer-specific policy. Retained photos are blurred, and face obfuscation is applied during capture.
@@ -227,10 +234,17 @@ workflows.
 Pharmacies can integrate the capture SDK on its own, when they need only the standardized photos, or the full
 FitXpress solution.
 
-**Capture SDK only.** Pricing for this option is agreed on the demo call.
+<!-- Options box: table on desktop, one card per option on mobile (as the comparison). SDK-only column from pricing.md
+     «Two integration options» + tech-spec.md (Vadim 2026-12-03: the SDK sends no photos to 3DLOOK). Admin Panel and
+     estimates «Not included» follow from that data flow (Asel 2026-12-04, item 1). -->
 
-**Full FitXpress solution.** Starter: $1,000 a month for 500 API requests, including the Smart Scales weight
-estimate. Pro: $1,500 a month for 1,000 API requests.
+| Option | Capture SDK only | Full FitXpress solution |
+|---|---|---|
+| What the pharmacy receives | Two standardized photos per scan | The photos, and through the API a weight estimate, calculated BMI, processing status and timestamps |
+| Where the photos go | They stay in the pharmacy's own system and are not sent to 3DLOOK, which counts only the number of photos | FitXpress processes them, then deletes them immediately after processing or within 30 days under a customer-specific policy |
+| Weight estimate and BMI | Not included | Smart Scales weight estimate, with BMI calculated from the entered height |
+| Admin Panel | Not included | Optional, available on every plan |
+| Pricing | Agreed on the demo call | Starter: $1,000 a month for 500 API requests, including the Smart Scales weight estimate. Pro: $1,500 a month for 1,000 API requests |
 
 Each scan is one API request, which means the plan follows the number of checks run. Both plans include guided
 implementation support, with no integration fee. Custom plans cover higher volumes.
@@ -267,7 +281,7 @@ FitXpress.
 ### How can online pharmacies check weight before prescribing GLP-1 treatments?
 In Great Britain, GPhC guidance asks the prescriber to verify weight, height and/or BMI in a different way
 from the information the person provides. Its examples include a video consultation, an in-person check, the
-person's clinical records and contact with their GP. FitXpress adds standardized live photos and a weight
+person's clinical records and contact with their general practitioner (GP). FitXpress adds standardized live photos and a weight
 estimate to the order. The pharmacy can run the scan alongside those checks, including during or straight
 after an online consultation.
 
@@ -371,7 +385,7 @@ volume", consent). No page-specific fields.
         "@type": "Brand",
         "name": "FitXpress"
       },
-      "serviceType": "Smartphone weight estimate for online pharmacy order flows",
+      "serviceType": "Standardized photo capture and weight estimate for online pharmacy order flows",
       "category": [
         "Online pharmacy",
         "Weight-loss medication supply",
@@ -388,6 +402,7 @@ volume", consent). No page-specific fields.
         "name": "United Kingdom"
       },
       "serviceOutput": [
+        "Two standardized live photos",
         "Smart Scales weight estimate",
         "Weight estimate for comparison with the declared weight",
         "BMI calculated from the entered height",
@@ -419,7 +434,7 @@ volume", consent). No page-specific fields.
           "name": "How can online pharmacies check weight before prescribing GLP-1 treatments?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "In Great Britain, GPhC guidance asks the prescriber to verify weight, height and/or BMI in a different way from the information the person provides. Its examples include a video consultation, an in-person check, the person's clinical records and contact with their GP. FitXpress adds standardized live photos and a weight estimate to the order. The pharmacy can run the scan alongside those checks, including during or straight after an online consultation."
+            "text": "In Great Britain, GPhC guidance asks the prescriber to verify weight, height and/or BMI in a different way from the information the person provides. Its examples include a video consultation, an in-person check, the person's clinical records and contact with their general practitioner (GP). FitXpress adds standardized live photos and a weight estimate to the order. The pharmacy can run the scan alongside those checks, including during or straight after an online consultation."
           }
         },
         {

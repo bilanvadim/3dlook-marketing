@@ -409,3 +409,19 @@ consultation FAQ with a GPhC/GLP-1 GEO question) not applied: one round only, an
 after scoring, unscored: claims discipline asked for a hedge on the three time-saving lines ("which can cut the time
 spent on each review", "can be quicker to review", meta without "faster"); detector unchanged, JSON-LD re-synced,
 screenshots re-rendered. Other points: TODO.md 1(h).
+
+## Round 6, 2026-12-08 (Asel's review of 2026-12-04)
+
+Canon read first: `pricing.md` «Two integration options», `tech-spec.md` (2026-12-03 answers, RTPV, Admin Panel),
+`roadmap.md` row 17.
+
+- **Claims.** Options box rows from `pricing.md` (SDK-only: photos stay with the pharmacy, only the photo count
+  reaches 3DLOOK, price on the demo call; full solution: Starter / Pro in the live `/pricing/` wording) and the
+  compliance canon for photo deletion. "Not included" for estimates and the Admin Panel under SDK-only is derived from
+  that data flow (open item 1a). Anti-fraud: one mention, iOS/Android, nothing claimed for web. Faster review stays
+  hedged ("can cut", "can be quicker") and now names the pilot metric. No GPhC-counts claim added.
+- **Detector** (`--channel page --summary`, page.md and visible copy): only the accepted reserved-word hit inside the
+  verbatim GPhC quotation; API and GP now expanded at first use.
+- **Schema.** serviceType and the first serviceOutput item per Asel; md and html JSON-LD parse to the same graph; FAQ
+  answers text-identical to the page.
+- **Render.** 375 / 768 / 1280: no horizontal scroll; hero button above the fold at 375.

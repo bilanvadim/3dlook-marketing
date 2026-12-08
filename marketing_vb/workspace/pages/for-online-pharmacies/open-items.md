@@ -2,7 +2,7 @@
 product: fitxpress
 type: open-items
 vertical: online-pharmacies
-page: page.md / page.html (2026-11-23; edited 2026-12-03 on Vadim's decisions, re-judged as round 4 — see README.md).
+page: page.md / page.html (2026-11-23; edited 2026-12-03 on Vadim's decisions; 2026-12-08 Asel's 12-04 review, round 6 — see README.md).
   Publishing requires Vadim's explicit decision.
 ---
 
@@ -102,6 +102,23 @@ arguments», «Two integration options»), `pricing.md` («Two integration optio
 > **2026-12-03, Vadim decided H1 / title / FAQ (items 2, 3, 2a):** H1 «FitXpress for online pharmacies: standardized photos and a weight check before weight-loss prescribing»; title «Standardized Weight Checks for Online Pharmacies | FitXpress»; consultation FAQ replaced by «How can online pharmacies check weight before prescribing GLP-1 treatments?». CLOSED.
 
 > **2026-12-03, Vadim's product answers:** 4b CLOSED (SDK-only sends no photos to 3DLOOK; only the number of photos is counted). 5 CLOSED (no threshold in FitXpress; values returned via API, the pharmacy applies its own threshold; page updated). 6 CLOSED (every request is counted; a re-order scan = one request). 8a OPEN (web SDK: «не знаю»). 6a OPEN (same-phone capture during a video call: «думаю можна», wording stays hedged). 7a OPEN (height dependence: «думаю що залежить»).
+
+## 0c. Asel's review of 2026-12-04 (round 6, applied 2026-12-08)
+
+Items 1, 2, 4, 5, 6, 7 applied (see `log.md`). Item 3, the eight-block order, is applied in a separate commit and
+**waits for Vadim** (keep or revert that commit).
+
+- **[Asel's product question] Do RTPV and live human validation run with the SDK only?** Answered from canon: yes.
+  `pricing.md` «Two integration options», item 1: "the capture flow (Real-Time Pose Validation, anti-fraud live human
+  validation) produces standardized photos". Anti-fraud stays iOS/Android only (roadmap row 17).
+- **[8a] still open, now visible in the comparison cell:** "web capture relies on RTPV and live capture". If product
+  confirms anti-fraud in the web SDK, the cell becomes "Anti-fraud live human validation in the iOS, Android and web SDKs".
+- **[1a] new, derived:** the options box says the SDK-only option has no weight estimate, BMI or Admin Panel. That follows
+  from Vadim's 2026-12-03 answer (the SDK sends no photos to 3DLOOK) and the Admin Panel's canon role ("monitoring and
+  exporting results"); product has not said it in so many words.
+- **[4c] still open:** the options box says the full solution gives the pharmacy "the photos, and through the API" the
+  results; it still does not say where the photos are kept.
+- **[Title]** 562 px of 600 in Yoast's preview metric: no change.
 
 ## A. Blocking before publish (Vadim)
 

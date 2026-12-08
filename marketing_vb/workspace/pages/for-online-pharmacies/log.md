@@ -204,3 +204,44 @@ Vadim: «сдк нічого не відправляє. ми тільки рах
 - Detector `--channel page`: only the accepted «independently verif» hit. Screenshots re-rendered (1280×10306, 375×15619); hero button above the fold at 375.
 - Vadim closed the Whitney items: GPhC framing stays as is (never claim the scan counts as GPhC verification; «регулятор дає розмиті вимоги»), clothing not on the page. Checked page.md: no counts-as / meets-GPhC claim; line 105 leaves the judgement to the pharmacy.
 - 2026-12-03 16:22 sent to Asel (DM top-level ts 1796314889.130789 + 3 files in thread), read back OK.
+
+## 2026-12-08, Asel's review of 2026-12-04, items 1, 2, 4, 5, 6, 7 (round 6a)
+
+Source: Slack DM thread reply ts 1796377304.056709 under 1796314889.130789 (her Claude's text plus her own read-through,
+7 items). Item 3 (ten blocks to eight, "Vadim to approve") is a separate commit after this one, so it can be reverted alone.
+Canon read first: `pricing.md` «Two integration options», `tech-spec.md` (Vadim's 2026-12-03 answers, RTPV wording,
+Admin Panel), `roadmap.md` row 17, `terminology-guardrails.md` via the detector.
+
+- **1, SDK-only scope.** Options box in the pricing block (table at 961 px and up, one card per option below; rows: what
+  the pharmacy receives, where the photos go, weight estimate and BMI, Admin Panel, pricing). Step 3 now says photos
+  stay in the pharmacy's system and no weight estimate is returned, then points to the options; "so" from her
+  wording replaced by "and" (terminology §1, "so" before a result). Record block: "The weight estimate, BMI,
+  timestamps and Admin Panel come with the full FitXpress solution." Data block: the full-solution scope sentence
+  before the five data lines. Her product question (do RTPV and live human validation run with the SDK only?)
+  answered from canon: yes, `pricing.md` line 25 lists both as the capture SDK's flow; anti-fraud stays iOS/Android.
+- **2, platform.** Comparison cell: "Anti-fraud live human validation in the iOS and Android SDKs; web capture relies
+  on RTPV and live capture" (her wording; it claims nothing for web, open item 8a). Roadmap row 17 already says Live
+  2026-12-03: nothing to change.
+- **4, repetition.** Record intro cut to "Each order arrives with the same evidence, captured to one standard." plus
+  the review-time sentence (item 6c needs it). RTPV now spelled out and explained once, in How it works step 2 (its
+  first use); anti-fraud named once, in the comparison row; "same pose, framing and distance" kept in full only in the
+  first record tile and the comparison row (strip now "taken live, checked before each shot"). The record intro's
+  "it does not confirm identity" went with the anti-fraud sentence: no canon line requires it (`roadmap.md` row 17).
+- **5, buttons.** Patient-flow and order-flow buttons removed: five in-page buttons (hero, record, How it works,
+  methodology, pilot) plus the form. She listed "hero, record, methodology, pilot and form"; the arithmetic (seven to
+  five, drop two) keeps the How it works "Book a demo".
+- **6, copy.** "a weight estimate to compare with the declared weight" (problem bridge, also the hero lede);
+  "Where a third-party service prescribes"; "The pilot measures time from order to prescriber decision." after the
+  review-time claim; comparison closing line in her wording.
+- **7, Yoast and schema.** Title measured: 562 px of Yoast's 600 at Arial 20 px (Liberation Sans metrics), no
+  truncation, title unchanged (Vadim confirmed it 2026-12-03). Keyphrase now in the lede's first sentence ("Weight
+  checks for online pharmacies start with the weight the patient declares."), so the Yoast note is true. Schema:
+  serviceType "Standardized photo capture and weight estimate for online pharmacy order flows", serviceOutput starts
+  with "Two standardized live photos". HTML header comment: status and block order brought up to date.
+- **Also fixed (detector, pre-existing in round 5):** API spelled out at first use (record tile "Mismatch check"; step
+  3 now "FitXpress API"); "general practitioner (GP)" in FAQ 2 and its JSON-LD. Hero mock source label casing.
+- **Checks.** Detector `--channel page` on page.md and the visible HTML copy: only the accepted "independently verif"
+  hit inside the GPhC quote; acronyms clean. md/html word diff: structural differences only. JSON-LD in md and html
+  parse to the same graph; FAQ questions and answers text-identical to the page. Render (headless Chrome; 375 through
+  a 375 px iframe because headless windows stop at 500 px): no horizontal scroll at 375, 768, 1280; hero button above
+  the fold at 375 (top 535 px of 667). Visible copy is about 120 words longer than round 5 (the options box).
