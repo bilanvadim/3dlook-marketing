@@ -11,9 +11,10 @@
   Gate not taken: blind rounds 73, 71, 75 (2026-11-23), 70, 71 (2026-12-03); round 6 after Asel's 2026-12-04 review, see judge-round-6.json. Publishing requires Vadim's explicit decision. Copy source: page.md in the same folder; if the two differ, page.md wins.
 
   Template: CSS and components copied from workspace/pages/for-connected-and-digital-fitness/page-final-2026-10-07.html,
-  namespaced .fx-op-*. Section order (2026-12-08): hero + logos, value cards for patients, problem, what the prescriber
-  receives (six tiles, before how it works per Vadim 2026-11-23), how it works, comparison, accuracy + data,
-  integration options box + pilot + pricing, FAQ, form. Five in-page buttons plus the form (Asel 2026-12-04).
+  namespaced .fx-op-*. Eight blocks (Asel 2026-12-04, item 3, waiting for Vadim; revert the commit to get the ten-block
+  order back): hero + logos, problem with the comparison as the contrast, what the prescriber receives (six tiles,
+  before how it works per Vadim 2026-11-23), how it works with the patient points as a short row, accuracy + data,
+  integration options box + pilot + pricing, FAQ, form. Five in-page buttons plus the form.
 
   Handoff notes for WordPress:
   - Delete the two blocks marked data-prototype-chrome (header, footer): the theme supplies both.
@@ -252,6 +253,11 @@ h3{font-size:clamp(20px,1.8vw,24px);font-weight:700;line-height:1.2}
 .fx-op-compare-2 td:nth-child(2){background:var(--blue-50);font-weight:500}
 .fx-op-compare-2 tbody th{width:24%}
 .fx-op-options-table tbody th{width:22%}
+.fx-op-points-label{margin:36px 0 0;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--g600)}
+.fx-op-points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:12px 0 0;padding:0;list-style:none}
+.fx-op-points li{border-top:2px solid var(--blue-200);padding-top:14px;font-size:16px;color:var(--g700)}
+.fx-op-points strong{color:var(--ink)}
+@media(max-width:960px){.fx-op-points{grid-template-columns:1fr;gap:14px}}
 .fx-op-pilot-after{margin-top:48px}
 .fx-op-trusted img{height:56px}
 .fx-op-anchor{display:block;position:relative;top:-80px;visibility:hidden}
@@ -337,21 +343,7 @@ h3{font-size:clamp(20px,1.8vw,24px);font-weight:700;line-height:1.2}
   </div>
 </section>
 
-<!-- 2 · VALUE · for patients -->
-<section class="fx-op-section">
-  <div class="fx-op-wrap">
-    <p class="fx-op-eyebrow">For patients</p>
-    <h2>A weight check patients finish while they order</h2>
-    <ul class="fx-op-cards">
-      <li><h3>No appointment to book</h3><p>The check happens at checkout, during the order itself.</p></li>
-      <li><h3>On their own phone</h3><p>Patients scan inside the pharmacy's website or app, guided on screen.</p></li>
-      <li><h3>Simpler re-orders</h3><p>A two-photo check adds fresh evidence at each re-order without a separate request.</p></li>
-    </ul>
-    <p class="fx-op-more">The feature behind the check: <a href="https://3dlook.ai/for-bmi-verification/">remote BMI verification →</a></p>
-  </div>
-</section>
-
-<!-- 3 · PROBLEM -->
+<!-- 2 · PROBLEM + CONTRAST · comparison folded in as the contrast (Asel 2026-12-04, item 3) -->
 <section class="fx-op-section fx-op-light">
   <div class="fx-op-wrap">
     <p class="fx-op-eyebrow">The problem</p>
@@ -363,12 +355,27 @@ h3{font-size:clamp(20px,1.8vw,24px);font-weight:700;line-height:1.2}
     </div>
     <p class="fx-op-source">Source for both: <a target="_blank" rel="noopener" href="https://assets.pharmacyregulation.org/files/2026-04/Weight-management-medicines-and-services-a-review-of-GPhC-inspections-and-concerns-April-2026.pdf">General Pharmaceutical Council, "Weight management medicines and services: a review of GPhC inspections and concerns"</a></p>
     <p class="fx-op-intro"><strong>Where intake relies on a declared weight and photos the patient picks from a camera roll, each order depends on a reviewer spotting a problem by eye.</strong></p>
-    <p class="fx-op-intro">FitXpress changes both: photos taken live in its software development kit (SDK) capture flow, to one standard, and a weight estimate to compare with the declared weight. Whether that meets the pharmacy's process is the pharmacy's decision.</p>
+    <p class="fx-op-intro">FitXpress changes both: photos taken live in its software development kit (SDK) capture flow, to one standard, and a weight estimate to compare with the declared weight.</p>
+    <div class="fx-op-scroll fx-op-comparison-table">
+      <table class="fx-op-table fx-op-compare-2">
+        <thead><tr><th scope="col"><span class="fx-op-sr">Dimension</span></th><th scope="col">FitXpress capture in the order flow</th><th scope="col">Photos the patient uploads</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Where the photos come from</th><td>Taken live in the SDK capture flow, with no camera roll picker</td><td>Chosen by the patient, including from the camera roll</td></tr>
+          <tr><th scope="row">Pose, framing and distance</th><td>The same for every patient, checked by Real-Time Pose Validation (RTPV) before each photo</td><td>Set by the patient</td></tr>
+          <tr><th scope="row">Live person check</th><td>Anti-fraud live human validation in the iOS and Android SDKs; web capture relies on RTPV and live capture</td><td>Left to the reviewer</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="fx-op-comparison-cards">
+      <article class="fx-op-comparison-card fx-op-comparison-featured"><h3>FitXpress capture in the order flow</h3><dl><dt>Where the photos come from</dt><dd>Taken live in the SDK capture flow, with no camera roll picker</dd><dt>Pose, framing and distance</dt><dd>The same for every patient, checked by Real-Time Pose Validation (RTPV) before each photo</dd><dt>Live person check</dt><dd>Anti-fraud live human validation in the iOS and Android SDKs; web capture relies on RTPV and live capture</dd></dl></article>
+      <article class="fx-op-comparison-card"><h3>Photos the patient uploads</h3><dl><dt>Where the photos come from</dt><dd>Chosen by the patient, including from the camera roll</dd><dt>Pose, framing and distance</dt><dd>Set by the patient</dd><dt>Live person check</dt><dd>Left to the reviewer</dd></dl></article>
+    </div>
+    <p class="fx-op-intro">The scan can run alongside a video consultation or the person's clinical records, which the guidance names as examples of a different way to verify. Whether the scan meets the pharmacy's process is the pharmacy's decision.</p>
     <p class="fx-op-more">GPhC guidance in depth: <a href="https://3dlook.ai/content-hub/online-pharmacy-bmi-verification-a-2026-compliance-guide/">Online pharmacy BMI verification: a 2026 compliance guide →</a></p>
   </div>
 </section>
 
-<!-- 4 · WHAT THE PRESCRIBER RECEIVES · six tiles · argument 1 (standardized photos) then argument 2 (weight check), Vadim 2026-12-03 -->
+<!-- 3 · WHAT THE PRESCRIBER RECEIVES · six tiles · argument 1 (standardized photos) then argument 2 (weight check), Vadim 2026-12-03 -->
 <section class="fx-op-section" id="record">
   <div class="fx-op-wrap">
     <p class="fx-op-eyebrow">What the prescriber receives</p>
@@ -389,7 +396,7 @@ h3{font-size:clamp(20px,1.8vw,24px);font-weight:700;line-height:1.2}
   </div>
 </section>
 
-<!-- 5 · HOW IT WORKS -->
+<!-- 4 · HOW IT WORKS · patient points as a short row (Asel 2026-12-04, item 3) -->
 <section class="fx-op-section fx-op-light">
   <div class="fx-op-wrap">
     <p class="fx-op-eyebrow">How it works</p>
@@ -397,38 +404,21 @@ h3{font-size:clamp(20px,1.8vw,24px);font-weight:700;line-height:1.2}
     <p class="fx-op-intro">Pharmacies embed FitXpress through web and mobile SDKs, including supported iOS and Android integrations.</p>
     <ol class="fx-op-steps">
       <li><h3>The patient scans where the pharmacy places the check.</h3><p>That can be checkout, a re-order, or during or straight after an online consultation, with consent and instruction screens in the pharmacy's own wording.</p></li>
-      <li><h3>Real-Time Pose Validation (RTPV) guides the capture.</h3><p>It checks each patient's position and framing against the capture requirements before each photo, and patients follow the on-screen guidance while they take both photos live.</p></li>
+      <li><h3>RTPV guides the capture.</h3><p>It checks each patient's position and framing against the capture requirements before each photo, and patients follow the on-screen guidance while they take both photos live.</p></li>
       <li><h3>The result reaches the prescriber with the order.</h3><p>With the full FitXpress solution, the pharmacy's system pulls the record through the FitXpress API into its patient medication record (PMR) or order management, linked by scan identifier to the order. With the capture SDK only, the photos stay in the pharmacy's own system and are not sent to 3DLOOK, and no weight estimate is returned. The integration options below compare the two.</p></li>
     </ol>
+    <p class="fx-op-points-label">For the patient</p>
+    <ul class="fx-op-points">
+      <li><strong>No appointment to book.</strong> The check runs during the order.</li>
+      <li><strong>Their own phone.</strong> Inside the pharmacy's website or app, guided on screen.</li>
+      <li><strong>Simpler re-orders.</strong> Fresh evidence at each re-order, without a separate request.</li>
+    </ul>
+    <p class="fx-op-more">The feature behind the check: <a href="https://3dlook.ai/for-bmi-verification/">remote BMI verification →</a></p>
     <div class="fx-op-actions"><a class="fx-op-btn fx-op-btn-blue" href="#demo" data-cta="how-it-works">Book a demo</a></div>
   </div>
 </section>
 
-<!-- 6 · COMPARE -->
-<section class="fx-op-section">
-  <div class="fx-op-wrap">
-    <p class="fx-op-eyebrow">Compare</p>
-    <h2>Standardized live capture compared with photos patients upload</h2>
-    <p class="fx-op-intro">The GPhC guidance names a video consultation and the person's clinical records as examples of a different way to verify, and the scan can run alongside either. What it changes is the photo evidence patients send themselves.</p>
-    <div class="fx-op-scroll fx-op-comparison-table">
-      <table class="fx-op-table fx-op-compare-2">
-        <thead><tr><th scope="col"><span class="fx-op-sr">Dimension</span></th><th scope="col">FitXpress capture in the order flow</th><th scope="col">Photos the patient uploads</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Where the photos come from</th><td>Taken live in the SDK capture flow, with no camera roll picker</td><td>Chosen by the patient, including from the camera roll</td></tr>
-          <tr><th scope="row">Pose, framing and distance</th><td>The same for every patient, checked by RTPV before each photo</td><td>Set by the patient</td></tr>
-          <tr><th scope="row">Live person check</th><td>Anti-fraud live human validation in the iOS and Android SDKs; web capture relies on RTPV and live capture</td><td>Left to the reviewer</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="fx-op-comparison-cards">
-      <article class="fx-op-comparison-card fx-op-comparison-featured"><h3>FitXpress capture in the order flow</h3><dl><dt>Where the photos come from</dt><dd>Taken live in the SDK capture flow, with no camera roll picker</dd><dt>Pose, framing and distance</dt><dd>The same for every patient, checked by RTPV before each photo</dd><dt>Live person check</dt><dd>Anti-fraud live human validation in the iOS and Android SDKs; web capture relies on RTPV and live capture</dd></dl></article>
-      <article class="fx-op-comparison-card"><h3>Photos the patient uploads</h3><dl><dt>Where the photos come from</dt><dd>Chosen by the patient, including from the camera roll</dd><dt>Pose, framing and distance</dt><dd>Set by the patient</dd><dt>Live person check</dt><dd>Left to the reviewer</dd></dl></article>
-    </div>
-    <p class="fx-op-closing">Photos taken to one standard can be quicker to review, which the pilot measures, and every order carries the same dated evidence.</p>
-  </div>
-</section>
-
-<!-- 7 · PROOF + TRUST -->
+<!-- 5 · PROOF + TRUST -->
 <section class="fx-op-section fx-op-navy">
   <div class="fx-op-wrap">
     <p class="fx-op-eyebrow">Proof and data handling</p>
@@ -451,7 +441,7 @@ h3{font-size:clamp(20px,1.8vw,24px);font-weight:700;line-height:1.2}
   </div>
 </section>
 
-<!-- 8 · PILOT + PRICE · prices re-read on the live /pricing/ 2026-11-23 -->
+<!-- 6 · PILOT + PRICE · prices re-read on the live /pricing/ 2026-11-23 -->
 <section class="fx-op-section" id="options">
   <div class="fx-op-wrap">
     <p class="fx-op-eyebrow">Integration, pilot and pricing</p>
@@ -500,7 +490,7 @@ h3{font-size:clamp(20px,1.8vw,24px);font-weight:700;line-height:1.2}
   </div>
 </section>
 
-<!-- 9 · FAQ · FAQPage schema below, answers text-identical -->
+<!-- 7 · FAQ · FAQPage schema below, answers text-identical -->
 <section class="fx-op-section fx-op-light" id="faq">
   <div class="fx-op-wrap">
     <p class="fx-op-eyebrow">FAQ</p>
@@ -515,7 +505,7 @@ h3{font-size:clamp(20px,1.8vw,24px);font-weight:700;line-height:1.2}
   </div>
 </section>
 
-<!-- 10 · FORM · #demo (Kit and landing-map anchor; every button points here), #form alias for the live template -->
+<!-- 8 · FORM · #demo (Kit and landing-map anchor; every button points here), #form alias for the live template -->
 <section class="fx-op-section fx-op-navy" id="demo">
   <span class="fx-op-anchor" id="form" aria-hidden="true"></span>
   <div class="fx-op-wrap fx-op-cta">
