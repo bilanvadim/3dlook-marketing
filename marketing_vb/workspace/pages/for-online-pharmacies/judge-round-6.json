@@ -1,0 +1,42 @@
+{
+  "scores": {
+    "Proof of belonging to the vertical": 11,
+    "Claims discipline": 11,
+    "Sales argument": 7,
+    "Uniqueness against the parent": 7,
+    "Conversion": 8,
+    "Copy in the buyer's language": 7,
+    "Human copy": 7,
+    "Search and AI visibility": 6,
+    "Place in the site and technical layer": 3
+  },
+  "total": 67,
+  "hard_fails": [],
+  "lowest": "Sales argument",
+  "one_fix": "Rewrite the hero so the H1 states the outcome and the lede leads with it. H1: 'FitXpress for online pharmacies: weight evidence on file for each weight-loss prescribing decision'. Lede sentence 1: 'Online pharmacies get dated weight evidence on each weight-loss order: two standardized photos taken live on the patient's phone and a FitXpress weight estimate to compare with the declared weight, under 45 seconds from the photos to structured results.' Lede sentence 2: 'Weight checks for online pharmacies then run inside the existing order flow, with no appointment to book.' Delete the current opener 'Weight checks for online pharmacies start with the weight the patient declares.'",
+  "points_lost": {
+    "Proof of belonging to the vertical": "-4. The hero carries no number from this vertical; '100+ clients ... including an online pharmacy' is the only pharmacy proof. Seven of the eight logos are not pharmacies or prescribers. No anonymised proof-points figure from the pharmacy use case stands in for the waived cases. CQC (which regulates online prescribing services in England) and MHRA are absent, although the stated audience includes digital prescribers. GPhC context, the PMR, superintendent pharmacist, re-order and consultation placement are strong.",
+    "Claims discipline": "-4. The 3.5% figure has a limit and a link but no reference: it never says what the estimate is measured against. Step 1 and FAQ 2 claim the scan can run 'during' an online consultation, while the fact sheet says same-phone capture during a call is unconfirmed. M1: BMI is never expanded as 'body mass index (BMI)'; the long form appears only inside the quotation. M2: the SDK-only sentence chains two negations ('are not sent to 3DLOOK, and no weight estimate is returned'). 'The dated record is the pharmacy's own evidence of the weight check' leans toward a compliance-evidence claim for what is an estimate. The fact sheet describes a five-tile record grid with benefit phrases ('prescribers start there', 'ready for compliance staff to look up') that the six-bullet draft does not contain, so the trace does not match the copy.",
+    "Sales argument": "-8. The H1 is an output list ('standardized photos and a weight check'), not the outcome the pharmacy pays for. The lede opens on the status quo keyword sentence, puts the outcome (dated record) last and omits time and effort. Visible copy is about 1,750 words, above the 1,700 ceiling. The comparison table has no sentence saying what it means for the pharmacy. The 'Standardized photos', 'Calculated BMI' and 'Admin Panel' bullets are features with no benefit. The problem block does five jobs (regulation, statistics, comparison, scope, hub link), and so does the pilot block (integration choice, pricing, pilot, tracking). End-user value is reduced to three fragments inside How it works instead of a block of its own.",
+    "Uniqueness against the parent": "-3. The problem block's paraphrase of the GPhC guidance, the camera-roll contrast and FAQ 2 all sit on the compliance guide's informational intent. 'Remote BMI verification' for pharmacies overlaps the live /for-bmi-verification/ page, which this page links as 'the feature behind the check' without a stated split of queries.",
+    "Conversion": "-2. Analytics events are unverified because nothing has been fired. The single action appears under four labels ('Book a demo', 'See a sample record in the demo', 'Ask for the methodology on a demo call', the form), which dilutes one clear action.",
+    "Copy in the buyer's language": "-3. Every sentence addresses 'the pharmacy'; no sentence speaks to a standalone digital prescribing service as the buyer, although the schema audience names one. Pains come in the regulator's words, not the buyer's (review queue time, the cost of a manipulated submission). Several sentences have no named subject: the proof strip, 'Their own phone.', 'Fresh evidence at each re-order, without a separate request.' The vocabulary mixes 'weight-loss' and 'weight management'.",
+    "Human copy": "-3. The opener is a keyword-stuffed sentence. 'FitXpress changes both:' is a colon reveal. 'With the full FitXpress solution' and 'the pharmacy's own' recur until the page reads like a spec. The accuracy, data and options blocks are in legal register. The three-fragment patient row reads close to a triad. No detector output was supplied to confirm a clean run.",
+    "Search and AI visibility": "-4. FAQ 2 repeats the problem block (GPhC 'different way', the consultation and records examples, running alongside a consultation), and FAQ 3 repeats step 3 and the options box. The focus keyphrase 'weight checks for online pharmacies' is a coined phrase rather than a likely buyer query. No FAQ covers a failed scan, data ownership or what a pilot involves, which the vertical FAQ slot calls for. Question H2s and tables are good.",
+    "Place in the site and technical layer": "-2. The interim URL will 301 to /fitxpress/for-online-pharmacies/, so the final URL is not settled at launch. There are no sibling vertical links (the related line points to the feature and telehealth pages). Performance is unmeasured, 1440 is unchecked, no full keyboard tab-through was done, and the schema has not been run through a validator. The inline DefinedTerm nodes redefine sitewide entities, and the Smart Scales description differs from the live insurance graph."
+  },
+  "_meta": {
+    "round": 6,
+    "date": "2026-12-08",
+    "judge": "fresh `claude -p` session (Opus, --tools \"\", --strict-mcp-config, no session persistence, empty working directory); not a fork of the building session",
+    "inputs": [
+      "page.md (builder HTML comments and status line removed)",
+      "page type",
+      "kit-vertical-page.md: 'Length and order' + 'Slots: the 17 ingredients'",
+      "references/gates-and-scorecard.md",
+      "fact-sheet.md (decision notes removed)"
+    ],
+    "context": "after Asel's 2026-12-04 review: items 1, 2, 4-7 (commit A) and item 3, the eight-block order (commit B). The judged version opened the lede with the keyphrase sentence; after scoring the lede went back to the round-5 wording and the Yoast note was fixed instead (Asel's item 7 alternative)",
+    "visible_words_comparison_once": 1750
+  }
+}

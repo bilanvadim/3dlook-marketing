@@ -245,3 +245,39 @@ Admin Panel), `roadmap.md` row 17, `terminology-guardrails.md` via the detector.
   parse to the same graph; FAQ questions and answers text-identical to the page. Render (headless Chrome; 375 through
   a 375 px iframe because headless windows stop at 500 px): no horizontal scroll at 375, 768, 1280; hero button above
   the fold at 375 (top 535 px of 667). Visible copy is about 120 words longer than round 5 (the options box).
+
+## 2026-12-08, Asel's item 3: ten blocks to eight (round 6b, commit 20f81f68, waiting for Vadim)
+
+Separate commit touching only page.md, page.html and the screenshots, so `git revert 20f81f68` brings back the
+ten-block order of ed902559 without touching anything else.
+
+- New order: hero and logos · problem, with the comparison table as the contrast · what the prescriber receives ·
+  How it works, with the patient points as a short row · proof and data handling · integration options, pilot and
+  pricing · FAQ · form. The record block stays before How it works (Vadim 2026-11-23).
+- Problem block: takeaway → bridge (SDK spelled out) → comparison table (RTPV spelled out at its new first use) →
+  "The scan can run alongside a video consultation or the person's clinical records, which the guidance names as
+  examples of a different way to verify. Whether the scan meets the pharmacy's process is the pharmacy's decision." →
+  compliance-guide link. The old comparison intro's cleft ("What it changes is ...") is gone with it.
+- The comparison's closing line ("Photos taken to one standard can be quicker to review, which the pilot measures,
+  ...") is dropped: once folded, it sat right above the record intro that says the same thing (her item 6c sentence
+  lives there).
+- How it works: step 2 heading back to "RTPV guides the capture." (spelled out earlier now); after the steps, a
+  "For the patient" row of three short points (no cards) and the BMI feature link, then "Book a demo".
+- Same five in-page buttons. Gap from the hero button to the record button is now about 3,150 px at 1280 (the patient
+  button used to sit in between).
+- Checks: detector (only the accepted GPhC-quote hit), md/html word diff (structural only), JSON-LD unchanged and
+  identical, FAQ text-identical. Render: no horizontal scroll at 375 / 768 / 1280; hero button above the fold.
+  Visible copy about 1,750 words (A: about 1,810; round 5: about 1,680, same counting).
+
+## 2026-12-08, judge round 6
+
+67/85, no hard fails, lowest Sales argument 7/15 (`judge-round-6.json`, details in `gate-reports.md`). one_fix (new
+outcome H1) not applied: reverses Vadim's H1. After scoring, unscored: lede back to the round-5 wording, Yoast note
+fixed instead (item 7 alternative, see the correction below). 
+
+**Correction to round 6a, item 7:** the keyphrase opener written into the lede in ed902559 ("Weight checks for online
+pharmacies start with the weight the patient declares.") is gone; the lede is the round-5 text again and the Yoast
+note in page.md says title and meta description. Reason: round 3 removed the keyphrase from the lede as
+keyword-stuffed, and the round-6 judge marked the opener the same way (Sales argument and Human copy). Screenshots
+re-rendered (375 / 768 / 1280). A `git revert 20f81f68` now conflicts only on the three screenshots: take either side
+and re-render. Fact sheet corrected where the judge found it stale.

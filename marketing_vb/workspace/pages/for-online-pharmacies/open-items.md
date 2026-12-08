@@ -119,6 +119,11 @@ Items 1, 2, 4, 5, 6, 7 applied (see `log.md`). Item 3, the eight-block order, is
 - **[4c] still open:** the options box says the full solution gives the pharmacy "the photos, and through the API" the
   results; it still does not say where the photos are kept.
 - **[Title]** 562 px of 600 in Yoast's preview metric: no change.
+- **[3] Vadim: keep or revert the eight-block order** (commit 20f81f68, see `log.md`; `git revert` of that
+  one commit restores the ten blocks). Judge round 6 scored the eight-block page 67/85 (round 5: 71), mostly on Sales
+  argument: the problem block now does regulation, figures, contrast, scope and the hub link; patient value is a row.
+- **[H1] Vadim, from judge round 6:** an outcome H1 was proposed ("FitXpress for online pharmacies: weight evidence on
+  file for each weight-loss prescribing decision"). Not applied: the current H1 is his 2026-12-03 decision.
 
 ## A. Blocking before publish (Vadim)
 

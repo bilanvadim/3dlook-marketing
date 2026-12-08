@@ -8,9 +8,11 @@ date: 2026-11-23 (edited 2026-12-08)
 
 # FitXpress for online pharmacies: handoff
 
-> **2026-12-08, round 6:** Asel's 2026-12-04 review applied (items 1, 2, 4-7: options box for the two integration
-> options, SDK-only scope notes, repetition cut, five in-page buttons, copy fixes, schema). Her item 3 (ten blocks to
-> eight) is a separate commit waiting for Vadim. Judge round 6: `judge-round-6.json`.
+> **2026-12-08, round 6: 67/85, no hard fails, weakest Sales argument.** Asel's 2026-12-04 review applied: items 1,
+> 2, 4-7 in commit ed902559 (options box for the two integration options, SDK-only scope notes, repetition cut, five
+> in-page buttons, copy fixes, schema) and item 3, ten blocks to eight, in commit 20f81f68, which **waits for Vadim**:
+> `git revert 20f81f68` restores the ten-block order (only the three screenshots conflict: take either side and re-render). The judge's drop from 71
+> sits mostly in the eight-block order (`gate-reports.md`, round 6).
 
 > **Gate not taken: 71/85 in round 5 (2026-12-03); earlier 73, 71, 75, 70; weakest axis Search and AI visibility; no
 > hard fails. Publishing requires Vadim's explicit decision.** Round 5 scored the page after Vadim's second set of
@@ -46,34 +48,32 @@ No `assets/` folder: the page uses no new images. Client logos load from the liv
 (`/wp-content/themes/3dlook/assets/img/bmi-evidence/trusted/`), and the hero mock is HTML, captioned "Illustrative
 example".
 
-## Page structure (round 6a, 2026-12-08: two arguments, standardized photos first, then the weight check)
+## Page structure (round 6, 2026-12-08: eight blocks per Asel's item 3, pending Vadim; two arguments, standardized photos first)
 
-1. Hero: H1 (unchanged), lede with the keyphrase and both arguments, "Book a demo", "See what the prescriber receives →", strip
+1. Hero: H1 (unchanged), lede with both arguments, "Book a demo", "See what the prescriber receives →", strip
    (2 standardized photos · under 45 sec · order and re-order · no integration fee), order-timeline mock; logo row
-2. For patients: three cards, link to the BMI feature page (no button since round 6)
-3. The problem: GPhC (Great Britain) guidance quoted verbatim with "independently" and its definition, the 1,307 / 11%
-   figures, a bold one-line takeaway (camera-roll photos reviewed by eye), the bridge to both arguments, scope
-   sentence, link to the compliance guide
-4. What the prescriber receives (`#record`): same evidence to one standard → like-for-like review, the pilot measures
+2. The problem: GPhC (Great Britain) guidance quoted verbatim with "independently" and its definition, the 1,307 / 11%
+   figures, a bold one-line takeaway (camera-roll photos reviewed by eye), the bridge to both arguments, the
+   comparison as the contrast (FitXpress capture vs photos the patient uploads, three rows, cards under 960 px; RTPV
+   spelled out here; anti-fraud named once, iOS/Android), the scan alongside a video consultation or clinical
+   records, scope sentence, link to the compliance guide
+3. What the prescriber receives (`#record`): same evidence to one standard → like-for-like review, the pilot measures
    it; six tiles (standardized photos, weight estimate, mismatch check, calculated BMI, status and timestamps, Admin
    Panel on every plan); full-solution scope line; third-party assurance sentence; boundary sentence; button "See a
    sample record in the demo"
-5. How it works: three steps (placement · Real-Time Pose Validation (RTPV), spelled out and explained here · result
-   per integration option, SDK-only returns no estimate), "Book a demo"
-6. Comparison: FitXpress capture in the order flow vs photos the patient uploads, three rows (anti-fraud named once
-   here, iOS/Android; web relies on RTPV and live capture); the scan runs alongside a video consultation or clinical
-   records (cards under 960 px); no button since round 6
-7. Accuracy and data handling: 3.5% weight figure in the `proof-points.md` wording, tile, "internal validation"
+4. How it works: three steps (placement · RTPV capture · result per integration option, SDK-only returns no
+   estimate), a "For the patient" row of three short points, link to the BMI feature page, "Book a demo"
+5. Accuracy and data handling: 3.5% weight figure in the `proof-points.md` wording, tile, "internal validation"
    method sentence, population limitation, full-solution scope line, five data lines, trust-FAQ link, button "Ask for
    the methodology on a demo call"
-8. Integration, pilot and pricing: options box (capture SDK only vs full FitXpress solution: what the pharmacy
+6. Integration, pilot and pricing: options box (capture SDK only vs full FitXpress solution: what the pharmacy
    receives, where the photos go, weight estimate and BMI, Admin Panel, pricing; cards under 960 px), request and
    support line, three pilot steps, tracking list, "Book a demo"
-9. FAQ: four questions (FAQPage schema), related-pages line
-10. Form (`#demo`, alias `#form`): shared HubSpot form `FX | LP | Demo`
+7. FAQ: four questions (FAQPage schema), related-pages line
+8. Form (`#demo`, alias `#form`): shared HubSpot form `FX | LP | Demo`
 
-Visible copy: about 1,680 words in round 5 (comparison counted once; hero mock, logos, form excluded); budget
-1,100-1,600, the scorecard deducts above 1,700.
+Visible copy: about 1,750 words in round 6 (comparison and options box counted once; hero mock, logos, form
+excluded; round 5: about 1,680); budget 1,100-1,600, the scorecard deducts above 1,700.
 Detector (`detect-ai-tells.py --channel page`): one reserved-word hit, "independently verif" inside the verbatim GPhC
 quotation, accepted as an exception (open item 17a); otherwise clean.
 
@@ -83,7 +83,7 @@ quotation, accepted as an exception (open item 17a); otherwise clean.
 |---|---|
 | SEO title | `Standardized Weight Checks for Online Pharmacies \| FitXpress` (60; 562 px of 600) |
 | Meta description | `Weight checks for online pharmacies: FitXpress adds standardized live photos and a weight estimate to each order for the prescriber to review.` (142) |
-| Focus keyphrase | `weight checks for online pharmacies` (title, meta description and the lede's first sentence) |
+| Focus keyphrase | `weight checks for online pharmacies` (title and meta description; not in the lede, open item 16d) |
 | Canonical | `https://3dlook.ai/for-online-pharmacies/` (self) |
 | Breadcrumb | Home → FitXpress for Online Pharmacies |
 

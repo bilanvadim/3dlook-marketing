@@ -32,7 +32,7 @@ date: 2026-11-23 (edited 2026-12-08)
 |---|---|---|
 | SEO title | `Standardized Weight Checks for Online Pharmacies \| FitXpress` | 60 / 60 · 562 px of 600 (Arial 20 px, measured 2026-12-08) |
 | Meta description | `Weight checks for online pharmacies: FitXpress adds standardized live photos and a weight estimate to each order for the prescriber to review.` | 142 / 155 |
-| Focus keyphrase | `weight checks for online pharmacies` (title, meta description, lede) | |
+| Focus keyphrase | `weight checks for online pharmacies` (title, meta description; kept out of the lede since round 3, which read as keyword-stuffed with it, and the round-6 judge said the same) | |
 | Canonical | `https://3dlook.ai/for-online-pharmacies/` (self) | |
 | Breadcrumb | Home → FitXpress for Online Pharmacies (no middle level while `/fitxpress/` 301s to `/`) | |
 
@@ -43,9 +43,8 @@ date: 2026-11-23 (edited 2026-12-08)
 
 # FitXpress for online pharmacies: standardized photos and a weight check before weight-loss prescribing
 
-Weight checks for online pharmacies start with the weight the patient declares. With FitXpress, each
-weight-loss order can also reach the prescriber with two standardized photos, taken live on the patient's own
-phone, and a weight estimate to compare with the declared weight. The pharmacy keeps a dated record for inspections and concerns.
+Each weight-loss order can reach the prescriber with two standardized photos, taken live on the patient's own
+phone, and a weight estimate to check against the declared weight. FitXpress adds both to the order flow, and the pharmacy keeps a dated record for inspections and concerns.
 
 **Primary:** [Book a demo](#demo) · **Secondary:** [See what the prescriber receives →](#record)
 

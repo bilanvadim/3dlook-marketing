@@ -425,3 +425,17 @@ Canon read first: `pricing.md` «Two integration options», `tech-spec.md` (2026
 - **Schema.** serviceType and the first serviceOutput item per Asel; md and html JSON-LD parse to the same graph; FAQ
   answers text-identical to the page.
 - **Render.** 375 / 768 / 1280: no horizontal scroll; hero button above the fold at 375.
+
+**G-J round 6 (2026-12-08):** fresh `claude -p` session (Opus, no tools), same input set as rounds 4-5, scoring the
+eight-block page (commits A + B). **67/85, no hard fails**, lowest Sales argument (7/15). Scores: belonging 11,
+claims 11, sales 7, uniqueness 7, conversion 8, buyer's language 7, human copy 7, search/AI 6, site/technical 3
+(`judge-round-6.json`). Down 4 from round 5, almost all on Sales argument (10 → 7): H1 is an output list (Vadim's
+2026-12-03 H1), the lede opened on the keyphrase sentence, about 1,750 visible words against the 1,700 line, the
+problem block "does five jobs" and end-user value shrank to "three fragments" in How it works, the pilot block carries
+integration, pricing and the pilot at once. Belonging 12 → 11 (no pharmacy figure, CQC/MHRA absent).
+one_fix (new outcome H1 "weight evidence on file for each weight-loss prescribing decision" + new lede) **not applied**:
+it reverses Vadim's H1 decision; listed for him. Applied after scoring, unscored: the lede back to the round-5 wording
+and the Yoast keyphrase note fixed instead (Asel's item 7 alternative; the keyphrase opener read as keyword-stuffed, as
+in round 3). Fact-sheet rows the judge found stale (record benefits, tile grid) corrected.
+Reading for Vadim: the eight-block order (item 3) is where most of the drop sits (problem block load, patient value
+reduced to a row); items 1, 2, 4-7 alone were not scored separately.
