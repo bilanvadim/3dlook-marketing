@@ -1,0 +1,56 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+.head{position:absolute;left:84px;top:62px}
+.head .h{font-size:60px;margin-top:12px}
+.eyebrow{font-size:22px}
+.logo{height:40px;top:68px}
+.card{position:absolute;left:84px;right:84px;top:236px;padding:30px 34px 34px}
+.top{display:flex;align-items:center;gap:18px;padding-bottom:22px;border-bottom:1.5px solid rgba(20,61,255,.1)}
+.top .rt{font-weight:700;font-size:32px}
+.top .meta{margin-left:auto;display:flex;gap:12px}
+.cols{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:24px;margin-top:26px;height:600px}
+.col{border-radius:24px;padding:26px 26px;background:rgba(255,255,255,.7);border:1.5px solid rgba(20,61,255,.1);position:relative}
+.col.c3{background:linear-gradient(160deg,#143DFF,#0B2299);color:#fff;border-color:transparent}
+.cn{display:flex;align-items:center;gap:12px}
+.cn b{width:40px;height:40px;border-radius:12px;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-size:21px}
+.c3 .cn b{background:#fff;color:var(--blue)}
+.cn span{font-weight:700;font-size:20px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+.c3 .cn span{color:#D8DEFF}
+.ct{font-weight:700;font-size:31px;letter-spacing:-.01em;margin-top:14px;line-height:1.15}
+.li{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1.5px solid rgba(20,61,255,.08);font-size:23px;font-weight:500}
+.li:first-of-type{margin-top:12px}
+.li svg{width:24px;height:24px;color:var(--blue);flex:none}
+.c3 .li{border-color:rgba(255,255,255,.16)}
+.c3 .li svg{color:#B1BDFF}
+.li small{margin-left:auto;font-size:18px;color:var(--mute)}
+.photos{display:flex;gap:12px;margin-top:16px}
+.ph{flex:1;height:230px;border-radius:16px;background:linear-gradient(180deg,#EEF1FF,#DCE3FF);border:1.5px solid rgba(20,61,255,.12);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;overflow:hidden;position:relative}
+.ph img.cov{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%}.ph img.side{object-fit:contain;object-position:50% 0%;background:#fff}
+.ph em{position:absolute;left:10px;bottom:10px;font-style:normal;font-weight:700;font-size:16px;color:#fff;background:rgba(11,15,46,.6);padding:4px 10px;border-radius:999px}
+.m3d{position:absolute;right:30px;bottom:16px;height:190px}.fig3d{position:absolute;right:20px;bottom:18px;height:250px;opacity:.95;filter:drop-shadow(0 8px 18px rgba(20,61,255,.25))}
+.st{display:flex;gap:8px;margin-top:4px;flex-wrap:wrap}
+.st .chip{font-size:17px;padding:5px 12px}
+.c3 .chip.ok{background:rgba(52,199,120,.22);color:#D2F7E0;border-color:rgba(123,227,166,.5)}
+.c3 .chip.warn{background:rgba(255,196,87,.2);color:#FFE8BD;border-color:rgba(255,196,87,.5)}
+.c3 .chip.err{background:rgba(255,99,88,.2);color:#FFD2CE;border-color:rgba(255,140,130,.5)}
+.foot{font-size:21px;bottom:40px}.hist{position:absolute;left:26px;right:26px;bottom:24px;padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.2)}.hr{display:flex;justify-content:space-between;align-items:center;padding:6px 0;font-size:21px;font-weight:700}.hn{margin-top:8px;font-size:18px;line-height:1.35;color:#D8DEFF;font-weight:500}
+</style></head><body><div class="stage light">
+<img class="logo" src="3dlook-logo-black.svg">
+<div class="head"><div class="eyebrow">Short answer</div><div class="h">One scan record, three groups of data</div></div>
+<div class="glass card">
+ <div class="top"><div class="tile solid"><i data-i="clipboard-list"></i></div><div class="rt">Scan record</div><div class="meta"><span class="chip"><i data-i="fingerprint"></i>Scan ID 5d07…e3</span><span class="chip"><i data-i="clock"></i>Feb 10 · 08:52</span></div></div>
+ <div class="cols">
+  <div class="col"><div class="cn"><b>1</b><span>Submitted</span></div><div class="ct">What the person submits</div>
+   <div class="photos"><div class="ph"><img class="cov" src="assets/front-crop.png"><em>Front photo</em></div><div class="ph"><img class="cov side" src="assets/side-crop.png"><em>Side photo</em></div></div>
+   <div class="li"><i data-i="user"></i>Gender</div><div class="li"><i data-i="ruler"></i>Height</div><div class="li"><i data-i="scale"></i>Weight<small>optional</small></div></div>
+  <div class="col"><div class="cn"><b>2</b><span>Generated</span></div><div class="ct">What the scan generates</div>
+   <div class="li"><i data-i="ruler"></i>80+ body measurements</div><div class="li"><i data-i="box"></i>3D model</div><div class="li"><i data-i="activity"></i>BMI and weight-related metrics</div><div class="li"><i data-i="layers-3"></i>Body composition estimates</div><div class="li"><i data-i="git-compare-arrows"></i>Body Progress comparison</div>
+  <img class="m3d" src="assets/3d-body-models.webp"></div>
+  <div class="col c3"><div class="cn"><b>3</b><span>Logged</span></div><div class="ct">Recorded for each capture</div>
+   <div class="li"><i data-i="circle-check"></i>Processing status</div>
+   <div class="st"><span class="chip ok">Success</span><span class="chip err">Failed</span><span class="chip warn">Pending</span></div>
+   <div class="li" style="margin-top:12px"><i data-i="clock"></i>Timestamp</div><div class="li"><i data-i="fingerprint"></i>Scan ID</div>
+   <div class="hist"><div class="hr"><span>Feb 09 · 10:05</span><span class="chip err">Failed</span></div><div class="hr"><span>Feb 10 · 08:52</span><span class="chip ok">Success</span></div><div class="hn">A failed capture shows up before review, while there is time to repeat it.</div></div></div>
+ </div>
+</div>
+<div class="foot">Illustrative example. Body composition figures are estimates; BMI and BMR are calculated.</div>
+</div></body></html>

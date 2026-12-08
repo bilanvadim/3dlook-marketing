@@ -1,0 +1,55 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+.head{position:absolute;left:84px;top:66px}
+.head .h{font-size:66px;margin-top:14px}
+.eyebrow{font-size:22px}
+.logo{height:40px;top:72px}
+.cards{position:absolute;left:84px;right:84px;top:262px;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.card{height:530px;padding:36px 32px}
+.step{font-weight:700;font-size:21px;letter-spacing:.1em;color:var(--blue);text-transform:uppercase;margin-top:28px}
+.card .t{font-weight:700;font-size:38px;letter-spacing:-.02em;line-height:1.1;margin-top:10px}
+.card .d{font-size:26px;line-height:1.36;margin-top:14px}
+.mini{position:absolute;left:32px;right:32px;bottom:32px;display:flex;flex-direction:column;gap:12px}
+.rec{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:18px;background:#fff;border:1.5px solid rgba(20,61,255,.14);box-shadow:0 6px 16px rgba(20,61,255,.08);font-weight:700;font-size:22px}
+.rec svg{width:26px;height:26px;color:var(--blue);flex:none}
+.rec small{margin-left:auto;font-size:19px;font-weight:500;color:var(--mute)}
+.pair{display:flex;align-items:center;gap:10px}
+.pair .rec{flex:1;justify-content:center;padding:14px 10px}
+.pair>svg{width:30px;height:30px;color:var(--blue);flex:none}
+.card.pro{background:linear-gradient(160deg,rgba(20,61,255,.97),rgba(11,34,153,.97));border-color:rgba(255,255,255,.35);color:#fff}
+.card.pro .step{color:var(--t3)} .card.pro .d{color:var(--t2)}
+.card.pro .rec{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3);color:#fff;box-shadow:none}
+.card.pro .rec svg{color:#fff}
+.line{position:absolute;left:84px;right:84px;top:886px;height:6px;border-radius:6px;background:linear-gradient(90deg,#143DFF,#4F6DFF 70%,#8A9CFF)}
+.nodes{position:absolute;left:84px;right:84px;top:856px;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.node{display:flex;flex-direction:column;align-items:center}
+.dot{width:66px;height:66px;border-radius:50%;background:#fff;border:6px solid var(--blue);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 12px rgba(20,61,255,.12),0 10px 24px rgba(20,61,255,.25)}
+.dot svg{width:28px;height:28px;color:var(--blue);stroke-width:2.2}
+.dot.rec2{background:var(--blue);border-color:#fff}
+.dot.rec2 svg{color:#fff}
+.dot.hollow{border-color:#8A9CFF;box-shadow:0 0 0 12px rgba(138,156,255,.14)}
+.dot.hollow svg{color:#7D8FFF}
+.lab{margin-top:20px;font-weight:700;font-size:25px;color:var(--ink)}
+.lab.m{color:var(--mute);font-weight:500}
+.foot{font-size:23px;bottom:46px}
+</style></head><body><div class="stage light">
+<img class="logo" src="3dlook-logo-black.svg">
+<div class="head"><div class="eyebrow">Member journey</div><div class="h">Where a body scan sits in a fitness app</div></div>
+<div class="cards">
+  <div class="glass card"><div class="tile solid"><i data-i="user-round-check"></i></div><div class="step">01 · Onboarding</div><div class="t">Baseline scan</div><div class="d mute">The reference for every later comparison.</div>
+    <div class="mini"><div class="rec"><i data-i="scan-line"></i>Scan record<small>Week 0</small></div></div></div>
+  <div class="glass card"><div class="tile solid"><i data-i="calendar-check"></i></div><div class="step">02 · Check-in</div><div class="t">Second scan and comparison</div><div class="d mute">The app shows the change between two scans.</div>
+    <div class="mini"><div class="rec"><i data-i="scan-line"></i>Scan record<small>Week 6</small></div></div></div>
+  <div class="glass card"><div class="tile"><i data-i="git-compare-arrows"></i></div><div class="step">03 · Coach review</div><div class="t">Two scans compared</div><div class="d mute">The coach checks the change without a visit.</div>
+    <div class="mini"><div class="pair"><div class="rec">Week 0</div><i data-i="git-compare-arrows"></i><div class="rec">Week 6</div></div></div></div>
+  <div class="glass card pro"><div class="tile"><i data-i="sparkles"></i></div><div class="step">04 · Premium tier</div><div class="t">3D progress view</div><div class="d">3D Body Progress tracking and 3D Goal Visualization.</div>
+    <div class="mini"><div class="rec"><i data-i="crown"></i>FitXpress Pro plan</div></div></div>
+</div>
+<div class="line"></div>
+<div class="nodes">
+  <div class="node"><div class="dot rec2"><i data-i="scan-line"></i></div><div class="lab">Scan record created</div></div>
+  <div class="node"><div class="dot rec2"><i data-i="scan-line"></i></div><div class="lab">Scan record created</div></div>
+  <div class="node"><div class="dot hollow"><i data-i="git-compare-arrows"></i></div><div class="lab m">Uses existing records</div></div>
+  <div class="node"><div class="dot hollow"><i data-i="sparkles"></i></div><div class="lab m">Uses existing records</div></div>
+</div>
+<div class="foot">Onboarding, consent and results screens follow the app’s design. The photo-capture step stays fixed.</div>
+</div></body></html>

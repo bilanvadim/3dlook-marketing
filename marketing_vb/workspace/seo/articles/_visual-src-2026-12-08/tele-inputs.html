@@ -1,0 +1,42 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+.head{position:absolute;left:84px;top:62px}
+.head .h{font-size:60px;margin-top:12px}
+.eyebrow{font-size:22px}
+.logo{height:40px;top:68px}
+.in{position:absolute;padding:28px 30px}
+.lbl{display:flex;align-items:center;gap:14px}
+.lbl .t{font-weight:700;font-size:28px}
+.lbl .s{font-size:20px;color:var(--mute);font-weight:500;margin-top:2px}
+.day{position:absolute;top:-22px;right:26px;background:var(--ink);color:#fff;font-weight:700;font-size:19px;padding:8px 16px;border-radius:999px;box-shadow:0 8px 18px rgba(11,15,46,.25)}
+.a{left:84px;top:420px;width:500px;transform:rotate(-2.2deg)}
+.b{left:640px;top:330px;width:500px;transform:rotate(1.6deg)}
+.c{left:1206px;top:236px;width:484px;transform:rotate(-1.2deg)}
+.field{margin-top:24px;border-radius:16px;border:2px solid #C9D2F5;background:#fff;padding:14px 18px}
+.field small{display:block;font-size:17px;color:var(--mute);font-weight:500}
+.field b{font-size:44px;font-weight:700;letter-spacing:-.01em}
+.field b i{display:inline-block;width:3px;height:40px;background:var(--blue);vertical-align:-6px;margin-left:6px}
+.hint{margin-top:14px;font-size:19px;color:var(--mute);font-weight:500}
+.lcd{margin-top:24px;border-radius:22px;background:linear-gradient(160deg,#1B2142,#0B0F2E);padding:26px 26px;color:#E8F0FF;display:flex;align-items:baseline;gap:12px;box-shadow:inset 0 2px 10px rgba(0,0,0,.5)}
+.lcd b{font-size:84px;font-weight:700;letter-spacing:.02em;text-shadow:0 0 18px rgba(138,156,255,.6)}
+.lcd span{font-size:28px;color:#8A9CFF;font-weight:700}
+.bub{margin-top:22px;margin-left:30px;border-radius:24px 24px 6px 24px;background:linear-gradient(160deg,#4F6DFF,#143DFF);padding:12px;box-shadow:0 10px 24px rgba(20,61,255,.25)}
+.bub img{display:block;width:100%;height:460px;object-fit:cover;border-radius:16px}
+.bub p{color:#fff;font-size:22px;font-weight:500;padding:12px 8px 4px}
+.bub small{display:block;text-align:right;color:#D8DEFF;font-size:16px;padding:0 8px 4px}
+.file{position:absolute;left:84px;top:790px;width:1056px;padding:20px 28px;border-radius:24px}.fh{display:flex;align-items:center;gap:12px;font-weight:700;font-size:22px;color:var(--mute);margin-bottom:6px}.fh svg{width:24px;height:24px;color:var(--blue)}.fr{display:flex;align-items:center;gap:24px;padding:9px 0;border-top:1.5px dashed rgba(20,61,255,.15);font-size:22px;font-weight:500}.fr .d{width:90px;font-weight:700}.fr em{margin-left:auto;font-style:normal;font-size:18px;font-weight:700;color:#9A5B00;background:#FFF4E0;border:1.5px solid #FBDDA8;padding:4px 12px;border-radius:999px}.foot{font-size:23px;bottom:46px;color:var(--ink);font-weight:700}
+.foot span{color:var(--mute);font-weight:500}
+</style></head><body><div class="stage light">
+<img class="logo" src="3dlook-logo-black.svg">
+<div class="head"><div class="eyebrow">Where consistency gets lost</div><div class="h">Three inputs, three formats</div></div>
+<div class="glass in a"><span class="day">Jan 6</span><div class="lbl"><div class="tile"><i data-i="keyboard"></i></div><div><div class="t">Typed at sign-up</div><div class="s">Self-reported</div></div></div>
+ <div class="field"><small>Your weight</small><b>182 lb<i></i></b></div><div class="hint">Height left blank</div></div>
+<div class="glass in b"><span class="day">Jan 28</span><div class="lbl"><div class="tile"><i data-i="scale"></i></div><div><div class="t">Home scale reading</div><div class="s">Exported from a scale app</div></div></div>
+ <div class="lcd"><b>179.4</b><span>lb</span></div><div class="hint">Different scale, different time of day</div></div>
+<div class="glass in c"><span class="day">Feb 3</span><div class="lbl"><div class="tile"><i data-i="message-circle"></i></div><div><div class="t">Photo sent in a chat</div><div class="s">Message thread</div></div></div>
+ <div class="bub"><img src="assets/chat-photo.jpg"><p>Progress pic from today</p><small>18:42</small></div></div>
+<div class="glass file"><div class="fh"><i data-i="file-text"></i>Patient file before the consultation</div>
+ <div class="fr"><span class="d">Jan 6</span><span>Weight 182 lb</span><em>typed</em></div>
+ <div class="fr"><span class="d">Jan 28</span><span>Weight 179.4 lb</span><em>scale export</em></div>
+ <div class="fr"><span class="d">Feb 3</span><span>Photo, no measurements</span><em>chat</em></div></div>
+<div class="foot">Each input lands in its own format, on its own day. <span>Illustrative example.</span></div>
+</div></body></html>

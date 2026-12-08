@@ -1,0 +1,9 @@
+{
+ "model": "doubao-seedream-5-5-261028",
+ "prompt": "Photo edit of the reference photo. Keep the woman exactly as she is: the same face, red hair in a ponytail, glasses, white coat, stethoscope, hands and the tablet she holds, the same pose and the same soft light on her. Replace the grey panelled wall with a smooth deep navy-blue studio backdrop, dark navy at the edges with a soft blue glow behind her shoulders. Recompose as a wide landscape frame: the woman stands in the right third of the frame, cropped at mid-thigh, and the left two thirds is empty smooth navy backdrop. Photorealistic, natural skin texture. The tablet screen stays out of view. No text, no logo, no watermark.",
+ "size": "2048x1336",
+ "response_format": "url",
+ "output_format": "png",
+ "watermark": false,
+ "image": "<Pexels 5407253, resized to 1400 px tall, as a JPEG data URI>"
+}

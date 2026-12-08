@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+.bgimg{position:absolute;inset:0;width:1774px;height:1158px;object-fit:cover}
+.shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,15,64,.55) 0%,rgba(5,15,64,.25) 40%,rgba(5,15,64,0) 60%)}
+.stage{color:#fff}
+.stage::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 1px 1px,rgba(177,189,255,.14) 1.2px,transparent 1.6px) 0 0/26px 26px;-webkit-mask:linear-gradient(90deg,rgba(0,0,0,.8),rgba(0,0,0,0) 55%);z-index:1}
+.logo.left{top:84px;height:44px;z-index:2}
+.txt{position:absolute;left:96px;top:250px;width:760px;z-index:2}
+.txt .h{font-size:86px;line-height:1.03;letter-spacing:-.03em;margin-top:22px}
+.txt p{font-size:33px;line-height:1.32;color:var(--t2);font-weight:500;margin-top:26px;width:640px}
+.eyebrow{font-size:22px;color:#8A9CFF}
+.panel{position:absolute;left:640px;top:735px;width:560px;padding:26px 26px 18px;z-index:2}
+.ph{display:flex;align-items:center;gap:12px;font-weight:700;font-size:25px;margin-bottom:8px}
+.ph svg{width:28px;height:28px;color:#B1BDFF}
+.ph small{margin-left:auto;font-size:18px;color:#B1BDFF;font-weight:500}
+.row{display:flex;align-items:center;gap:14px;padding:14px 4px;border-top:1.5px solid rgba(255,255,255,.14);font-size:21px}
+.row .d{font-weight:700;width:150px}
+.row .id{color:#D8DEFF;font-weight:500}
+.row .chip{margin-left:auto;font-size:17px;padding:6px 12px}
+.chip.ok{background:rgba(52,199,120,.2);color:#C8F5DA;border-color:rgba(123,227,166,.5)}
+.chip.err{background:rgba(255,99,88,.18);color:#FFD2CE;border-color:rgba(255,140,130,.5)}
+.chip svg{width:16px;height:16px}
+</style></head><body><div class="stage">
+<img class="bgimg" src="assets/tele-cover-photo.jpg"><div class="shade"></div>
+<img class="logo left" src="3dlook-logo-white.svg">
+<div class="txt"><div class="eyebrow">Telehealth documentation</div><div class="h">More consistent telehealth records</div><p>How AI body scanning turns remote body data into structured, dated entries</p></div>
+<div class="dglass panel">
+ <div class="ph"><i data-i="clipboard-list"></i>Scan records<small>same fields</small></div>
+ <div class="row"><span class="d">Jan 12 · 09:41</span><span class="id">Scan ID 7f3a…c2</span><span class="chip ok"><i data-i="circle-check"></i>Success</span></div>
+ <div class="row"><span class="d">Feb 09 · 10:05</span><span class="id">Scan ID 2b9e…41</span><span class="chip err">Failed</span></div>
+ <div class="row"><span class="d">Feb 10 · 08:52</span><span class="id">Scan ID 5d07…e3</span><span class="chip ok"><i data-i="circle-check"></i>Success</span></div>
+</div>
+</div></body></html>

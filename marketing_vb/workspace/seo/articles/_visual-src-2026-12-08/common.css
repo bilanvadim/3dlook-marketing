@@ -1,0 +1,40 @@
+@font-face{font-family:Satoshi;src:url(file:///home/vadim_prod/.local/share/fonts/satoshi/Satoshi-Regular.otf);font-weight:400}
+@font-face{font-family:Satoshi;src:url(file:///home/vadim_prod/.local/share/fonts/satoshi/Satoshi-Medium.otf);font-weight:500}
+@font-face{font-family:Satoshi;src:url(file:///home/vadim_prod/.local/share/fonts/satoshi/Satoshi-Bold.otf);font-weight:700}
+@font-face{font-family:Satoshi;src:url(file:///home/vadim_prod/.local/share/fonts/satoshi/Satoshi-Black.otf);font-weight:900}
+:root{--blue:#143DFF;--blue4:#4F6DFF;--blue7:#0B2299;--blue8:#08186B;--navy:#050F40;--t1:#ECEFFF;--t2:#D8DEFF;--t3:#B1BDFF;--t4:#8A9CFF;--ink:#0B0F2E;--mute:#5B6283;--line:rgba(20,61,255,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1774px;height:1158px;overflow:hidden}
+.stage{position:relative;width:1774px;height:1158px;overflow:hidden;font-family:Satoshi,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+/* light (Kristina glass) */
+.light{background:
+  radial-gradient(900px 600px at 12% 8%,rgba(255,255,255,.95),rgba(255,255,255,0) 70%),
+  radial-gradient(1000px 700px at 88% 95%,rgba(138,156,255,.55),rgba(138,156,255,0) 70%),
+  radial-gradient(700px 500px at 75% 10%,rgba(177,189,255,.6),rgba(177,189,255,0) 70%),
+  linear-gradient(150deg,#F4F6FF 0%,#DFE6FF 55%,#C9D4FF 100%)}
+.light::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 1px 1px,rgba(20,61,255,.10) 1.2px,transparent 1.6px) 0 0/26px 26px;-webkit-mask:linear-gradient(180deg,rgba(0,0,0,.0),rgba(0,0,0,.9) 60%,rgba(0,0,0,.4));pointer-events:none}
+.glass{position:relative;background:linear-gradient(160deg,rgba(255,255,255,.82),rgba(255,255,255,.55));border:1.5px solid rgba(255,255,255,.95);border-radius:30px;box-shadow:0 30px 70px rgba(20,40,140,.14),0 6px 18px rgba(20,40,140,.08),inset 0 1px 0 rgba(255,255,255,.9);backdrop-filter:blur(14px)}
+.tile{width:68px;height:68px;border-radius:20px;display:flex;align-items:center;justify-content:center;background:linear-gradient(150deg,#FFFFFF,#E4E9FF);border:1.5px solid #fff;box-shadow:0 8px 20px rgba(20,61,255,.16)}
+.tile svg{width:34px;height:34px;color:var(--blue);stroke-width:1.8}
+.tile.solid{background:linear-gradient(150deg,#4F6DFF,#143DFF 60%,#0B2299);border-color:rgba(255,255,255,.5)}
+.tile.solid svg{color:#fff}
+.eyebrow{font-weight:700;font-size:19px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.h{font-weight:700;letter-spacing:-.02em;line-height:1.08}
+.mute{color:var(--mute);font-weight:500}
+.logo{position:absolute;top:64px;right:72px;height:34px}
+.logo.left{left:84px;right:auto}
+.foot{position:absolute;left:84px;bottom:44px;font-size:19px;font-weight:500;color:var(--mute)}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;font-weight:700;font-size:17px;background:#fff;color:var(--blue);border:1.5px solid rgba(20,61,255,.18)}
+.chip svg{width:18px;height:18px}
+.chip.blue{background:var(--blue);color:#fff;border-color:var(--blue)}
+.chip.ok{background:#E6F8EE;color:#0E7A43;border-color:#BDEBD0}
+.chip.warn{background:#FFF4E0;color:#9A5B00;border-color:#FBDDA8}
+.chip.err{background:#FDECEC;color:#B42318;border-color:#F7C5C1}
+/* dark (navy glow) */
+.dark{color:#fff;background:
+  radial-gradient(800px 640px at 72% 46%,rgba(79,109,255,.55),rgba(79,109,255,0) 70%),
+  radial-gradient(1200px 900px at 70% 40%,#0B2299 0%,#08186B 45%,#050F40 80%)}
+.dark::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 1px 1px,rgba(177,189,255,.16) 1.2px,transparent 1.6px) 0 0/26px 26px;-webkit-mask:radial-gradient(900px 700px at 70% 50%,rgba(0,0,0,.9),rgba(0,0,0,.15));pointer-events:none}
+.dglass{position:relative;background:linear-gradient(160deg,rgba(255,255,255,.16),rgba(255,255,255,.06));border:1.5px solid rgba(255,255,255,.28);border-radius:28px;box-shadow:0 30px 80px rgba(0,0,20,.35),inset 0 1px 0 rgba(255,255,255,.25);backdrop-filter:blur(16px)}
+.dark .eyebrow{color:var(--t4)}
+svg.ic{display:block}
