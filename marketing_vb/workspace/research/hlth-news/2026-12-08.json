@@ -1,0 +1,103 @@
+{
+ "generated": "2026-12-08T05:41:05+00:00",
+ "items": [
+  {
+   "id": "7390c7d2-1dcd-4ebe-a008-38d61044c73a",
+   "title": "Fabric Acquires PlushCare to Expand AI-Powered Virtual Primary Care",
+   "date": "2026-12-07",
+   "tags": [
+    "Telehealth / Virtual Care / Remote Patient Monitoring",
+    "Investments and Partnerships",
+    "Health System & Health Provider",
+    "Primary Care",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/fabric-acquires-plushcare-to-expand-ai-powered-virtual-primary-care"
+  },
+  {
+   "id": "3a5ca9be-aa61-4bd5-8036-60bdbf434f51",
+   "title": "Flo Health Acquires Elektra Health to Expand Women's Telemedicine Services",
+   "date": "2026-12-07",
+   "tags": [
+    "Telehealth / Virtual Care / Remote Patient Monitoring",
+    "Women's Health",
+    "Investments and Partnerships",
+    "Startup",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/flo-health-acquires-elektra-health-to-expand-women-s-telemedicine-services"
+  },
+  {
+   "id": "3dc18925-d788-4b92-838e-d5ab798b85b6",
+   "title": "Humana and Ochsner Health Partner to Pilot Streamlined Prior Authorization",
+   "date": "2026-12-07",
+   "tags": [
+    "Payer (Insurer)",
+    "Interoperability / Data Management",
+    "Operational Efficiency",
+    "Health System & Health Provider",
+    "Policy and Regulation"
+   ],
+   "url": "https://hlth.com/insights/news/humana-and-ochsner-health-partner-to-pilot-streamlined-prior-authorization"
+  }
+ ],
+ "analyses": {
+  "7390c7d2-1dcd-4ebe-a008-38d61044c73a": {
+   "id": "7390c7d2-1dcd-4ebe-a008-38d61044c73a",
+   "score": 2,
+   "segment": "FitXpress §1 Telehealth & GLP-1",
+   "what": "Fabric купила PlushCare, національного US-провайдера virtual primary care (1,4 млн пацієнтів, 240+ клініцистів у всіх 50 штатах). PlushCare має програму weight management з GLP-1: 66% пацієнтів схудли щонайменше на 10% за 12 місяців. Бренд PlushCare зберігається, а дистрибуція піде через екосистему Fabric (100 млн життів, 30 000 роботодавців).",
+   "why": "PlushCare продає virtual primary care, зокрема через 12-місячні результати GLP-1. Щоб звітувати такі результати, потрібні надійні метрики тіла на старті й на кожному наступному віртуальному візиті, а self-report цього не дає. FitXpress робить скан із двох фото прямо в застосунку провайдера: BMI, body composition і 80+ вимірів на кожному check-in, з історією змін і записами, готовими до аудиту. Fabric і PlushCare щойно пройшли M&A, тому кампанію будуємо на конкурентах у virtual primary care. Їх роботодавці тепер теж порівнюватимуть за outcomes.",
+   "play": "lookalikes",
+   "companies": [
+    "Fabric",
+    "PlushCare"
+   ],
+   "campaign": {
+    "title": "US virtual primary care з лінією GLP-1: прогрес тіла між візитами",
+    "profile": "nick",
+    "market": "USA",
+    "targets": "Національні US-провайдери virtual primary care і hybrid AI-care з лінією weight management або GLP-1, які продають через роботодавців і health plans і яких ще немає в реєстрі nick. Fabric і PlushCare не таргетуємо.",
+    "roles": "Chief Medical Officer / Medical Director, Head of Clinical Operations, Head of Product, VP Population Health / Head of Outcomes, Head of Member Engagement",
+    "angle": "Fabric купила PlushCare, щоб розкатати virtual primary care на 30 000 роботодавців, а PlushCare вже показує 12-місячні результати GLP-1. Роботодавці порівнюватимуть вас за тими ж outcomes. FitXpress додає скан тіла з двох фото в кожен check-in, тож прогрес пацієнта між візитами видно й він зафіксований у записах.",
+    "existing_campaign": "",
+    "task": "USA: national virtual primary care providers with a GLP-1 weight-management line selling to employers/health plans — body progress data between visits for outcomes reporting (hook: Fabric acquires PlushCare)"
+   },
+   "caveat": "Fabric і PlushCare щойно в угоді M&A, тож за ICP-правилом напряму їм не пишемо: цикл продажу стоїть. Частину схожих компаній nick уже зачепив (Included Health, MDLIVE, Crossover Health, eMed, Omada Health). Перед запуском треба прибрати дублі з 2026-09-29-us-cardiometabolic і 2026-10-16-us-employer-obesity-care. Цифру 66% у листах не подавати як результат FitXpress: це дані PlushCare.",
+   "_date": "2026-12-07"
+  },
+  "3a5ca9be-aa61-4bd5-8036-60bdbf434f51": {
+   "id": "3a5ca9be-aa61-4bd5-8036-60bdbf434f51",
+   "score": 1,
+   "segment": "—",
+   "what": "Flo Health купила Elektra Health (віртуальна допомога при менопаузі) і на початку 2027 запускає Flo Clinic для US-користувачів. Паралельно Flo почала партнерство з Hello Alpha (virtual primary care у форматі повідомлень). У Flo 80+ млн MAU.",
+   "why": "Це телемедицина для менопаузи й репродуктивного здоров'я: у статті немає ні ваги, ні GLP-1, ні метрик тіла, до того ж угода M&A свіжа. Хіба що тема для контенту про перехід трекінг-застосунків у клінічну допомогу.",
+   "play": "none",
+   "companies": [
+    "Flo Health",
+    "Elektra Health",
+    "Hello Alpha",
+    "Google",
+    "Flurry",
+    "Meta"
+   ],
+   "_date": "2026-12-07"
+  },
+  "3dc18925-d788-4b92-838e-d5ab798b85b6": {
+   "id": "3dc18925-d788-4b92-838e-d5ab798b85b6",
+   "score": 0,
+   "segment": "—",
+   "what": "Humana і Ochsner Health запускають пілот автоматизації prior authorization на технологіях Epic і Cohere Health: дані з EHR автоматично потрапляють у запити на погодження. Результатів пілот поки не показав.",
+   "why": "Це автоматизація адміністративних погоджень між страховиком і провайдером, метрик тіла тут немає взагалі.",
+   "play": "none",
+   "companies": [
+    "Humana",
+    "Ochsner Health",
+    "Epic",
+    "Cohere Health"
+   ],
+   "_date": "2026-12-07"
+  }
+ },
+ "posts": []
+}
