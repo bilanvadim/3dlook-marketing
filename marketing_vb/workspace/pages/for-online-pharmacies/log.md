@@ -281,3 +281,35 @@ note in page.md says title and meta description. Reason: round 3 removed the key
 keyword-stuffed, and the round-6 judge marked the opener the same way (Sales argument and Human copy). Screenshots
 re-rendered (375 / 768 / 1280). A `git revert 20f81f68` now conflicts only on the three screenshots: take either side
 and re-render. Fact sheet corrected where the judge found it stale.
+
+## 2026-12-08, round 7: nine blocks (Vadim's middle option on Asel's item 3)
+
+Built on top of d1a49be8 as a new commit (20f81f68 is not reverted, it is replaced).
+- Order: hero and logos · problem (one job: why declared weight is a risk, GPhC context; back to the ten-block text) ·
+  what the prescriber receives · How it works with the "For the patient" row (Asel's move stays) · comparison as its
+  own block, with Asel's closing line from item 6 and no button · accuracy and data handling · integration options,
+  pilot and pricing · FAQ · form. Everything else from round 6 (items 1, 2, 4-7) kept.
+- RTPV spelled out again in How it works step 2 (its first use in this order); the comparison cell says "RTPV".
+  Comparison intro: the cleft "What it changes is ..." became "The scan changes the photo evidence patients send
+  themselves."
+- Judge-flagged fixes, checked against canon:
+  1. "during or straight after an online consultation" (step 1, FAQ 2 and its JSON-LD) → "straight after an online
+     consultation". Same-phone capture during a call is unconfirmed (`tech-spec.md`, Vadim «думаю можна»); "during"
+     comes back when product confirms it (open item 6a). The 11-23 consultation option stays as "straight after".
+  2. 3.5% reference: not added. `proof-points.md` gives "FitXpress deck, real-world conditions" and the page wording;
+     `accuracy-formulations.md` and `tech-spec.md` say nothing about what the weight estimate is compared with.
+     Question for Vadim (open item 1b).
+  3. "body mass index (BMI)" at first use: not applied. `terminology-guardrails.md` §1 (Asel's Doc, amended
+     2026-08-25) and CLAUDE.md: BMI, CEO, UK, US, EU are commonly known and not expanded; the GPhC quote spells out
+     "body mass index" before the first BMI anyway. The judge prompt now states this house rule next to the spelling
+     and currency ones.
+- H1 unchanged (Vadim 2026-12-03).
+- Judge round 7: 70/85, no hard fails, lowest Sales argument 9/15 (`judge-round-7.json`). After scoring, unscored:
+  the 11% label now reads "inadequate or inappropriate BMI verification", the GPhC review's wording, and the record
+  block's scope line calls the Admin Panel optional ("... timestamps and the optional Admin Panel come with the full
+  FitXpress solution"), both claims-discipline points from the judge. one_fix (replace the options table with two
+  lines) not applied: the table is Asel's item 1, approved; listed for Vadim.
+- Checks: detector (only the accepted GPhC-quote hit), md/html word diff structural only, JSON-LD identical in md and
+  html, FAQ text-identical; renders at 375 / 768 / 1280 with no horizontal scroll, hero button above the fold.
+  Visible copy about 1,780 words.
+

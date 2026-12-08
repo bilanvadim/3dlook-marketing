@@ -119,9 +119,16 @@ Items 1, 2, 4, 5, 6, 7 applied (see `log.md`). Item 3, the eight-block order, is
 - **[4c] still open:** the options box says the full solution gives the pharmacy "the photos, and through the API" the
   results; it still does not say where the photos are kept.
 - **[Title]** 562 px of 600 in Yoast's preview metric: no change.
-- **[3] Vadim: keep or revert the eight-block order** (commit 20f81f68, see `log.md`; `git revert` of that
-  one commit restores the ten blocks). Judge round 6 scored the eight-block page 67/85 (round 5: 71), mostly on Sales
-  argument: the problem block now does regulation, figures, contrast, scope and the hub link; patient value is a row.
+- **[3] CLOSED 2026-12-08: nine blocks** (Vadim's middle option): For patients as a row in How it works (Asel), the
+  comparison as its own block with her closing line, the problem block with one job. Judge round 7: 70/85.
+- **[6a] still open, page changed:** "during" an online consultation is off the page (step 1, FAQ 2); "straight
+  after" stays. When product confirms capture on the same phone during a video call, "during or" goes back.
+- **[1b] Vadim: what is the 3.5% weight error measured against?** (scale weight? which scale, which conditions?) The
+  round-6 and round-7 judges both deduct for the missing reference. Canon has none: `proof-points.md` says "FitXpress
+  deck, real-world conditions" and keeps its own open item on "evaluated" vs "real-world".
+- **[BMI] not expanded** (judge M1): `terminology-guardrails.md` §1 exception; the GPhC quote spells it out first.
+- **[Options box] judge round 7 one_fix:** replace the five-row options table with two lines (about -90 words, under
+  the 1,700 line). Not applied: Asel's item 1. Vadim or Asel to decide.
 - **[H1] Vadim, from judge round 6:** an outcome H1 was proposed ("FitXpress for online pharmacies: weight evidence on
   file for each weight-loss prescribing decision"). Not applied: the current H1 is his 2026-12-03 decision.
 

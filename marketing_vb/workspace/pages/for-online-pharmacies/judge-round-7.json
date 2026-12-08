@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "Proof of belonging to the vertical": 11,
+    "Claims discipline": 11,
+    "Sales argument": 9,
+    "Uniqueness against the parent": 7,
+    "Conversion": 8,
+    "Copy in the buyer's language": 8,
+    "Human copy": 7,
+    "Search and AI visibility": 7,
+    "Place in the site and technical layer": 2
+  },
+  "total": 70,
+  "hard_fails": [],
+  "lowest": "Sales argument",
+  "one_fix": "In the pilot block, replace the five-row integration-options table with two lines: 'Capture SDK only: the two standardized photos stay in the pharmacy's system; pricing is agreed on the demo call.' and 'Full FitXpress solution: adds the Smart Scales weight estimate, calculated BMI, timestamps and the optional Admin Panel; Starter $1,000 a month for 500 API requests, Pro $1,500 a month for 1,000 API requests.' This cuts about 90 words, bringing visible copy from about 1,780 to under 1,700, and leaves the block one job: pilot and price.",
+  "points_lost": {
+    "Proof of belonging to the vertical": "-4. The hero strip carries no vertical figure: slot 3 asks for scans delivered or a use-case KPI, and 'including an online pharmacy' is the only vertical signal. Seven of the eight logos are the generic shared strip, mostly from outside pharmacy, which dilutes UK Meds. The audience includes digital prescribers, but the Care Quality Commission (CQC) and the MHRA, the UK bodies for online prescribing services and for medicines, never appear. The only regulator present is the GPhC.",
+    "Claims discipline": "-4. The 3.5% tile states no reference method: it does not say what the error is measured against. Its wording also differs from proof-points.md ('±3.5% average error, real-world conditions'), an open discrepancy a diligence reader can find. The record block says the weight estimate, BMI, timestamps and Admin Panel 'come with the full FitXpress solution', while the bullet and the options table call the Admin Panel optional. The 11% label drops the source's 'or inappropriate'. Step 3 chains two negations ('are not sent to 3DLOOK, and no weight estimate is returned').",
+    "Sales argument": "-6. The H1 outcome is an output list ('standardized photos and a weight check'), not what the pharmacy pays for, such as defensible prescribing decisions or inspection-ready evidence. Visible copy is about 1,780 words, past the 1,700 deduction line. The record block uses bullets instead of the output/what-it-changes table, and two features ('Standardized photos', 'Calculated BMI') have no benefit beside them. The pilot block does four jobs: options table, pricing, pilot steps and tracking list. The only conclusion after the options table is about API request counting, not which option suits which pharmacy.",
+    "Uniqueness against the parent": "-3. The parent is not live, so the 60% rule cannot be checked. The mechanics (RTPV, Smart Scales, calculated BMI) almost certainly overlap the /for-bmi-verification/ feature page, which this page links twice. The problem block and FAQ 2 restate the GPhC guidance that the hub article 'Online pharmacy BMI verification: a 2026 compliance guide' exists to answer, so the two pages chase the same GLP-1 verification intent.",
+    "Conversion": "-2. Analytics events (generate_lead, demo_click, meeting_booked) are unverified and were never fired. The form in the prototype is a labelled mock, so the confirmation state and HubSpot Meetings handoff are not demonstrated on this page.",
+    "Copy in the buyer's language": "-2. 'Digital prescribers' are half the stated audience, but every sentence names 'the pharmacy' as the actor, and online clinics that prescribe without dispensing get no line. The patient row uses subjectless fragments ('Their own phone.', 'Inside the pharmacy's website or app, guided on screen.', 'Fresh evidence at each re-order, without a separate request.'), which breaks the named-subject register rule.",
+    "Human copy": "-3. The rhythm is uniformly declarative and clause-stacked, and reads as lawyered rather than argued. 'Standardized' recurs about nine times in visible copy. The patient row's three fragment heads ('No appointment to book.', 'Their own phone.', 'Simpler re-orders.') read as a templated triad. 'The scan changes the photo evidence patients send themselves' is awkward. The one opinion (review by eye is fragile) is immediately softened by 'Whether that meets the pharmacy's process is the pharmacy's decision.' The detector output and the self-check answer were not supplied.",
+    "Search and AI visibility": "-3. The focus keyphrase 'weight checks for online pharmacies' appears neither verbatim in the H1 nor in the first 100 words. FAQ 2 repeats the problem block and the comparison intro (GPhC guidance, video consultation, clinical records). FAQ 3 repeats step 3 and the options table, against the 'no FAQ repeating the body' rule. The FAQ H3s cannot be matched against a keyword map. The schema was parsed as JSON but not run through a schema validator.",
+    "Place in the site and technical layer": "-3. There is no link up: the breadcrumb is Home only and the URL will 301 when /fitxpress/ ships, so URL churn is planned in. Performance was not measured. 1440 px was not checked, although G-T requires it. No full keyboard tab-through was done. The page is not yet in the sitemap."
+  },
+  "_meta": {
+    "round": 7,
+    "date": "2026-12-08",
+    "judge": "fresh `claude -p` session (Opus, --tools \"\", --strict-mcp-config, no session persistence, empty working directory); not a fork of the building session",
+    "inputs": [
+      "page.md (builder HTML comments and status line removed)",
+      "page type, now with the house abbreviation rule (BMI, CEO, UK, US, EU unexpanded) next to the spelling and currency rules",
+      "kit-vertical-page.md: 'Length and order' + 'Slots: the 17 ingredients'",
+      "references/gates-and-scorecard.md",
+      "fact-sheet.md (decision notes removed)"
+    ],
+    "context": "nine blocks (Vadim's middle option on Asel's item 3): problem with one job, comparison its own block with Asel's closing line, patient points as a row in How it works; 'during' an online consultation dropped; no reference added to the 3.5% figure (canon gives none); BMI unexpanded per terminology-guardrails §1. After scoring, unscored: the 11% label says 'inadequate or inappropriate' as the GPhC review does, and the record block calls the Admin Panel optional",
+    "visible_words_comparison_once": 1780,
+    "vs_previous": {
+      "round_5": 71,
+      "round_6": 67
+    }
+  }
+}

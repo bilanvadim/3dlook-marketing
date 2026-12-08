@@ -439,3 +439,22 @@ and the Yoast keyphrase note fixed instead (Asel's item 7 alternative; the keyph
 in round 3). Fact-sheet rows the judge found stale (record benefits, tile grid) corrected.
 Reading for Vadim: the eight-block order (item 3) is where most of the drop sits (problem block load, patient value
 reduced to a row); items 1, 2, 4-7 alone were not scored separately.
+
+## Round 7, 2026-12-08 (nine blocks, Vadim's middle option)
+
+- **Claims.** "during" an online consultation removed from step 1 and FAQ 2 (unconfirmed same-phone capture); no
+  reference method added to the 3.5% figure (none in canon, open item 1b); BMI unexpanded per
+  `terminology-guardrails.md` §1. Post-score: 11% label in the GPhC review's wording; Admin Panel called optional in
+  the record block's scope line.
+- **Detector, schema, render.** Only the accepted GPhC-quote hit; JSON-LD identical in md and html, FAQ answers
+  text-identical; no horizontal scroll at 375 / 768 / 1280.
+
+**G-J round 7 (2026-12-08):** fresh `claude -p` session (Opus, no tools); same inputs as round 6 plus the house
+abbreviation rule in the page-type line. **70/85, no hard fails**, lowest Sales argument (9/15). Scores: belonging 11,
+claims 11, sales 9, uniqueness 7, conversion 8, buyer's language 8, human copy 7, search/AI 7, site/technical 2
+(`judge-round-7.json`). Against round 6 (67): sales +2, buyer's language +1, search/AI +1, site/technical -1. Against
+round 5 (71): belonging -1, sales -1, buyer's language +1, search/AI +1, site/technical -1. Remaining points: H1 as an
+output list (Vadim's H1, kept), about 1,780 words against the 1,700 line, the pilot block doing four jobs, no pharmacy
+figure in the strip, CQC/MHRA absent, 3.5% without a reference, subjectless patient-row fragments. one_fix (two lines
+instead of the options table) not applied: Asel's item 1; for Vadim.
+
