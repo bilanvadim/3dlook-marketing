@@ -1,0 +1,91 @@
+{
+ "generated": "2026-12-09T05:40:18+00:00",
+ "items": [
+  {
+   "id": "8e0d5cb7-7df1-46dc-824c-2fbb6a370edf",
+   "title": "NHG Polyclinics Tests AI-Powered App to Support Skin Cancer Detection",
+   "date": "2026-12-08",
+   "tags": [
+    "Health System & Health Provider",
+    "Skin Health",
+    "Diagnostics",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/nhg-polyclinics-tests-ai-powered-app-to-support-skin-cancer-detection"
+  },
+  {
+   "id": "62f952c6-92cf-42a9-9e62-56868fb721b2",
+   "title": "Talkspace Launches Tee for Enterprise to Expand Clinician-Supervised AI Mental Health Support",
+   "date": "2026-12-08",
+   "tags": [
+    "Mental & Behavioral Health",
+    "Employee Wellness / Benefits / Workplace Health",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/talkspace-launches-tee-for-enterprise-to-expand-clinician-supervised-ai-mental-health-support"
+  },
+  {
+   "id": "2fa4f775-5dd0-400f-aedd-764e05cabf76",
+   "title": "La Trobe University Tests AI-Powered Technology to Improve Rural Wound Care",
+   "date": "2026-12-08",
+   "tags": [
+    "Association, Non Profit & Academia",
+    "Health System & Health Provider",
+    "Diagnostics",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services",
+    "Chronic Condition Management"
+   ],
+   "url": "https://hlth.com/insights/news/la-trobe-university-tests-ai-powered-technology-to-improve-rural-wound-care"
+  }
+ ],
+ "analyses": {
+  "8e0d5cb7-7df1-46dc-824c-2fbb6a370edf": {
+   "id": "8e0d5cb7-7df1-46dc-824c-2fbb6a370edf",
+   "score": 0,
+   "segment": "—",
+   "what": "National Skin Centre (NHG Health, Сінгапур) тестує в NHG Polyclinics і серед GP смартфон-застосунок Skin C.A.R.E., який за фото класифікує шкірні новоутворення (меланома, BCC, SCC) для пріоритизації направлень. Результати очікують у 2027.",
+   "why": "Дерматологічна онкодіагностика в державній системі Сінгапуру: немає ні body measurements, ні ICP-сегмента, ні гео, яке покриває якийсь профіль.",
+   "play": "none",
+   "companies": [
+    "NHG Polyclinics",
+    "National Skin Centre",
+    "NSC",
+    "NHG Health"
+   ],
+   "_date": "2026-12-08"
+  },
+  "62f952c6-92cf-42a9-9e62-56868fb721b2": {
+   "id": "62f952c6-92cf-42a9-9e62-56868fb721b2",
+   "score": 0,
+   "segment": "—",
+   "what": "Talkspace розширює свого AI-гіда з ментального здоров'я Tee на роботодавців, EAP, держагенції та провайдерів (Tee for Enterprise), а також запускає Tee+ for Military і Tee+ for Oncology. Tee вже має понад 50 000 зареєстрованих користувачів.",
+   "why": "Ментальне здоров'я з AI-підтримкою: дані про тіло в цьому продукті не використовуються, тож для FitXpress немає точки входу, навіть попри employer-канал.",
+   "play": "none",
+   "companies": [
+    "Talkspace"
+   ],
+   "_date": "2026-12-08"
+  },
+  "2fa4f775-5dd0-400f-aedd-764e05cabf76": {
+   "id": "2fa4f775-5dd0-400f-aedd-764e05cabf76",
+   "score": 1,
+   "segment": "—",
+   "what": "La Trobe University пілотує в двох сільських службах Вікторії (Dhelkaya Health, Kerang District Health Service) платформу Tissue Analytics від Net Health: клініцисти фотографують рани на мобільний, а CV вимірює розміри й відстежує загоєння в лонгітюдному записі. За 4 місяці провели 3 204 оцінки у 148 пацієнтів.",
+   "why": "Догляд за ранами — не ICP-сегмент. Користь лише як ідея для контенту: смартфон-фото дає структуровані вимірювання та лонгітюдний запис у клінічному workflow. Конкретного outbound-плану немає.",
+   "play": "content_only",
+   "companies": [
+    "La Trobe University",
+    "Dhelkaya Health",
+    "Kerang District Health Service",
+    "Net Health",
+    "Tissue Analytics",
+    "Therapeutic Goods Administration (TGA)"
+   ],
+   "_date": "2026-12-08"
+  }
+ },
+ "posts": []
+}
