@@ -1,0 +1,16 @@
+person_id,linkedin_url,full_name,first_name,last_name,title,company_name,response_date,response_text,which_message_replied_to,closely_contact_id,closely_conversation_id,closely_campaign_id,closely_campaign_name,sending_account,thread_file
+curtiswongjy,https://www.linkedin.com/in/curtiswongjy/,Curtis Wong,Curtis,Wong,,,2026-12-10T19:07:25+02:00,"Hi Katerina, I've had a look at what your company do - really excellent stuff!
+
+ In terms of what we would consider implementing, regarding body composition measurements, we'd need these (among others):
+- Body fat percentage
+- Lean muscle distribution 
+- Fat distribution 
+
+Are you using SAM 3D or something similar? I suppose we would consider it based on (but not limited to) the following factors:
+- Whether the data, triangulated with our MSK health data to quantify risk of disorders, spawns something truly significant to our current clientele and those in the pipeline
+- Seamless integration that doesn't compromise the UX
+- A solution that we don't have the time/expertise to carry out
+
+Would you be able to send me a teaser? Just so I understand origins of the team (expertise and geographical), (non-confidential) IP on the how your tech solution is dervied, who you sell to, and perhaps a proposal on how you envision collaboration?
+
+Thanks for reaching out!",1,90216738,,152204,,,messages/curtiswongjy.md
