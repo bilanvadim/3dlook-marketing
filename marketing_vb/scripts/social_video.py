@@ -131,6 +131,10 @@ FORMATS = {
 
 # (min words, max words, max chars) per field. The template's type sizes were set
 # against these ceilings; `check` in render() is the backstop for layout.
+# short-video principles (2026-12-10): the video is silent, and the first line is the claim itself
+_SOUND_REF = re.compile(r"\b(listen|sound on|turn (the )?sound|volume|watch (till|until|to) the end)\b", re.I)
+_SETUP_OPENER = re.compile(r"(here'?s|here is|did you know|let'?s talk|ever wondered|what if|imagine|the truth about)\b", re.I)
+
 LIMITS = {
     "eyebrow": (1, 4, 32),
     "hook": (3, 12, 80),
@@ -301,6 +305,14 @@ summary of the pack. Take the strongest angle the company accounts use
 carries a sharper, still company-safe point. The video speaks as 3DLOOK, never as a
 person: no "I", no names, no market a personal profile is written for.
 
+## The first second
+
+The video autoplays muted in a feed, and the platforms count a skip in the first 3 seconds. The eyebrow and
+the hook are on screen from the very first frame (that frame is often the cover too), so the hook alone has
+to stop the scroll: lead with the claim and the subject people know, aim for 8 words or fewer, no setup line
+("Here's why", "Did you know", "Let's talk about", "Imagine"). The video is silent: never refer to sound or
+ask people to watch to the end. The close says what the article gives, so the video has one purpose: the click.
+
 ## The six fields
 
 - `eyebrow`: the subject in 1-4 words, plain ("GLP-1 programs", "Occupational health").
@@ -403,6 +415,14 @@ def lint(slug: str):
     field("hook", spec.get("hook"), "hook")
     if "?" in str(spec.get("hook", "")):
         H("hook:question", "the hook is a claim, not a question")
+    # short-video principles (2026-12-10): the hook decides the first 3 s of a muted autoplay
+    hook = str(spec.get("hook", ""))
+    if _SOUND_REF.search(" ".join(str(spec.get(k, "")) for k in ("hook", "close")) + " " + " ".join(map(str, spec.get("points") or []))):
+        H("hook:sound", "the video is silent: no 'listen', 'sound on', 'watch till the end'")
+    if _SETUP_OPENER.match(hook.strip()):
+        W("hook:setup", f"starts with a setup line, not the claim: {hook!r}")
+    if _words(hook) > 8:
+        W("hook:first-second", f"{_words(hook)} words: a muted viewer decides in ~1 s; 8 or fewer reads in time")
     pts = spec.get("points")
     if not isinstance(pts, list) or not 2 <= len(pts) <= 3:
         H("shape:points", "points must be a list of 2 or 3 lines")
@@ -605,6 +625,19 @@ def _probe(path: str):
     return float(d.get("format", {}).get("duration", 0)), st.get("width"), st.get("height")
 
 
+# The first frame is what a muted feed shows before anything moves, and often the cover: the hook's white text must
+# already be there. Measured 2026-12-10: the old fade-in template had 0.00 % at 0 s, the settled hook card 0.8-1.4 %.
+FIRST_FRAME_MIN_PCT = 0.3
+
+
+def _first_frame_text(mp4: str) -> float:
+    """Share of near-white pixels (the template's text colour) in the frame at 0 s, in %."""
+    p = subprocess.run(["ffmpeg", "-v", "error", "-i", mp4, "-frames:v", "1", "-vf", "format=gray,scale=270:-2",
+                        "-f", "rawvideo", "-"], capture_output=True, check=True)
+    px = p.stdout
+    return 100.0 * sum(1 for b in px if b > 200) / max(1, len(px))
+
+
 def _sheet(mp4: str, T: dict, dest: str):
     """One frame from the middle of each card, side by side: the reviewable still."""
     marks = [(T[k]["start"] + T[k]["end"]) / 2 + (0.4 if k == "close" else 0)
@@ -708,6 +741,13 @@ def render(slug: str, fmts, quality: str, commit: bool = True):
                                                 f"{FORMATS[fmt]['w']}x{FORMATS[fmt]['h']}"}
             rc = 1
             continue
+        lit = _first_frame_text(dst)
+        if lit < FIRST_FRAME_MIN_PCT:
+            report["formats"][fmt] = {"status": "first frame empty",
+                                      "detail": f"{lit:.2f}% text pixels at 0 s (want ≥{FIRST_FRAME_MIN_PCT}%): "
+                                                "the hook must be on screen from frame 0"}
+            rc = 1
+            continue
         sheet = os.path.join(video_dir(slug), f"{fmt}-sheet.jpg")
         _sheet(dst, T, sheet)
         entry = {
@@ -715,7 +755,7 @@ def render(slug: str, fmts, quality: str, commit: bool = True):
             "sheet": os.path.basename(sheet),
             "ratio": FORMATS[fmt]["ratio"], "use": FORMATS[fmt]["use"],
             "width": w, "height": h, "duration": round(dur, 2),
-            "bytes": os.path.getsize(dst), "sha256": _sha(dst),
+            "bytes": os.path.getsize(dst), "sha256": _sha(dst), "first_frame_text_pct": round(lit, 2),
             "quality": quality,
             # per format, so re-rendering one shape never vouches for the other
             "spec_sha": _sha(spec_path(slug)), "template_sha": _sha(TEMPLATE),
@@ -744,7 +784,7 @@ def render(slug: str, fmts, quality: str, commit: bool = True):
 def sound_cues(T: dict, palette: str = "music") -> list:
     """Where the template moves (stat-reel.html's GSAP timeline), as sound cues.
 
-    Sparse on purpose: one thump as the hook lands, a whoosh into the stat and into
+    Sparse on purpose: one thump as the hook settles (it is on screen from frame 0), a whoosh into the stat and into
     the close, a tick as the ruler draws, a pop per keypoint dot, a ding on the CTA.
     No whoosh into the points card: its first pop comes 0.35 s after the cut."""
     pal = SOUND_PALETTES[palette]
@@ -753,7 +793,7 @@ def sound_cues(T: dict, palette: str = "music") -> list:
         sid, align, level, offset, bed_db = pal[role]
         return {"role": role, "sound": sid, "align": align, "level_db": level, "bed_db": bed_db,
                 "at": round(event_s + offset, 3), **shape}
-    out = [cue("land", T["hook"]["start"] + 0.32)]
+    out = [cue("land", T["hook"]["start"])]
     if "stat" in T:
         out.append(cue("whoosh", T["stat"]["start"] + 0.15, **WHOOSH_SHAPE))
         out.append(cue("tick", T["stat"]["start"] + 0.55))

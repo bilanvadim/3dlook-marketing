@@ -167,8 +167,10 @@
       tl.fromTo("#logo", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power2.out" }, 0.1);
 
       // 1. hook
-      tl.fromTo("#hook-eyebrow", FROM, { ...IN }, T.hook.start + 0.15);
-      tl.fromTo("#hook-line", FROM, { ...IN, duration: 0.85 }, T.hook.start + 0.32);
+      // The hook is readable from frame 0 (short-video principles, 2026-12-10: feeds autoplay muted and count a
+      // skip in the first 3 s; an empty first frame is also the cover). It only settles into place, no fade-in.
+      tl.fromTo("#hook-eyebrow", { opacity: 1, y: 10 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, T.hook.start);
+      tl.fromTo("#hook-line", { opacity: 1, y: 18 }, { opacity: 1, y: 0, duration: 0.7, ease: "power3.out" }, T.hook.start);
       out(["#hook-eyebrow", "#hook-line"], T.hook);
 
       // 2. stat (absent when the copy has none)

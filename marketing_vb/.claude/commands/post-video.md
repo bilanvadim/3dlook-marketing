@@ -55,7 +55,9 @@ hand-edit the template's filled copies: the template is
    commits and pushes the MP4s to the private repo itself (`private_repo` in its
    output); do not run git for them. A
    `check failed` result means a line does not fit its card: send the findings to the
-   drafter once, then render again.
+   drafter once, then render again. `first frame empty` means the hook is not on screen
+   at 0 s: that is the template, not the copy, so do not re-prompt; report it in the
+   FIRST line of the summary.
 
    `sound` (since 2026-11-16) muxes a music bed and effects into
    `<slug>-<fmt>-sound.mp4` in about ten seconds and commits them itself. `lufs_i` near
@@ -87,6 +89,7 @@ hand-edit the template's filled copies: the template is
    checkout). `pushed` or `unchanged` is done; `committed, push failed` or any other
    status goes in the FIRST line of your summary. The commit hash goes in the summary.
 
-7. **Summary:** the hook, which post's angle it came from, both durations, lint,
+7. **Summary:** the hook, which post's angle it came from, both durations, lint
+   (with any `hook:` warning quoted),
    render and sound state (track, LUFS), the commit hash. Read `_video/reel-sheet.jpg` (one frame per card) before you write it
    and say if any card looks wrong.
