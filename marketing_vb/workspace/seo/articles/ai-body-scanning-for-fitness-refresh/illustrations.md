@@ -15,7 +15,6 @@ Sources and build: `../_visual-src-2026-12-08/` (fit-cover, fit-cover-og, fit-jo
 | Cover | `fitness-app-body-scan-baseline-and-check-in-waist-cover.webp` | 1774×1158, 95 KB | Featured image (replaces `ai-body-scanning-fitness-baseline-check-in-cover.webp`) | Two illustrative 3D body figures labeled Baseline, week 0, and Check-in, week 6, with a marker at the waist, which is slightly narrower at the check-in |
 | og | `fitness-app-body-scan-baseline-and-check-in-og.jpg` | 1200×630, 85 KB | Yoast → Social → Facebook and X image (og:image / twitter:image). JPG on purpose: LinkedIn does not reliably read WebP og images | same as cover |
 | 1 | `fitness-app-body-scan-placements-example-journey.webp` | 1774×1158, 107 KB | Section «Where does a body scan sit in a fitness app's member journey?», after «In every placement…» (replaces `fitness-app-member-journey-body-scan-placements.webp`) | Example member journey with four placements a product team can choose for a body scan: a baseline scan at onboarding, a second scan at a check-in, a coach review of two scans, and a 3D progress view on the Pro plan |
-| 1m | `fitness-app-body-scan-placements-example-journey-mobile.webp` | 1080×1920, 121 KB | Same spot, phones only. The site is Gutenberg on the custom `3dlook` theme (no Elementor, no per-device image block): replace the Image block with a Custom HTML block holding `<picture>` with `<source media="(max-width: 600px)">` for this file and the desktop file as `<img>`. Optional: the desktop file alone is still easier to read than round 1 | same as 1 |
 
 Live page on 2026-12-10 (before round 2): featured + og:image =
 `/wp-content/uploads/2026/12/ai-body-scanning-fitness-baseline-check-in-cover.webp`
@@ -34,13 +33,13 @@ width 1774, so LinkedIn and X crop it.
 | C4 | One body type on both figures | pushed back for this cover, noted for the series | Both figures are the same member at week 0 and week 6; a different build would break the image's point. For future covers in the series: vary build and gender |
 | J1 | Reads as one fixed sequence | applied | Eyebrow «Member journey · example», sub-line from the article («A product team chooses among four placements»), no 01–04 numbers, no connecting line; card 1 adds «It can also come at the first check-in» |
 | J2 | Pro card gets the most visual weight | applied | Same white card as the others + a small «Pro plan» tag |
-| J3 | Mobile readability | applied with a change | Larger type and less text on the desktop file (title 46 px, text 30 px). At a 343 px phone column it is still small (checked), so a vertical 1080×1920 version is added for phones |
+| J3 | Mobile readability | applied with a change | Larger type and less text on the desktop file (title 46 px, text 30 px). At a 343 px phone column it is still small (checked). A vertical 1080×1920 version was built, then dropped: Vadim 2026-12-10 «давай тільки горизонтальну». Source `fit-journey-mobile.html` kept in `_visual-src`, no published file |
 | J4 | Footer repeats the paragraph above | applied | Footer removed. J5 (Oxford comma) and J6 (footer contrast) are gone with it |
 | J7 | Timeline labels («Scan record created / Uses existing records») | kept, moved | Now a chip inside each card: «Creates a scan record» (onboarding, check-in) or «Uses existing records» (coach review, premium) |
 
 ## Pre-delivery checklist (Asel's 11 points), per image
 
-| Point | Cover + og | Journey (+ mobile) |
+| Point | Cover + og | Journey |
 |---|---|---|
 | 1 Brief | Cover concept from Version 3 (baseline vs check-in, waist callout, no numbers); phone left out, see round 1 note | «Image 1: member-journey line» from Version 3; now an example, not a fixed line |
 | 2 Claims | None | Only article sentences: chooses among four placements; app shows the change; coach checks without a visit; 3D Body Progress tracking and 3D Goal Visualization on the Pro plan |
