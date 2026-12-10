@@ -1,0 +1,97 @@
+{
+ "generated": "2026-12-10T05:40:17+00:00",
+ "items": [
+  {
+   "id": "e1414f10-c6b9-4cc9-8761-2da6cbbd82c3",
+   "title": "ONC Data Brief: 76% of U.S. Hospitals Engage in All Four Interoperability Domains",
+   "date": "2026-12-09",
+   "tags": [
+    "Government",
+    "Interoperability / Data Management",
+    "Health System & Health Provider",
+    "Policy and Regulation"
+   ],
+   "url": "https://hlth.com/insights/news/onc-data-brief-76-of-u-s-hospitals-engage-in-all-four-interoperability-domains"
+  },
+  {
+   "id": "3420b258-d2e2-48fd-b18c-3d98cfc5f4ab",
+   "title": "Opmed Raises $30M Series B for Agentic AI in Hospital Operations",
+   "date": "2026-12-09",
+   "tags": [
+    "Investments and Partnerships",
+    "Operational Efficiency",
+    "Health System & Health Provider",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/opmed-raises-30m-series-b-for-agentic-ai-in-hospital-operations"
+  },
+  {
+   "id": "e4ef5a80-e8f6-46ea-a9c8-7b09ef98d61c",
+   "title": "Gilead Sciences to Apply Chai Discovery AI Across Early Research",
+   "date": "2026-12-09",
+   "tags": [
+    "Life Sciences (Pharma & Biotech)",
+    "Drug Discovery / Pharma / Biotech",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/gilead-sciences-to-apply-chai-discovery-ai-across-early-research"
+  }
+ ],
+ "analyses": {
+  "e1414f10-c6b9-4cc9-8761-2da6cbbd82c3": {
+   "id": "e1414f10-c6b9-4cc9-8761-2da6cbbd82c3",
+   "score": 0,
+   "segment": "—",
+   "what": "У звіті ONC Data Brief No. 88 сказано, що у 2025 році 76% лікарень США хоча б іноді обмінювалися даними в усіх чотирьох доменах інтероперабельності (2014 року таких було 23%). Найслабше місце досі інтеграція записів: регулярно її роблять лише 48% лікарень.",
+   "why": "Ця новина про обмін медичними записами між лікарнями в США. Вимірювання тіла тут ніяк не задіяні, і жодного ICP-сегмента 3DLOOK вона не стосується.",
+   "play": "none",
+   "companies": [
+    "Office of the National Coordinator for Health IT (ONC)",
+    "AHA"
+   ],
+   "_date": "2026-12-09"
+  },
+  "3420b258-d2e2-48fd-b18c-3d98cfc5f4ab": {
+   "id": "3420b258-d2e2-48fd-b18c-3d98cfc5f4ab",
+   "score": 0,
+   "segment": "—",
+   "what": "Opmed залучила $30M у раунді Series B (лід-інвестор Viola Growth) на agentic AI-платформу для лікарняних операцій: планування операційних, процедур, реабілітації, кардіології та візуалізації.",
+   "why": "Це AI для внутрішніх операцій і розкладів лікарень. Дані про тіло пацієнта тут не потрібні, тож точки дотику з FitXpress або Mobile Tailor немає.",
+   "play": "none",
+   "companies": [
+    "Opmed",
+    "Viola Growth",
+    "Grove Ventures",
+    "NFX",
+    "UnBox Ventures",
+    "Bar-Ilan University",
+    "Secret Chord Ventures",
+    "Dynamic Loop Capital",
+    "ISF",
+    "LeumiTech 77 Fund",
+    "Mayo Clinic"
+   ],
+   "_date": "2026-12-09"
+  },
+  "e4ef5a80-e8f6-46ea-a9c8-7b09ef98d61c": {
+   "id": "e4ef5a80-e8f6-46ea-a9c8-7b09ef98d61c",
+   "score": 0,
+   "segment": "—",
+   "what": "Gilead Sciences застосовуватиме AI-платформу Chai Discovery для дизайну молекул і антитіл у своїх ранніх R&D-програмах. Рішення ухвалили після власної wet-lab оцінки.",
+   "why": "Це drug discovery, тобто дизайн антитіл. До вимірювання тіла, GLP-1-програм чи андеррайтингу новина відношення не має.",
+   "play": "none",
+   "companies": [
+    "Chai Discovery",
+    "Gilead Sciences",
+    "Index Ventures",
+    "Kleiner Perkins",
+    "Sequoia Capital",
+    "OpenAI"
+   ],
+   "_date": "2026-12-09"
+  }
+ },
+ "posts": []
+}
