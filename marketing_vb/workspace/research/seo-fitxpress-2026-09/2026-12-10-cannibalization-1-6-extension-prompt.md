@@ -64,6 +64,32 @@
     return j;
   };
 
+  // Текст у блоках ACF (Intro тощо) зберігається як JSON усередині коментаря блоку: шукаємо і правимо його розкодованим.
+  const ACF = /<!-- wp:(acf\/[a-z0-9-]+) (\{[\s\S]*?\}) (\/)?-->/g;
+  const wpJson = o => JSON.stringify(o).replace(/--/g, '\\u002d\\u002d').replace(/</g, '\\u003c').replace(/>/g, '\\u003e').replace(/&/g, '\\u0026').replace(/\\"/g, '\\u0022');
+  const walk = (o, f) => { for (const k of Object.keys(o)) { if (typeof o[k] === 'string') o[k] = f(o[k]); else if (o[k] && typeof o[k] === 'object') walk(o[k], f); } };
+  const cnt = (t, re) => (t.match(re) || []).length;
+  // кількість збігів: у звичайному HTML (поза блоками ACF) + у розкодованих полях блоків ACF
+  const countAll = (c, re) => {
+    let n = cnt(c.replace(ACF, ''), re);
+    for (const m of c.matchAll(ACF)) { try { const a = JSON.parse(m[2]); walk(a, v => { n += cnt(v, re); return v; }); } catch (x) { n += 1000; } }
+    return n;
+  };
+  const replaceAll = (c, re, rep) => {
+    const parts = c.split(ACF); // [text, name, json, slash, text, ...]
+    let out = '';
+    for (let i = 0; i < parts.length; i += 4) {
+      out += parts[i].replace(re, rep);
+      if (i + 1 < parts.length) {
+        const a = JSON.parse(parts[i + 2]);
+        let changed = false;
+        walk(a, v => { const w = v.replace(re, rep); if (w !== v) changed = true; return w; });
+        out += '<!-- wp:' + parts[i + 1] + ' ' + (changed ? wpJson(a) : parts[i + 2]) + ' ' + (parts[i + 3] || '') + '-->';
+      }
+    }
+    return out;
+  };
+
   const ids = [...new Set(EDITS.map(e => e.post))];
   const posts = {};
   for (const id of ids) {
@@ -99,9 +125,14 @@
         }
       }
     } else {
-      const n = (p.content.match(e.re) || []).length;
-      if ((e.done && e.done.test(p.content)) || (e.doneIfAbsent && !e.doneIfAbsent.test(p.content))) st = 'already done';
-      else if (n === 1) { p.content = p.content.replace(e.re, e.rep); st = 'OK'; }
+      const n = countAll(p.content, e.re);
+      if ((e.done && countAll(p.content, e.done) > 0) || (e.doneIfAbsent && countAll(p.content, e.doneIfAbsent) === 0)) st = 'already done';
+      else if (n === 1) {
+        const before = p.content;
+        p.content = replaceAll(p.content, e.re, e.rep);
+        const ok = p.content !== before && (e.done ? countAll(p.content, e.done) === 1 : countAll(p.content, e.doneIfAbsent) === 0);
+        st = ok ? 'OK' : 'ERROR: після заміни результат не той';
+      }
       else st = 'ERROR: збігів ' + n + ' (потрібен рівно 1)';
     }
     if (st.startsWith('ERROR')) errors++;
