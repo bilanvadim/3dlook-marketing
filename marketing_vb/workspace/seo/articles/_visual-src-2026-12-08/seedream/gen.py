@@ -12,6 +12,12 @@ ref_urls = []
 for r in refs:
     if r.startswith('http'):
         ref_urls.append(r)
+    elif r.lower().endswith(('.png', '.jpg', '.jpeg', '.webp')):  # local image -> data URI (flattened on white)
+        import base64, io
+        from PIL import Image
+        im = Image.open(r).convert('RGBA'); bg = Image.new('RGBA', im.size, (255, 255, 255, 255)); bg.alpha_composite(im)
+        buf = io.BytesIO(); bg.convert('RGB').save(buf, 'JPEG', quality=92)
+        ref_urls.append('data:image/jpeg;base64,' + base64.b64encode(buf.getvalue()).decode())
     else:  # a previous <name>.json result
         ref_urls.append(json.load(open(r))['data']['data'][0]['url'])
 if ref_urls:

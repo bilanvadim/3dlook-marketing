@@ -16,6 +16,6 @@ for lab,y,l,r,k,side in sites:
         sx=xl-2; ex=X(0)-40
         pills+=f'<div class="dglass site r" style="left:{ex-214:.0f}px;top:{ly-29:.0f}px"><span class="dot"></span>{lab}</div>'
         rings+=f'<path d="M {sx:.0f} {ly:.0f} L {ex:.0f} {ly:.0f}" stroke="#B1BDFF" stroke-width="2" stroke-dasharray="5 6" opacity=".9"/>'
-img=f'<img class="fig" src="assets/glp-base2.png" style="left:{x0:.0f}px;top:{top}px;height:{H}px">'
+img=f'<img class="fig" src="assets/glp-silhouette.png" style="left:{x0:.0f}px;top:{top}px;height:{H}px">'
 html=open('glp-sites.tpl.html').read().replace('{{IMG}}',img).replace('{{RINGS}}',rings).replace('{{PILLS}}',pills)
 open('glp-sites.html','w').write(html)

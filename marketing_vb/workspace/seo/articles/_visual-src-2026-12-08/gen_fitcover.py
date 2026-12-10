@@ -1,7 +1,18 @@
 H=880
 src_h=1877; src_w=649; s=H/src_h; W=src_w*s
 top=104
-figs=[('fit-baseline.png',1010,(187,467),'Baseline','Week 0'),('fit-base.png',1385,(194,459),'Check-in','Week 6')]
+# 2026-12-10: check-in figure = fit-checkin.png (warp_waist.py, waist ~13% narrower than baseline);
+# ring ends are read from each figure's alpha mask at the waist line.
+import numpy as np
+from PIL import Image
+def torso(f, y=665):
+    a = np.array(Image.open('assets/' + f))[:, :, 3][y] > 128
+    xs = np.where(a)[0]; segs = []; st = xs[0]
+    for i in range(1, len(xs)):
+        if xs[i] != xs[i-1] + 1: segs.append((st, xs[i-1])); st = xs[i]
+    segs.append((st, xs[-1]))
+    return [sg for sg in segs if sg[0] <= 324 <= sg[1]][0]
+figs=[('fit-baseline.png',1010,torso('fit-baseline.png'),'Baseline','Week 0'),('fit-checkin.png',1385,torso('fit-checkin.png'),'Check-in','Week 6')]
 waist_y=665*s+top
 imgs='';rings='';chips=''
 for f,cx,(l,r),lab,wk in figs:

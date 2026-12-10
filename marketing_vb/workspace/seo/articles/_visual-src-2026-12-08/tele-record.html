@@ -32,24 +32,23 @@
 .c3 .chip.ok{background:rgba(52,199,120,.22);color:#D2F7E0;border-color:rgba(123,227,166,.5)}
 .c3 .chip.warn{background:rgba(255,196,87,.2);color:#FFE8BD;border-color:rgba(255,196,87,.5)}
 .c3 .chip.err{background:rgba(255,99,88,.2);color:#FFD2CE;border-color:rgba(255,140,130,.5)}
-.foot{font-size:21px;bottom:40px}.hist{position:absolute;left:26px;right:26px;bottom:24px;padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.2)}.hr{display:flex;justify-content:space-between;align-items:center;padding:6px 0;font-size:21px;font-weight:700}.hn{margin-top:8px;font-size:18px;line-height:1.35;color:#D8DEFF;font-weight:500}
+.foot{font-size:21px;bottom:40px}.hist{position:absolute;left:26px;right:26px;bottom:24px;padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.2)}.hr{display:flex;justify-content:space-between;align-items:center;padding:6px 0;font-size:21px;font-weight:700}.c3 .li em{margin-left:auto;font-style:normal;font-weight:700;font-size:21px;color:#fff}.c3 .li .v{margin-left:auto;font-size:17px;padding:5px 12px}.hk{font-size:16px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#B1BDFF;margin-bottom:8px}.hn{margin-top:12px;font-size:18px;line-height:1.35;color:#D8DEFF;font-weight:500}
 </style></head><body><div class="stage light">
 <img class="logo" src="3dlook-logo-black.svg">
 <div class="head"><div class="eyebrow">Short answer</div><div class="h">One scan record, three groups of data</div></div>
 <div class="glass card">
- <div class="top"><div class="tile solid"><i data-i="clipboard-list"></i></div><div class="rt">Scan record</div><div class="meta"><span class="chip"><i data-i="fingerprint"></i>Scan ID 5d07…e3</span><span class="chip"><i data-i="clock"></i>Feb 10 · 08:52</span></div></div>
+ <div class="top"><div class="tile solid"><i data-i="clipboard-list"></i></div><div class="rt">Scan record</div><div class="meta"><span class="chip"><i data-i="hash"></i>Scan ID 5d07…e3</span><span class="chip"><i data-i="clock"></i>Feb 10 · 08:52</span></div></div>
  <div class="cols">
   <div class="col"><div class="cn"><b>1</b><span>Submitted</span></div><div class="ct">What the person submits</div>
-   <div class="photos"><div class="ph"><img class="cov" src="assets/front-crop.png"><em>Front photo</em></div><div class="ph"><img class="cov side" src="assets/side-crop.png"><em>Side photo</em></div></div>
+   <div class="photos"><div class="ph"><img class="cov" src="assets/front-clean.jpg"><em>Front photo</em></div><div class="ph"><img class="cov side" src="assets/side-clean.jpg"><em>Side photo</em></div></div>
    <div class="li"><i data-i="user"></i>Gender</div><div class="li"><i data-i="ruler"></i>Height</div><div class="li"><i data-i="scale"></i>Weight<small>optional</small></div></div>
   <div class="col"><div class="cn"><b>2</b><span>Generated</span></div><div class="ct">What the scan generates</div>
    <div class="li"><i data-i="ruler"></i>80+ body measurements</div><div class="li"><i data-i="box"></i>3D model</div><div class="li"><i data-i="activity"></i>BMI and weight-related metrics</div><div class="li"><i data-i="layers-3"></i>Body composition estimates</div><div class="li"><i data-i="git-compare-arrows"></i>Body Progress comparison</div>
   <img class="m3d" src="assets/3d-body-models.webp"></div>
   <div class="col c3"><div class="cn"><b>3</b><span>Logged</span></div><div class="ct">Recorded for each capture</div>
-   <div class="li"><i data-i="circle-check"></i>Processing status</div>
-   <div class="st"><span class="chip ok">Success</span><span class="chip err">Failed</span><span class="chip warn">Pending</span></div>
-   <div class="li" style="margin-top:12px"><i data-i="clock"></i>Timestamp</div><div class="li"><i data-i="fingerprint"></i>Scan ID</div>
-   <div class="hist"><div class="hr"><span>Feb 09 · 10:05</span><span class="chip err">Failed</span></div><div class="hr"><span>Feb 10 · 08:52</span><span class="chip ok">Success</span></div><div class="hn">A failed capture shows up before review, while there is time to repeat it.</div></div></div>
+   <div class="li"><i data-i="circle-check"></i>Processing status<span class="chip ok v">Success</span></div>
+   <div class="li"><i data-i="clock"></i>Timestamp<em>Feb 10 · 08:52</em></div><div class="li"><i data-i="hash"></i>Scan ID<em>5d07…e3</em></div>
+   <div class="hist"><div class="hk">Possible statuses</div><div class="st"><span class="chip ok">Success</span><span class="chip err">Failed</span><span class="chip warn">Pending</span></div><div class="hn">A Failed status shows up before review, while there is time to repeat the capture.</div></div></div>
  </div>
 </div>
 <div class="foot">Illustrative example. Body composition figures are estimates; BMI and BMR are calculated.</div>

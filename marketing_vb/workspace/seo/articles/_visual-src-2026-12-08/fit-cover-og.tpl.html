@@ -1,0 +1,34 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="size" content="1200x630"><link rel="stylesheet" href="common.css"><style>
+html,body{width:1200px;height:630px}
+.stage{width:1200px;height:630px}
+.dark{background:
+  radial-gradient(420px 420px at 912px 300px,rgba(79,109,255,.62),rgba(79,109,255,0) 72%),
+  radial-gradient(900px 640px at 880px 280px,#0B2299 0%,#08186B 42%,#050F40 78%)}
+.dark::before{-webkit-mask:radial-gradient(600px 460px at 880px 300px,rgba(0,0,0,.9),rgba(0,0,0,.15))}
+.floor{position:absolute;left:690px;top:490px;width:450px;height:50px;border-radius:50%;background:radial-gradient(closest-side,rgba(138,156,255,.45),rgba(138,156,255,0));filter:blur(4px)}
+.fig{position:absolute;filter:drop-shadow(0 0 26px rgba(120,150,255,.35))}
+.logo.left{position:absolute;left:60px;top:52px;height:32px}
+.txt{position:absolute;left:62px;top:176px;width:560px}
+.txt .h{font-size:64px;line-height:1.02;letter-spacing:-.03em;margin-top:16px}
+.txt p{font-size:25px;line-height:1.3;color:var(--t2);font-weight:500;margin-top:20px;width:440px}
+.eyebrow{font-size:16px}
+svg.ov{position:absolute;inset:0;width:1200px;height:630px}
+.tag{position:absolute;width:132px;padding:7px 0 9px;display:flex;flex-direction:column;align-items:center;border-radius:14px}
+.tag b{font-size:18px;font-weight:700}
+.tag span{font-size:14px;color:var(--t2);font-weight:500;margin-top:1px}
+.waist{position:absolute;width:88px;height:40px;display:flex;align-items:center;justify-content:center;gap:6px;border-radius:999px;font-weight:700;font-size:16px;background:linear-gradient(160deg,rgba(255,255,255,.26),rgba(255,255,255,.12))}
+.waist svg{width:16px;height:16px;color:#fff}
+.aicap{position:absolute;left:62px;bottom:44px;font-size:18px;color:#ECEFFF;font-weight:500}
+</style></head><body><div class="stage dark">
+<img class="logo left" src="3dlook-logo-white.svg">
+<div class="txt"><div class="eyebrow">Fitness apps</div><div class="h">AI body scanning for fitness</div><p>Where a phone scan fits in the member journey</p></div>
+<div class="floor"></div>
+{{IMGS}}
+<svg class="ov" viewBox="0 0 1200 630"><defs>
+<linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#8A9CFF" stop-opacity="0"/><stop offset=".25" stop-color="#8A9CFF" stop-opacity=".85"/><stop offset=".75" stop-color="#8A9CFF" stop-opacity=".85"/><stop offset="1" stop-color="#8A9CFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="rg2" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".3" stop-color="#fff" stop-opacity=".9"/><stop offset=".7" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="3"/></filter></defs>
+{{RINGS}}</svg>
+{{CHIPS}}
+<div class="aicap">Illustrative AI-generated 3D figures, not scans.</div>
+</div></body></html>

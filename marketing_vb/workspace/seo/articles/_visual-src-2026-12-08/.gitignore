@@ -2,3 +2,5 @@ _build/
 fit-cover.html
 glp-sites.html
 glp-entries.html
+_gen/
+fit-cover-og.html

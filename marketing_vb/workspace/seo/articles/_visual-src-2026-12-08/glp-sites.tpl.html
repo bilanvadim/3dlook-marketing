@@ -2,25 +2,25 @@
 .dark{background:
   radial-gradient(560px 720px at 520px 560px,rgba(79,109,255,.6),rgba(79,109,255,0) 72%),
   radial-gradient(1400px 1000px at 700px 500px,#0B2299 0%,#08186B 42%,#050F40 80%)}
-.fig{position:absolute;filter:drop-shadow(0 0 40px rgba(120,150,255,.35))}
+.fig{position:absolute;filter:drop-shadow(0 0 30px rgba(120,150,255,.45))}
 .floor{position:absolute;left:300px;top:1000px;width:440px;height:70px;border-radius:50%;background:radial-gradient(closest-side,rgba(138,156,255,.45),rgba(138,156,255,0));filter:blur(6px)}
 svg.ov{position:absolute;inset:0;width:1774px;height:1158px}
 .site{position:absolute;width:214px;white-space:nowrap;height:58px;display:flex;align-items:center;gap:12px;padding:0 20px;border-radius:999px;font-weight:700;font-size:25px;background:linear-gradient(160deg,rgba(255,255,255,.24),rgba(255,255,255,.1))}
 .site.r{justify-content:flex-end}
 .site .dot{width:12px;height:12px;border-radius:50%;background:#8A9CFF;box-shadow:0 0 10px #8A9CFF;flex:none}
-.panel{position:absolute;left:1010px;top:150px;width:680px;padding:46px 46px 40px}
-.panel .h{font-size:46px;margin-top:14px;line-height:1.1}
+.panel{position:absolute;left:1010px;top:118px;width:680px;padding:38px 44px 34px}
+.panel .h{font-size:44px;margin-top:12px;line-height:1.1}
 .eyebrow{font-size:21px}
-.field{margin-top:22px;padding:24px 26px;border-radius:22px;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.18)}
+.field{margin-top:16px;padding:18px 24px;border-radius:22px;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.18)}
 .field .top{display:flex;align-items:center;gap:14px;font-weight:700;font-size:30px}
 .field .top svg{width:30px;height:30px;color:#B1BDFF}
 .est{margin-left:auto;font-size:19px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#B1BDFF;padding:6px 14px;border:1.5px solid rgba(177,189,255,.45);border-radius:999px}
-.bar{margin-top:16px;height:44px;border-radius:12px;border:1.5px dashed rgba(177,189,255,.45);display:flex;align-items:center;padding:0 16px;font-size:20px;font-weight:500;color:#8A9CFF}
+.bar{margin-top:12px;height:42px;border-radius:12px;border:1.5px dashed rgba(177,189,255,.45);display:flex;align-items:center;padding:0 16px;font-size:20px;font-weight:500;color:#8A9CFF}
 .bar i{display:block;height:100%;border-radius:10px}
 .circ{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
 .circ span{padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.12);font-weight:500;font-size:21px;color:#ECEFFF}
-.note{margin-top:24px;font-size:21px;line-height:1.4;color:#B1BDFF;font-weight:500}
-.cap{position:absolute;left:84px;bottom:40px;font-size:20px;color:#8A9CFF;font-weight:500}
+.note{margin-top:18px;font-size:21px;line-height:1.4;color:#B1BDFF;font-weight:500}
+.cap{position:absolute;left:84px;bottom:40px;font-size:21px;color:#D8DEFF;font-weight:500}
 .logo{height:36px;top:62px}
 </style></head><body><div class="stage dark">
 <img class="logo" src="3dlook-logo-white.svg">
@@ -35,10 +35,11 @@ svg.ov{position:absolute;inset:0;width:1774px;height:1158px}
 <div class="dglass panel">
  <div class="eyebrow">In every entry</div>
  <div class="h">What the weight change is made of</div>
- <div class="field"><div class="top"><i data-i="activity"></i>Lean mass<span class="est">Estimate</span></div><div class="bar">Recorded at each scan</div></div>
+ <div class="field"><div class="top"><i data-i="scale"></i>Weight<span class="est">Self-reported</span></div><div class="bar">Optional, entered with the capture</div></div>
+ <div class="field"><div class="top"><i data-i="chart-pie"></i>Lean mass<span class="est">Estimate</span></div><div class="bar">Recorded at each scan</div></div>
  <div class="field"><div class="top"><i data-i="layers-3"></i>Fat mass<span class="est">Estimate</span></div><div class="bar">Recorded at each scan</div></div>
- <div class="field"><div class="top"><i data-i="ruler"></i>Circumferences</div><div class="circ"><span>Waist</span><span>Hips</span><span>Thighs</span><span>Upper arms</span></div></div>
+ <div class="field"><div class="top"><i data-i="ruler"></i>Circumferences</div><div class="circ"><span>Waist</span><span>Hips</span><span>Thigh</span><span>Upper arm</span></div></div>
  <div class="note">Lean mass includes organs, bone and fluids as well as muscle.</div>
 </div>
-<div class="cap">Illustrative AI-generated figure, not a scan. No values shown.</div>
+<div class="cap">Illustrative figure, not a scan. No values shown.</div>
 </div></body></html>

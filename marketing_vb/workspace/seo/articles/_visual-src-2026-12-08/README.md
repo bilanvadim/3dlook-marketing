@@ -37,3 +37,24 @@ WebP export: PIL `save(..., 'WEBP', quality=88, method=6)` into each article's `
 - No compliance claims, no accuracy figures. Values on the two "filled" records (GLP-1 entries,
   telehealth fragmented vs structured) are labelled "Illustrative example"; body composition
   is labelled estimate, BMI calculated.
+
+## Round 2, 2026-12-10 (Asel's review of all three sets)
+
+Decisions per item are in each article's `illustrations.md`. What changed in this folder:
+
+- `build.py` reads an optional `<meta name="size" content="WxH">` (og 1200×630, mobile journey 1080×1920).
+- Fitness: `warp_waist.py` → `assets/fit-checkin.png` (check-in waist ~13% narrower than baseline,
+  torso-only row warp, arms untouched); `gen_fitcover.py` reads ring ends from the masks;
+  `gen_fitcover_og.py` + `fit-cover-og.tpl.html` (social version); `fit-journey.html` rebuilt (example
+  label, no sequence, white Pro card with tag, larger type, no footer); `fit-journey-mobile.html` (vertical).
+- Telehealth: `assets/front-clean.jpg`, `side-clean.jpg` = the product capture photos with the pose
+  skeleton and green tint removed (Seedream edit, `seedream/prompts/front-clean.txt`, `side-clean.txt`);
+  `assets/chat-selfie.jpg` = Seedream mirror selfie (`chat-selfie.txt`, then `chat-selfie-nologo.txt`;
+  the faint phone logo left after the edit was filled locally). `chat-photo.jpg`, `front-crop.png`,
+  `side-crop.png` are no longer used. Scan ID icon: `hash` instead of `fingerprint`.
+- GLP-1: `make_silhouette.py` → `assets/glp-silhouette.png` (flat outline from the alpha mask of
+  `glp-base2.png`) for image 1; cover and entries edited in place.
+- `seedream/gen.py` accepts a local image as a reference (sent as a JPEG data URI). Raw Seedream output
+  goes to `_gen/` (git-ignored).
+- Image text rules checked on every page: no em or en dashes, dates «Mon D · HH:MM» without leading zero
+  or year, «Illustrative example» on every image with values.

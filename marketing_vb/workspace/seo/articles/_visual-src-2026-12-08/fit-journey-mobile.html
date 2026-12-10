@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="size" content="1080x1920"><link rel="stylesheet" href="common.css"><style>
+/* Vertical version of fit-journey for phones (2026-12-10): same content, cards stacked, type sized for a
+   ~345 px wide column (title 56 px -> ~18 px on screen). */
+html,body{width:1080px;height:1920px}
+.stage{width:1080px;height:1920px}
+.head{position:absolute;left:64px;top:150px;right:64px}
+.head .h{font-size:66px;margin-top:16px;line-height:1.06}
+.head p{font-size:36px;margin-top:18px}
+.eyebrow{font-size:27px}
+.logo{height:40px;top:64px;left:64px;right:auto}
+.cards{position:absolute;left:64px;right:64px;top:462px;display:flex;flex-direction:column;gap:26px}
+.card{display:flex;gap:30px;padding:32px 36px}
+.card .tile{width:92px;height:92px;border-radius:26px;flex:none}
+.card .tile svg{width:46px;height:46px}
+.body{flex:1;position:relative;display:flex;flex-direction:column;align-items:flex-start}
+.step{font-weight:700;font-size:27px;letter-spacing:.1em;color:var(--blue);text-transform:uppercase}
+.card .t{font-weight:700;font-size:54px;letter-spacing:-.02em;line-height:1.05;margin-top:8px}
+.card .d{font-size:36px;line-height:1.28;margin-top:10px}
+.tagpro{position:absolute;top:-6px;right:0;display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;font-weight:700;font-size:26px;color:var(--blue);background:#EEF1FF;border:1.5px solid rgba(20,61,255,.22)}
+.tagpro svg{width:26px;height:26px}
+.rec{margin-top:18px;display:inline-flex;align-items:center;gap:10px;padding:10px 18px;border-radius:14px;font-weight:700;font-size:27px}
+.rec svg{width:28px;height:28px;flex:none}
+.rec.new{background:var(--blue);color:#fff}
+.rec.new svg{color:#fff}
+.rec.use{background:#fff;color:var(--ink);border:1.5px solid rgba(20,61,255,.18)}
+.rec.use svg{color:var(--blue)}
+</style></head><body><div class="stage light">
+<img class="logo" src="3dlook-logo-black.svg">
+<div class="head"><div class="eyebrow">Member journey · example</div><div class="h">Where a body scan can sit in a fitness app</div><p class="mute">A product team chooses among four placements.</p></div>
+<div class="cards">
+  <div class="glass card"><div class="tile solid"><i data-i="user-round-check"></i></div><div class="body"><div class="step">Onboarding</div><div class="t">Baseline scan</div><div class="d mute">The reference for later scans. It can also come at the first check-in.</div><div class="rec new"><i data-i="scan-line"></i>Creates a scan record</div></div></div>
+  <div class="glass card"><div class="tile solid"><i data-i="calendar-check"></i></div><div class="body"><div class="step">Check-in</div><div class="t">Second scan</div><div class="d mute">The app shows the change between two scans.</div><div class="rec new"><i data-i="scan-line"></i>Creates a scan record</div></div></div>
+  <div class="glass card"><div class="tile"><i data-i="git-compare-arrows"></i></div><div class="body"><div class="step">Coach review</div><div class="t">Two scans compared</div><div class="d mute">The coach checks the change without a visit.</div><div class="rec use"><i data-i="git-compare-arrows"></i>Uses existing records</div></div></div>
+  <div class="glass card"><div class="tile"><i data-i="sparkles"></i></div><div class="body"><span class="tagpro"><i data-i="crown"></i>Pro plan</span><div class="step">Premium tier</div><div class="t">3D progress view</div><div class="d mute">3D Body Progress tracking and 3D Goal Visualization.</div><div class="rec use"><i data-i="sparkles"></i>Uses existing records</div></div></div>
+</div>
+</div></body></html>
