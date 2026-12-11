@@ -1,0 +1,1315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3DLOOK homepage v5</title>
+<meta name="claude:search" content="Interactive HTML prototype of a company homepage for mobile 3D body scanning. A point-cloud 3D model of a woman rotates in the hero, can be dragged, and flows through four product sections on scroll with measurement callouts, tape rings and a wrist and finger zoom. Dark navy and electric blue website mock-up with logo marquee, how-it-works steps, FAQ and demo form.">
+<meta name="description" content="3D body scanning from two smartphone photos. Body measurements, body composition estimates and 3D models for your product, through an API and SDKs.">
+<!--
+  Homepage v5 (2026-12-11): Kristina's Figma (nSO7lnnQqCaTRokR841Ew1, frame 5386:13929 «1440_Home Page») built as HTML/CSS,
+  with the motion agreed on the 2026-12-11 call:
+  - a female point-cloud 3D model (average body) in the hero: idle rotation, drag to rotate, points spread apart under the cursor;
+  - on scroll the same body flows into each product section, settles into pose, then callouts appear
+    (FitXpress: body composition cards · Mobile Tailor: tape rings + girth cards · AI Wrist: zoom to the arm, ring on the wrist ·
+    Finger: zoom to the hand, ring on the finger);
+  - logo strip as a moving divider; Finger section after AI Wrist; «Other measurements» note ends the product list → form;
+  - Process step shows a code-style API response; step 03 shows the client app screen with BMI, body fat, lean mass, BMR.
+  Model: tools/make-hero-v5-mesh.py (MakeHuman base mesh + female-young targets + rig weights, all CC0 1.0), hero-body-v5.json.
+  Every value on the cards describes that one model: girths measured on its mesh, weight from its volume (167 cm, 56.5 kg),
+  body composition illustrative. Navigation, footer columns and link targets follow the architecture approved 2026-10-22.
+  URL parameters (local preview): ?nogl=1 image fallback.
+-->
+<link rel="preload" href="fonts/Satoshi-Medium.otf" as="font" type="font/otf" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{ "@context": "https://schema.org", "@graph": [
+  { "@type": "Organization", "@id": "https://3dlook.ai/#organization", "name": "3DLOOK", "legalName": "3DLOOK Inc.", "alternateName": "3D LOOK",
+    "url": "https://3dlook.ai/", "foundingDate": "2016",
+    "description": "3DLOOK builds mobile measurement technology for businesses. Its body scanning turns two smartphone photos into body measurements, body composition estimates and 3D body models, delivered through an API and SDKs.",
+    "brand": [ { "@type": "Brand", "name": "FitXpress" }, { "@type": "Brand", "name": "Mobile Tailor" }, { "@type": "Brand", "name": "AI Wrist Measurement" } ],
+    "sameAs": [ "https://www.linkedin.com/company/3dlook/", "https://www.facebook.com/3DLOOK.me/", "https://x.com/3dlook_me", "https://www.instagram.com/3dlook.ai/", "https://www.youtube.com/channel/UCPQIzvlU_Ht0b1g1oV7s3gQ" ] },
+  { "@type": "WebSite", "@id": "https://3dlook.ai/#website", "url": "https://3dlook.ai/", "name": "3DLOOK", "publisher": { "@id": "https://3dlook.ai/#organization" } },
+  { "@type": "WebPage", "@id": "https://3dlook.ai/#webpage", "url": "https://3dlook.ai/", "name": "3DLOOK: 3D Body Scanning From Two Smartphone Photos",
+    "isPartOf": { "@id": "https://3dlook.ai/#website" }, "about": { "@id": "https://3dlook.ai/#organization" }, "mainEntity": { "@id": "https://3dlook.ai/#products" } },
+  { "@type": "ItemList", "@id": "https://3dlook.ai/#products", "name": "3DLOOK products", "itemListElement": [
+    { "@type": "ListItem", "position": 1, "item": { "@id": "https://3dlook.ai/fitxpress/#software", "name": "FitXpress", "url": "https://3dlook.ai/fitxpress/" } },
+    { "@type": "ListItem", "position": 2, "item": { "@id": "https://3dlook.ai/mobile-tailor/#software", "name": "Mobile Tailor", "url": "https://3dlook.ai/mobile-tailor/" } },
+    { "@type": "ListItem", "position": 3, "item": { "@id": "https://3dlook.ai/wrist-measurement/#software", "name": "AI Wrist Measurement", "url": "https://3dlook.ai/wrist-measurement/" } } ] },
+  { "@type": "FAQPage", "@id": "https://3dlook.ai/#faq", "isPartOf": { "@id": "https://3dlook.ai/#webpage" }, "mainEntity": [
+    { "@type": "Question", "name": "What does 3DLOOK do?", "acceptedAnswer": { "@type": "Answer", "text": "3DLOOK builds mobile measurement technology for businesses. Its body scanning turns two smartphone photos into body measurements, body composition estimates and 3D body models, delivered through an API and SDKs. FitXpress serves health, fitness and insurance programs, Mobile Tailor serves apparel and uniform companies, and AI Wrist Measurement serves jewelry, watch and wearable brands." } },
+    { "@type": "Question", "name": "Which 3DLOOK product fits my business?", "acceptedAnswer": { "@type": "Answer", "text": "Health programs, insurers, online pharmacies and fitness apps use FitXpress for body measurements, BMI and body composition estimates. Made-to-measure brands, manufacturers and uniform programs use Mobile Tailor for garment measurements. Jewelry, watch and wearable brands use AI Wrist Measurement for wrist sizing." } },
+    { "@type": "Question", "name": "Do all 3DLOOK products use the same scan?", "acceptedAnswer": { "@type": "Answer", "text": "FitXpress and Mobile Tailor use the same body scan: two guided photos, one from the front and one from the side. AI Wrist Measurement has its own flow: two guided photos of the wrist with a standard-size card as a reference, and the result in millimeters is delivered through an API and an SDK." } },
+    { "@type": "Question", "name": "Can the scan run inside our own app?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The 3DLOOK SDKs place the guided capture inside the business's own app or web flow, and the results return through the API. Onboarding, consent wording, loading screens and the results screen follow the business's own design. The photo capture layer stays fixed, because its pose and phone-angle checks protect measurement accuracy." } },
+    { "@type": "Question", "name": "How do I get access and pricing?", "acceptedAnswer": { "@type": "Answer", "text": "FitXpress and Mobile Tailor plans are listed on the pricing page, and Mobile Tailor starts with a 7-day trial. Access to the API and SDKs starts with a demo call, where the team confirms the workflow and the integration route." } } ] }
+] }
+</script>
+<style>
+@font-face{font-family:Satoshi;src:url(fonts/Satoshi-Regular.otf) format("opentype");font-weight:400;font-display:swap}
+@font-face{font-family:Satoshi;src:url(fonts/Satoshi-Medium.otf) format("opentype");font-weight:500;font-display:swap}
+@font-face{font-family:Satoshi;src:url(fonts/Satoshi-Bold.otf) format("opentype");font-weight:700;font-display:swap}
+:root{color-scheme:dark;--blue:#143DFF;--blue-l:#4F6DFF;--navy:#0F1040;--night:#020204;--muted:#BABFDB;--paper:#F9F9F7;--ink:#000;--grey:#666;--line:#34396D;--w:1110px;--gut:max(20px,env(safe-area-inset-left,0px));--r:30px}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.35 Satoshi,"Satoshi",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3,p{margin:0}
+.wrap{width:min(var(--w),100% - 2*var(--gut));margin-inline:auto}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:fixed;left:12px;top:-60px;z-index:99;background:#fff;color:#000;padding:10px 14px;border-radius:6px}.skip:focus{top:12px}
+:focus-visible{outline:2px solid var(--blue-l);outline-offset:3px}
+
+/* buttons, pills */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:11px 26px;border-radius:3px;background:var(--blue);color:#fff;font-weight:500;font-size:17px;text-decoration:none;border:1.5px solid var(--blue);transition:background .2s,border-color .2s,transform .2s}
+.btn:hover{background:#2f55ff;border-color:#2f55ff}
+.btn.ghost{background:transparent;border-color:#fff}.btn.ghost:hover{background:rgba(255,255,255,.08)}
+.btn.dark{background:transparent;border-color:#000;color:#000}
+.pill{display:inline-flex;align-items:center;border:1px solid #CFCFD6;border-radius:99px;padding:5px 16px;font-size:12px;font-weight:500;line-height:1.35}
+.dk .pill{border-color:rgba(255,255,255,.55);color:#fff}
+
+/* header */
+.nav{position:fixed;inset:0 0 auto 0;z-index:60;height:96px;display:flex;align-items:center;transition:background .3s,height .3s,backdrop-filter .3s}
+.nav.solid{height:76px;background:rgba(2,2,10,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.06)}
+.nav .wrap{display:flex;align-items:center;gap:28px;color:#fff}
+.logo{display:inline-flex;color:#fff}.logo svg{width:166px;height:auto}
+.menu{flex:1;display:flex;justify-content:center}
+.menu>ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+.menu li{position:relative}
+.top-i{display:inline-flex;align-items:center;gap:7px;background:none;border:0;padding:10px 12px;font-size:16px;color:#fff;text-decoration:none;border-radius:6px}
+.top-i[aria-expanded]::after{content:"";width:6px;height:6px;border:solid #fff;border-width:0 1.4px 1.4px 0;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.top-i[aria-expanded=true]::after{transform:translateY(1px) rotate(-135deg)}
+.top-i:hover{background:rgba(255,255,255,.07)}
+.mm{position:absolute;left:50%;top:calc(100% + 10px);transform:translate(-50%,6px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s}
+.mm.open{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.mm .box{background:rgba(8,9,30,.96);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:12px;box-shadow:0 30px 60px rgba(0,0,0,.5);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.mm.drop .box{width:300px;display:grid}
+.mm .item{display:block;padding:10px 12px;border-radius:10px;text-decoration:none;font-size:15px}
+.mm .item small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.mm .item:hover,.mm .p-card:hover,.mm .p-head:hover{background:rgba(255,255,255,.06)}
+.mm.mega .box{width:min(760px,90vw)}
+.p-head{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:12px;border-radius:10px;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:8px}
+.p-head b{display:block;font-weight:500}.p-head span{color:var(--muted);font-size:13px}.p-head .go{white-space:nowrap;color:#fff}
+.p-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.p-card{display:block;padding:12px;border-radius:10px;text-decoration:none}
+.p-card b{display:flex;gap:8px;align-items:center;font-weight:500}.p-card b i{width:7px;height:7px;border-radius:50%;background:var(--blue-l)}
+.p-card span{display:block;color:var(--muted);font-size:13px;margin-top:4px}
+.badge{font-size:11px;border:1px solid rgba(255,255,255,.4);border-radius:99px;padding:1px 7px;font-weight:500}
+.p-foot{display:flex;gap:18px;padding:10px 12px 4px;border-top:1px solid rgba(255,255,255,.08);margin-top:8px;font-size:14px}
+.p-foot a{color:var(--muted);text-decoration:none}.p-foot a:hover{color:#fff}
+.ind{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.ind .col-title{padding:10px 12px 6px}.ind .col-title b{display:block;font-weight:500}.ind .col-title a{font-size:13px;color:var(--blue-l);text-decoration:none}
+.nav .btn{min-height:46px;padding:10px 22px;font-size:16px;background:transparent;border-color:#fff;border-radius:4px}
+.nav .btn:hover{background:#fff;color:#000}
+.menu-btn{display:none;background:none;border:1px solid rgba(255,255,255,.5);border-radius:4px;padding:10px 16px;min-height:44px;color:#fff;margin-left:auto}
+.mob{position:fixed;inset:76px 0 0 0;z-index:59;background:rgba(3,4,16,.98);color:#fff;padding:12px var(--gut) 40px;overflow:auto;transform:translateY(-8px);opacity:0;visibility:hidden;transition:.25s}
+.mob.open{opacity:1;visibility:visible;transform:none}
+.mob details{border-bottom:1px solid rgba(255,255,255,.1)}
+.mob summary,.mob .top{display:flex;justify-content:space-between;padding:16px 4px;font-size:18px;cursor:pointer;list-style:none;text-decoration:none}
+.mob summary::-webkit-details-marker{display:none}
+.mob summary::after{content:"+";color:var(--muted)}.mob details[open] summary::after{content:"–"}
+.mob .lnk{display:block;padding:9px 12px;color:#dfe3ff;text-decoration:none;font-size:16px}
+.mob .lnk small{display:block;color:var(--muted);font-size:13px}
+.mob .sub{padding:10px 12px 2px;color:var(--muted);font-size:13px}
+.mob .top{border-bottom:1px solid rgba(255,255,255,.1)}
+.mob .pin{padding-top:24px}.mob .pin .btn{width:100%}
+
+/* story: hero + logos + products, one dark field with the sticky 3D stage */
+.story{position:relative;background:var(--night);color:#fff;border-radius:0 0 40px 40px;isolation:isolate;overflow:clip}
+.glow{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(20,61,255,.55),rgba(20,61,255,.18) 55%,transparent);filter:blur(30px);pointer-events:none;z-index:-1}
+.stage{position:sticky;top:0;height:100vh;height:100svh;margin-bottom:-100vh;margin-bottom:-100svh;z-index:0;overflow:hidden}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab;outline:none}
+.stage canvas.grab{cursor:grabbing}
+.frame{position:absolute;border:1.5px dashed rgba(255,255,255,.26);border-radius:46px;pointer-events:none;opacity:0;transition:opacity .4s}
+.ov{position:absolute;inset:0;pointer-events:none}
+.ov>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.ov line{stroke:rgba(255,255,255,.55);stroke-width:1}
+.ov circle{fill:#fff}
+.card{position:absolute;left:0;top:0;padding:14px 18px;border-radius:16px;background:rgba(15,16,64,.62);border:1px solid rgba(255,255,255,.16);box-shadow:inset 0 0 17px rgba(255,255,255,.14),0 20px 40px rgba(0,0,0,.35);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);color:#fff;font-size:14px;opacity:0;transition:opacity .45s;will-change:transform}
+.card.on{opacity:1}
+.card .row{display:flex;justify-content:space-between;align-items:baseline;gap:22px;padding:4px 0;transition:opacity .3s}
+.card .row b{font-size:19px;font-weight:500}.card .row b small{font-size:9px;margin-left:3px;color:var(--muted)}
+.card.list .row{opacity:.55}.card.list .row.hi{opacity:1}
+.card .lab{color:#fff}
+.card .big{font-size:24px;font-weight:500}
+.card .bar{height:8px;border-radius:5px;background:rgba(255,255,255,.9);margin-top:6px;overflow:hidden}
+.card .bar i{display:block;height:100%;background:linear-gradient(90deg,#1a3cff,#8fb7ff);border-radius:5px;width:0;transition:width 1.1s cubic-bezier(.2,.7,.2,1) .2s}
+.card.on .bar i{width:var(--v)}
+.card .scale{display:flex;justify-content:space-between;color:var(--muted);font-size:9px;margin-top:4px}
+.card .tag{background:#38c8ff;color:var(--navy);font-weight:700;font-size:10px;padding:2px 8px;border-radius:5px}
+.card .ic{width:40px;height:40px;border-radius:11px;background:rgba(255,255,255,.12);display:grid;place-items:center;flex:none}
+.card .ic svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:1.6}
+.card .pt{display:flex;gap:12px;align-items:center;padding:5px 0}
+.card .pt>div{flex:1}
+.card .pt .row{padding:0}
+.card .mini{font-size:11px;color:var(--muted)}
+.note{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-size:13px;color:rgba(186,191,219,.7);white-space:nowrap;opacity:0;transition:opacity .4s;pointer-events:none}
+.hint{position:absolute;font-size:13px;color:rgba(255,255,255,.75);display:flex;gap:8px;align-items:center;opacity:0;transition:opacity .5s;pointer-events:none}
+.hint.on{opacity:1}
+.hint svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6}
+.fb{position:absolute;opacity:0;transition:opacity .4s;pointer-events:none;object-fit:contain}
+.nogl .stage canvas{display:none}
+
+.story-c{position:relative;z-index:1;pointer-events:none}
+.story-c a,.story-c button,.story-c .txt,.story-c .logos{pointer-events:auto}
+
+/* product nav on the right */
+.plist{position:fixed;z-index:40;top:150px;right:max(var(--gut),calc((100vw - var(--w))/2));display:grid;justify-items:end;gap:14px;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+.plist.on{opacity:1;visibility:visible}
+.plist a{display:inline-flex;align-items:center;gap:22px;min-height:45px;padding:10px 20px;border-radius:99px;border:1px solid #1f2350;color:#34396D;text-decoration:none;font-weight:500;font-size:17px;background:rgba(2,2,8,.35);transition:color .3s,background .3s,border-color .3s,box-shadow .3s}
+.plist a i{width:7px;height:7px;border-radius:50%;background:currentColor;transition:background .3s}
+.plist a:hover{color:#8c93c9}
+.plist a.on{color:#fff;background:#161757;border-color:#2a2f7a;box-shadow:inset 0 0 10px rgba(255,255,255,.18)}
+.plist a.on i{background:var(--blue)}
+.plist .other{border:0;background:none;padding:4px 6px;min-height:32px;font-size:14px;font-weight:400;color:#6E74A8}
+.plist .other:hover{color:#fff}
+
+/* hero */
+.hero{min-height:100vh;min-height:100svh;max-height:1000px;display:flex;align-items:center;padding:150px 0 60px}
+.hero .txt{width:min(490px,100%)}
+.hero h1{font-size:clamp(40px,4.6vw,65px);line-height:1.17;font-weight:500;letter-spacing:-.005em}
+.hero .lead{color:var(--muted);font-weight:500;margin-top:32px;max-width:402px}
+.proof{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-top:28px;padding:18px 0;border-block:1px solid #34396D;color:var(--muted);font-weight:500;max-width:440px}
+.proof span{display:inline-flex;align-items:center;gap:10px;white-space:nowrap}
+.proof span+span::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--blue)}
+.cta-row{display:flex;flex-wrap:wrap;gap:30px;margin-top:62px}
+
+/* logos */
+.logos{position:relative;padding:20px 0 0}
+.logos p{color:var(--muted);font-weight:500;margin-bottom:20px}
+.marquee{background:#07082D;height:94px;display:flex;align-items:center;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{display:flex;align-items:center;gap:76px;padding-right:76px;width:max-content;animation:mq 38s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.track img{height:var(--h,26px);width:auto;opacity:.72;flex:none}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* product sections */
+.prod{min-height:112vh;min-height:112svh;display:flex;align-items:center;padding:110px 0}
+.prod .txt{width:min(445px,100%)}
+.chip{display:inline-flex;border:1px solid #fff;border-radius:99px;padding:6px 22px;font-size:16px;font-weight:500;margin-bottom:28px;background:rgba(2,2,8,.4)}
+.prod h2{font-size:35px;line-height:1.15;font-weight:500;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.prod h2 .badge{font-size:12px;padding:3px 10px;color:var(--muted);border-color:var(--line)}
+.prod .desc{margin-top:16px;max-width:422px}
+.checks{list-style:none;margin:28px 0 0;padding:0 0 28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 30px;border-bottom:1px solid #34396D}
+.checks.one{grid-template-columns:1fr;gap:14px}
+.checks li{display:flex;gap:14px;align-items:flex-start;font-size:17px;line-height:1.35}
+.checks li::before{content:"";flex:none;width:21px;height:21px;margin-top:1px;border:1.5px solid #fff;border-radius:50%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.2l3 3 6-6.4' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.inds{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 50px;padding:0;list-style:none}
+.inds a,.inds span{display:inline-flex;padding:9px 16px;border-radius:99px;background:#18181B;font-size:12px;font-weight:500;color:#fff;text-decoration:none;transition:background .2s}
+.inds a:hover{background:#2a2b33}
+.inds a::after{content:" ↗";opacity:.6;margin-left:4px}
+.prod .fb-in{display:none}
+.nogl .prod .fb-in{display:block;max-width:360px;margin-top:40px;border-radius:30px;border:1.5px dashed rgba(255,255,255,.25)}
+.other-note{padding:30px 0 120px}
+.other-note .txt{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;max-width:780px;color:var(--muted);border-top:1px solid #1d2050;padding-top:26px}
+.other-note b{color:#fff;font-weight:500}
+.other-note a{color:#fff;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--blue-l)}
+
+/* section heads */
+.sec{padding:100px 0}
+.head{text-align:center;display:grid;justify-items:center;gap:20px;margin-bottom:60px}
+.head h2{font-size:clamp(34px,3.5vw,50px);line-height:1.2;font-weight:500;max-width:700px}
+.head p{color:var(--grey);max-width:590px}
+.dk .head p{color:var(--muted)}
+
+/* how it works */
+.steps{display:grid;gap:60px}
+.step{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:40px;background:#fff;border-radius:var(--r);min-height:505px;padding:40px 80px 40px 40px;box-shadow:0 30px 80px rgba(20,20,60,.06);overflow:hidden}
+.step .num{position:absolute;right:40px;top:30px;font-size:34px;color:var(--grey)}
+.step h3{font-size:50px;font-weight:500;line-height:1.2}
+.step p{color:var(--grey);margin:14px 0 26px;max-width:360px}
+.step .side{display:inline-flex;border:1px solid #000;border-radius:99px;padding:6px 18px;font-size:12px;font-weight:500}
+.step .pic{position:relative;display:grid;place-items:center;min-height:420px}
+.step .pic::before{content:"";position:absolute;width:min(430px,92%);aspect-ratio:1;border-radius:50%;background:var(--c,#E9ECFF)}
+.step .pic img{position:relative}
+.step.ours{background:#000;color:#fff}
+.step.ours p{color:var(--muted)}.step.ours .num{color:var(--muted)}
+.step.ours .side{background:var(--blue);border-color:var(--blue)}
+.code{position:relative;width:min(470px,100%);background:#0B0D2A;border:1px solid #262a5e;border-radius:16px;box-shadow:0 30px 60px rgba(0,0,0,.5);overflow:hidden;font:13px/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+.code .bar{display:flex;align-items:center;gap:7px;padding:12px 16px;border-bottom:1px solid #1f2352;color:#8a90c4;font-size:12px}
+.code .bar i{width:10px;height:10px;border-radius:50%;background:#2a2f63}
+.code .bar span{margin-left:auto;color:#5fd18a}
+.code pre{margin:0;padding:16px 18px 18px;overflow-x:auto;color:#d7dcff}
+.code .ln{display:block;white-space:pre;transition:opacity .25s,transform .25s}
+.js .code.wait .ln{opacity:0;transform:translateY(4px)}
+.code .k{color:#8FA6FF}.code .s{color:#7fe0b0}.code .n{color:#ffcf7a}.code .p{color:#6c72a8}
+.code small{display:block;padding:0 18px 14px;color:#6c72a8;font:12px Satoshi,system-ui,sans-serif}
+.phone-wrap{position:relative;width:min(400px,100%)}
+.phone-wrap img{width:100%}
+.screen{position:absolute;left:32%;top:25.7%;width:33.3%;height:50.4%;border-radius:9% / 4.3%;background:#F3F4F8;overflow:hidden;font-family:Jost,Satoshi,sans-serif;color:#0a0a0a;container-type:inline-size}
+.screen .in{position:absolute;inset:0;padding:6cqw 6cqw;display:flex;flex-direction:column;gap:3.4cqw;font-size:5cqw}
+.screen .sb{display:flex;justify-content:space-between;font-weight:600;font-size:5cqw;padding:0 3cqw}
+.screen .ttl{display:flex;justify-content:space-between;font-weight:500;font-size:6cqw;padding:2cqw 1cqw 1cqw}
+.screen .tile{background:#fff;border-radius:4cqw;padding:4cqw 5cqw}
+.screen .tile .l{font-weight:500;font-size:5.4cqw}
+.screen .tile .v{font-weight:500;font-size:11cqw;line-height:1.05}
+.screen .tile .v small{font-size:6cqw}
+.screen .two{display:grid;grid-template-columns:1fr 1fr;gap:3.4cqw}
+.screen .ver{font-size:4cqw;background:#E4F7EA;color:#167a3c;border-radius:9cqw;padding:.6cqw 2.6cqw}
+.screen .trk{position:relative;height:2.2cqw;border-radius:2cqw;background:linear-gradient(90deg,#7DB4FF 0 34%,#d9dcea 34%);margin-top:3cqw}
+.screen .trk i{position:absolute;top:50%;width:4.4cqw;height:4.4cqw;border-radius:50%;background:#1f49ff;border:1cqw solid #fff;transform:translate(-50%,-50%);left:var(--x)}
+.screen .sc{display:flex;justify-content:space-between;color:#6b7190;font-size:3.6cqw;margin-top:2cqw}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-radius:var(--r);overflow:hidden;margin-top:60px;box-shadow:0 30px 80px rgba(20,20,60,.06)}
+.split>div{padding:50px 50px 50px 60px;background:#fff}
+.split>div+div{background:#000;color:#fff}
+.split h3{font-size:35px;font-weight:500;margin-bottom:26px}
+.split ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.split li{display:flex;gap:16px;align-items:center}
+.split li::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;background:#000 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.2l3 3 6-6.4' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/15px no-repeat}
+.split>div+div li::before{background-color:var(--blue)}
+.after{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;justify-content:center;background:#fff;border-radius:20px;padding:22px 30px;margin-top:30px;font-size:16px}
+.after b{font-size:23px;font-weight:700}
+.more{display:table;margin:22px auto 0;font-weight:500;color:var(--blue);text-underline-offset:4px}
+
+/* trust */
+.trust{background:#000;color:#fff;border-radius:40px;padding:100px 0 110px}
+.tcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.tcard{display:flex;flex-direction:column;background:#090B20;border-radius:16px;overflow:hidden;text-decoration:none;padding-bottom:40px;transition:transform .3s,background .3s}
+.tcard:hover{transform:translateY(-4px);background:#0d1030}
+.tcard img{width:100%;aspect-ratio:457/290;object-fit:cover}
+.tcard h3{font-size:35px;font-weight:500;line-height:1.15;padding:10px 30px 0}
+.tcard p{color:#A8A8A8;padding:14px 30px 0;flex:1}
+.tcard span{color:var(--blue-l);font-weight:500;padding:20px 30px 0;text-decoration:underline;text-underline-offset:4px}
+.vnote{color:#6c6c76;font-size:13px;text-align:center;margin-top:24px}
+.case{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1fr);gap:60px;align-items:center;margin-top:90px}
+.case .tags{display:grid;justify-items:start;gap:8px;margin-bottom:22px}
+.case .tags span{background:var(--navy);border-radius:99px;padding:5px 14px;font-size:16px}
+.case h3{font-size:clamp(30px,2.8vw,40px);font-weight:500;line-height:1.15}
+.case p{margin:14px 0 36px;max-width:346px}
+.case .rd{display:inline-flex;align-items:center;gap:22px;border:1px solid #fff;border-radius:99px;padding:12px 30px;text-decoration:none;font-weight:500;min-height:46px;transition:background .2s,color .2s}
+.case .rd:hover{background:#fff;color:#000}
+.cover{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:840/445}
+.cover img{width:100%;height:100%;object-fit:cover;filter:brightness(.72)}
+.cover .lock{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:24px;color:#fff;font-weight:700;font-size:clamp(18px,2.2vw,30px);letter-spacing:.04em}
+.cover .lock svg{width:clamp(100px,12vw,170px);height:auto}
+.cover .tg{position:absolute;left:50%;bottom:0;transform:translateX(-50%);background:#E4002B;color:#fff;font-size:13px;padding:5px 24px}
+
+/* content hub */
+.hubbox{background:#fff;border-radius:var(--r);padding:56px 56px 40px;width:min(1210px,100% - 2*var(--gut));margin-inline:auto}
+.posts{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 2*50px)/3);gap:50px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}
+.posts::-webkit-scrollbar{display:none}
+.post{scroll-snap-align:start;display:flex;flex-direction:column;text-decoration:none}
+.post img{width:100%;aspect-ratio:319/169;object-fit:cover;border-radius:14px}
+.post h3{font-size:27px;line-height:1.2;font-weight:500;margin-top:20px}
+.post p{color:var(--grey);margin-top:12px;flex:1}
+.post span{color:var(--blue);font-weight:500;font-size:16px;margin-top:22px}
+.post:hover h3{text-decoration:underline;text-underline-offset:4px}
+.hubnav{display:grid;grid-template-columns:auto 1fr auto;align-items:center;margin-top:40px}
+.arr{display:flex;gap:12px}
+.arr button{width:50px;height:50px;border-radius:50%;border:1px solid #000;background:none;display:grid;place-items:center}
+.arr button:hover{background:#000;color:#fff}
+.arr svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.5}
+.dots{display:flex;justify-content:center;gap:10px}
+.dots button{width:8px;height:8px;border-radius:50%;border:0;background:#cfcfd4;padding:0}
+.dots button.on{background:#000}
+.allp{display:inline-flex;gap:12px;align-items:center;border:1px solid #CFCFD6;border-radius:99px;padding:9px 16px;text-decoration:none;font-size:17px}
+.allp:hover{border-color:#000}
+
+/* about */
+.about{position:relative;border-radius:var(--r);overflow:hidden;color:#fff;background:#020202;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:60px;align-items:center;padding:80px 90px}
+.about>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.about>*{position:relative}
+.about h2{font-size:clamp(34px,3.5vw,50px);font-weight:500;line-height:1.2;margin-top:18px}
+.about .t{color:var(--muted);margin-top:14px;max-width:390px}
+.about .bt{display:flex;gap:30px;align-items:center;margin-top:50px}
+.about .bt a:last-child{text-decoration:none;font-weight:500}
+.about ul{list-style:none;margin:0;padding:0;display:grid}
+.about li{border-top:1.5px solid #fff;padding:24px 0 26px}
+
+/* faq */
+.faq{background:#fff;border-radius:var(--r);display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:40px;padding:60px 70px}
+.faq h3{font-size:40px;font-weight:500;line-height:1.15}
+.faq details{border-bottom:1px solid #d9d9de}
+.faq details:first-child{border-top:1px solid #d9d9de}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-size:20px;font-weight:500;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:22px;height:22px;background:linear-gradient(#000,#000) center/22px 1.5px no-repeat,linear-gradient(#000,#000) center/1.5px 22px no-repeat;transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:#444;padding:0 40px 24px 0}
+.upd{text-align:center;color:var(--grey);font-size:12px;font-weight:500;margin-top:20px}
+
+/* demo + footer */
+.end{position:relative;background:#030720;color:#fff;border-radius:40px 40px 0 0;overflow:clip;isolation:isolate}
+.end .glow{z-index:-1}
+.demo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.86fr);gap:70px;align-items:center;padding:130px 0 120px}
+.demo .l{padding-left:95px}
+.demo h2{font-size:clamp(34px,3.5vw,50px);font-weight:500;line-height:1.2;margin:18px 0 16px}
+.demo .l p{color:var(--muted);max-width:430px}
+.form{background:#0B0D18;border-radius:16px;padding:40px 32px;box-shadow:0 0 140px rgba(20,61,255,.55)}
+.form .r2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.form label{display:block}
+.form input,.form select{width:100%;height:48px;margin-bottom:12px;background:transparent;border:1px solid #353A5A;border-radius:4px;color:#fff;padding:0 16px;font:400 16px Satoshi,system-ui,sans-serif}
+.form input::placeholder{color:#59608B}
+.form select{appearance:none;-webkit-appearance:none;color:#59608B;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 8l5 5 5-5' fill='none' stroke='%2359608B' stroke-width='1.5'/%3E%3C/svg%3E") right 14px center/18px no-repeat}
+.form select.set{color:#fff}
+.form select option{background:#0B0D18;color:#fff}
+.form input:focus,.form select:focus{border-color:var(--blue-l);outline:none}
+.consent{display:flex;gap:14px;align-items:flex-start;font-size:12px;color:var(--muted);margin:14px 0 26px;line-height:1.4}
+.consent input{width:20px;height:20px;margin:0;flex:none;accent-color:var(--blue)}
+.form .btn{width:100%}
+.fmsg{font-size:13px;color:#8fd6a8;margin-top:12px;min-height:18px}
+.badges{display:flex;justify-content:center;gap:20px;padding-bottom:110px}
+.badges div{display:grid;place-items:center;text-align:center;width:212px;min-height:110px;border:1px solid #343A6A;border-radius:14px;padding:14px}
+.badges b{font-size:22px;font-weight:700;letter-spacing:.02em}
+.badges small{color:var(--muted);font-size:12px;line-height:1.35;margin-top:4px}
+footer{padding-bottom:40px}
+.fgrid{display:grid;grid-template-columns:1.15fr .8fr .8fr 1fr;gap:30px}
+.fgrid h3{font-size:16px;font-weight:400;color:var(--muted);margin-bottom:22px}
+.fgrid ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.fgrid a{text-decoration:none}.fgrid a:hover{text-decoration:underline}
+.ready{justify-self:end;text-align:right}
+.soc{display:flex;gap:22px;justify-content:flex-end}
+.soc a{display:grid;place-items:center;width:28px;height:28px}
+.soc svg{width:22px;height:22px;fill:#fff}
+.legal{display:flex;justify-content:space-between;gap:30px;margin-top:90px;font-size:12px;color:var(--muted)}
+.legal p{max-width:510px}
+.legal div{display:flex;gap:28px;flex-wrap:wrap;align-items:flex-start}
+.legal a{text-decoration:none}.legal a:hover{color:#fff}
+
+dialog{border:0;padding:0;background:transparent;max-width:min(520px,94vw);color:#fff}
+dialog::backdrop{background:rgba(2,3,12,.72);backdrop-filter:blur(6px)}
+dialog .form{box-shadow:0 0 120px rgba(20,61,255,.4);position:relative}
+dialog .x{position:absolute;right:10px;top:8px;width:44px;height:44px;border:0;background:none;font-size:26px;color:#fff}
+dialog h2{font-size:28px;font-weight:500;margin-bottom:20px}
+dialog .form .form{padding:0;box-shadow:none;background:none}
+
+/* motion reveal (only for blocks below the first screen; text is in the HTML) */
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+
+@media (max-width:1100px){
+  .menu,.nav .wrap>.btn{display:none}.menu-btn{display:inline-flex}
+  .plist{display:none}
+  .step{grid-template-columns:1fr;padding:40px 30px 50px}.step .pic{min-height:0;order:-1}
+  .demo .l{padding-left:0}
+  .about{padding:60px 40px}
+}
+@media (max-width:900px){
+  .hero{align-items:flex-start;max-height:none;padding:120px 0 0;min-height:calc(100svh + 10px)}
+  .hero .txt{padding-bottom:68svh}
+  .prod{display:block;min-height:0;padding:40px 0 75svh}
+  .prod .txt{background:rgba(2,2,8,.72);border:1px solid rgba(255,255,255,.08);border-radius:24px;padding:28px 22px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);width:100%}
+  .checks{grid-template-columns:1fr}
+  .inds{margin-bottom:30px}
+  .other-note{padding-bottom:80px}
+  .tcards,.case,.about,.faq,.demo,.split{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr 1fr}.ready{justify-self:start;text-align:left}.soc{justify-content:flex-start}
+  .legal{flex-direction:column}
+  .faq{padding:40px 24px}.about{padding:50px 26px}
+  .posts{grid-auto-columns:82%;gap:20px}
+  .hubbox{padding:36px 22px 30px}
+  .hubnav{grid-template-columns:auto 1fr}.allp{grid-column:1/-1;justify-self:start;margin-top:20px}
+  .split>div{padding:36px 26px}
+  .card{font-size:12px;padding:10px 12px}.card .row b{font-size:15px}.card .big{font-size:19px}.card .ic{width:30px;height:30px}
+  .step h3{font-size:38px}
+  .badges{flex-wrap:wrap;padding-bottom:70px}
+  .fgrid>div:first-child,.ready{grid-column:1/-1}
+  .soc{gap:14px}
+  .step{padding-top:64px}.step .num{top:20px;right:24px;font-size:26px}
+  .step .pic img{max-height:340px;width:auto;margin-inline:auto}
+  .phone-wrap{width:min(290px,86%)}.phone-wrap img{max-height:none;width:100%}
+  .code{font-size:11.5px}.code pre{padding:14px}
+  .step .pic::before{width:min(320px,92%)}
+}
+@media (prefers-reduced-motion:reduce){
+  .track{animation:none;flex-wrap:wrap;justify-content:center;width:auto;row-gap:20px}
+  .marquee{height:auto;padding:20px 0}
+  .track img.dup{display:none}
+  *{transition-duration:.01ms!important}
+}
+</style>
+<script>document.documentElement.classList.add('js');if(/[?&]nogl=1/.test(location.search))document.documentElement.classList.add('nogl');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="https://3dlook.ai/" aria-label="3DLOOK home"><svg aria-hidden="true" focusable="false" width="248" height="36" viewBox="0 0 248 36" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M16.9108 9.58289L23.2652 20.2775C23.6 20.8421 24.0759 21.31 24.6462 21.635C25.2166 21.96 25.8617 22.131 26.5181 22.1312H32.311C32.535 22.1304 32.7547 22.0702 32.9478 21.9567C33.1409 21.8433 33.3004 21.6806 33.41 21.4853C33.5197 21.29 33.5756 21.0691 33.5719 20.8452C33.5683 20.6212 33.5053 20.4023 33.3894 20.2106L21.8036 1.18762C21.6912 1.00224 21.5329 0.848966 21.344 0.742588C21.1551 0.636209 20.942 0.580322 20.7252 0.580322C20.5084 0.580322 20.2953 0.636209 20.1064 0.742588C19.9175 0.848966 19.7592 1.00224 19.6468 1.18762L16.9242 5.68827C16.569 6.27522 16.3802 6.9477 16.3778 7.63373C16.3755 8.31975 16.5597 8.99351 16.9108 9.58289Z" fill="currentColor"/><path d="M16.0686 19.3906L13.4975 14.9345C13.3853 14.7462 13.2261 14.5902 13.0355 14.4819C12.8449 14.3735 12.6294 14.3166 12.4102 14.3166C12.191 14.3166 11.9755 14.3735 11.7849 14.4819C11.5943 14.5902 11.4351 14.7462 11.3229 14.9345L0.182719 33.2624C0.0665978 33.4544 0.00358897 33.6737 0.000148835 33.898C-0.0032913 34.1224 0.0529597 34.3436 0.16314 34.539C0.27332 34.7344 0.433469 34.897 0.62718 35.0102C0.820891 35.1233 1.0412 35.183 1.26554 35.183H6.66185C7.31278 35.1824 7.95262 35.0144 8.51993 34.6953C9.08724 34.3761 9.56297 33.9165 9.90142 33.3604L16.0285 23.2585C16.3826 22.677 16.5732 22.0108 16.5803 21.3301C16.5873 20.6493 16.4106 19.9793 16.0686 19.3906Z" fill="currentColor"/><path d="M41.2365 33.2535L38.7902 29.243C38.451 28.6893 37.9755 28.2318 37.4091 27.9143C36.8427 27.5968 36.2044 27.4298 35.555 27.4294H22.2269C21.5758 27.4291 20.9356 27.5967 20.3682 27.916C19.8007 28.2352 19.3251 28.6953 18.9873 29.2519L16.5632 33.2624C16.4471 33.4544 16.3841 33.6737 16.3806 33.8981C16.3772 34.1224 16.4335 34.3436 16.5436 34.539C16.6538 34.7344 16.814 34.897 17.0077 35.0102C17.2014 35.1234 17.4217 35.183 17.646 35.183H40.1582C40.3835 35.1832 40.6048 35.1232 40.7991 35.0093C40.9935 34.8953 41.1539 34.7316 41.2639 34.5349C41.3738 34.3382 41.4292 34.1157 41.4244 33.8905C41.4196 33.6652 41.3547 33.4453 41.2365 33.2535Z" fill="currentColor"/><path d="M98.6361 0.439938C95.4259 0.294369 92.2004 0.309689 88.9826 0.31735H84.6998C83.4586 0.31735 83.2211 0.554861 83.2211 1.78071V34.3959C83.2211 35.323 83.4892 35.6754 84.3167 35.6754C85.6498 35.6754 86.9905 35.6754 88.3313 35.6754C91.848 35.6754 95.3723 35.6754 98.8889 35.5375C104.896 35.231 110.496 30.1054 111.209 24.1141C111.584 20.4331 111.646 16.7269 111.393 13.0355C111.116 9.76033 109.679 6.69157 107.34 4.38222C105.001 2.07287 101.915 0.674804 98.6361 0.439938ZM103.877 21.6011C103.889 23.383 103.216 25.1014 101.997 26.4007C100.777 27.7 99.105 28.4805 97.326 28.5808C95.7477 28.6727 94.1464 28.6497 92.5222 28.6268C91.756 28.6268 91.0512 28.6268 90.308 28.6268V7.43493H92.2847C92.8287 7.43493 93.3726 7.43493 93.9166 7.43493C95.1945 7.39268 96.4738 7.4285 97.7474 7.54219C99.4311 7.73043 100.987 8.53197 102.117 9.79388C103.248 11.0558 103.874 12.6897 103.877 14.3839C103.917 16.7948 103.917 19.2005 103.877 21.6011Z" fill="currentColor"/><path d="M197.071 0.378584C193.282 0.365503 189.588 1.57146 186.536 3.81838C183.484 6.06531 181.235 9.2341 180.122 12.8568C179.009 16.4796 179.09 20.3643 180.354 23.9373C181.618 27.5103 183.997 30.5822 187.14 32.6995C190.284 34.8167 194.025 35.8671 197.811 35.6954C201.597 35.5238 205.227 34.1392 208.166 31.7462C211.105 29.3532 213.196 26.0786 214.132 22.4059C215.067 18.7332 214.796 14.8571 213.36 11.3499C212.04 8.11126 209.786 5.33857 206.886 3.3848C203.985 1.43103 200.569 0.384553 197.071 0.378584ZM207.614 18.0001C207.615 20.2712 206.885 22.4824 205.534 24.3073C204.182 26.1322 202.279 27.4741 200.106 28.1348C197.933 28.7955 195.605 28.7401 193.467 27.9767C191.328 27.2134 189.491 25.7825 188.227 23.8953C186.964 22.0082 186.34 19.7648 186.45 17.4963C186.559 15.2279 187.394 13.0546 188.833 11.2973C190.271 9.53996 192.237 8.2918 194.439 7.73704C196.641 7.18228 198.964 7.35032 201.063 8.21635C203 9.01734 204.655 10.3742 205.821 12.1155C206.987 13.8568 207.611 15.9046 207.614 18.0001Z" fill="currentColor"/><path d="M157.485 0.378584C153.989 0.380111 150.572 1.41875 147.666 3.36305C144.761 5.30735 142.498 8.06989 141.163 11.301C139.828 14.5322 139.482 18.0866 140.169 21.5145C140.855 24.9424 142.543 28.0897 145.019 30.5579C147.494 33.0262 150.647 34.7045 154.077 35.3803C157.507 36.0562 161.06 35.6993 164.287 34.3548C167.514 33.0104 170.27 30.7387 172.205 27.8274C174.141 24.9161 175.169 21.4961 175.16 18.0002C175.16 15.6815 174.702 13.3857 173.813 11.2443C172.924 9.10281 171.622 7.15784 169.98 5.52083C168.338 3.88381 166.389 2.58693 164.245 1.70452C162.1 0.822116 159.803 0.371527 157.485 0.378584ZM165.039 25.5085C163.314 27.2519 161.039 28.3437 158.6 28.598C156.161 28.8524 153.71 28.2536 151.662 26.9035C149.615 25.5535 148.1 23.5357 147.373 21.1937C146.646 18.8516 146.754 16.3302 147.677 14.0585C148.601 11.7869 150.283 9.90552 152.438 8.73472C154.592 7.56392 157.086 7.17607 159.494 7.6372C161.903 8.09834 164.077 9.37995 165.647 11.2638C167.216 13.1477 168.085 15.5174 168.104 17.9695C168.118 20.7818 167.015 23.4848 165.039 25.4855V25.5085Z" fill="currentColor"/><path d="M246.91 34.3116L238.022 22.0531L233.594 15.9238C233.77 15.694 233.908 15.5025 234.061 15.3262C238.306 10.5608 242.54 5.79272 246.764 1.02213C246.919 0.796978 247.042 0.552195 247.132 0.29428C246.87 0.155492 246.588 0.0573245 246.297 0.0031406H239.915C239.574 -0.0155483 239.234 0.0493839 238.924 0.192274C238.614 0.335164 238.344 0.551676 238.137 0.822929C237.532 1.58908 236.873 2.23265 236.245 2.93752L226.499 13.8935V12.7979V1.42819C226.499 0.301941 226.27 0.0797578 225.182 0.0797578H220.585C219.642 0.0797578 219.405 0.317266 219.405 1.22899V34.2426C219.405 35.1237 219.688 35.4072 220.592 35.4072H225.005C226.231 35.4072 226.476 35.1543 226.476 33.9285V18.4675C226.821 18.8889 227.028 19.1417 227.243 19.4175C230.859 24.3464 234.452 29.2932 238.022 34.2579C238.262 34.6309 238.598 34.9328 238.994 35.1322C239.39 35.3316 239.832 35.4213 240.275 35.3918H246.343C246.634 35.3463 246.917 35.2612 247.186 35.139C247.136 34.8508 247.043 34.5718 246.91 34.3116Z" fill="currentColor"/><path d="M74.2342 18.4369C73.3807 18.0085 72.4973 17.6423 71.591 17.3413C72.5298 17.1665 73.4226 16.8001 74.2135 16.2649C75.0044 15.7297 75.6765 15.0372 76.1879 14.2307C76.8148 13.1574 77.2093 11.9645 77.346 10.7292C77.4828 9.49378 77.3586 8.24347 76.9816 7.0591C76.6047 5.87474 75.9833 4.7827 75.1576 3.85365C74.332 2.9246 73.3205 2.17922 72.1886 1.66575C70.199 0.793525 68.0554 0.327295 65.8833 0.294405C63.7112 0.261514 61.5544 0.662624 59.5394 1.47421C58.253 1.94565 57.0852 2.69254 56.1178 3.66262C55.1504 4.63269 54.4067 5.80249 53.9388 7.09013C53.5174 8.17807 53.7396 8.57647 54.8582 8.81398C56.7276 9.21238 58.5893 9.58013 60.4817 9.9862C60.7546 10.0786 61.0524 10.0645 61.3153 9.94652C61.5782 9.82858 61.7867 9.61559 61.8991 9.35029C62.3078 8.48635 62.999 7.78769 63.8585 7.36978C64.718 6.95186 65.6944 6.8397 66.6263 7.05182C67.4965 7.1228 68.3143 7.49672 68.9373 8.10849C69.5602 8.72025 69.9489 9.53112 70.0357 10.3999C70.12 12.3996 69.101 13.7404 66.9711 14.1158C65.7188 14.2844 64.4574 14.3765 63.1939 14.3916C62.3895 14.4376 62.106 14.6904 62.106 15.5025V19.3333C62.106 20.3906 62.3358 20.5668 63.4161 20.6281C64.9074 20.6511 66.395 20.7816 67.8675 21.0188C68.6614 21.1291 69.3848 21.5338 69.8943 22.1525C70.4038 22.7713 70.6621 23.559 70.618 24.3593C70.6716 26.5275 69.7369 28.1058 68.013 28.6651C66.6267 29.1019 65.1396 29.1019 63.7532 28.6651C63.1559 28.4578 62.6175 28.1092 62.1839 27.6489C61.7504 27.1887 61.4345 26.6305 61.2632 26.0218C61.2249 25.8695 61.1544 25.7272 61.0567 25.6043C60.9589 25.4815 60.836 25.3809 60.6963 25.3093C60.5535 25.2428 60.3979 25.2084 60.2404 25.2084C60.0829 25.2084 59.9273 25.2428 59.7845 25.3093C57.9611 25.7767 56.107 26.1674 54.2759 26.6041C53.5097 26.7956 53.2799 27.1864 53.5097 27.9372C53.8475 29.225 54.4506 30.4279 55.2805 31.4689C56.1104 32.5099 57.1487 33.3659 58.3288 33.9822C60.2651 34.9819 62.3854 35.5751 64.5594 35.7253C66.7333 35.8755 68.915 35.5795 70.9704 34.8556C75.8968 33.3233 78.3715 29.4235 77.8658 24.3133C77.7939 23.1098 77.4245 21.943 76.7907 20.9174C76.1569 19.8918 75.2785 19.0395 74.2342 18.4369Z" fill="currentColor"/><path d="M137.319 30.2586C136.937 29.7264 136.427 29.2984 135.837 29.0134C135.247 28.7284 134.595 28.5954 133.941 28.6267C130.684 28.6267 127.428 28.6267 124.034 28.6267V1.61971C124.034 0.593059 123.804 0.355553 122.793 0.355553H118.541C117.123 0.355553 116.955 0.516443 116.955 1.93383V34.6333C116.944 34.7739 116.964 34.9151 117.013 35.0473C117.062 35.1795 117.139 35.2996 117.238 35.3995C117.344 35.502 117.471 35.5793 117.61 35.6258C117.749 35.6722 117.897 35.6865 118.043 35.6676H140.491C140.613 35.6721 140.735 35.6497 140.847 35.602C140.96 35.5544 141.061 35.4826 141.142 35.3918C141.219 35.2309 141.066 34.9091 140.92 34.7252C139.733 33.2542 138.499 31.7909 137.319 30.2586Z" fill="currentColor"/></svg></a>
+    <nav class="menu" aria-label="Main">
+      <ul>
+        <li><button class="top-i" type="button" aria-expanded="false" aria-controls="mm-products">Products</button>
+          <div class="mm mega" id="mm-products"><div class="box">
+            <a class="p-head" href="https://3dlook.ai/technology/"><div><b>How 3DLOOK body scanning works</b><span>How two smartphone photos become body measurements and a 3D body model</span></div><span class="go">Technology →</span></a>
+            <div class="p-grid">
+              <a class="p-card" href="https://3dlook.ai/fitxpress/"><b><i></i>FitXpress</b><span>Mobile body scanning for health, fitness and insurance</span></a>
+              <a class="p-card" href="https://3dlook.ai/mobile-tailor/"><b><i></i>Mobile Tailor</b><span>Mobile body measurements for apparel and uniforms</span></a>
+              <a class="p-card" href="https://3dlook.ai/wrist-measurement/"><b><i></i>AI Wrist Measurement <span class="badge">New</span></b><span>Mobile wrist sizing for jewelry, watches and wearables</span></a>
+            </div>
+            <div class="p-foot"><a href="https://3dlook.ai/content-hub/mobile-body-scanning-accuracy/">Accuracy</a><a href="https://3dlook.ai/content-hub/fitxpress-data-privacy-security-regulatory-faq/">Privacy and security</a><a href="#fitxpress">Compare all products</a></div>
+          </div></div></li>
+        <li><button class="top-i" type="button" aria-expanded="false" aria-controls="mm-industries">Industries</button>
+          <div class="mm mega" id="mm-industries"><div class="box ind">
+            <div><div class="col-title"><b>Health and fitness</b><a href="https://3dlook.ai/fitxpress/">FitXpress</a></div>
+              <a class="item" href="https://3dlook.ai/structured-body-data-for-telehealth-digital-health-programs/">Telehealth and digital health</a>
+              <a class="item" href="https://3dlook.ai/fitxpress/for-glp-1-programs/">GLP-1 programs</a>
+              <a class="item" href="https://3dlook.ai/fitxpress/for-bariatric-programs/">Bariatric programs</a>
+              <a class="item" href="https://3dlook.ai/for-bmi-verification/">BMI verification for online pharmacies</a>
+              <a class="item" href="https://3dlook.ai/for-insurance-underwriting/">Life insurance underwriting</a>
+              <a class="item" href="https://3dlook.ai/fitxpress/for-connected-and-digital-fitness/">Fitness apps</a></div>
+            <div><div class="col-title"><b>Apparel and uniforms</b><a href="https://3dlook.ai/mobile-tailor/">Mobile Tailor</a></div>
+              <a class="item" href="https://3dlook.ai/mobile-tailor/for-made-to-measure/">Made-to-measure</a>
+              <a class="item" href="https://3dlook.ai/mobile-tailor/for-on-demand-manufacturing/">On-demand manufacturing</a>
+              <a class="item" href="https://3dlook.ai/mobile-tailor/for-uniforms/">Uniforms and protective equipment</a></div>
+            <div><div class="col-title"><b>Jewelry, watches and wearables</b><a href="https://3dlook.ai/wrist-measurement/">AI Wrist Measurement</a></div>
+              <a class="item" href="https://3dlook.ai/wrist-measurement/">Wrist sizing</a></div>
+          </div></div></li>
+        <li><a class="top-i" href="https://3dlook.ai/pricing/">Pricing</a></li>
+        <li><button class="top-i" type="button" aria-expanded="false" aria-controls="mm-resources">Resources</button>
+          <div class="mm drop" id="mm-resources"><div class="box">
+            <a class="item" href="https://3dlook.ai/content-hub/">Content Hub<small>Guides, comparisons and product updates</small></a>
+            <a class="item" href="https://3dlook.ai/case-studies/">Case studies<small>How clients use 3DLOOK body scanning</small></a>
+            <a class="item" href="https://3dlook.ai/content-hub/category/ebooks/">eBooks<small>Long-form guides on health and retail</small></a>
+          </div></div></li>
+        <li><button class="top-i" type="button" aria-expanded="false" aria-controls="mm-company">Company</button>
+          <div class="mm drop" id="mm-company"><div class="box">
+            <a class="item" href="https://3dlook.ai/about-us/">About us<small>A body-scanning company since 2016</small></a>
+            <a class="item" href="https://3dlook.ai/careers/">Careers<small>Open roles</small></a>
+            <a class="item" href="https://3dlook.ai/partners/">Partners<small>Integration and channel partners</small></a>
+            <a class="item" href="https://3dlook.ai/contact-us/">Contact<small>Sales, support and press</small></a>
+          </div></div></li>
+      </ul>
+    </nav>
+    <a class="btn" href="#demo" data-demo>Book a demo</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mob">Menu</button>
+  </div>
+</header>
+
+<nav class="mob" id="mob" aria-label="Mobile">
+  <details><summary>Products</summary>
+    <a class="lnk" href="https://3dlook.ai/technology/">How 3DLOOK body scanning works</a>
+    <a class="lnk" href="https://3dlook.ai/fitxpress/">FitXpress<small>Mobile body scanning for health, fitness and insurance</small></a>
+    <a class="lnk" href="https://3dlook.ai/mobile-tailor/">Mobile Tailor<small>Mobile body measurements for apparel and uniforms</small></a>
+    <a class="lnk" href="https://3dlook.ai/wrist-measurement/">AI Wrist Measurement<small>Mobile wrist sizing for jewelry, watches and wearables</small></a>
+  </details>
+  <details><summary>Industries</summary>
+    <div class="sub">Health and fitness</div>
+    <a class="lnk" href="https://3dlook.ai/structured-body-data-for-telehealth-digital-health-programs/">Telehealth and digital health</a>
+    <a class="lnk" href="https://3dlook.ai/fitxpress/for-glp-1-programs/">GLP-1 programs</a>
+    <a class="lnk" href="https://3dlook.ai/fitxpress/for-bariatric-programs/">Bariatric programs</a>
+    <a class="lnk" href="https://3dlook.ai/for-bmi-verification/">BMI verification for online pharmacies</a>
+    <a class="lnk" href="https://3dlook.ai/for-insurance-underwriting/">Life insurance underwriting</a>
+    <a class="lnk" href="https://3dlook.ai/fitxpress/for-connected-and-digital-fitness/">Fitness apps</a>
+    <div class="sub">Apparel and uniforms</div>
+    <a class="lnk" href="https://3dlook.ai/mobile-tailor/for-made-to-measure/">Made-to-measure</a>
+    <a class="lnk" href="https://3dlook.ai/mobile-tailor/for-on-demand-manufacturing/">On-demand manufacturing</a>
+    <a class="lnk" href="https://3dlook.ai/mobile-tailor/for-uniforms/">Uniforms and protective equipment</a>
+    <div class="sub">Jewelry, watches and wearables</div>
+    <a class="lnk" href="https://3dlook.ai/wrist-measurement/">Wrist sizing</a>
+  </details>
+  <a class="top" href="https://3dlook.ai/pricing/">Pricing</a>
+  <details><summary>Resources</summary>
+    <a class="lnk" href="https://3dlook.ai/content-hub/">Content Hub</a>
+    <a class="lnk" href="https://3dlook.ai/case-studies/">Case studies</a>
+    <a class="lnk" href="https://3dlook.ai/content-hub/category/ebooks/">eBooks</a>
+  </details>
+  <details><summary>Company</summary>
+    <a class="lnk" href="https://3dlook.ai/about-us/">About us</a>
+    <a class="lnk" href="https://3dlook.ai/careers/">Careers</a>
+    <a class="lnk" href="https://3dlook.ai/partners/">Partners</a>
+    <a class="lnk" href="https://3dlook.ai/contact-us/">Contact</a>
+  </details>
+  <div class="pin"><a class="btn" href="#demo" data-demo>Book a demo</a></div>
+</nav>
+
+<nav class="plist" id="plist" aria-label="Products on this page">
+  <a href="#fitxpress" data-i="1">FitXpress<i></i></a>
+  <a href="#mobile-tailor" data-i="2">Mobile Tailor<i></i></a>
+  <a href="#wrist-measurement" data-i="3">AI Wrist<i></i></a>
+  <a href="#finger" data-i="4">Finger<i></i></a>
+  <a class="other" href="#demo" data-demo data-measure="Other">Other measurements →</a>
+</nav>
+
+<main id="main">
+  <div class="story" id="story">
+    <div class="glow" style="width:1240px;height:1050px;left:calc(50% - 620px);top:-800px"></div>
+    <div class="glow" style="width:1240px;height:1280px;left:-1000px;top:1960px"></div>
+    <div class="glow" style="width:1240px;height:1280px;right:-1050px;top:1080px"></div>
+    <div class="glow" style="width:1240px;height:1280px;right:-1100px;top:3000px"></div>
+    <div class="glow" style="width:1240px;height:1280px;left:-1050px;top:4200px"></div>
+
+    <div class="stage" id="stage" aria-hidden="true">
+      <div class="frame" id="frame"></div>
+      <img class="fb" id="fb-girl" src="a/girl.webp" alt="" width="620" height="1102">
+      <canvas id="gl" tabindex="-1"></canvas>
+      <div class="ov" id="ov"><svg id="wires"></svg></div>
+      <div class="hint" id="hint"><svg viewBox="0 0 24 24"><path d="M4 12h16M4 12l4-4M4 12l4 4M20 12l-4-4M20 12l-4 4"/></svg>Drag to rotate</div>
+      <p class="note" id="note"></p>
+    </div>
+
+    <div class="story-c">
+      <section class="hero" id="hero" aria-labelledby="h1">
+        <div class="wrap">
+          <div class="txt">
+            <h1 id="h1">3D body scanning from two smartphone photos</h1>
+            <p class="lead">Body measurements, body composition estimates and 3D models, delivered into your product.</p>
+            <p class="proof"><span>2 smartphone photos</span><span>API &amp; SDK</span><span>No integration fee</span></p>
+            <div class="cta-row"><a class="btn" href="#demo" data-demo>Book a Demo</a><a class="btn ghost" href="#fitxpress">See products</a></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="logos" aria-label="Clients">
+        <div class="wrap"><p>Trusted by healthcare, digital health &amp; remote-care teams</p></div>
+        <div class="marquee"><div class="track" id="track"></div></div>
+      </section>
+
+      <section class="prod" id="fitxpress" aria-labelledby="h-fx">
+        <div class="wrap"><div class="txt">
+          <span class="chip">Health, fitness &amp; insurance</span>
+          <h2 id="h-fx">FitXpress</h2>
+          <p class="desc">Body measurements, BMI and body composition estimates that remote health programs, insurers and fitness apps can act on.</p>
+          <ul class="checks">
+            <li>80+ body measurements</li><li>Predicted weight (Smart Scales)</li>
+            <li>BMI and BMR</li><li>3D body model</li>
+            <li>Body composition estimates</li><li>Body Progress comparisons</li>
+          </ul>
+          <ul class="inds">
+            <li><a href="https://3dlook.ai/structured-body-data-for-telehealth-digital-health-programs/">Telehealth and digital health</a></li>
+            <li><a href="https://3dlook.ai/for-bmi-verification/">Online pharmacies</a></li>
+            <li><a href="https://3dlook.ai/for-insurance-underwriting/">Life insurance</a></li>
+            <li><a href="https://3dlook.ai/fitxpress/for-connected-and-digital-fitness/">Fitness apps</a></li>
+            <li><a href="https://3dlook.ai/content-hub/clinical-trial-anthropometric-measurement-software-obesity-trials/">Clinical trials</a></li>
+            <li><a href="https://3dlook.ai/content-hub/occupational-health-screening-software/">Occupational health</a></li>
+          </ul>
+          <a class="btn" href="https://3dlook.ai/fitxpress/">Explore FitXpress</a>
+        </div></div>
+      </section>
+
+      <section class="prod" id="mobile-tailor" aria-labelledby="h-mt">
+        <div class="wrap"><div class="txt">
+          <span class="chip">Apparel and uniforms</span>
+          <h2 id="h-mt">Mobile Tailor</h2>
+          <p class="desc">Remote body measurements for made-to-measure brands, on-demand manufacturers and uniform programs.</p>
+          <ul class="checks">
+            <li>80+ body measurements</li><li>Web widget customization</li>
+            <li>3D body model</li><li>Data export CSV</li>
+            <li>3D model export</li><li>SMS/email templates</li>
+            <li>Web widget integration</li><li>API</li>
+          </ul>
+          <ul class="inds">
+            <li><a href="https://3dlook.ai/mobile-tailor/for-made-to-measure/">Made-to-measure</a></li>
+            <li><a href="https://3dlook.ai/mobile-tailor/for-on-demand-manufacturing/">On-demand manufacturing</a></li>
+            <li><a href="https://3dlook.ai/mobile-tailor/for-uniforms/">Uniforms and protective equipment</a></li>
+          </ul>
+          <a class="btn" href="https://3dlook.ai/mobile-tailor/">Explore Mobile Tailor</a>
+        </div></div>
+      </section>
+
+      <section class="prod" id="wrist-measurement" aria-labelledby="h-wm">
+        <div class="wrap"><div class="txt">
+          <span class="chip">Jewelry, watches &amp; wearables</span>
+          <h2 id="h-wm">AI Wrist Measurement</h2>
+          <p class="desc">A wrist measurement in millimeters from two guided smartphone photos, ready for your size charts and fit rules.</p>
+          <ul class="checks one">
+            <li>Wrist circumference in millimeters</li>
+            <li>Processing in under 10 seconds</li>
+            <li>Measurement data for your size charts and fit rules</li>
+            <li>API and SDK delivery</li>
+          </ul>
+          <ul class="inds">
+            <li><span>Fine jewelry and bracelets</span></li><li><span>Watches</span></li>
+            <li><span>Consumer wearables</span></li><li><span>Connected health devices</span></li>
+          </ul>
+          <a class="btn" href="https://3dlook.ai/wrist-measurement/">Explore AI Wrist</a>
+          <img class="fb-in" src="a/wrist.webp" alt="Point-cloud 3D scan of a forearm and hand" width="620" height="902" loading="lazy">
+        </div></div>
+      </section>
+
+      <section class="prod" id="finger" aria-labelledby="h-fi">
+        <div class="wrap"><div class="txt">
+          <span class="chip">Rings &amp; smart rings</span>
+          <h2 id="h-fi">Finger Measurement <span class="badge">In development</span></h2>
+          <p class="desc">Finger circumference in millimeters from smartphone photos, for ring and smart-ring sizing. Tell the team about your sizing workflow.</p>
+          <ul class="checks one">
+            <li>Finger circumference in millimeters</li>
+            <li>A standard-size card on the fingers as the scale reference</li>
+            <li>Measurement data for your ring size charts</li>
+          </ul>
+          <ul class="inds">
+            <li><span>Fine jewelry and rings</span></li><li><span>Smart rings</span></li><li><span>Consumer wearables</span></li>
+          </ul>
+          <a class="btn" href="#demo" data-demo data-measure="Finger">Ask about Finger</a>
+        </div></div>
+      </section>
+
+      <section class="other-note" aria-label="Other measurements">
+        <div class="wrap"><p class="txt"><b>Other measurements?</b> Tell us what you need to measure, and the team will check how 3DLOOK technology can support it. <a href="#demo" data-demo data-measure="Other">Contact the team →</a></p></div>
+      </section>
+    </div>
+  </div>
+
+  <section class="sec" id="how-it-works" aria-labelledby="h-how">
+    <div class="wrap">
+      <div class="head"><span class="pill">How it works</span><h2 id="h-how">How 3D body scanning fits into your product</h2><p>Guided smartphone photos become measurement data for your workflow. Capture requirements and available outputs depend on the selected product.</p></div>
+      <div class="steps">
+        <article class="step rv">
+          <div class="pic" style="--c:#EEF1FD"><img src="a/capture.webp" alt="Three phone screens of the guided capture: height entry, front photo and side photo with a pose outline" width="1100" height="733" loading="lazy"></div>
+          <div><h3>Capture</h3><p>Users follow the selected product’s guided photo capture in your app or website, with the 3DLOOK software development kit (SDK).</p><span class="side">Customer side</span></div>
+          <span class="num">01</span>
+        </article>
+        <article class="step ours rv">
+          <div class="pic" style="--c:#153DFF">
+            <div class="code wait" id="code">
+              <div class="bar"><i></i><i></i><i></i>scan result · JSON<span>200 OK</span></div>
+              <pre id="json"></pre>
+              <small>Example response, shortened. Field names are illustrative.</small>
+            </div>
+          </div>
+          <div><h3>Process</h3><p>3DLOOK processes the photos and returns the selected product’s measurements and outputs through an application programming interface (API).</p><span class="side">3DLOOK side</span></div>
+          <span class="num">02</span>
+        </article>
+        <article class="step rv">
+          <div class="pic" style="--c:#DCE0FF">
+            <div class="phone-wrap">
+              <img src="a/hand-phone.webp" alt="" width="1000" height="1326" loading="lazy">
+              <div class="screen" id="screen" role="img" aria-label="Example client app screen: BMI 20.2, body fat 26 percent, lean mass 92 pounds, BMR 1,297 kcal a day">
+                <div class="in">
+                  <div class="sb"><span>9:41</span><span>●●●</span></div>
+                  <div class="ttl"><span>←&nbsp; Body Composition</span><span>⋮</span></div>
+                  <div class="tile"><div style="display:flex;justify-content:space-between;align-items:center"><span class="l">BMI</span><span class="ver">✓ Verified</span></div>
+                    <div style="display:flex;justify-content:space-between;align-items:baseline"><span class="v" data-n="20.2" data-d="1">20.2</span><span>Normal</span></div>
+                    <div class="trk"><i style="--x:30%"></i></div><div class="sc"><span>Normal</span><span>Overweight</span><span>Obese</span></div></div>
+                  <div class="two"><div class="tile"><div class="l">Body Fat</div><div class="v"><span data-n="26" data-d="0">26</span><small>%</small></div></div>
+                    <div class="tile"><div class="l">Lean mass</div><div class="v"><span data-n="92" data-d="0">92</span><small>lb</small></div></div></div>
+                  <div class="tile"><div class="l">BMR</div><div class="v"><span data-n="1297" data-d="0">1297</span><small>kcal/day</small></div></div>
+                  <div class="tile"><div class="l" style="text-align:center">Fat mass index</div><div class="trk" style="background:linear-gradient(90deg,#c9d6ff 0 20%,#9db5ff 20% 40%,#1f49ff 40% 60%,#9db5ff 60% 80%,#c9d6ff 80%)"><i style="--x:44%"></i></div><div class="sc"><span>Low</span><span>5.3 kg/m² · Healthy</span><span>High</span></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div><h3>Use the results</h3><p>Your backend receives structured results, and your product shows them where the workflow needs them.</p><span class="side">Customer side</span></div>
+          <span class="num">03</span>
+        </article>
+      </div>
+      <div class="split rv">
+        <div><h3>3DLOOK provides</h3><ul><li>Guided capture with relevant quality checks</li><li>Photo processing and measurement generation</li><li>A structured results payload</li><li>Integration documentation and support</li></ul></div>
+        <div><h3>You build</h3><ul><li>The user journey and onboarding</li><li>Consent and privacy messaging</li><li>Where the results appear in your product</li><li>Your own decision rules and workflows</li></ul></div>
+      </div>
+      <p class="after"><b>No integration needed for apparel.</b> Mobile Tailor works through scan links, a website measurement widget and a dashboard.</p>
+      <a class="more" href="https://3dlook.ai/technology/">Read how the body scanning technology works →</a>
+    </div>
+  </section>
+
+  <section class="trust dk" id="validation" aria-labelledby="h-val">
+    <div class="wrap">
+      <div class="head"><span class="pill">Validation and trust</span><h2 id="h-val">Know what the data means. See how it is evaluated.</h2><p>Review the evidence for the measurements you need and the workflow you plan to support.</p></div>
+      <div class="tcards">
+        <a class="tcard rv" href="https://3dlook.ai/content-hub/mobile-body-scanning-accuracy/"><img src="a/val-body.webp" alt="" width="457" height="365" loading="lazy"><h3>Body-scanning validation</h3><p>Understand reference methods, measurement error and scan-to-scan repeatability for body measurements and derived outputs.</p><span>Read the accuracy framework →</span></a>
+        <a class="tcard rv" href="https://3dlook.ai/wrist-measurement/"><img src="a/val-wrist.webp" alt="" width="456" height="365" loading="lazy"><h3>Dedicated wrist validation</h3><p>Review wrist-measurement accuracy against expert reference measurements and consistency across repeated scans in lab validation.</p><span>Explore wrist validation →</span></a>
+        <a class="tcard rv" href="https://3dlook.ai/content-hub/fitxpress-data-privacy-security-regulatory-faq/"><img src="a/val-privacy.webp" alt="" width="457" height="365" loading="lazy"><h3>Data, privacy and security</h3><p>Review data retention, security controls and documentation for enterprise deployments. Requirements depend on your workflow and agreement.</p><span>Read the privacy and security FAQ →</span></a>
+      </div>
+      <p class="vnote">Validation results depend on the measurement, reference method and capture conditions.</p>
+      <div class="case rv">
+        <div>
+          <div class="tags"><span>Customer application</span><span>Apparel and protective equipment</span></div>
+          <h3>Remote body measurements for body-armor fitting</h3>
+          <p>See how Safariland uses 3DLOOK technology in its fitting workflow.</p>
+          <a class="rd" href="https://3dlook.ai/content-hub/safarilands-aipowered-body-armor-fitting/">Read the case study <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+        </div>
+        <div class="cover"><img src="a/case-2.webp" alt="A man in a fitted protective vest sitting in a locker room" width="1100" height="582" loading="lazy"><div class="lock"><span>SAFARILAND</span><span>×</span><svg aria-hidden="true" focusable="false" width="248" height="36" viewBox="0 0 248 36" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M16.9108 9.58289L23.2652 20.2775C23.6 20.8421 24.0759 21.31 24.6462 21.635C25.2166 21.96 25.8617 22.131 26.5181 22.1312H32.311C32.535 22.1304 32.7547 22.0702 32.9478 21.9567C33.1409 21.8433 33.3004 21.6806 33.41 21.4853C33.5197 21.29 33.5756 21.0691 33.5719 20.8452C33.5683 20.6212 33.5053 20.4023 33.3894 20.2106L21.8036 1.18762C21.6912 1.00224 21.5329 0.848966 21.344 0.742588C21.1551 0.636209 20.942 0.580322 20.7252 0.580322C20.5084 0.580322 20.2953 0.636209 20.1064 0.742588C19.9175 0.848966 19.7592 1.00224 19.6468 1.18762L16.9242 5.68827C16.569 6.27522 16.3802 6.9477 16.3778 7.63373C16.3755 8.31975 16.5597 8.99351 16.9108 9.58289Z" fill="currentColor"/><path d="M16.0686 19.3906L13.4975 14.9345C13.3853 14.7462 13.2261 14.5902 13.0355 14.4819C12.8449 14.3735 12.6294 14.3166 12.4102 14.3166C12.191 14.3166 11.9755 14.3735 11.7849 14.4819C11.5943 14.5902 11.4351 14.7462 11.3229 14.9345L0.182719 33.2624C0.0665978 33.4544 0.00358897 33.6737 0.000148835 33.898C-0.0032913 34.1224 0.0529597 34.3436 0.16314 34.539C0.27332 34.7344 0.433469 34.897 0.62718 35.0102C0.820891 35.1233 1.0412 35.183 1.26554 35.183H6.66185C7.31278 35.1824 7.95262 35.0144 8.51993 34.6953C9.08724 34.3761 9.56297 33.9165 9.90142 33.3604L16.0285 23.2585C16.3826 22.677 16.5732 22.0108 16.5803 21.3301C16.5873 20.6493 16.4106 19.9793 16.0686 19.3906Z" fill="currentColor"/><path d="M41.2365 33.2535L38.7902 29.243C38.451 28.6893 37.9755 28.2318 37.4091 27.9143C36.8427 27.5968 36.2044 27.4298 35.555 27.4294H22.2269C21.5758 27.4291 20.9356 27.5967 20.3682 27.916C19.8007 28.2352 19.3251 28.6953 18.9873 29.2519L16.5632 33.2624C16.4471 33.4544 16.3841 33.6737 16.3806 33.8981C16.3772 34.1224 16.4335 34.3436 16.5436 34.539C16.6538 34.7344 16.814 34.897 17.0077 35.0102C17.2014 35.1234 17.4217 35.183 17.646 35.183H40.1582C40.3835 35.1832 40.6048 35.1232 40.7991 35.0093C40.9935 34.8953 41.1539 34.7316 41.2639 34.5349C41.3738 34.3382 41.4292 34.1157 41.4244 33.8905C41.4196 33.6652 41.3547 33.4453 41.2365 33.2535Z" fill="currentColor"/><path d="M98.6361 0.439938C95.4259 0.294369 92.2004 0.309689 88.9826 0.31735H84.6998C83.4586 0.31735 83.2211 0.554861 83.2211 1.78071V34.3959C83.2211 35.323 83.4892 35.6754 84.3167 35.6754C85.6498 35.6754 86.9905 35.6754 88.3313 35.6754C91.848 35.6754 95.3723 35.6754 98.8889 35.5375C104.896 35.231 110.496 30.1054 111.209 24.1141C111.584 20.4331 111.646 16.7269 111.393 13.0355C111.116 9.76033 109.679 6.69157 107.34 4.38222C105.001 2.07287 101.915 0.674804 98.6361 0.439938ZM103.877 21.6011C103.889 23.383 103.216 25.1014 101.997 26.4007C100.777 27.7 99.105 28.4805 97.326 28.5808C95.7477 28.6727 94.1464 28.6497 92.5222 28.6268C91.756 28.6268 91.0512 28.6268 90.308 28.6268V7.43493H92.2847C92.8287 7.43493 93.3726 7.43493 93.9166 7.43493C95.1945 7.39268 96.4738 7.4285 97.7474 7.54219C99.4311 7.73043 100.987 8.53197 102.117 9.79388C103.248 11.0558 103.874 12.6897 103.877 14.3839C103.917 16.7948 103.917 19.2005 103.877 21.6011Z" fill="currentColor"/><path d="M197.071 0.378584C193.282 0.365503 189.588 1.57146 186.536 3.81838C183.484 6.06531 181.235 9.2341 180.122 12.8568C179.009 16.4796 179.09 20.3643 180.354 23.9373C181.618 27.5103 183.997 30.5822 187.14 32.6995C190.284 34.8167 194.025 35.8671 197.811 35.6954C201.597 35.5238 205.227 34.1392 208.166 31.7462C211.105 29.3532 213.196 26.0786 214.132 22.4059C215.067 18.7332 214.796 14.8571 213.36 11.3499C212.04 8.11126 209.786 5.33857 206.886 3.3848C203.985 1.43103 200.569 0.384553 197.071 0.378584ZM207.614 18.0001C207.615 20.2712 206.885 22.4824 205.534 24.3073C204.182 26.1322 202.279 27.4741 200.106 28.1348C197.933 28.7955 195.605 28.7401 193.467 27.9767C191.328 27.2134 189.491 25.7825 188.227 23.8953C186.964 22.0082 186.34 19.7648 186.45 17.4963C186.559 15.2279 187.394 13.0546 188.833 11.2973C190.271 9.53996 192.237 8.2918 194.439 7.73704C196.641 7.18228 198.964 7.35032 201.063 8.21635C203 9.01734 204.655 10.3742 205.821 12.1155C206.987 13.8568 207.611 15.9046 207.614 18.0001Z" fill="currentColor"/><path d="M157.485 0.378584C153.989 0.380111 150.572 1.41875 147.666 3.36305C144.761 5.30735 142.498 8.06989 141.163 11.301C139.828 14.5322 139.482 18.0866 140.169 21.5145C140.855 24.9424 142.543 28.0897 145.019 30.5579C147.494 33.0262 150.647 34.7045 154.077 35.3803C157.507 36.0562 161.06 35.6993 164.287 34.3548C167.514 33.0104 170.27 30.7387 172.205 27.8274C174.141 24.9161 175.169 21.4961 175.16 18.0002C175.16 15.6815 174.702 13.3857 173.813 11.2443C172.924 9.10281 171.622 7.15784 169.98 5.52083C168.338 3.88381 166.389 2.58693 164.245 1.70452C162.1 0.822116 159.803 0.371527 157.485 0.378584ZM165.039 25.5085C163.314 27.2519 161.039 28.3437 158.6 28.598C156.161 28.8524 153.71 28.2536 151.662 26.9035C149.615 25.5535 148.1 23.5357 147.373 21.1937C146.646 18.8516 146.754 16.3302 147.677 14.0585C148.601 11.7869 150.283 9.90552 152.438 8.73472C154.592 7.56392 157.086 7.17607 159.494 7.6372C161.903 8.09834 164.077 9.37995 165.647 11.2638C167.216 13.1477 168.085 15.5174 168.104 17.9695C168.118 20.7818 167.015 23.4848 165.039 25.4855V25.5085Z" fill="currentColor"/><path d="M246.91 34.3116L238.022 22.0531L233.594 15.9238C233.77 15.694 233.908 15.5025 234.061 15.3262C238.306 10.5608 242.54 5.79272 246.764 1.02213C246.919 0.796978 247.042 0.552195 247.132 0.29428C246.87 0.155492 246.588 0.0573245 246.297 0.0031406H239.915C239.574 -0.0155483 239.234 0.0493839 238.924 0.192274C238.614 0.335164 238.344 0.551676 238.137 0.822929C237.532 1.58908 236.873 2.23265 236.245 2.93752L226.499 13.8935V12.7979V1.42819C226.499 0.301941 226.27 0.0797578 225.182 0.0797578H220.585C219.642 0.0797578 219.405 0.317266 219.405 1.22899V34.2426C219.405 35.1237 219.688 35.4072 220.592 35.4072H225.005C226.231 35.4072 226.476 35.1543 226.476 33.9285V18.4675C226.821 18.8889 227.028 19.1417 227.243 19.4175C230.859 24.3464 234.452 29.2932 238.022 34.2579C238.262 34.6309 238.598 34.9328 238.994 35.1322C239.39 35.3316 239.832 35.4213 240.275 35.3918H246.343C246.634 35.3463 246.917 35.2612 247.186 35.139C247.136 34.8508 247.043 34.5718 246.91 34.3116Z" fill="currentColor"/><path d="M74.2342 18.4369C73.3807 18.0085 72.4973 17.6423 71.591 17.3413C72.5298 17.1665 73.4226 16.8001 74.2135 16.2649C75.0044 15.7297 75.6765 15.0372 76.1879 14.2307C76.8148 13.1574 77.2093 11.9645 77.346 10.7292C77.4828 9.49378 77.3586 8.24347 76.9816 7.0591C76.6047 5.87474 75.9833 4.7827 75.1576 3.85365C74.332 2.9246 73.3205 2.17922 72.1886 1.66575C70.199 0.793525 68.0554 0.327295 65.8833 0.294405C63.7112 0.261514 61.5544 0.662624 59.5394 1.47421C58.253 1.94565 57.0852 2.69254 56.1178 3.66262C55.1504 4.63269 54.4067 5.80249 53.9388 7.09013C53.5174 8.17807 53.7396 8.57647 54.8582 8.81398C56.7276 9.21238 58.5893 9.58013 60.4817 9.9862C60.7546 10.0786 61.0524 10.0645 61.3153 9.94652C61.5782 9.82858 61.7867 9.61559 61.8991 9.35029C62.3078 8.48635 62.999 7.78769 63.8585 7.36978C64.718 6.95186 65.6944 6.8397 66.6263 7.05182C67.4965 7.1228 68.3143 7.49672 68.9373 8.10849C69.5602 8.72025 69.9489 9.53112 70.0357 10.3999C70.12 12.3996 69.101 13.7404 66.9711 14.1158C65.7188 14.2844 64.4574 14.3765 63.1939 14.3916C62.3895 14.4376 62.106 14.6904 62.106 15.5025V19.3333C62.106 20.3906 62.3358 20.5668 63.4161 20.6281C64.9074 20.6511 66.395 20.7816 67.8675 21.0188C68.6614 21.1291 69.3848 21.5338 69.8943 22.1525C70.4038 22.7713 70.6621 23.559 70.618 24.3593C70.6716 26.5275 69.7369 28.1058 68.013 28.6651C66.6267 29.1019 65.1396 29.1019 63.7532 28.6651C63.1559 28.4578 62.6175 28.1092 62.1839 27.6489C61.7504 27.1887 61.4345 26.6305 61.2632 26.0218C61.2249 25.8695 61.1544 25.7272 61.0567 25.6043C60.9589 25.4815 60.836 25.3809 60.6963 25.3093C60.5535 25.2428 60.3979 25.2084 60.2404 25.2084C60.0829 25.2084 59.9273 25.2428 59.7845 25.3093C57.9611 25.7767 56.107 26.1674 54.2759 26.6041C53.5097 26.7956 53.2799 27.1864 53.5097 27.9372C53.8475 29.225 54.4506 30.4279 55.2805 31.4689C56.1104 32.5099 57.1487 33.3659 58.3288 33.9822C60.2651 34.9819 62.3854 35.5751 64.5594 35.7253C66.7333 35.8755 68.915 35.5795 70.9704 34.8556C75.8968 33.3233 78.3715 29.4235 77.8658 24.3133C77.7939 23.1098 77.4245 21.943 76.7907 20.9174C76.1569 19.8918 75.2785 19.0395 74.2342 18.4369Z" fill="currentColor"/><path d="M137.319 30.2586C136.937 29.7264 136.427 29.2984 135.837 29.0134C135.247 28.7284 134.595 28.5954 133.941 28.6267C130.684 28.6267 127.428 28.6267 124.034 28.6267V1.61971C124.034 0.593059 123.804 0.355553 122.793 0.355553H118.541C117.123 0.355553 116.955 0.516443 116.955 1.93383V34.6333C116.944 34.7739 116.964 34.9151 117.013 35.0473C117.062 35.1795 117.139 35.2996 117.238 35.3995C117.344 35.502 117.471 35.5793 117.61 35.6258C117.749 35.6722 117.897 35.6865 118.043 35.6676H140.491C140.613 35.6721 140.735 35.6497 140.847 35.602C140.96 35.5544 141.061 35.4826 141.142 35.3918C141.219 35.2309 141.066 34.9091 140.92 34.7252C139.733 33.2542 138.499 31.7909 137.319 30.2586Z" fill="currentColor"/></svg></div><span class="tg">CASE STUDY</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-hub">
+    <div class="head"><span class="pill">Content Hub</span><h2 id="h-hub">From the Content Hub</h2></div>
+    <div class="hubbox rv">
+      <div class="posts" id="posts" tabindex="0" aria-label="Latest articles">
+        <a class="post" href="https://3dlook.ai/content-hub/glp-1-muscle-loss-fitness-apps/"><img src="a/post-glp-1-muscle-loss-fitness-apps.webp" alt="" width="640" height="418" loading="lazy"><h3>GLP-1 Muscle Loss: What Fitness Apps Can Track Beyond Scale Weight</h3><p>What a fitness app progress view can show members on GLP-1 treatment.</p><span>Read More ↗</span></a>
+        <a class="post" href="https://3dlook.ai/content-hub/fitxpress-capture-quality-user-experience-faq/"><img src="a/post-fitxpress-capture-quality-user-experience-faq.webp" alt="" width="640" height="418" loading="lazy"><h3>FitXpress User Experience and Capture Quality FAQ</h3><p>How FitXpress controls capture quality and progress tracking, from guided photo capture onward.</p><span>Read More ↗</span></a>
+        <a class="post" href="https://3dlook.ai/content-hub/ai-wrist-measurement-expansion/"><img src="a/post-wrist.webp" alt="" width="640" height="418" loading="lazy"><h3>3DLOOK Expands Its AI Measurement Technology to the Wrist</h3><p>Two guided smartphone photos provide wrist measurements for sizing jewelry, watches and wearables.</p><span>Read More ↗</span></a>
+        <a class="post" href="https://3dlook.ai/content-hub/mobile-body-scanning-software-wellness-apps/"><img src="a/post-mobile-body-scanning-software-wellness-apps.webp" alt="" width="640" height="416" loading="lazy"><h3>Mobile Body Scanning Software for Wellness Apps: What to Look For</h3><p>Eight criteria, five solution types, and the privacy and integration questions to ask.</p><span>Read More ↗</span></a>
+        <a class="post" href="https://3dlook.ai/content-hub/what-is-a-biometric-screening/"><img src="a/post-what-is-a-biometric-screening.webp" alt="" width="640" height="416" loading="lazy"><h3>What Is a Biometric Screening? What It Measures and What a Phone Can Capture</h3><p>BMI, waist, blood pressure, cholesterol and glucose, and which parts a phone can capture.</p><span>Read More ↗</span></a>
+        <a class="post" href="https://3dlook.ai/content-hub/virtual-clothing-try-on/"><img src="a/post-virtual-clothing-try-on.webp" alt="" width="640" height="338" loading="lazy"><h3>Virtual Try-On Clothes in 2026: How It Works and Where Fit Comes From</h3><p>From AR overlays to generative AI, and where size and fit come from.</p><span>Read More ↗</span></a>
+      </div>
+      <div class="hubnav">
+        <div class="arr"><button type="button" id="prev" aria-label="Previous articles"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button type="button" id="next" aria-label="Next articles"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+        <div class="dots" id="dots"></div>
+        <a class="allp" href="https://3dlook.ai/content-hub/">See all articles <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="h-about">
+    <div class="about rv">
+      <img src="a/about-bg.webp" alt="" width="1400" height="787" loading="lazy">
+      <div>
+        <span class="pill" style="border-color:rgba(255,255,255,.6);font-size:16px;font-weight:400;padding:6px 28px">About 3DLOOK</span>
+        <h2 id="h-about">A body-scanning company since 2016</h2>
+        <p class="t">3DLOOK Inc. was founded in 2016 and builds mobile body-scanning technology for businesses.</p>
+        <div class="bt"><a class="btn ghost" href="https://3dlook.ai/about-us/">About us</a><a href="https://3dlook.ai/careers/">Careers →</a></div>
+      </div>
+      <ul>
+        <li>Participant in the IEEE 3D Body Processing working group, which is developing standards for mobile body scanning.</li>
+        <li>Winner, 2019 Retail Digital Transformation Grand Challenge, run by the 3D Retail Coalition with Kalypso and IEEE.</li>
+        <li>Sifted, 2020 Pioneers of the New World.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-faq">
+    <div class="wrap">
+      <div class="head" style="margin-bottom:50px"><h2 id="h-faq">Frequently asked questions</h2></div>
+      <div class="faq rv">
+        <h3>General Questions</h3>
+        <div>
+          <details><summary>What does 3DLOOK do?</summary><p>3DLOOK builds mobile measurement technology for businesses. Its body scanning turns two smartphone photos into body measurements, body composition estimates and 3D body models, delivered through an API and SDKs. FitXpress serves health, fitness and insurance programs, Mobile Tailor serves apparel and uniform companies, and AI Wrist Measurement serves jewelry, watch and wearable brands.</p></details>
+          <details><summary>Which 3DLOOK product fits my business?</summary><p>Health programs, insurers, online pharmacies and fitness apps use FitXpress for body measurements, BMI and body composition estimates. Made-to-measure brands, manufacturers and uniform programs use Mobile Tailor for garment measurements. Jewelry, watch and wearable brands use AI Wrist Measurement for wrist sizing.</p></details>
+          <details><summary>Do all 3DLOOK products use the same scan?</summary><p>FitXpress and Mobile Tailor use the same body scan: two guided photos, one from the front and one from the side. AI Wrist Measurement has its own flow: two guided photos of the wrist with a standard-size card as a reference, and the result in millimeters is delivered through an API and an SDK.</p></details>
+          <details><summary>Can the scan run inside our own app?</summary><p>Yes. The 3DLOOK SDKs place the guided capture inside the business's own app or web flow, and the results return through the API. Onboarding, consent wording, loading screens and the results screen follow the business's own design. The photo capture layer stays fixed, because its pose and phone-angle checks protect measurement accuracy.</p></details>
+          <details><summary>How do I get access and pricing?</summary><p>FitXpress and Mobile Tailor plans are listed on the <a href="https://3dlook.ai/pricing/">pricing page</a>, and Mobile Tailor starts with a 7-day trial. Access to the API and SDKs starts with a demo call, where the team confirms the workflow and the integration route.</p></details>
+        </div>
+      </div>
+      <p class="upd">Last updated: November 2026</p>
+    </div>
+  </section>
+
+  <div class="end dk">
+    <div class="glow" style="width:1100px;height:900px;left:calc(50% - 100px);top:-80px;opacity:.75"></div>
+    <div class="glow" style="width:1500px;height:900px;left:calc(50% - 750px);bottom:-500px"></div>
+    <section class="wrap demo" id="demo" aria-labelledby="h-demo">
+      <div class="l">
+        <span class="pill">Book a demo</span>
+        <h2 id="h-demo">Tell us what you need to measure</h2>
+        <p>Share the workflow and where the data needs to go. The team will show the product that fits and how the integration works.</p>
+      </div>
+      <form class="form" id="form" novalidate>
+        <div class="r2"><label><span class="vh">First name</span><input id="f-first" name="firstname" placeholder="First name" autocomplete="given-name" required></label><label><span class="vh">Last name</span><input id="f-last" name="lastname" placeholder="Last name" autocomplete="family-name" required></label></div>
+        <label><span class="vh">Business email</span><input id="f-email" name="email" type="email" placeholder="Business email" autocomplete="email" required></label>
+        <label><span class="vh">Company</span><input id="f-company" name="company" placeholder="Company" autocomplete="organization" required></label>
+        <label><span class="vh">Job title</span><input id="f-title" name="jobtitle" placeholder="Job title" autocomplete="organization-title"></label>
+        <label><span class="vh">What do you want to measure?</span><select id="f-measure" name="icp_segment" required>
+          <option value="">What do you want to measure?</option>
+          <option value="FX">Body data for health, fitness, research or insurance</option>
+          <option value="MT">Body measurements for apparel or uniforms</option>
+          <option value="WM">Wrist sizing for jewelry, watches or wearables</option>
+          <option value="Finger">Finger sizing for rings or smart rings</option>
+          <option value="Other">Other measurements or not sure yet</option>
+        </select></label>
+        <label class="consent"><input type="checkbox" id="f-consent" required><span>I agree to 3DLOOK processing my details to respond to this request, as described in the <a href="https://3dlook.ai/privacy-policy/">privacy policy</a>.</span></label>
+        <button class="btn" type="submit">Book a Demo</button>
+        <p class="fmsg" id="fmsg" role="status"></p>
+      </form>
+    </section>
+    <div class="wrap badges">
+      <div><b>HIPAA</b><small>Business associate under an executed BAA</small></div>
+      <div><b>GDPR</b><small>Data processor under a DPA</small></div>
+    </div>
+    <footer class="wrap">
+      <div class="fgrid">
+        <div><a class="logo" href="https://3dlook.ai/" aria-label="3DLOOK home"><svg aria-hidden="true" focusable="false" width="248" height="36" viewBox="0 0 248 36" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M16.9108 9.58289L23.2652 20.2775C23.6 20.8421 24.0759 21.31 24.6462 21.635C25.2166 21.96 25.8617 22.131 26.5181 22.1312H32.311C32.535 22.1304 32.7547 22.0702 32.9478 21.9567C33.1409 21.8433 33.3004 21.6806 33.41 21.4853C33.5197 21.29 33.5756 21.0691 33.5719 20.8452C33.5683 20.6212 33.5053 20.4023 33.3894 20.2106L21.8036 1.18762C21.6912 1.00224 21.5329 0.848966 21.344 0.742588C21.1551 0.636209 20.942 0.580322 20.7252 0.580322C20.5084 0.580322 20.2953 0.636209 20.1064 0.742588C19.9175 0.848966 19.7592 1.00224 19.6468 1.18762L16.9242 5.68827C16.569 6.27522 16.3802 6.9477 16.3778 7.63373C16.3755 8.31975 16.5597 8.99351 16.9108 9.58289Z" fill="currentColor"/><path d="M16.0686 19.3906L13.4975 14.9345C13.3853 14.7462 13.2261 14.5902 13.0355 14.4819C12.8449 14.3735 12.6294 14.3166 12.4102 14.3166C12.191 14.3166 11.9755 14.3735 11.7849 14.4819C11.5943 14.5902 11.4351 14.7462 11.3229 14.9345L0.182719 33.2624C0.0665978 33.4544 0.00358897 33.6737 0.000148835 33.898C-0.0032913 34.1224 0.0529597 34.3436 0.16314 34.539C0.27332 34.7344 0.433469 34.897 0.62718 35.0102C0.820891 35.1233 1.0412 35.183 1.26554 35.183H6.66185C7.31278 35.1824 7.95262 35.0144 8.51993 34.6953C9.08724 34.3761 9.56297 33.9165 9.90142 33.3604L16.0285 23.2585C16.3826 22.677 16.5732 22.0108 16.5803 21.3301C16.5873 20.6493 16.4106 19.9793 16.0686 19.3906Z" fill="currentColor"/><path d="M41.2365 33.2535L38.7902 29.243C38.451 28.6893 37.9755 28.2318 37.4091 27.9143C36.8427 27.5968 36.2044 27.4298 35.555 27.4294H22.2269C21.5758 27.4291 20.9356 27.5967 20.3682 27.916C19.8007 28.2352 19.3251 28.6953 18.9873 29.2519L16.5632 33.2624C16.4471 33.4544 16.3841 33.6737 16.3806 33.8981C16.3772 34.1224 16.4335 34.3436 16.5436 34.539C16.6538 34.7344 16.814 34.897 17.0077 35.0102C17.2014 35.1234 17.4217 35.183 17.646 35.183H40.1582C40.3835 35.1832 40.6048 35.1232 40.7991 35.0093C40.9935 34.8953 41.1539 34.7316 41.2639 34.5349C41.3738 34.3382 41.4292 34.1157 41.4244 33.8905C41.4196 33.6652 41.3547 33.4453 41.2365 33.2535Z" fill="currentColor"/><path d="M98.6361 0.439938C95.4259 0.294369 92.2004 0.309689 88.9826 0.31735H84.6998C83.4586 0.31735 83.2211 0.554861 83.2211 1.78071V34.3959C83.2211 35.323 83.4892 35.6754 84.3167 35.6754C85.6498 35.6754 86.9905 35.6754 88.3313 35.6754C91.848 35.6754 95.3723 35.6754 98.8889 35.5375C104.896 35.231 110.496 30.1054 111.209 24.1141C111.584 20.4331 111.646 16.7269 111.393 13.0355C111.116 9.76033 109.679 6.69157 107.34 4.38222C105.001 2.07287 101.915 0.674804 98.6361 0.439938ZM103.877 21.6011C103.889 23.383 103.216 25.1014 101.997 26.4007C100.777 27.7 99.105 28.4805 97.326 28.5808C95.7477 28.6727 94.1464 28.6497 92.5222 28.6268C91.756 28.6268 91.0512 28.6268 90.308 28.6268V7.43493H92.2847C92.8287 7.43493 93.3726 7.43493 93.9166 7.43493C95.1945 7.39268 96.4738 7.4285 97.7474 7.54219C99.4311 7.73043 100.987 8.53197 102.117 9.79388C103.248 11.0558 103.874 12.6897 103.877 14.3839C103.917 16.7948 103.917 19.2005 103.877 21.6011Z" fill="currentColor"/><path d="M197.071 0.378584C193.282 0.365503 189.588 1.57146 186.536 3.81838C183.484 6.06531 181.235 9.2341 180.122 12.8568C179.009 16.4796 179.09 20.3643 180.354 23.9373C181.618 27.5103 183.997 30.5822 187.14 32.6995C190.284 34.8167 194.025 35.8671 197.811 35.6954C201.597 35.5238 205.227 34.1392 208.166 31.7462C211.105 29.3532 213.196 26.0786 214.132 22.4059C215.067 18.7332 214.796 14.8571 213.36 11.3499C212.04 8.11126 209.786 5.33857 206.886 3.3848C203.985 1.43103 200.569 0.384553 197.071 0.378584ZM207.614 18.0001C207.615 20.2712 206.885 22.4824 205.534 24.3073C204.182 26.1322 202.279 27.4741 200.106 28.1348C197.933 28.7955 195.605 28.7401 193.467 27.9767C191.328 27.2134 189.491 25.7825 188.227 23.8953C186.964 22.0082 186.34 19.7648 186.45 17.4963C186.559 15.2279 187.394 13.0546 188.833 11.2973C190.271 9.53996 192.237 8.2918 194.439 7.73704C196.641 7.18228 198.964 7.35032 201.063 8.21635C203 9.01734 204.655 10.3742 205.821 12.1155C206.987 13.8568 207.611 15.9046 207.614 18.0001Z" fill="currentColor"/><path d="M157.485 0.378584C153.989 0.380111 150.572 1.41875 147.666 3.36305C144.761 5.30735 142.498 8.06989 141.163 11.301C139.828 14.5322 139.482 18.0866 140.169 21.5145C140.855 24.9424 142.543 28.0897 145.019 30.5579C147.494 33.0262 150.647 34.7045 154.077 35.3803C157.507 36.0562 161.06 35.6993 164.287 34.3548C167.514 33.0104 170.27 30.7387 172.205 27.8274C174.141 24.9161 175.169 21.4961 175.16 18.0002C175.16 15.6815 174.702 13.3857 173.813 11.2443C172.924 9.10281 171.622 7.15784 169.98 5.52083C168.338 3.88381 166.389 2.58693 164.245 1.70452C162.1 0.822116 159.803 0.371527 157.485 0.378584ZM165.039 25.5085C163.314 27.2519 161.039 28.3437 158.6 28.598C156.161 28.8524 153.71 28.2536 151.662 26.9035C149.615 25.5535 148.1 23.5357 147.373 21.1937C146.646 18.8516 146.754 16.3302 147.677 14.0585C148.601 11.7869 150.283 9.90552 152.438 8.73472C154.592 7.56392 157.086 7.17607 159.494 7.6372C161.903 8.09834 164.077 9.37995 165.647 11.2638C167.216 13.1477 168.085 15.5174 168.104 17.9695C168.118 20.7818 167.015 23.4848 165.039 25.4855V25.5085Z" fill="currentColor"/><path d="M246.91 34.3116L238.022 22.0531L233.594 15.9238C233.77 15.694 233.908 15.5025 234.061 15.3262C238.306 10.5608 242.54 5.79272 246.764 1.02213C246.919 0.796978 247.042 0.552195 247.132 0.29428C246.87 0.155492 246.588 0.0573245 246.297 0.0031406H239.915C239.574 -0.0155483 239.234 0.0493839 238.924 0.192274C238.614 0.335164 238.344 0.551676 238.137 0.822929C237.532 1.58908 236.873 2.23265 236.245 2.93752L226.499 13.8935V12.7979V1.42819C226.499 0.301941 226.27 0.0797578 225.182 0.0797578H220.585C219.642 0.0797578 219.405 0.317266 219.405 1.22899V34.2426C219.405 35.1237 219.688 35.4072 220.592 35.4072H225.005C226.231 35.4072 226.476 35.1543 226.476 33.9285V18.4675C226.821 18.8889 227.028 19.1417 227.243 19.4175C230.859 24.3464 234.452 29.2932 238.022 34.2579C238.262 34.6309 238.598 34.9328 238.994 35.1322C239.39 35.3316 239.832 35.4213 240.275 35.3918H246.343C246.634 35.3463 246.917 35.2612 247.186 35.139C247.136 34.8508 247.043 34.5718 246.91 34.3116Z" fill="currentColor"/><path d="M74.2342 18.4369C73.3807 18.0085 72.4973 17.6423 71.591 17.3413C72.5298 17.1665 73.4226 16.8001 74.2135 16.2649C75.0044 15.7297 75.6765 15.0372 76.1879 14.2307C76.8148 13.1574 77.2093 11.9645 77.346 10.7292C77.4828 9.49378 77.3586 8.24347 76.9816 7.0591C76.6047 5.87474 75.9833 4.7827 75.1576 3.85365C74.332 2.9246 73.3205 2.17922 72.1886 1.66575C70.199 0.793525 68.0554 0.327295 65.8833 0.294405C63.7112 0.261514 61.5544 0.662624 59.5394 1.47421C58.253 1.94565 57.0852 2.69254 56.1178 3.66262C55.1504 4.63269 54.4067 5.80249 53.9388 7.09013C53.5174 8.17807 53.7396 8.57647 54.8582 8.81398C56.7276 9.21238 58.5893 9.58013 60.4817 9.9862C60.7546 10.0786 61.0524 10.0645 61.3153 9.94652C61.5782 9.82858 61.7867 9.61559 61.8991 9.35029C62.3078 8.48635 62.999 7.78769 63.8585 7.36978C64.718 6.95186 65.6944 6.8397 66.6263 7.05182C67.4965 7.1228 68.3143 7.49672 68.9373 8.10849C69.5602 8.72025 69.9489 9.53112 70.0357 10.3999C70.12 12.3996 69.101 13.7404 66.9711 14.1158C65.7188 14.2844 64.4574 14.3765 63.1939 14.3916C62.3895 14.4376 62.106 14.6904 62.106 15.5025V19.3333C62.106 20.3906 62.3358 20.5668 63.4161 20.6281C64.9074 20.6511 66.395 20.7816 67.8675 21.0188C68.6614 21.1291 69.3848 21.5338 69.8943 22.1525C70.4038 22.7713 70.6621 23.559 70.618 24.3593C70.6716 26.5275 69.7369 28.1058 68.013 28.6651C66.6267 29.1019 65.1396 29.1019 63.7532 28.6651C63.1559 28.4578 62.6175 28.1092 62.1839 27.6489C61.7504 27.1887 61.4345 26.6305 61.2632 26.0218C61.2249 25.8695 61.1544 25.7272 61.0567 25.6043C60.9589 25.4815 60.836 25.3809 60.6963 25.3093C60.5535 25.2428 60.3979 25.2084 60.2404 25.2084C60.0829 25.2084 59.9273 25.2428 59.7845 25.3093C57.9611 25.7767 56.107 26.1674 54.2759 26.6041C53.5097 26.7956 53.2799 27.1864 53.5097 27.9372C53.8475 29.225 54.4506 30.4279 55.2805 31.4689C56.1104 32.5099 57.1487 33.3659 58.3288 33.9822C60.2651 34.9819 62.3854 35.5751 64.5594 35.7253C66.7333 35.8755 68.915 35.5795 70.9704 34.8556C75.8968 33.3233 78.3715 29.4235 77.8658 24.3133C77.7939 23.1098 77.4245 21.943 76.7907 20.9174C76.1569 19.8918 75.2785 19.0395 74.2342 18.4369Z" fill="currentColor"/><path d="M137.319 30.2586C136.937 29.7264 136.427 29.2984 135.837 29.0134C135.247 28.7284 134.595 28.5954 133.941 28.6267C130.684 28.6267 127.428 28.6267 124.034 28.6267V1.61971C124.034 0.593059 123.804 0.355553 122.793 0.355553H118.541C117.123 0.355553 116.955 0.516443 116.955 1.93383V34.6333C116.944 34.7739 116.964 34.9151 117.013 35.0473C117.062 35.1795 117.139 35.2996 117.238 35.3995C117.344 35.502 117.471 35.5793 117.61 35.6258C117.749 35.6722 117.897 35.6865 118.043 35.6676H140.491C140.613 35.6721 140.735 35.6497 140.847 35.602C140.96 35.5544 141.061 35.4826 141.142 35.3918C141.219 35.2309 141.066 34.9091 140.92 34.7252C139.733 33.2542 138.499 31.7909 137.319 30.2586Z" fill="currentColor"/></svg></a></div>
+        <div><h3>Products</h3><ul>
+          <li><a href="https://3dlook.ai/fitxpress/">FitXpress</a></li>
+          <li><a href="https://3dlook.ai/mobile-tailor/">Mobile Tailor</a></li>
+          <li><a href="https://3dlook.ai/wrist-measurement/">AI Wrist Measurement</a></li>
+          <li><a href="https://3dlook.ai/technology/">Technology</a></li>
+          <li><a href="https://3dlook.ai/pricing/">Pricing</a></li></ul></div>
+        <div><h3>About 3DLOOK</h3><ul>
+          <li><a href="https://3dlook.ai/about-us/">About us</a></li>
+          <li><a href="https://3dlook.ai/content-hub/">Content Hub</a></li>
+          <li><a href="https://3dlook.ai/case-studies/">Case studies</a></li>
+          <li><a href="https://3dlook.ai/careers/">Careers</a></li>
+          <li><a href="https://3dlook.ai/contact-us/">Contact</a></li></ul></div>
+        <div class="ready"><h3>Ready to get started?</h3>
+          <div class="soc">
+            <a href="https://www.facebook.com/3DLOOK.me/" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z"/></svg></a>
+            <a href="https://www.instagram.com/3dlook.ai/" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM21 8c-.1-1.6-.4-3-1.6-4.1S16.8 2.5 15.2 2.4c-1.6-.1-6.5-.1-8.2 0C5.4 2.5 4 2.8 2.9 4S1.5 6.4 1.4 8c-.1 1.6-.1 6.5 0 8.2.1 1.6.4 3 1.6 4.1s2.5 1.5 4.1 1.6c1.6.1 6.5.1 8.2 0 1.6-.1 3-.4 4.1-1.6s1.5-2.5 1.6-4.1c.1-1.7.1-6.5 0-8.2zm-2.2 10a3 3 0 0 1-1.7 1.7c-1.2.5-4 .4-5.1.4s-4 .1-5.1-.4a3 3 0 0 1-1.7-1.7c-.5-1.2-.4-4-.4-5.1s-.1-4 .4-5.1A3 3 0 0 1 6.9 6c1.2-.5 4-.4 5.1-.4s4-.1 5.1.4a3 3 0 0 1 1.7 1.7c.5 1.2.4 4 .4 5.1s.1 4-.4 5.1z"/></svg></a>
+            <a href="https://x.com/3dlook_me" aria-label="X"><svg viewBox="0 0 24 24"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.2-8.3L1.8 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg></a>
+            <a href="https://www.linkedin.com/company/3dlook/" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M6.9 8.8H3.4V21h3.5zM5.2 3a2 2 0 1 0 0 4.1 2 2 0 0 0 0-4.1zM21 13.6c0-3.3-.7-5.1-3.9-5.1-1.6 0-2.6.7-3 1.4V8.8h-3.4V21h3.5v-6c0-1.6.3-3.1 2.3-3.1s1.9 1.8 1.9 3.2V21H21z"/></svg></a>
+            <a href="https://www.youtube.com/channel/UCPQIzvlU_Ht0b1g1oV7s3gQ" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15V9l5.8 3z"/></svg></a>
+          </div></div>
+      </div>
+      <div class="legal">
+        <p>3DLOOK INC. is a company located outside of the European Union. In order to comply with Art. 27 EU GDPR, GDPR-Rep.eu has been nominated as our representative in the European Union. If you want to make use of your data privacy rights, please visit: Our Public Privacy Dashboard</p>
+        <div><a href="https://3dlook.ai/terms-and-policies/">Legal</a><a href="https://3dlook.ai/privacy-policy/">Privacy Policy</a><a href="https://mtm.3dlook.me/">Mobile Tailor login</a><span>© 2026 3DLOOK Inc.</span></div>
+      </div>
+    </footer>
+  </div>
+</main>
+
+<dialog id="dlg" aria-labelledby="dlg-t"><div class="form"><button class="x" type="button" id="dlg-x" aria-label="Close">×</button><h2 id="dlg-t">Book a demo</h2><div id="dlg-b"></div></div></dialog>
+
+<script>
+{
+  // ---------- UI that needs no 3D ----------
+  const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // logos marquee (two copies for a seamless loop)
+  const LOGOS = [['logo-6', 'Yazen', 26], ['logo-bemap', 'BeMap', 26], ['logo-8', 'Erakulis', 17], ['logo-burlington', 'Burlington Medical', 35], ['logo-healthyr', 'Healthyr', 26], ['logo-knosis', 'Knosis Health', 22], ['logo-warrior', 'Warrior Consultants', 19], ['logo-5', 'UK Meds', 34]];
+  const one = d => LOGOS.map(([f, n, h]) => `<img ${d ? 'class="dup" alt="" aria-hidden="true"' : `alt="${n}"`} src="a/${f}.webp" style="--h:${h}px" loading="lazy">`).join('');
+  $('#track').innerHTML = one(0) + one(1);
+
+  // header: solid on scroll, menus
+  const nav = $('#nav');
+  const onScrollNav = () => nav.classList.toggle('solid', scrollY > 30);
+  addEventListener('scroll', onScrollNav, { passive: true }); onScrollNav();
+  const tops = $$('.top-i[aria-controls]');
+  const closeAll = except => tops.forEach(b => { if (b !== except) { b.setAttribute('aria-expanded', 'false'); $('#' + b.getAttribute('aria-controls')).classList.remove('open'); } });
+  tops.forEach(b => {
+    const mm = $('#' + b.getAttribute('aria-controls')); let t;
+    const open = v => { closeAll(v ? b : null); b.setAttribute('aria-expanded', v); mm.classList.toggle('open', v); };
+    b.addEventListener('click', () => open(b.getAttribute('aria-expanded') !== 'true'));
+    b.parentElement.addEventListener('mouseenter', () => { clearTimeout(t); if (matchMedia('(hover:hover)').matches) open(true); });
+    b.parentElement.addEventListener('mouseleave', () => { t = setTimeout(() => open(false), 250); });
+  });
+  addEventListener('keydown', e => { if (e.key === 'Escape') closeAll(); });
+  document.addEventListener('click', e => { if (!e.target.closest('.menu')) closeAll(); });
+  const mb = $('.menu-btn'), mob = $('#mob');
+  mb.addEventListener('click', () => { const v = mb.getAttribute('aria-expanded') !== 'true'; mb.setAttribute('aria-expanded', v); mob.classList.toggle('open', v); nav.classList.add('solid'); });
+  $$('#mob a').forEach(a => a.addEventListener('click', () => { mb.setAttribute('aria-expanded', 'false'); mob.classList.remove('open'); }));
+
+  // demo form: the page form, and the same form in a dialog for the buttons above it
+  const form = $('#form'), sel = $('#f-measure');
+  const setSel = v => { sel.value = v || ''; sel.classList.toggle('set', !!sel.value); };
+  sel.addEventListener('change', () => setSel(sel.value));
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const bad = $$('[required]', form).find(i => i.type === 'checkbox' ? !i.checked : !i.value.trim());
+    $('#fmsg').textContent = bad ? 'Please fill in the required fields.' : 'Prototype: on the site this goes to the HubSpot form «3DLOOK | Home | Demo» (product answer → icp_segment).';
+    if (bad) bad.focus();
+  });
+  const dlg = $('#dlg'), home = form.parentElement, homeNext = form.nextElementSibling;
+  $$('[data-demo]').forEach(a => a.addEventListener('click', e => {
+    const demo = $('#demo'), r = demo.getBoundingClientRect();
+    setSel(a.dataset.measure ? a.dataset.measure : sel.value);
+    if (r.top < innerHeight && r.bottom > 0) return;       // the form is on screen: just go there
+    e.preventDefault();
+    if (typeof dlg.showModal !== 'function') { demo.scrollIntoView({ behavior: 'smooth' }); return; }
+    $('#dlg-b').append(form); dlg.showModal(); $('#f-first').focus();
+  }));
+  const back = () => home.insertBefore(form, homeNext);
+  $('#dlg-x').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('close', back);
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+
+  // Content Hub carousel
+  const posts = $('#posts'), cards = $$('.post', posts), dots = $('#dots');
+  dots.innerHTML = cards.map((_, i) => `<button type="button" aria-label="Article ${i + 1}"></button>`).join('');
+  const dbs = $$('button', dots);
+  const step = () => cards[1].offsetLeft - cards[0].offsetLeft;
+  const cur = () => Math.round(posts.scrollLeft / step());
+  const go = i => posts.scrollTo({ left: Math.max(0, Math.min(cards.length - 1, i)) * step(), behavior: RM ? 'auto' : 'smooth' });
+  $('#prev').addEventListener('click', () => go(cur() - 1)); $('#next').addEventListener('click', () => go(cur() + 1));
+  dbs.forEach((b, i) => b.addEventListener('click', () => go(i)));
+  posts.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(cur() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur() - 1); } });
+  const mark = () => dbs.forEach((b, i) => b.classList.toggle('on', i === cur()));
+  posts.addEventListener('scroll', mark, { passive: true }); mark();
+
+  // API response (Process step): the same woman as the 3D model and the app screen
+  const JSON_LINES = [
+    ['{'],
+    ['  ', 'k:"status"', ': ', 's:"success"', ','],
+    ['  ', 'k:"measurements_in"', ': {', 'p:  // 80+ in total'],
+    ['    ', 'k:"bust_girth"', ': ', 'n:34.4', ','],
+    ['    ', 'k:"waist_girth"', ': ', 'n:27.0', ','],
+    ['    ', 'k:"hip_girth"', ': ', 'n:37.7', ','],
+    ['    ', 'k:"thigh_girth"', ': ', 'n:22.2', ', …'],
+    ['  },'],
+    ['  ', 'k:"bmi"', ': ', 'n:20.2', ','],
+    ['  ', 'k:"bmr_kcal_day"', ': ', 'n:1297', ','],
+    ['  ', 'k:"body_composition"', ': {', 'p:  // estimates'],
+    ['    ', 'k:"body_fat_pct"', ': ', 'n:26.0', ','],
+    ['    ', 'k:"lean_mass_lb"', ': ', 'n:92.1', ','],
+    ['    ', 'k:"fat_mass_lb"', ': ', 'n:32.4'],
+    ['  },'],
+    ['  ', 'k:"model_3d_url"', ': ', 's:"https://…/model.obj"'],
+    ['}']
+  ];
+  const esc = s => s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  $('#json').innerHTML = JSON_LINES.map(l => '<span class="ln">' + l.map(t => { const m = /^([ksnp]):(.*)$/.exec(t); return m ? `<span class="${m[1]}">${esc(m[2])}</span>` : esc(t); }).join('') + '</span>').join('');
+
+  // reveals and counters for blocks below the first screen
+  const code = $('#code'), lines = $$('.ln', code), nums = $$('#screen [data-n]');
+  const playCode = () => { code.classList.remove('wait'); lines.forEach((l, i) => { l.style.transitionDelay = (i * 70) + 'ms'; }); };
+  const count = () => nums.forEach(n => {
+    const to = +n.dataset.n, d = +n.dataset.d, t0 = performance.now();
+    const tick = t => { const k = Math.min(1, (t - t0) / 1200), e = 1 - (1 - k) ** 3; n.textContent = (to * e).toFixed(d); if (k < 1) requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
+  });
+  if (RM || !('IntersectionObserver' in window)) { $$('.rv').forEach(e => e.classList.add('in')); code.classList.remove('wait'); }
+  else {
+    const io = new IntersectionObserver(es => es.forEach(en => {
+      if (!en.isIntersecting) return;
+      const t = en.target; t.classList.add('in'); io.unobserve(t);
+      if (t.contains(code)) setTimeout(playCode, 350);
+      if (t.contains($('#screen'))) setTimeout(count, 300);
+    }), { threshold: .18 });
+    $$('.rv').forEach(e => { if (e.getBoundingClientRect().top > innerHeight) io.observe(e); else e.classList.add('in'); });
+    if (!code.closest('.rv').classList.contains('in')) {} else playCode();
+  }
+}
+</script>
+
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }</script>
+<script type="module">
+import * as THREE from 'three';
+{
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const root = document.documentElement;
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const stage = $('#stage'), canvas = $('#gl'), ov = $('#ov'), wires = $('#wires'), note = $('#note'), hint = $('#hint'), frame = $('#frame'), fbGirl = $('#fb-girl');
+  const plist = $('#plist'), pl = $$('#plist a[data-i]');
+  const SECS = ['hero', 'fitxpress', 'mobile-tailor', 'wrist-measurement', 'finger'].map(id => document.getElementById(id));
+  const mobile = () => innerWidth < 900;
+  const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+  const smooth = (a, b, x) => { const t = clamp((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
+  const lerp = (a, b, t) => a + (b - a) * t;
+
+  // ---------- data for the callouts: one woman, 167 cm, 56.5 kg (from the model's volume), girths measured on the mesh ----------
+  const G = { bust: 34.4, underbust: 27.5, waist: 27.0, hips: 37.7, thigh: 22.2, neck: 12.0, upper_arm: 11.3, elbow: 9.0, knee: 13.5, ankle: 7.2 };
+  const ICON = {
+    pct: '<svg viewBox="0 0 24 24"><path d="M6 18L18 6"/><circle cx="7.5" cy="7.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/></svg>',
+    lean: '<svg viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M4 9l5-5M15 20l5-5M2.5 11.5l2-2M19.5 14.5l2-2M9 4l2 2M13 18l2 2"/></svg>',
+    fat: '<svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M9 10a3 3 0 0 1 6 0"/><path d="M12 10l1.5-1.5"/></svg>'
+  };
+  const row = (l, v, u, k) => `<div class="row"${k ? ` data-k="${k}"` : ''}><span class="lab">${l}</span><b>${v}<small>${u}</small></b></div>`;
+  const pt = (ic, l, v, u, w) => `<div class="pt"><span class="ic">${ICON[ic]}</span><div>${row(l, v, u)}<div class="bar" style="height:9px"><i style="--v:${w}%"></i></div></div></div>`;
+  const CARDS = [
+    { s: 1, a: 'sternum', side: 'l', dy: 30, html: `<div class="row"><span class="lab">BMI&nbsp; <span class="big">20.2</span></span><span class="tag">Normal</span></div><div class="bar"><i style="--v:34%"></i></div><div class="scale"><span>Normal</span><span>Overweight</span><span>Obese</span></div><div class="row" style="margin-top:12px"><span class="lab">BMR</span><b>1,297<small>kcal/day</small></b></div><div class="bar"><i style="--v:62%"></i></div>`, w: 190 },
+    { s: 1, a: 'navel', side: 'r', dy: -120, html: pt('pct', 'Body-fat %', '26.0', '%', 52) + pt('lean', 'Lean mass', '92.1', 'lb', 74) + pt('fat', 'Fat mass', '32.4', 'lb', 40), w: 250 },
+    { s: 1, a: 'hips', side: 'r', dy: 92, html: row('Bust', G.bust, 'in') + row('Waist', G.waist.toFixed(1), 'in') + row('Hips', G.hips, 'in'), w: 170 },
+    { s: 2, a: 'bust', side: 'l', dy: 70, cls: 'list', html: row('Bust girth', G.bust, 'in', 'bust') + row('Under-bust girth', G.underbust, 'in', 'underbust') + row('Waist girth', G.waist.toFixed(1), 'in', 'waist') + row('Hip girth', G.hips, 'in', 'hips') + row('Thigh girth', G.thigh, 'in', 'thigh'), w: 230 },
+    { s: 2, a: 'upper_arm', side: 'r', dy: -30, cls: 'list', html: row('Neck girth', G.neck.toFixed(1), 'in', 'neck') + row('Upper-arm girth', G.upper_arm, 'in', 'upper_arm') + row('Elbow girth', G.elbow.toFixed(1), 'in', 'elbow') + row('Knee girth', G.knee, 'in', 'knee') + row('Ankle girth', G.ankle, 'in', 'ankle'), w: 230 },
+    { s: 3, a: 'wrist', side: 'l', dy: -40, html: row('Wrist', '152', 'mm') + '<div class="mini">wrist circumference</div>', w: 170 },
+    { s: 4, a: 'finger', side: 'l', dy: -40, html: row('Ring finger', '52.0', 'mm') + '<div class="mini">finger circumference</div>', w: 205 }
+  ];
+  const RING_ORDER = ['bust', 'underbust', 'waist', 'hips', 'thigh', 'neck', 'upper_arm', 'elbow', 'knee', 'ankle'];
+  const NOTES = ['', 'Example scan. Body composition values are estimates.', 'Example scan.', 'Example scan.', 'Example scan. Finger measurement is in development.'];
+
+  // cards and wires in the DOM
+  CARDS.forEach(c => {
+    c.el = Object.assign(document.createElement('div'), { className: 'card ' + (c.cls || ''), innerHTML: c.html });
+    c.el.style.width = c.w + 'px'; ov.append(c.el);
+    c.line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+    c.dot = document.createElementNS('http://www.w3.org/2000/svg', 'circle'); c.dot.setAttribute('r', 3.5);
+    wires.append(c.line, c.dot);
+  });
+  const listRows = $$('.card.list .row');
+
+  // ---------- scroll position → story position s (0 hero, 1 FX, 2 MT, 3 wrist, 4 finger) ----------
+  let centers = [];
+  const measure = () => {
+    const vh = innerHeight;
+    // desktop: a section's middle; mobile: the empty space under its text panel fills the screen
+    centers = SECS.map((el, i) => { const r = el.getBoundingClientRect(), top = r.top + scrollY; return i === 0 ? 0 : mobile() ? top + r.height - vh : top + r.height / 2 - vh / 2; });
+  };
+  const storyPos = y => {
+    if (y <= centers[0]) return 0;
+    for (let i = 0; i < centers.length - 1; i++) if (y < centers[i + 1]) { const f = (y - centers[i]) / (centers[i + 1] - centers[i]); return i + f; }
+    return centers.length - 1 + (y - centers[centers.length - 1]) / innerHeight;
+  };
+
+  // product pills follow the story
+  const storyEl = $('#story');
+  const setPills = s => {
+    const r = storyEl.getBoundingClientRect();
+    plist.classList.toggle('on', r.top < innerHeight * .4 && r.bottom > innerHeight * .55 && s < .55);
+    const k = clamp(Math.round(s), 1, 4);
+    pl.forEach(a => a.classList.toggle('on', +a.dataset.i === k));
+  };
+
+  // ---------- fallback without WebGL: the Figma image ----------
+  const fallback = () => {
+    root.classList.add('nogl');
+    const place = () => {
+      const m = mobile(), W = stage.clientWidth, H = stage.clientHeight, h = m ? H * .55 : H * .84, w = h * 620 / 1102;
+      Object.assign(fbGirl.style, { height: h + 'px', width: w + 'px', left: (m ? W / 2 : W * .64) - w / 2 + 'px', top: (m ? H * .42 : H * .1) + 'px' });
+    };
+    const tick = () => { measure(); const s = storyPos(scrollY); fbGirl.style.opacity = s < 2.6 ? 1 : 0; setPills(s); };
+    place(); tick(); addEventListener('resize', () => { place(); tick(); }); addEventListener('scroll', tick, { passive: true });
+  };
+
+  const ok = (() => { try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) { return false; } })();
+  if (!ok || root.classList.contains('nogl')) { fallback(); }
+  else start().catch(err => { console.warn('3D fallback:', err); fallback(); });
+
+  async function start() {
+    const J = await (await fetch('hero-body-v5.json')).json();
+    const b64 = s => { const b = atob(s), u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; };
+    const q = new Int16Array(b64(J.pos).buffer), REG = b64(J.region), IDX = new Uint16Array(b64(J.idx).buffer);
+    const n = J.count, P = new Float32Array(n * 3);
+    for (let i = 0; i < n * 3; i++) { const k = i % 3; P[i] = J.min[k] + (q[i] + 32768) / 65535 * (J.max[k] - J.min[k]); }
+    const mesh = new THREE.BufferGeometry();
+    mesh.setAttribute('position', new THREE.BufferAttribute(P, 3)); mesh.setIndex(new THREE.BufferAttribute(IDX, 1)); mesh.computeVertexNormals();
+    const N = mesh.attributes.normal.array;
+
+    // anchors and loops; the wrist and finger use the woman's right arm (mirrored), which reads as the Figma arm
+    const V3 = a => new THREE.Vector3(a[0], a[1], a[2]);
+    const mir = a => [-a[0], a[1], a[2]];
+    const A = {}; for (const k in J.anchors) A[k] = V3(J.anchors[k]);
+    A.wrist = V3(mir(J.anchors.wrist)); A.finger = V3(mir(J.anchors.finger));
+    const LOOPS = {}; for (const k in J.loops) LOOPS[k] = J.loops[k].map(p => (k === 'wrist' || k === 'finger') ? V3(mir(p)) : V3(p));
+
+    // ---------- points: a lattice inside each quad of the mesh, denser on the face and hands ----------
+    const target = mobile() ? 60000 : 115000;
+    const DENS = [1, 2.2, 4.2, 1.6, .7];
+    const quads = [], tris = [];
+    for (let t = 0; t < IDX.length / 3; t++) {
+      const a = IDX[t * 3], b = IDX[t * 3 + 1], c = IDX[t * 3 + 2];
+      const t2 = t + 1;
+      if (t2 < IDX.length / 3 && IDX[t2 * 3] === a && IDX[t2 * 3 + 1] === c) { quads.push([a, b, c, IDX[t2 * 3 + 2]]); t++; }
+      else tris.push([a, b, c]);
+    }
+    const vp = i => [P[i * 3], P[i * 3 + 1], P[i * 3 + 2]];
+    const dist = (u, v) => Math.hypot(u[0] - v[0], u[1] - v[1], u[2] - v[2]);
+    let wsum = 0;
+    const qinfo = quads.map(f => { const [a, b, c, d] = f.map(vp), ab = dist(a, b), ad = dist(a, d), bc = dist(b, c), cd = dist(c, d); const area = (ab + cd) / 2 * (ad + bc) / 2, den = DENS[Math.max(REG[f[0]], REG[f[2]])]; wsum += area * den; return { u: (ab + cd) / 2, v: (ad + bc) / 2, den }; });
+    const tinfo = tris.map(f => { const [a, b, c] = f.map(vp); const e1 = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], e2 = [c[0] - a[0], c[1] - a[1], c[2] - a[2]]; const cr = [e1[1] * e2[2] - e1[2] * e2[1], e1[2] * e2[0] - e1[0] * e2[2], e1[0] * e2[1] - e1[1] * e2[0]]; const area = Math.hypot(...cr) / 2, den = DENS[REG[f[0]]]; wsum += area * den; return { area, den }; });
+    const sp = Math.sqrt(wsum / target);
+    let seed = 7; const rnd = () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+    const pos = [], nor = [], ran = [], reg = [];
+    const push = (f, w) => {
+      let x = 0, y = 0, z = 0, nx = 0, ny = 0, nz = 0;
+      f.forEach((vi, k) => { x += P[vi * 3] * w[k]; y += P[vi * 3 + 1] * w[k]; z += P[vi * 3 + 2] * w[k]; nx += N[vi * 3] * w[k]; ny += N[vi * 3 + 1] * w[k]; nz += N[vi * 3 + 2] * w[k]; });
+      const l = Math.hypot(nx, ny, nz) || 1;
+      pos.push(x, y, z); nor.push(nx / l, ny / l, nz / l); ran.push(rnd()); reg.push(REG[f[0]]);
+    };
+    quads.forEach((f, i) => {
+      const { u, v, den } = qinfo[i], s = sp / Math.sqrt(den);
+      const nu = Math.max(1, Math.round(u / s)), nv = Math.max(1, Math.round(v / s));
+      for (let a = 0; a < nu; a++) for (let b = 0; b < nv; b++) {
+        const su = (a + .5 + (rnd() - .5) * .12) / nu, sv = (b + .5 + (rnd() - .5) * .12) / nv;
+        push(f, [(1 - su) * (1 - sv), su * (1 - sv), su * sv, (1 - su) * sv]);
+      }
+    });
+    tris.forEach((f, i) => {
+      const { area, den } = tinfo[i]; let k = area * den / (sp * sp); let m = Math.floor(k) + (rnd() < k % 1 ? 1 : 0);
+      while (m--) { let r1 = Math.sqrt(rnd()), r2 = rnd(); push(f, [1 - r1, r1 * (1 - r2), r1 * r2]); }
+    });
+    const pg = new THREE.BufferGeometry();
+    pg.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+    pg.setAttribute('normal', new THREE.Float32BufferAttribute(nor, 3));
+    pg.setAttribute('aRand', new THREE.Float32BufferAttribute(ran, 1));
+    pg.setAttribute('aReg', new THREE.Float32BufferAttribute(reg, 1));
+
+    // ---------- scene ----------
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, alpha: true, powerPreference: 'high-performance' });
+    let PR = Math.min(devicePixelRatio || 1, mobile() ? 1.75 : 2);
+    renderer.setPixelRatio(PR); renderer.setClearColor(0x000000, 0);
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(26, 1, .01, 30);
+    const body = new THREE.Group(); scene.add(body);
+
+    // depth-only body, a little inside the surface, hides the points on the far side
+    const occ = mesh.clone(); const op = occ.attributes.position.array;
+    for (let i = 0; i < op.length; i++) op[i] -= N[i] * .0035;
+    const occluder = new THREE.Mesh(occ, new THREE.MeshBasicMaterial({ colorWrite: false }));
+    occluder.renderOrder = 0; body.add(occluder);
+
+    const U = {
+      uTime: { value: 0 }, uSize: { value: 1.7 }, uPR: { value: PR }, uAssemble: { value: RM ? 1 : 0 }, uHover: { value: 0 }, uMouse: { value: new THREE.Vector2(9, 9) },
+      uAspect: { value: 1 }, uFade: { value: 1 }, uScan: { value: -1 }, uScanA: { value: 0 }, uRef: { value: 4.4 }, uColor: { value: new THREE.Color('#e6ebff') }, uFocus: { value: 0 }, uFocusP: { value: new THREE.Vector3() }
+    };
+    const pmat = new THREE.ShaderMaterial({
+      uniforms: U, transparent: true, depthWrite: false, depthTest: true, blending: THREE.AdditiveBlending,
+      vertexShader: `
+        uniform float uTime,uSize,uPR,uAssemble,uHover,uAspect,uScan,uScanA,uRef,uFocus,uFade; uniform vec2 uMouse; uniform vec3 uFocusP;
+        attribute float aRand; attribute float aReg; varying float vB; varying float vA;
+        void main(){
+          vec3 p = position;
+          vec3 j = vec3(fract(aRand*13.17)-.5, fract(aRand*7.31)-.5, fract(aRand*3.71)-.5);
+          float t = clamp(uAssemble*1.7 - aRand*.7, 0., 1.); t = t*t*(3.-2.*t);
+          p = mix(p + j*vec3(1.6,.9,1.6) + vec3(0.,.25,0.), p, t);
+          vec4 mv = modelViewMatrix*vec4(p,1.);
+          vec4 cl = projectionMatrix*mv; vec2 nd = cl.xy/cl.w;
+          vec2 d = (nd-uMouse)*vec2(uAspect,1.);
+          float fall = uHover*exp(-dot(d,d)/.03);
+          vec3 n = normalize(normalMatrix*normal);
+          vec3 r = normalize(j+vec3(.0001));
+          mv.xyz += (n*.022 + r*.012)*fall*(.6+.8*fract(aRand*91.7));
+          gl_Position = projectionMatrix*mv;
+          float dist = -mv.z;
+          gl_PointSize = uSize*uPR*clamp(pow(uRef/dist,.42),.75,2.1)*(1.+fall*.35);
+          vec3 v = normalize(-mv.xyz);
+          float f = abs(dot(n,v));
+          float rim = pow(1.-f,2.3);
+          float key = max(dot(n,normalize(vec3(-.35,.55,.75))),0.);
+          vB = .13 + .62*rim + .32*key*key;
+          vB += uScanA*exp(-pow((position.y-uScan)/.022,2.))*1.1;
+          vB *= .82 + .36*fract(aRand*17.3);
+          if(aReg>2.5 && aReg<3.5) vB *= .78;
+          if(aReg>3.5) vB *= .4;
+          float near = smoothstep(.42,.22,distance(position,uFocusP)) * step(1.5,aReg) * step(aReg,2.5);
+          vB *= mix(1., .07 + .93*near, uFocus);
+          vB += fall*.25;
+          vB *= uFade;
+          vA = t;
+        }`,
+      fragmentShader: `
+        uniform vec3 uColor; varying float vB; varying float vA;
+        void main(){ vec2 c = gl_PointCoord-.5; float d = dot(c,c); if(d>.25) discard; float a = smoothstep(.25,.04,d); gl_FragColor = vec4(uColor*vB*a*vA,1.); }`
+    });
+    const points = new THREE.Points(pg, pmat); points.renderOrder = 2; points.frustumCulled = false; body.add(points);
+
+    // tape rings (Mobile Tailor): dashed rings of dots just outside the body
+    const ringMat = new THREE.ShaderMaterial({
+      uniforms: { uDraw: { value: 0 }, uOp: { value: 0 }, uPR: { value: PR }, uSz: { value: 2.4 } }, transparent: true, depthWrite: false, depthTest: true, blending: THREE.AdditiveBlending,
+      vertexShader: `attribute float aT; uniform float uPR,uSz; varying float vT; void main(){ vT=aT; vec4 mv=modelViewMatrix*vec4(position,1.); gl_Position=projectionMatrix*mv; gl_PointSize=uSz*uPR; }`,
+      fragmentShader: `uniform float uDraw,uOp; varying float vT; void main(){ if(vT>uDraw) discard; vec2 c=gl_PointCoord-.5; float d=dot(c,c); if(d>.25) discard; gl_FragColor=vec4(vec3(1.)*uOp*smoothstep(.25,.03,d),1.); }`
+    });
+    const rings = {};
+    RING_ORDER.forEach(k => {
+      const pts = LOOPS[k], c = pts.reduce((s, p) => s.add(p), new THREE.Vector3()).multiplyScalar(1 / pts.length);
+      const curve = new THREE.CatmullRomCurve3(pts.map(p => p.clone().sub(c).multiplyScalar(1.05).add(c)), true);
+      const M = 260, arr = [], at = [];
+      for (let q = 0; q < M; q++) if (q % 8 < 5) { arr.push(curve.getPointAt(q / M)); at.push(q / M); }
+      const g = new THREE.BufferGeometry().setFromPoints(arr); g.setAttribute('aT', new THREE.Float32BufferAttribute(at, 1));
+      const mat = ringMat.clone(); mat.uniforms.uPR.value = PR;
+      const l = new THREE.Points(g, mat); l.renderOrder = 3; l.frustumCulled = false; body.add(l); rings[k] = { l, draw: 0 };
+    });
+    // glowing bands on the wrist and the ring finger
+    const band = (k, r, sc = 1.08) => {
+      const pts = LOOPS[k], c = pts.reduce((s, p) => s.add(p), new THREE.Vector3()).multiplyScalar(1 / pts.length);
+      const curve = new THREE.CatmullRomCurve3(pts.filter((_, i) => i % 3 === 0).map(p => p.clone().sub(c).multiplyScalar(sc).add(c)), true);
+      const core = new THREE.Mesh(new THREE.TubeGeometry(curve, 96, r, 10, true), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false }));
+      const halo = new THREE.Mesh(new THREE.TubeGeometry(curve, 96, r * 2.2, 10, true), new THREE.MeshBasicMaterial({ color: 0x6f8cff, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false }));
+      core.renderOrder = halo.renderOrder = 4; body.add(core, halo); return { core, halo };
+    };
+    const wristBand = band('wrist', .0019), fingerBand = band('finger', .00065, 1.12);
+
+    // ---------- story states ----------
+    // tgt: look-at point in model space · d: camera distance · rot: model turn · el: camera height angle · roll · sx/sy: screen shift
+    const ST = () => {
+      const m = mobile();
+      return [
+        { tgt: [0, .91, 0], d: m ? 6.2 : 4.6, rot: null, el: .02, roll: 0, sx: m ? 0 : .14, sy: m ? -.2 : .035, frame: 1 },
+        { tgt: [0, .98, 0], d: m ? 4.6 : 3.6, rot: 0, el: .04, roll: 0, sx: m ? 0 : .16, sy: m ? -.12 : .04, frame: 0 },
+        { tgt: [0, .86, 0], d: m ? 5.6 : 4.5, rot: -.62, el: .32, roll: 0, sx: m ? 0 : .17, sy: m ? -.1 : 0, frame: 0 },
+        { tgt: A.wrist.toArray(), d: m ? 1.0 : .8, rot: .95, el: .12, roll: -.5, sx: m ? .04 : .18, sy: m ? -.12 : .02, frame: 1 },
+        { tgt: A.finger.toArray(), d: m ? .6 : .46, rot: 1.2, el: .22, roll: -.62, sx: m ? .04 : .18, sy: m ? -.12 : .02, frame: 1 }
+      ];
+    };
+    let states = ST();
+
+    // ---------- interaction ----------
+    let W = 1, H = 1, idle = 0, user = 0, vel = 0, drag = null, hoverT = 0, used = false, last = performance.now(), t0 = last, slow = 0, visible = true;
+    const mouse = new THREE.Vector2(9, 9);
+    const resize = () => {
+      W = stage.clientWidth; H = stage.clientHeight;
+      renderer.setSize(W, H, false); camera.aspect = W / H; U.uAspect.value = W / H; camera.updateProjectionMatrix();
+      states = ST(); measure();
+    };
+    new ResizeObserver(resize).observe(stage); resize();
+    addEventListener('load', measure);
+    const ndc = e => { const r = canvas.getBoundingClientRect(); return [(e.clientX - r.left) / r.width * 2 - 1, -((e.clientY - r.top) / r.height * 2 - 1)]; };
+    canvas.addEventListener('pointerdown', e => { drag = { x: e.clientX, t: performance.now() }; vel = 0; canvas.setPointerCapture(e.pointerId); canvas.classList.add('grab'); used = true; });
+    canvas.addEventListener('pointermove', e => {
+      const [x, y] = ndc(e); mouse.set(x, y); hoverT = 1;
+      if (drag) { const now = performance.now(), dx = e.clientX - drag.x; user += dx * .008; vel = dx * .008 / Math.max(8, now - drag.t) * 16; drag.x = e.clientX; drag.t = now; }
+    });
+    const up = () => { drag = null; canvas.classList.remove('grab'); };
+    canvas.addEventListener('pointerup', up); canvas.addEventListener('pointercancel', up);
+    canvas.addEventListener('pointerleave', () => { hoverT = 0; });
+    new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(storyEl);
+
+    const wrap = a => Math.atan2(Math.sin(a), Math.cos(a));
+    const tmp = new THREE.Vector3(), up3 = new THREE.Vector3();
+    const project = v => { tmp.copy(v).applyMatrix4(body.matrixWorld).project(camera); return [(tmp.x * .5 + .5) * W, (-tmp.y * .5 + .5) * H, tmp.z]; };
+    let ringIdx = 0, ringT = 0;
+
+    const frameFn = now => {
+      requestAnimationFrame(frameFn);
+      const dt = Math.min(.05, (now - last) / 1000); last = now;
+      const s = storyPos(scrollY);
+      setPills(s);
+      if (!visible || document.hidden) return;
+      const T = (now - t0) / 1000;
+
+      // assemble on load, scan beam in the hero
+      if (!RM) U.uAssemble.value = Math.min(1, U.uAssemble.value + dt / 2.4);
+      const asm = U.uAssemble.value;
+      occluder.visible = asm > .97;
+      const heroW = 1 - smooth(0, .6, s);
+      const cyc = (T - 1.2) % 7.5;
+      U.uScan.value = 1.78 - clamp(cyc / 2.6, 0, 1) * 1.9; U.uScanA.value = RM ? 0 : heroW * (cyc > 0 && cyc < 2.6 ? 1 : 0);
+
+      // story blend
+      const i = clamp(Math.floor(s), 0, states.length - 1), j = Math.min(states.length - 1, i + 1), f = smooth(.18, .82, s - i);
+      const A0 = states[i], A1 = states[j];
+      if (!RM && !drag) idle += dt * .2 * heroW;
+      if (!drag) { user += vel; vel *= Math.pow(.05, dt); if (s > .5) user *= Math.pow(.25, dt); }
+      const heroRot = wrap(idle + user);
+      const r0 = A0.rot === null ? heroRot : A0.rot + user, r1 = A1.rot === null ? heroRot : A1.rot + user;
+      body.rotation.y = lerp(r0, r1, f);
+      body.updateMatrixWorld();
+      const tg = new THREE.Vector3(lerp(A0.tgt[0], A1.tgt[0], f), lerp(A0.tgt[1], A1.tgt[1], f), lerp(A0.tgt[2], A1.tgt[2], f)).applyMatrix4(body.matrixWorld);
+      const d = Math.exp(lerp(Math.log(A0.d), Math.log(A1.d), f)), el = lerp(A0.el, A1.el, f), roll = lerp(A0.roll, A1.roll, f);
+      camera.position.set(tg.x, tg.y + Math.sin(el) * d, tg.z + Math.cos(el) * d);
+      up3.set(Math.sin(roll), Math.cos(roll), 0); camera.up.copy(up3); camera.lookAt(tg);
+      const sx = lerp(A0.sx, A1.sx, f), sy = lerp(A0.sy, A1.sy, f);
+      camera.setViewOffset(W, H, -sx * W, sy * H, W, H);
+      camera.updateMatrixWorld();
+      U.uRef.value = 4.4; U.uTime.value = T;
+      // dim the rest of the body when zoomed on the hand
+      const zoom = smooth(2.3, 3, s);
+      U.uFocus.value = zoom; U.uFade.value = mobile() ? .22 + .78 * smooth(.04, .26, s) : 1; U.uFocusP.value.copy(s < 3.5 ? A.wrist : A.finger);
+
+      // hover spreads the points near the cursor
+      U.uHover.value += ((hoverT && !drag ? 1 : drag ? .5 : 0) - U.uHover.value) * Math.min(1, dt * 6);
+      U.uMouse.value.copy(mouse);
+
+      // the dashed frame (as in Figma) around the figure in the hero and the zooms
+      const fr = Math.max(A0.frame * (1 - f), A1.frame * f) * (s < .5 ? heroW * (mobile() ? 0 : 1) : 1) * asm;
+      const fw = mobile() ? Math.min(W * .62, 300) : Math.min(H * .43, 380), fh = fw * 2.13;
+      Object.assign(frame.style, { width: fw + 'px', height: Math.min(fh, H * .86) + 'px', left: (W / 2 + sx * W - fw / 2) + 'px', top: (H / 2 + sy * H - Math.min(fh, H * .86) / 2) + 'px', opacity: (fr * .9).toFixed(3) });
+
+      // rings: drawn on in the Mobile Tailor screen, one highlighted at a time with its row
+      const mtW = 1 - clamp(Math.abs(s - 2) * 3.2, 0, 1);
+      ringT += dt; if (ringT > 1.25) { ringT = 0; ringIdx = (ringIdx + 1) % RING_ORDER.length; }
+      RING_ORDER.forEach((k, n) => {
+        const R = rings[k]; R.draw += ((mtW > .4 ? 1 : 0) - R.draw) * Math.min(1, dt * (2.2 - n * .12));
+        const u = R.l.material.uniforms; u.uDraw.value = R.draw * 1.001; u.uOp.value = mtW * (n === ringIdx ? 1 : .5); u.uSz.value = n === ringIdx ? 3.1 : 2.3; u.uPR.value = PR;
+        R.l.visible = mtW > .01;
+      });
+      listRows.forEach(r => r.classList.toggle('hi', r.dataset.k === RING_ORDER[ringIdx]));
+      const wmW = 1 - clamp(Math.abs(s - 3) * 3.2, 0, 1), fiW = 1 - clamp(Math.abs(s - 4) * 3.2, 0, 1);
+      const pulse = .75 + .25 * Math.sin(T * 3);
+      wristBand.core.material.opacity = wmW * .95; wristBand.halo.material.opacity = wmW * .22 * pulse;
+      fingerBand.core.material.opacity = fiW * .95; fingerBand.halo.material.opacity = fiW * .22 * pulse;
+
+      renderer.render(scene, camera);
+
+      // callout cards follow their anchors
+      const m = mobile(), gap = m ? 34 : 110;
+      CARDS.forEach((c, k) => {
+        const w = 1 - clamp(Math.abs(s - c.s) * 3.4, 0, 1);
+        const on = w > .55 && asm > .97;
+        c.el.classList.toggle('on', on);
+        c.el.style.transitionDelay = on ? (k % 3) * 120 + 'ms' : '0ms';
+        const [ax, ay] = project(A[c.a]);
+        const cw = c.el.offsetWidth * (m ? .82 : 1), ch = c.el.offsetHeight * (m ? .82 : 1);
+        let x = c.side === 'l' ? ax - gap - cw : ax + gap, y = ay + c.dy * (m ? .7 : 1) - ch / 2;
+        x = clamp(x, 10, W - cw - 10); y = clamp(y, 84, H - ch - 40);
+        c.el.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)` + (m ? ' scale(.82)' : '');
+        c.el.style.transformOrigin = '0 0';
+        const ex = c.side === 'l' ? x + cw : x, ey = clamp(ay, y + 14, y + ch - 14);
+        c.line.setAttribute('x1', ax); c.line.setAttribute('y1', ay); c.line.setAttribute('x2', ex); c.line.setAttribute('y2', ey);
+        c.dot.setAttribute('cx', ax); c.dot.setAttribute('cy', ay);
+        const lo = on ? 1 : 0; c.line.style.opacity = lo; c.dot.style.opacity = lo;
+        c.line.style.transition = c.dot.style.transition = 'opacity .45s';
+      });
+      const ni = Math.round(s); const nw = 1 - clamp(Math.abs(s - ni) * 3.4, 0, 1);
+      note.textContent = NOTES[clamp(ni, 0, 4)] || ''; note.style.opacity = ni >= 1 && ni <= 4 && nw > .55 ? 1 : 0;
+      note.style.left = (W / 2 + sx * W) + 'px';
+
+      // drag hint in the hero until the first drag
+      const [hx, hy] = project(new THREE.Vector3(0, -.02, 0));
+      hint.style.left = (hx - 60) + 'px'; hint.style.top = Math.min(H - 40, hy + 14) + 'px';
+      hint.classList.toggle('on', !used && s < .25 && asm > .99 && !RM);
+
+      // a slow GPU: fewer pixels
+      if (dt > .034) slow++; else slow = Math.max(0, slow - 1);
+      if (slow > 90 && PR > 1) { PR = 1; renderer.setPixelRatio(PR); U.uPR.value = PR; resize(); slow = 0; }
+    };
+    requestAnimationFrame(frameFn);
+    measure();
+  }
+}
+</script>
+</body>
+</html>
