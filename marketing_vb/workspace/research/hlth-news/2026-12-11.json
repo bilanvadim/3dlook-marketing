@@ -1,0 +1,113 @@
+{
+ "generated": "2026-12-11T05:41:39+00:00",
+ "items": [
+  {
+   "id": "a56affb8-6b7b-411d-b14e-6c33385aec26",
+   "title": "Doximity Adds PayerProof Prior Authorization Checks to Its AI Scribe",
+   "date": "2026-12-10",
+   "tags": [
+    "Operational Efficiency",
+    "Health System & Health Provider",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services",
+    "Policy and Regulation"
+   ],
+   "url": "https://hlth.com/insights/news/doximity-adds-payerproof-prior-authorization-checks-to-its-ai-scribe"
+  },
+  {
+   "id": "f097119d-9b50-48c7-ab49-a211e9e7f8cd",
+   "title": "Alloy Health Raises $13M Series B to Expand Midlife Women's Health Care",
+   "date": "2026-12-10",
+   "tags": [
+    "Telehealth / Virtual Care / Remote Patient Monitoring",
+    "Women's Health",
+    "Investments and Partnerships",
+    "Startup",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/alloy-health-raises-13m-series-b-to-expand-midlife-women-s-health-care"
+  },
+  {
+   "id": "807b1219-da52-436f-ae8a-fee431e65b83",
+   "title": "Lundbeck Partners With Converge Bio on AI-Driven Antibody Optimization",
+   "date": "2026-12-10",
+   "tags": [
+    "Life Sciences (Pharma & Biotech)",
+    "Investments and Partnerships",
+    "Drug Discovery / Pharma / Biotech",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/lundbeck-partners-with-converge-bio-on-ai-driven-antibody-optimization"
+  }
+ ],
+ "analyses": {
+  "a56affb8-6b7b-411d-b14e-6c33385aec26": {
+   "id": "a56affb8-6b7b-411d-b14e-6c33385aec26",
+   "score": 0,
+   "segment": "—",
+   "what": "Doximity додала в AI scribe функцію PayerProof. Вона звіряє нотатки лікаря з вимогами prior authorization дев'яти великих страховиків. Із 1 січня федеральне правило зобов'язує payers обмінюватися даними prior authorization через API.",
+   "why": "Це адміністративна автоматизація документації лікаря, дані тіла й weight-програми тут не фігурують.",
+   "play": "none",
+   "companies": [
+    "Doximity",
+    "UnitedHealth",
+    "Aetna",
+    "Humana",
+    "Cigna",
+    "Mass General Brigham",
+    "Abridge",
+    "Suki"
+   ],
+   "_date": "2026-12-10"
+  },
+  "f097119d-9b50-48c7-ab49-a211e9e7f8cd": {
+   "id": "f097119d-9b50-48c7-ab49-a211e9e7f8cd",
+   "score": 3,
+   "segment": "FitXpress §1 Telehealth & GLP-1 / Weight Loss Programs",
+   "what": "Alloy Health — US virtual care для жінок у peri/menopause і post-menopause, працює в усіх 50 штатах. Компанія залучила $13M Series B (загалом $32M), виручка росте приблизно на 100% на рік. Окрім hormone therapy, вже має напрям weight management. Гроші підуть на покращення digital platform і розширення портфеля.",
+   "why": "У Alloy асинхронна модель: план лікування, постійні повідомлення з care team, ліки з доставкою додому. Тож weight-management лінія працює без очних візитів. Для таких програм типові болі — self-reported вага, яку важко перевірити, і невидимий прогрес між check-in. FitXpress дає 2-фото скан прямо в їхньому додатку: перевірений baseline (BMI, body composition, 80+ вимірів) на старті й повторні body check-in з видимим прогресом для пацієнтки та структурованими даними для лікаря. Series B іде саме на digital platform, тож нові функції зараз якраз вбудовують.",
+   "play": "direct_account",
+   "campaign": {
+    "title": "US: Alloy Health — body check-in для weight-management лінії (fixed account list, one account)",
+    "profile": "nick",
+    "market": "USA",
+    "targets": "Alloy Health (одна компанія, за зразком 2026-10-01-us-options-medical-weight-loss / 2026-10-02-us-virta-health). Опційно далі: інші US DTC virtual-care платформи для midlife women з лінією weight management, кожну перевірити в реєстрі.",
+    "roles": "Co-founder & co-CEO (Anne Fulenwider, Monica Molenaar), Chief Medical Officer / Medical Director, Head of Product / Product Manager, Head of Clinical Operations, CTO, Head of Member Engagement / Retention",
+    "angle": "Після $13M Series B на digital platform і ширший портфель — 2-фото body check-in усередині асинхронного флоу для weight management: перевірений baseline на старті й видимий прогрес тіла між повідомленнями з care team, без візитів і без весів.",
+    "existing_campaign": "",
+    "task": "USA: Alloy Health (fixed account list, one account) — 2-photo body check-in for its weight-management line after the $13M Series B, verified baseline + visible progress inside the async care flow"
+   },
+   "caveat": "Weight management — лише одна з ліній, а пріоритет на 2027 — sexual health. У статті немає ні GLP-1, ні BMI-порогів для призначень, тому не будувати angle на GLP-1 eligibility. Абсолютну виручку не розкрито (є лише ~100% YoY і «сотні тисяч» пацієнток), поріг $2M+ треба перевірити. На 2027 заплановані нові senior hires, тож потрібні ролі можуть змінитися. Не робити клінічних тверджень про менопаузу й склад тіла.",
+   "companies": [
+    "Alloy Health",
+    "Kairos",
+    "Amboy Street Ventures",
+    "Radiate Capital",
+    "PACE Healthcare Capital"
+   ],
+   "_date": "2026-12-10"
+  },
+  "807b1219-da52-436f-ae8a-fee431e65b83": {
+   "id": "807b1219-da52-436f-ae8a-fee431e65b83",
+   "score": 0,
+   "segment": "—",
+   "what": "H. Lundbeck уклала партнерство з Converge Bio: її generative AI платформу використовуватимуть для lead optimization антитіл у кількох програмах brain health. Фінансові умови не розкрито.",
+   "why": "Це AI для drug discovery, тобто фарма-R&D без жодного стосунку до даних тіла — поза ICP.",
+   "play": "none",
+   "companies": [
+    "H. Lundbeck",
+    "Converge Bio",
+    "Cradle",
+    "Bessemer Venture Partners",
+    "Gilead",
+    "Genesis Molecular AI",
+    "Chai Discovery"
+   ],
+   "_date": "2026-12-10"
+  }
+ },
+ "posts": [
+  "workspace/social/hlth-news/alloy-health-raises-13m-series-b-to-expand-midlife-women-s-health-care/linkedin-vadim/post.md"
+ ]
+}
