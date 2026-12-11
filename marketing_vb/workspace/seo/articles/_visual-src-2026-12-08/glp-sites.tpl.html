@@ -1,33 +1,35 @@
 <!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+/* 2026-12-11 round 3 (Asel): white/light grey outline so the rings and callouts carry the accent; thicker
+   callout lines; placeholders higher contrast; text floor 24 px; serial comma; silhouette disclaimer. */
 .dark{background:
-  radial-gradient(560px 720px at 520px 560px,rgba(79,109,255,.6),rgba(79,109,255,0) 72%),
+  radial-gradient(560px 720px at 520px 560px,rgba(79,109,255,.22),rgba(79,109,255,0) 72%),
   radial-gradient(1400px 1000px at 700px 500px,#0B2299 0%,#08186B 42%,#050F40 80%)}
-.fig{position:absolute;filter:drop-shadow(0 0 30px rgba(120,150,255,.45))}
-.floor{position:absolute;left:300px;top:1000px;width:440px;height:70px;border-radius:50%;background:radial-gradient(closest-side,rgba(138,156,255,.45),rgba(138,156,255,0));filter:blur(6px)}
+.fig{position:absolute;filter:drop-shadow(0 18px 30px rgba(0,0,25,.4))}
+.floor{position:absolute;left:300px;top:1000px;width:440px;height:70px;border-radius:50%;background:radial-gradient(closest-side,rgba(225,229,242,.18),rgba(225,229,242,0));filter:blur(6px)}
 svg.ov{position:absolute;inset:0;width:1774px;height:1158px}
-.site{position:absolute;width:214px;white-space:nowrap;height:58px;display:flex;align-items:center;gap:12px;padding:0 20px;border-radius:999px;font-weight:700;font-size:25px;background:linear-gradient(160deg,rgba(255,255,255,.24),rgba(255,255,255,.1))}
+.site{position:absolute;width:224px;white-space:nowrap;height:62px;display:flex;align-items:center;gap:12px;padding:0 20px;border-radius:999px;font-weight:700;font-size:28px;background:linear-gradient(160deg,rgba(255,255,255,.24),rgba(255,255,255,.1))}
 .site.r{justify-content:flex-end}
-.site .dot{width:12px;height:12px;border-radius:50%;background:#8A9CFF;box-shadow:0 0 10px #8A9CFF;flex:none}
-.panel{position:absolute;left:1010px;top:118px;width:680px;padding:38px 44px 34px}
+.site .dot{width:14px;height:14px;border-radius:50%;background:#4F6DFF;box-shadow:0 0 0 4px rgba(79,109,255,.35);flex:none}
+.panel{position:absolute;left:990px;top:116px;width:700px;padding:34px 40px 30px}
 .panel .h{font-size:44px;margin-top:12px;line-height:1.1}
-.eyebrow{font-size:21px}
+.dark .eyebrow{font-size:26px;color:#B1BDFF}
 .field{margin-top:16px;padding:18px 24px;border-radius:22px;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.18)}
 .field .top{display:flex;align-items:center;gap:14px;font-weight:700;font-size:30px}
-.field .top svg{width:30px;height:30px;color:#B1BDFF}
-.est{margin-left:auto;font-size:19px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#B1BDFF;padding:6px 14px;border:1.5px solid rgba(177,189,255,.45);border-radius:999px}
-.bar{margin-top:12px;height:42px;border-radius:12px;border:1.5px dashed rgba(177,189,255,.45);display:flex;align-items:center;padding:0 16px;font-size:20px;font-weight:500;color:#8A9CFF}
+.field .top svg{width:30px;height:30px;color:#ECEFFF}
+.est{margin-left:auto;font-size:24px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#ECEFFF;padding:6px 14px;border:1.5px solid rgba(236,239,255,.5);border-radius:999px}
+.bar{margin-top:12px;height:46px;border-radius:12px;border:1.5px dashed rgba(236,239,255,.45);display:flex;align-items:center;padding:0 16px;font-size:25px;font-weight:500;color:#D8DEFF}
 .bar i{display:block;height:100%;border-radius:10px}
 .circ{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.circ span{padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.12);font-weight:500;font-size:21px;color:#ECEFFF}
-.note{margin-top:18px;font-size:21px;line-height:1.4;color:#B1BDFF;font-weight:500}
-.cap{position:absolute;left:84px;bottom:40px;font-size:21px;color:#D8DEFF;font-weight:500}
+.circ span{padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.12);font-weight:500;font-size:26px;color:#ECEFFF}
+.note{margin-top:16px;font-size:27px;line-height:1.35;color:#ECEFFF;font-weight:500}
+.cap{position:absolute;left:84px;bottom:40px;font-size:28px;color:#FFFFFF;font-weight:500}
 .logo{height:36px;top:62px}
 </style></head><body><div class="stage dark">
 <img class="logo" src="3dlook-logo-white.svg">
 <div class="floor"></div>
 {{IMG}}
 <svg class="ov" viewBox="0 0 1774 1158"><defs>
-<linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#8A9CFF" stop-opacity="0"/><stop offset=".22" stop-color="#8A9CFF" stop-opacity=".9"/><stop offset=".78" stop-color="#8A9CFF" stop-opacity=".9"/><stop offset="1" stop-color="#8A9CFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#4F6DFF" stop-opacity="0"/><stop offset=".18" stop-color="#4F6DFF" stop-opacity="1"/><stop offset=".82" stop-color="#4F6DFF" stop-opacity="1"/><stop offset="1" stop-color="#4F6DFF" stop-opacity="0"/></linearGradient>
 <linearGradient id="rg2" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".3" stop-color="#fff" stop-opacity=".95"/><stop offset=".7" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 <filter id="glow" x="-20%" y="-300%" width="140%" height="700%"><feGaussianBlur stdDeviation="4"/></filter></defs>
 {{RINGS}}</svg>
@@ -39,7 +41,7 @@ svg.ov{position:absolute;inset:0;width:1774px;height:1158px}
  <div class="field"><div class="top"><i data-i="chart-pie"></i>Lean mass<span class="est">Estimate</span></div><div class="bar">Recorded at each scan</div></div>
  <div class="field"><div class="top"><i data-i="layers-3"></i>Fat mass<span class="est">Estimate</span></div><div class="bar">Recorded at each scan</div></div>
  <div class="field"><div class="top"><i data-i="ruler"></i>Circumferences</div><div class="circ"><span>Waist</span><span>Hips</span><span>Thigh</span><span>Upper arm</span></div></div>
- <div class="note">Lean mass includes organs, bone and fluids as well as muscle.</div>
+ <div class="note">Lean mass includes organs, bone, and fluids as well as muscle.</div>
 </div>
-<div class="cap">Illustrative figure, not a scan. No values shown.</div>
+<div class="cap">Illustrative AI-generated outline, not a scan. No values shown.</div>
 </div></body></html>

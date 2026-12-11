@@ -1,31 +1,34 @@
 <!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+/* 2026-12-11 round 3: neutral background, blue only on step 1 and «The baseline comes first»; measures footer
+   dark at 28 px (Asel: it was light grey at ~20 px). */
 .head{position:absolute;left:84px;top:62px}
-.head .h{font-size:60px;margin-top:12px}
-.eyebrow{font-size:22px}
+.head .h{font-size:64px;margin-top:14px}
 .logo{height:40px;top:68px}
-.line{position:absolute;left:150px;right:150px;top:452px;height:6px;border-radius:6px;background:linear-gradient(90deg,#143DFF,#4F6DFF 60%,#8A9CFF)}
+.line{position:absolute;left:150px;right:150px;top:452px;height:6px;border-radius:6px;background:#D9DDE6}
 .steps{position:absolute;left:84px;right:84px;top:380px;display:grid;grid-template-columns:repeat(5,1fr);gap:22px}
 .st{display:flex;flex-direction:column;align-items:center}
-.num{width:150px;height:150px;border-radius:50%;background:#fff;border:7px solid var(--blue);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:62px;color:var(--blue);box-shadow:0 0 0 16px rgba(20,61,255,.1),0 16px 34px rgba(20,61,255,.25)}
-.st:first-child .num{background:var(--blue);color:#fff;border-color:#fff}
+.num{width:150px;height:150px;border-radius:50%;background:#fff;border:6px solid #D9DDE6;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:62px;color:var(--ink);box-shadow:0 16px 34px rgba(11,15,46,.10)}
+.st:first-child .num{background:var(--blue);color:#fff;border-color:#fff;box-shadow:0 0 0 16px rgba(20,61,255,.1),0 16px 34px rgba(20,61,255,.25)}
 .card{margin-top:44px;width:100%;height:330px;padding:30px 24px}
-.card .tile{width:58px;height:58px;border-radius:18px}
-.card .tile svg{width:28px;height:28px}
-.card .t{font-weight:700;font-size:31px;line-height:1.2;margin-top:20px;letter-spacing:-.01em}
+.card .ntile{width:62px;height:62px;border-radius:18px}
+.card .ntile svg{width:30px;height:30px}
+.card .t{font-weight:700;font-size:32px;line-height:1.2;margin-top:20px;letter-spacing:-.01em}
 .card .d{font-size:21px;line-height:1.35;margin-top:10px}
-.foot{font-size:22px;bottom:44px}
+.nfoot{color:var(--ink)}
+.badge .chip{font-size:26px;padding:10px 20px;background:var(--blue);color:#fff;border-color:var(--blue)}
+.badge .chip svg{width:26px;height:26px}
 .badge{position:absolute;left:84px;top:236px}
-</style></head><body><div class="stage light">
+</style></head><body><div class="stage neutral">
 <img class="logo" src="3dlook-logo-black.svg">
 <div class="head"><div class="eyebrow">Pilot</div><div class="h">How to evaluate documentation consistency</div></div>
 <div class="badge"><span class="chip"><i data-i="flag-triangle-right"></i>The baseline comes first</span></div>
 <div class="line"></div>
 <div class="steps">
- <div class="st"><div class="num">1</div><div class="glass card"><div class="tile solid"><i data-i="gauge"></i></div><div class="t">Establish baseline performance</div></div></div>
- <div class="st"><div class="num">2</div><div class="glass card"><div class="tile"><i data-i="users"></i></div><div class="t">Define the pilot cohort and capture protocol</div></div></div>
- <div class="st"><div class="num">3</div><div class="glass card"><div class="tile"><i data-i="settings-2"></i></div><div class="t">Configure result retrieval and documentation handling</div></div></div>
- <div class="st"><div class="num">4</div><div class="glass card"><div class="tile"><i data-i="chart-column"></i></div><div class="t">Measure outcomes within the program’s own systems</div></div></div>
- <div class="st"><div class="num">5</div><div class="glass card"><div class="tile"><i data-i="git-compare-arrows"></i></div><div class="t">Compare against the baseline and evaluate operational fit</div></div></div>
+ <div class="st"><div class="num">1</div><div class="ncard card"><div class="ntile accent"><i data-i="gauge"></i></div><div class="t">Establish baseline performance</div></div></div>
+ <div class="st"><div class="num">2</div><div class="ncard card"><div class="ntile"><i data-i="users"></i></div><div class="t">Define the pilot cohort and capture protocol</div></div></div>
+ <div class="st"><div class="num">3</div><div class="ncard card"><div class="ntile"><i data-i="settings-2"></i></div><div class="t">Configure result retrieval and documentation handling</div></div></div>
+ <div class="st"><div class="num">4</div><div class="ncard card"><div class="ntile"><i data-i="chart-column"></i></div><div class="t">Measure outcomes within the program’s own systems</div></div></div>
+ <div class="st"><div class="num">5</div><div class="ncard card"><div class="ntile"><i data-i="git-compare-arrows"></i></div><div class="t">Compare against the baseline and evaluate operational fit</div></div></div>
 </div>
-<div class="foot">Measures: capture completion rate · records complete at review · manual re-entry · fallback use · comparable entries.</div>
+<div class="nfoot">Measures: capture completion rate · records complete at review · manual re-entry · fallback use · comparable entries.</div>
 </div></body></html>

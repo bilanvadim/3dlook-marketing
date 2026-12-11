@@ -38,3 +38,16 @@ html,body{width:1774px;height:1158px;overflow:hidden}
 .dglass{position:relative;background:linear-gradient(160deg,rgba(255,255,255,.16),rgba(255,255,255,.06));border:1.5px solid rgba(255,255,255,.28);border-radius:28px;box-shadow:0 30px 80px rgba(0,0,20,.35),inset 0 1px 0 rgba(255,255,255,.25);backdrop-filter:blur(16px)}
 .dark .eyebrow{color:var(--t4)}
 svg.ic{display:block}
+/* 2026-12-11 round 3 (Asel): neutral light theme for in-body diagrams. White to light grey background,
+   navy and dark grey text, blue only on the one element that carries the point. Text floor: 24 px for
+   any text, 28 px for claims, disclaimers and labels (at 1774 px wide; the article column shows ~700 px). */
+.neutral{color:var(--ink);background:linear-gradient(165deg,#FFFFFF 0%,#F7F8FA 55%,#EEF0F4 100%)}
+.neutral::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 1px 1px,rgba(11,15,46,.07) 1.2px,transparent 1.6px) 0 0/26px 26px;-webkit-mask:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.8) 60%,rgba(0,0,0,.3));pointer-events:none}
+.neutral .eyebrow{color:#3A4163;font-size:28px;letter-spacing:.08em}
+.neutral .mute{color:#3A4163}
+.ncard{position:relative;background:#fff;border:1.5px solid #E3E6EE;border-radius:30px;box-shadow:0 24px 60px rgba(11,15,46,.08),0 4px 14px rgba(11,15,46,.05)}
+.ntile{width:72px;height:72px;border-radius:20px;display:flex;align-items:center;justify-content:center;background:#F1F3F7;border:1.5px solid #E3E6EE}
+.ntile svg{width:36px;height:36px;color:#3A4163;stroke-width:1.8}
+.ntile.accent{background:var(--blue);border-color:var(--blue)}
+.ntile.accent svg{color:#fff}
+.nfoot{position:absolute;left:84px;bottom:42px;font-size:28px;font-weight:500;color:#3A4163}

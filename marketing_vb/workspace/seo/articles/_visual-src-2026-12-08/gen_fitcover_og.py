@@ -21,12 +21,12 @@ for f, cx, (l, r), lab, wk in figs:
     xl = x0 + l * s; xr = x0 + r * s; rx = (xr - xl) / 2 + 3; c = (xl + xr) / 2; ry = rx * 0.24
     for st, sw, extra in (('url(#rg)', 3.4, ' filter="url(#glow)"'), ('url(#rg2)', 1.6, '')):
         rings += f'<path d="M {c-rx:.1f} {waist_y:.1f} A {rx:.1f} {ry:.1f} 0 0 0 {c+rx:.1f} {waist_y:.1f}" stroke="{st}" stroke-width="{sw}" fill="none"{extra}/>'
-    chips += f'<div class="dglass tag" style="left:{cx-66:.0f}px;top:{top+H+8:.0f}px"><b>{lab}</b><span>{wk}</span></div>'
+    chips += f'<div class="dglass tag" style="left:{cx-75:.0f}px;top:{top+H+8:.0f}px"><b>{lab}</b><span>{wk}</span></div>'
     if lab == 'Baseline': bx = c + rx + 3; by = waist_y + ry * 0.55
     else: cx2 = c - rx - 3; cy2 = waist_y + ry * 0.55
 mid = (bx + cx2) / 2
-lines = (f'<path d="M {bx:.0f} {by:.0f} L {mid-44:.0f} {waist_y+ry*0.9:.0f}" stroke="#B1BDFF" stroke-width="1.5" stroke-dasharray="4 5" fill="none" opacity=".9"/>'
-         f'<path d="M {cx2:.0f} {cy2:.0f} L {mid+44:.0f} {waist_y+ry*0.9:.0f}" stroke="#B1BDFF" stroke-width="1.5" stroke-dasharray="4 5" fill="none" opacity=".9"/>')
-pill = f'<div class="dglass waist" style="left:{mid-44:.0f}px;top:{waist_y+ry*0.9-20:.0f}px"><i data-i="ruler"></i>Waist</div>'
+lines = (f'<path d="M {bx:.0f} {by:.0f} L {mid-54:.0f} {waist_y+ry*0.9:.0f}" stroke="#B1BDFF" stroke-width="1.5" stroke-dasharray="4 5" fill="none" opacity=".9"/>'
+         f'<path d="M {cx2:.0f} {cy2:.0f} L {mid+54:.0f} {waist_y+ry*0.9:.0f}" stroke="#B1BDFF" stroke-width="1.5" stroke-dasharray="4 5" fill="none" opacity=".9"/>')
+pill = f'<div class="dglass waist" style="left:{mid-54:.0f}px;top:{waist_y+ry*0.9-23:.0f}px"><i data-i="ruler"></i>Waist</div>'
 html = open('fit-cover-og.tpl.html').read().replace('{{IMGS}}', imgs).replace('{{RINGS}}', rings + lines).replace('{{CHIPS}}', chips + pill)
 open('fit-cover-og.html', 'w').write(html)

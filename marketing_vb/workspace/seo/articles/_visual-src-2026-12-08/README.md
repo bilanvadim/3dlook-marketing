@@ -58,3 +58,22 @@ Decisions per item are in each article's `illustrations.md`. What changed in thi
   goes to `_gen/` (git-ignored).
 - Image text rules checked on every page: no em or en dashes, dates «Mon D · HH:MM» without leading zero
   or year, «Illustrative example» on every image with values.
+
+## Round 3, 2026-12-11 (Asel's three review files)
+
+Decisions per item are in each article's `illustrations.md` (round 3 section, review copied verbatim next to it).
+What changed in this folder:
+
+- `common.css`: `.neutral` theme for in-body diagrams (white to light grey, navy and #3A4163 text), `.ncard`,
+  `.ntile` (`.accent` = the one blue tile), `.nfoot` (28 px). Text floor: 24 px any text, 28 px for claims,
+  disclaimers and labels, at 1774 px wide. `.light` and `.glass` are no longer used by any page.
+- Fitness: cover and og figures neutral (grayscale, dark drop shadow, no halo), larger labels; journey without
+  card descriptions, blue only on «Creates a scan record».
+- Telehealth: all four diagrams on `.neutral`; record card without header chips and status legend, calculator
+  icon; side by side with the claim as the record's second line; cover label on a dark pill; new
+  `tele-cover-og.html` (1200×630).
+- GLP-1: cover chips neutral, badges blue; `make_silhouette.py --neutral` → `assets/glp-silhouette-neutral.png`
+  for image 1 (thicker callouts, blue rings); entries with 10 rows (timestamp + Scan ID in the header line,
+  paired circumferences); new `glp-cover-og.html` (1200×630).
+- New icon: `icons/calculator.svg` (lucide-static 0.460.0, ISC).
+- Check before delivery: every image scaled to 700 px (article column on a 1440 desktop) and 343 px (phone).

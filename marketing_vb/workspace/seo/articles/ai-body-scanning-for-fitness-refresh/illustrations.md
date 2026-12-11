@@ -1,4 +1,60 @@
-# Illustrations: AI Body Scanning for Fitness (refresh), round 2, 2026-12-10
+# Illustrations: AI Body Scanning for Fitness (refresh), round 3, 2026-12-11
+
+**This brief replaces round 2 (2026-12-10, commit 30f54ce3), which is live on the page since 2026-12-11
+(Asel).** The article is LIVE, so every file has a NEW name (the WordPress upload reuses Media Library files
+by filename stem). Review: Asel's file `illustrations-review-round-3-asel-2026-12-11.md` (verbatim copy in
+this folder; DM thread 1796748216.994699, 2026-12-11 16:27). Sources and build: `../_visual-src-2026-12-08/`
+(fit-cover via `gen_fitcover.py`, fit-cover-og via `gen_fitcover_og.py`, fit-journey). Series rules: see the
+telehealth `illustrations.md`, round 3.
+
+## Files
+
+| # | File | Size | Placement | Alt |
+|---|---|---|---|---|
+| Cover | `fitness-app-body-scan-week-0-and-week-6-cover.webp` | 1774×1158, 91 KB | Featured image (replaces `fitness-app-body-scan-baseline-and-check-in-waist-cover.webp`) | Two illustrative 3D body figures labeled Baseline, week 0, and Check-in, week 6, with a marker at the waist, which is slightly narrower at the check-in |
+| og | `fitness-app-body-scan-week-0-and-week-6-og.jpg` | 1200×630, 87 KB | Yoast → Social → Facebook and X image (replaces `fitness-app-body-scan-baseline-and-check-in-og.jpg`) | same as cover |
+| 1 | `fitness-app-body-scan-four-placements-example.webp` | 1774×1158, 84 KB | Section «Where does a body scan sit in a fitness app's member journey?», after «In every placement…» (replaces `fitness-app-body-scan-placements-example-journey.webp`) | Example member journey with four placements a product team can choose for a body scan: a baseline scan at onboarding, a second scan at a check-in, a coach review of two scans, and a 3D progress view on the Pro plan |
+
+Live on 2026-12-11 (round 2, verified): featured `/wp-content/uploads/2026/12/fitness-app-body-scan-baseline-and-check-in-waist-cover.webp`,
+og:image `…/fitness-app-body-scan-baseline-and-check-in-og.jpg`, journey `…/fitness-app-body-scan-placements-example-journey.webp`.
+Rendered widths measured in the browser: journey 700 px (1440 desktop), featured 576 px, both 330 px on a 390 px phone.
+
+## Review decisions (Asel, round 2 → round 3, 2026-12-11)
+
+| # | Item | Verdict | What changed / why |
+|---|---|---|---|
+| 1 | Phones: card text unreadable | applied | Card descriptions cut; label, title and chip stay. Titles 46 → 54 px, chips 22 → 30 px, labels 23 → 28 px |
+| 2 | Description colour weak | applied (moot) | Descriptions are gone; all remaining text is navy or dark grey (#3A4163) |
+| 3 | Small spaced caps hard to read | applied | Eyebrow and card labels 28 px, dark grey, letter-spacing .06–.08em |
+| 4 | Blue gradient background | applied | White to light grey (`.neutral` in `common.css`) |
+| 5 | One accent | applied | Blue only on the «Creates a scan record» chips and their icons; card icons, «Uses existing records» chips and the Pro plan tag neutral |
+| 6 | Cover: keep the blue background | kept | |
+| 7 | Cover: tone down the glow on the figures | applied | Figures desaturated to neutral white (CSS grayscale .92), blue halo replaced by a dark drop shadow, background glow .62 → .26. The waist rings stay blue, the only accent |
+| 8 | og at feed size (~552 px) | applied | Week labels 14 → 20 px, white; disclaimer 18 → 22 px; tags 24 px; checked at 552 px |
+| 9 | Stale notes entries | applied | This file is rewritten for round 3; sizes and checklist below describe the current files |
+| 10 | New filenames | applied | See the table |
+
+Cover text sizes: eyebrow 28 px, Week labels 26 px, Waist pill 27 px, disclaimer 28 px (were 22 / 20 / 22 / 25).
+
+## Pre-delivery checklist (Asel's 11 points), round 3
+
+| Point | Cover + og | Journey |
+|---|---|---|
+| 2 Claims | None | Only article sentences: chooses among four placements; 3D Body Progress / Goal Visualization on the Pro plan (tag) |
+| 5 Example data | No values; «Illustrative AI-generated 3D figures, not scans.» | No values |
+| 7 Consistency | Week 0 / Week 6 | All four cards: icon, label, title, chip (no descriptions) |
+| 11 Files | WebP 91 KB; og JPG 87 KB; new names | WebP 84 KB; new name |
+
+Points 1, 3, 4, 6, 8, 9, 10 unchanged from round 2 (below).
+
+Round 2 files, superseded once round 3 is uploaded: `fitness-app-body-scan-baseline-and-check-in-waist-cover.webp`,
+`fitness-app-body-scan-baseline-and-check-in-og.jpg`, `fitness-app-body-scan-placements-example-journey.webp`.
+
+---
+
+## Round 2 notes (2026-12-10), kept for history
+
+#### Was: Illustrations: AI Body Scanning for Fitness (refresh), round 2, 2026-12-10
 
 **This brief replaces round 1 (2026-12-08, commit 25c13ce7).** Round 1 files are listed at the end as
 superseded. The article is LIVE since 2026-12-10 (`published-live-2026-12-10.md`), so every changed

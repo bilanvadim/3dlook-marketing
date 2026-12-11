@@ -1,37 +1,36 @@
 <!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
-/* 2026-12-10 round (Asel): example label, no numbered sequence or connecting line, Pro card in the same
-   white style with a tag, larger type and less text for mobile, footer line dropped (it repeated the
-   paragraph above the image). */
-.head{position:absolute;left:84px;top:66px}
-.head .h{font-size:68px;margin-top:14px}
-.head p{font-size:31px;margin-top:16px}
-.eyebrow{font-size:22px}
-.logo{height:40px;top:72px}
-.cards{position:absolute;left:84px;right:84px;top:338px;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
-.card{height:700px;padding:40px 34px}
-.step{font-weight:700;font-size:23px;letter-spacing:.1em;color:var(--blue);text-transform:uppercase;margin-top:32px}
-.card .t{font-weight:700;font-size:46px;letter-spacing:-.02em;line-height:1.08;margin-top:12px}
-.card .d{font-size:30px;line-height:1.34;margin-top:18px}
-.tagpro{position:absolute;top:44px;right:34px;display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;font-weight:700;font-size:21px;color:var(--blue);background:#EEF1FF;border:1.5px solid rgba(20,61,255,.22)}
-.tagpro svg{width:22px;height:22px}
-.mini{position:absolute;left:34px;right:34px;bottom:36px}
-.rec{display:flex;align-items:center;gap:10px;padding:16px 14px;border-radius:18px;font-weight:700;font-size:22px;white-space:nowrap}
-.rec svg{width:26px;height:26px;flex:none}
-.rec.new{background:var(--blue);color:#fff;box-shadow:0 10px 22px rgba(20,61,255,.25)}
+/* 2026-12-11 round 3 (Asel): white to light grey background, card descriptions cut (label, title and chip
+   stay), labels dark and larger, blue only on the «Creates a scan record» chips and their icons, other
+   icons neutral. Round 2 (12-10): example label, no numbered sequence or connecting line, Pro card in the
+   same white style with a tag, footer line dropped. */
+.head{position:absolute;left:84px;top:70px}
+.head .h{font-size:66px;margin-top:16px}
+.head p{font-size:36px;margin-top:18px;font-weight:500}
+.logo{height:40px;top:76px}
+.cards{position:absolute;left:84px;right:84px;top:352px;bottom:110px;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.card{padding:42px 32px 36px}
+.step{font-weight:700;font-size:28px;letter-spacing:.06em;color:#3A4163;text-transform:uppercase;margin-top:36px}
+.card .t{font-weight:700;font-size:54px;letter-spacing:-.02em;line-height:1.06;margin-top:14px;color:var(--ink)}
+.tagpro{position:absolute;top:50px;right:30px;display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;font-weight:700;font-size:26px;color:#3A4163;background:#F1F3F7;border:1.5px solid #E3E6EE}
+.tagpro svg{width:26px;height:26px}
+.mini{position:absolute;left:32px;right:32px;bottom:34px}
+.rec{display:flex;align-items:center;gap:14px;padding:18px 20px;border-radius:20px;font-weight:700;font-size:30px;line-height:1.15}
+.rec svg{width:34px;height:34px;flex:none}
+.rec.new{background:var(--blue);color:#fff;box-shadow:0 12px 26px rgba(20,61,255,.25)}
 .rec.new svg{color:#fff}
-.rec.use{background:#fff;color:var(--ink);border:1.5px solid rgba(20,61,255,.18)}
-.rec.use svg{color:var(--blue)}
-</style></head><body><div class="stage light">
+.rec.use{background:#F1F3F7;color:#3A4163;border:1.5px solid #E3E6EE}
+.rec.use svg{color:#3A4163}
+</style></head><body><div class="stage neutral">
 <img class="logo" src="3dlook-logo-black.svg">
 <div class="head"><div class="eyebrow">Member journey · example</div><div class="h">Where a body scan can sit in a fitness app</div><p class="mute">A product team chooses among four placements.</p></div>
 <div class="cards">
-  <div class="glass card"><div class="tile solid"><i data-i="user-round-check"></i></div><div class="step">Onboarding</div><div class="t">Baseline scan</div><div class="d mute">The reference for later scans. It can also come at the first check-in.</div>
+  <div class="ncard card"><div class="ntile"><i data-i="user-round-check"></i></div><div class="step">Onboarding</div><div class="t">Baseline scan</div>
     <div class="mini"><div class="rec new"><i data-i="scan-line"></i>Creates a scan record</div></div></div>
-  <div class="glass card"><div class="tile solid"><i data-i="calendar-check"></i></div><div class="step">Check-in</div><div class="t">Second scan</div><div class="d mute">The app shows the change between two scans.</div>
+  <div class="ncard card"><div class="ntile"><i data-i="calendar-check"></i></div><div class="step">Check-in</div><div class="t">Second scan</div>
     <div class="mini"><div class="rec new"><i data-i="scan-line"></i>Creates a scan record</div></div></div>
-  <div class="glass card"><div class="tile"><i data-i="git-compare-arrows"></i></div><div class="step">Coach review</div><div class="t">Two scans compared</div><div class="d mute">The coach checks the change without a visit.</div>
+  <div class="ncard card"><div class="ntile"><i data-i="git-compare-arrows"></i></div><div class="step">Coach review</div><div class="t">Two scans compared</div>
     <div class="mini"><div class="rec use"><i data-i="git-compare-arrows"></i>Uses existing records</div></div></div>
-  <div class="glass card"><div class="tile"><i data-i="sparkles"></i></div><span class="tagpro"><i data-i="crown"></i>Pro plan</span><div class="step">Premium tier</div><div class="t">3D progress view</div><div class="d mute">3D Body Progress tracking and 3D Goal Visualization.</div>
+  <div class="ncard card"><div class="ntile"><i data-i="sparkles"></i></div><span class="tagpro"><i data-i="crown"></i>Pro plan</span><div class="step">Premium tier</div><div class="t">3D progress view</div>
     <div class="mini"><div class="rec use"><i data-i="sparkles"></i>Uses existing records</div></div></div>
 </div>
 </div></body></html>
