@@ -1,0 +1,116 @@
+{
+ "generated": "2026-12-12T05:43:29+00:00",
+ "items": [
+  {
+   "id": "14402d91-bed5-4b23-b033-26c8be6ddb5f",
+   "title": "Labcorp Integrates Lab Results and Testing Services Into ChatGPT",
+   "date": "2026-12-11",
+   "tags": [
+    "Life Sciences (Pharma & Biotech)",
+    "Patient Engagement / Experience",
+    "Diagnostics",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/labcorp-integrates-lab-results-and-testing-services-into-chatgpt"
+  },
+  {
+   "id": "7d4df286-15e9-4ee6-b5a1-3e8c127c2b7e",
+   "title": "Happy Hearts Launches Nationwide Heart Health Program Through Medicare ACCESS Model",
+   "date": "2026-12-11",
+   "tags": [
+    "Telehealth / Virtual Care / Remote Patient Monitoring",
+    "Government",
+    "Medicare and Medicaid",
+    "Health Tech, Solutions & Services",
+    "Chronic Condition Management"
+   ],
+   "url": "https://hlth.com/insights/news/happy-hearts-launches-nationwide-heart-health-program-through-medicare-access-model"
+  },
+  {
+   "id": "7cc6226b-a7c6-43e0-b0a2-ca948e4a4b2b",
+   "title": "Stellarus Launches Marketplace to Connect Health Plans With Innovative Care Solutions",
+   "date": "2026-12-11",
+   "tags": [
+    "Payer (Insurer)",
+    "Investments and Partnerships",
+    "Operational Efficiency",
+    "Care Coordination / Navigation / Care Access",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/stellarus-launches-marketplace-to-connect-health-plans-with-innovative-care-solutions"
+  }
+ ],
+ "analyses": {
+  "14402d91-bed5-4b23-b033-26c8be6ddb5f": {
+   "id": "14402d91-bed5-4b23-b033-26c8be6ddb5f",
+   "score": 0,
+   "segment": "—",
+   "play": "none",
+   "what": "Labcorp разом з OpenAI інтегрує лабораторні результати та замовлення тестів Labcorp OnDemand у ChatGPT Health. Користувач за згодою підключає акаунт MyLabcorp.",
+   "why": "Новина про лабораторну діагностику та чат-доступ до аналізів. Даних про тіло чи вимірювань тут немає, тож для FitXpress і Mobile Tailor вона нерелевантна.",
+   "companies": [
+    "Labcorp",
+    "OpenAI",
+    "Amazon Web Services"
+   ],
+   "_date": "2026-12-11"
+  },
+  "7d4df286-15e9-4ee6-b5a1-3e8c127c2b7e": {
+   "id": "7d4df286-15e9-4ee6-b5a1-3e8c127c2b7e",
+   "score": 3,
+   "segment": "FitXpress §1 Telehealth & GLP-1 (cardiometabolic / RPM)",
+   "play": "direct_account",
+   "what": "Happy Hearts запустила по всій США віртуальну кардіометаболічну програму для Original Medicare в треку eCKM моделі CMS ACCESS: гіпертензія, холестерин, overweight, obesity, prediabetes. На старті збирає тиск, зріст, вагу й аналізи, а потім 12 місяців відстежує учасників проти цільових клінічних показників CMS.",
+   "why": "Програма щойно вийшла національно, лікарям потрібні тренди між візитами, а результат оцінюють за 12-місячними цілями CMS. Це прямі ICP-тригери §1: запуск програми, remote monitoring і тиск платника щодо outcomes. FitXpress вбудовує в їхній застосунок скан із 2 фото: BMI, склад тіла й 80+ вимірювань на старті та на кожному check-in'і. Так з'являються структуровані повторювані дані про тіло без додаткового пристрою.",
+   "campaign": {
+    "profile": "nick",
+    "market": "USA",
+    "title": "US: учасники CMS ACCESS (eCKM): дані тіла на старті й протягом 12 місяців",
+    "targets": "Happy Hearts, а також Hello Heart, якщо підтвердиться, що це та сама компанія. Далі інші віртуальні кардіометаболічні програми в треку eCKM моделі ACCESS.",
+    "roles": "Founder/CEO, CMO/Medical Director, Head of Clinical Operations, Head of Product, Head of Outcomes / Program Insights, Head of Member Engagement",
+    "angle": "Ви щойно вийшли національно в ACCESS eCKM, і 12 місяців результат оцінюють за цілями CMS. Вагу й зріст на старті ви вже берете, а як учасник бачить прогрес тіла між візитами? Два фото в застосунку дають BMI і вимірювання тіла на кожному check-in'і.",
+    "existing_campaign": "",
+    "task": "USA: CMS ACCESS Model eCKM-track virtual cardiometabolic programs (start with Happy Hearts) — 2-photo body check-in at enrollment and through 12-month monitoring"
+   },
+   "caveat": "Аудиторія 65+: два фото в повний зріст людям може бути важко зробити самостійно, треба перевірити UX і чи потрібен помічник. Стаття не пише, як зараз збирають вагу (можливо, процес уже налаштований), і прямо не називає Happy Hearts продуктом Hello Heart, тож це треба перевірити. Виручка $2M+ не підтверджена. Не обіцяти, що дані відповідають вимогам CMS, і не будувати кут на точності.",
+   "companies": [
+    "Happy Hearts",
+    "Hello Heart",
+    "Centers for Medicare & Medicaid Services (CMS)"
+   ],
+   "_date": "2026-12-11"
+  },
+  "7cc6226b-a7c6-43e0-b0a2-ca948e4a4b2b": {
+   "id": "7cc6226b-a7c6-43e0-b0a2-ca948e4a4b2b",
+   "score": 2,
+   "segment": "FitXpress §1 Telehealth & GLP-1 (metabolic / weight management)",
+   "play": "hook_for_existing",
+   "what": "Stellarus (spin-out Blue Shield of California) запустила маркетплейс, через який health plans підключають сторонні сервіси. Перші партнери: Delfina Care, LainaHealth, Signos (CGM і AI-інструменти для контролю ваги) та Camber.",
+   "why": "Сам Stellarus — маркетплейс та інфраструктура інтеграцій, а не акаунт. Delfina Care, LainaHealth і Camber поза ICP. Signos — weight-management вендор, і тепер він виходить до health plans, які чекають від вендорів вимірюваних результатів для учасників. FitXpress додає в застосунок check-in тіла з 2 фото (BMI, склад тіла, вимірювання): до глюкози додається видимий прогрес тіла, а не лише самозвіт ваги.",
+   "campaign": {
+    "profile": "nick",
+    "market": "USA",
+    "title": "US: Signos як нове поповнення хвилі employer/health-plan obesity care",
+    "targets": "Signos. Далі інші метаболічні та weight-management вендори, які продаються health plans через маркетплейси й партнерські програми.",
+    "roles": "Founder/CEO, CMO/Medical Director, Head of Product, Head of Outcomes / Program Insights, Growth & Revenue Operations",
+    "angle": "Signos тепер доступний health plans через маркетплейс Stellarus, і платник дивитиметься на результати учасників. Check-in тіла з 2 фото всередині застосунку показує прогрес тіла поруч із даними глюкози.",
+    "existing_campaign": "2026-10-16-us-employer-obesity-care",
+    "task": "USA: add Signos (inaugural metabolic partner on Stellarus health-plan marketplace) as a new wave of employer/health-plan obesity care — 2-photo body progress check-ins for payer-facing outcomes"
+   },
+   "caveat": "Тригер слабкий: про Signos у статті одне речення. Кампанія 2026-10-16 має фіксований список, тож для Signos потрібна окрема нова хвиля. Продукт Signos побудований навколо CGM, тому скан тіла може бути для них другорядним. Чи робити 3DLOOK партнером маркетплейсу Stellarus — окреме партнерське рішення Вадима, це не cold outbound.",
+   "companies": [
+    "Stellarus",
+    "Blue Shield of California",
+    "Delfina Care",
+    "LainaHealth",
+    "Signos",
+    "Camber"
+   ],
+   "_date": "2026-12-11"
+  }
+ },
+ "posts": [
+  "workspace/social/hlth-news/happy-hearts-launches-nationwide-heart-health-program-through-medicare-access-model/linkedin-vadim/post.md"
+ ]
+}
