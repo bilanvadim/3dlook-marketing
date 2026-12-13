@@ -1,5 +1,6 @@
 # Published Articles Inventory — 3DLOOK Content Hub
 
+> Update 2026-12-13: +1 net-new, `digital-health-fitness-statistics-2027/` (post 45807), off-matrix statistics roundup that promotes the 2027 ebook (no hub row); working directory `workspace/seo/articles/digital-health-fitness-statistics-2027/`. Verified live by anonymous curl the same day.
 > Update 2026-12-02: +1 net-new, `mobile-body-scanning-software-wellness-apps/` (post 45729), republished after the 12-01 rollback.
 > Update 2026-12-01: +1 net-new, `what-is-a-biometric-screening/` (post 45712); `body-fat-percentage/` 301s to `body-fat-percentage-men-women-ai-3d-scanning-goals/`. The totals below were not recounted.
 > Last updated: 2026-09-21 (+1 net-new: row 15, the occupational-health intake comparison; canonical-defect status)

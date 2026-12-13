@@ -1,7 +1,10 @@
 ---
 slug: digital-health-fitness-statistics-2027
 product: fitxpress
-status: ready_for_review
+status: published
+published: 2026-12-13
+published_url: https://3dlook.ai/content-hub/digital-health-fitness-statistics-2027/
+wp_post_id: 45807
 created: 2026-12-13
 generated_by: scripts/article_package.py (mechanics) + seo-publisher meta.md (judgment)
 source_final: "final.md (1376 prose words, lint PASS)"
