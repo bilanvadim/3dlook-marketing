@@ -1,0 +1,410 @@
+{
+ "_about": "Edits for the COPY of Figma eBook hA89cx8tUvGGYY0i82Y4qs (page 0:1 'eBook', 49 frames = 49 PDF pages). Each edit replaces one exact substring in one TEXT node; the new text takes the style of old[styleAt] (default 0). link: set a hyperlink on a substring of the new text; links: [] clears links in the new range. relink: change a URL wherever it occurs. Built 2026-12-13 from update-list.md (2026-11-17) + canon re-check + source re-check.",
+ "utm": "utm_source=ebook&utm_medium=pdf&utm_campaign=next-big-leap-2027",
+ "edits": [
+  {
+   "p": 1,
+   "id": "192:1315",
+   "old": "Beyond 2025",
+   "new": "2027 Edition"
+  },
+  {
+   "p": 3,
+   "id": "10:332",
+   "old": "Customizable AI Body Data Integration",
+   "new": "Flexible AI Body Data Integration"
+  },
+  {
+   "p": 4,
+   "id": "198:1350",
+   "old": "As we move toward 2025, artificial intelligence",
+   "new": "Artificial intelligence"
+  },
+  {
+   "p": 6,
+   "id": "198:1419",
+   "old": "As we approach 2025 and beyond, the future of fitness and wellness is rapidly shifting.",
+   "new": "The future of fitness and wellness is shifting fast."
+  },
+  {
+   "p": 8,
+   "id": "42:378",
+   "old": "In January 2024, the top fitness and workout apps recorded almost 14 million downloads worldwide, reflecting the seasonal surge in fitness app adoption at the start of the year.",
+   "new": "Demand has held up since: health and fitness apps were downloaded 3.96 billion times worldwide in 2025, and in-app spending rose 13% (Sensor Tower).",
+   "link": {
+    "text": "Sensor Tower",
+    "url": "https://sensortower.com/blog/health-and-fitness-apps-ai"
+   }
+  },
+  {
+   "p": 9,
+   "id": "42:391",
+   "old": "As 2025 approaches, incorporating body data into health apps is emerging as a crucial opportunity",
+   "new": "Incorporating body data into health apps is a clear opportunity"
+  },
+  {
+   "p": 13,
+   "id": "56:37",
+   "old": "The global telemedicine industry was valued at approximately $79.93 billion in 2023 and is expected to grow to $290.90 billion by 2032",
+   "new": "The global telemedicine market was valued at about $113 billion in 2025 and is projected to reach $441 billion by 2034",
+   "link": {
+    "text": "projected to reach $441 billion by 2034",
+    "url": "https://www.fortunebusinessinsights.com/industry-reports/telemedicine-market-101067"
+   }
+  },
+  {
+   "p": 14,
+   "id": "70:2",
+   "old": "The market for obesity treatments is projected to grow to $200 billion by 2031, with 16 new drugs expected to launch by 2029, signaling a surge in innovative solutions for weight management.",
+   "new": "Goldman Sachs Research expects the anti-obesity drug market to reach $95 billion by 2030. By late 2025, 18% of U.S. adults said they had taken a GLP-1 drug, and 12% were taking one.",
+   "links": [
+    {
+     "text": "reach $95 billion by 2030",
+     "url": "https://www.goldmansachs.com/insights/articles/the-anti-obesity-drug-market-may-prove-smaller-than-expected"
+    },
+    {
+     "text": "18% of U.S. adults said they had taken a GLP-1 drug",
+     "url": "https://www.kff.org/public-opinion/poll-1-in-8-adults-say-they-are-currently-taking-a-glp-1-drug-for-weight-loss-diabetes-or-another-condition-even-as-half-say-the-drugs-are-difficult-to-afford/"
+    }
+   ]
+  },
+  {
+   "p": 16,
+   "id": "83:168",
+   "old": "According to the 2024 Health and Fitness App Report, retention rates for health and fitness apps drop from 37% on the first day to just 9% by day 28.",
+   "new": "Adjust's mobile app benchmarks show that only about 24% of health and fitness app users are active the day after install, and 7% by day 30.",
+   "styleAt": 0,
+   "link": {
+    "text": "Adjust's mobile app benchmarks",
+    "url": "https://www.adjust.com/blog/get-the-mobile-app-retention-benchmarks-for-2023/"
+   }
+  },
+  {
+   "p": 20,
+   "id": "107:310",
+   "old": "By leveraging advanced computer vision, deep learning, and 3D technologies, it delivers the same level of precision and accuracy in a portable, affordable, and accessible format that works anywhere.",
+   "new": "Using computer vision, deep learning, and 3D technologies, it brings body measurement to any smartphone, with no special hardware or dedicated space, in a portable format that works anywhere."
+  },
+  {
+   "p": 21,
+   "id": "108:719",
+   "old": "nearly 90 highly accurate body measurements",
+   "new": "80+ body measurements"
+  },
+  {
+   "p": 21,
+   "id": "108:719",
+   "old": " — including both circumferences and linear dimensions —    as well as",
+   "new": ", including both circumferences and linear dimensions, as well as"
+  },
+  {
+   "p": 21,
+   "id": "108:719",
+   "old": "This combination of convenience, precision, and depth establishes mobile body scanning as a transformative tool in health and fitness, empowering individuals and professionals with actionable insights without the need for specialized hardware.",
+   "new": "Internal validation across multiple real-world scan events with five repeated scans per person against expert pattern-maker manual measurements shows 3DLOOK's measurement accuracy of approximately 96-97% across body metrics, with a typical absolute error of 1.5-2.0 cm per measurement, varying by body part."
+  },
+  {
+   "p": 21,
+   "id": "108:716",
+   "old": "ultra-accurate insights",
+   "new": "detailed insights"
+  },
+  {
+   "p": 21,
+   "id": "119:700",
+   "old": "90",
+   "new": "80"
+  },
+  {
+   "p": 21,
+   "id": "119:695",
+   "old": "Accurate Measurements",
+   "new": "Body Measurements"
+  },
+  {
+   "p": 23,
+   "id": "121:856",
+   "old": "nearly 90 precise measurements",
+   "new": "80+ body measurements",
+   "styleAt": 7
+  },
+  {
+   "p": 24,
+   "id": "203:701",
+   "old": "Enhanced Diagnostics",
+   "new": "Consistent Body Data"
+  },
+  {
+   "p": 24,
+   "id": "203:702",
+   "old": "High-accuracy body data supports businesses in improving diagnostic tools, reducing errors, and accelerating the identification of health concerns across medical, fitness, and wellness contexts.",
+   "new": "Structured, repeatable body measurements give medical, fitness, and wellness teams a consistent record for scan-to-scan comparison, to review alongside their own tools and expertise."
+  },
+  {
+   "p": 24,
+   "id": "203:706",
+   "old": "Early Disease Detection",
+   "new": "Earlier Signals for Review"
+  },
+  {
+   "p": 24,
+   "id": "203:707",
+   "old": "Comprehensive body data from wearables and mobile scans can reveal subtle changes that indicate potential health risks, supporting proactive intervention and chronic condition management.",
+   "new": "Body data from wearables and mobile scans can show gradual changes that a care team may want to look at more closely, supporting earlier conversations and chronic condition management."
+  },
+  {
+   "p": 26,
+   "id": "125:400",
+   "old": "nearly 90 body measurements",
+   "new": "80+ body measurements",
+   "styleAt": 7
+  },
+  {
+   "p": 26,
+   "id": "132:507",
+   "old": "90+ body measurements",
+   "new": "80+ body measurements"
+  },
+  {
+   "p": 26,
+   "id": "125:465",
+   "old": "and 60% of Americans already using some form of fitness technology, innovations like 3D body scanning are positioned to become",
+   "new": "and a record 81 million Americans belonging to a fitness facility in 2025, innovations like 3D body scanning could become",
+   "link": {
+    "text": "a record 81 million Americans",
+    "url": "https://www.healthandfitness.org/81-million-americans-were-members-of-a-fitness-facility-in-2025-new-hfa-report-finds/"
+   }
+  },
+  {
+   "p": 33,
+   "id": "158:497",
+   "old": "highly accurate 3D body models",
+   "new": "3D body models",
+   "styleAt": 16
+  },
+  {
+   "p": 33,
+   "id": "158:497",
+   "old": "nearly 90 precise measurements",
+   "new": "80+ body measurements",
+   "styleAt": 7
+  },
+  {
+   "p": 33,
+   "id": "158:497",
+   "old": "enabling remote care providers to assess physical changes in real time. This detailed information gives healthcare practitioners actionable insights to support precise interventions and customized care plans, all without requiring in-person visits.",
+   "new": "allowing remote care teams to compare scans between visits. Clinicians get a consistent record to review alongside their own clinical information, all without requiring in-person visits."
+  },
+  {
+   "p": 33,
+   "id": "158:500",
+   "old": "Accurate Measurements",
+   "new": "Body Measurements"
+  },
+  {
+   "p": 33,
+   "id": "158:504",
+   "old": "90",
+   "new": "80"
+  },
+  {
+   "p": 33,
+   "id": "158:523",
+   "old": "In 2021, nearly 90% of U.S. adults reported a preference for telemedicine, while European countries achieved 77% adoption rates by 2022. With the increasing reliance on virtual care,",
+   "new": "Virtual care has become a routine part of healthcare. With this growing reliance on remote care,",
+   "links": []
+  },
+  {
+   "p": 34,
+   "id": "163:707",
+   "old": "Early Detection of Health Issues:",
+   "new": "Changes Worth a Closer Look:"
+  },
+  {
+   "p": 34,
+   "id": "163:708",
+   "old": "AI-powered body data could help identify subtle changes in body shape or fat distribution, potentially serving as early indicators of conditions like diabetes or cardiovascular disease.",
+   "new": "AI-powered body data can show gradual changes in body shape or fat distribution that a clinician may want to review alongside other health information."
+  },
+  {
+   "p": 34,
+   "id": "163:704",
+   "old": "AI-Assisted Diagnostics:",
+   "new": "Context for Remote Care:"
+  },
+  {
+   "p": 34,
+   "id": "163:705",
+   "old": "Combining 3D body data with existing diagnostic tools can improve the accuracy of remote diagnoses, particularly for conditions influenced by body composition, such as obesity-related diseases or musculoskeletal disorders.",
+   "new": "Combining 3D body data with existing clinical information gives remote consultations more context, particularly in programs where body composition matters, such as weight management or rehabilitation."
+  },
+  {
+   "p": 36,
+   "id": "163:745",
+   "old": "According to a 2023 survey by the International Food Information Council (IFIC), over 50% of Americans reported following a diet, and approximately 40% expressed a desire to lose weight.",
+   "new": "According to the 2025 Food & Health Survey by the International Food Information Council (IFIC), 57% of Americans followed a specific eating pattern or diet in the past year, and 51% were trying to lose weight.",
+   "link": {
+    "text": "2025 Food & Health Survey",
+    "url": "https://ific.org/wp-content/uploads/2025-IFIC-Food-Health-Survey-Full-Report.pdf"
+   }
+  },
+  {
+   "p": 37,
+   "id": "163:909",
+   "old": "IFIC",
+   "new": "IFIC Food & Health Survey 2023",
+   "link": {
+    "text": "IFIC Food & Health Survey 2023",
+    "url": "https://foodinsight.org/wp-content/uploads/2023/05/IFIC-2023-Food-Health-Report.pdf"
+   }
+  },
+  {
+   "p": 39,
+   "id": "163:1054",
+   "old": "Tools like FitXpress further enhance these programs through AI-powered smart scales, which leverage validated datasets to ensure the accuracy of reported weight data. By cross-checking AI-derived weight with self-reported inputs, healthcare providers can prevent misuse of weight loss medications while maintaining the integrity of treatment plans.",
+   "new": "FitXpress Smart Scales add a weight estimate from the scan (approximately 3.5% mean absolute error under evaluated conditions). Programs can compare it with self-reported weight as one input to their own review, while final decisions stay with their clinicians."
+  },
+  {
+   "p": 41,
+   "id": "168:1516",
+   "old": ", with one survey reporting that 60% of users have increased their exercise frequency.",
+   "new": ": in a 2026 William Blair survey, 72% of GLP-1 users said they exercise more often, up from 60% in 2024.",
+   "styleAt": 0,
+   "link": {
+    "text": "2026 William Blair survey",
+    "url": "https://www.williamblair.com/Insights/GLP1s-and-Fitness-Clubs-The-Structural-Case-for-a-Larger-Market"
+   }
+  },
+  {
+   "p": 42,
+   "id": "168:1678",
+   "old": "It enables the personalization of treatment plans and the precise adjustment of GLP-1 drug dosages based on individual progress.",
+   "new": "It supports personalized programs and gives clinicians a consistent record of body changes to review alongside treatment."
+  },
+  {
+   "p": 46,
+   "id": "180:743",
+   "old": "Customizable AI Body Data Integration",
+   "new": "Flexible AI Body Data Integration"
+  },
+  {
+   "p": 46,
+   "id": "180:744",
+   "old": "align the technology with their brand identity and user experience",
+   "new": "align the technology with their product and user experience"
+  },
+  {
+   "p": 46,
+   "id": "180:745",
+   "old": "Businesses can customize the interface and white-label the solution, ensuring it fits their unique branding and service requirements.",
+   "new": "Businesses can embed scanning into their own apps and user flows, fitting it to their product and service requirements."
+  },
+  {
+   "p": 46,
+   "id": "182:778",
+   "old": "smart scales (beta)",
+   "new": "Smart Scales"
+  },
+  {
+   "p": 47,
+   "id": "182:836",
+   "old": "Customizable AI Body Data Integration",
+   "new": "Flexible AI Body Data Integration"
+  },
+  {
+   "p": 49,
+   "id": "207:709",
+   "old": "Al-powered",
+   "new": "AI-powered"
+  }
+ ],
+ "relink": [
+  {
+   "on": "123:1386",
+   "to": "https://3dlook.ai/"
+  },
+  {
+   "on": "166:1107",
+   "to": "https://3dlook.ai/fitxpress/for-glp-1-programs/"
+  },
+  {
+   "on": "206:4144",
+   "to": "https://3dlook.ai/contact-us/"
+  }
+ ],
+ "add": [
+  {
+   "p": 49,
+   "frame": "206:3850",
+   "cloneStyleOf": "207:709",
+   "name": "eBook disclaimer",
+   "x": 43,
+   "y": 779,
+   "w": 509,
+   "fontSize": 8,
+   "opacity": 0.7,
+   "text": "FitXpress is not a medical device. It does not independently determine a diagnosis, treatment or medication recommendation; final decisions stay with each program's clinicians."
+  }
+ ],
+ "keep_as_is": [
+  "p8 Ipsos 83% (2023), GfK 2023, WEF 2020 46% (historical, dated)",
+  "p8-9 Statista downloads chart to Jan 2024 (historical, dated)",
+  "p15/p31 Futurescan 2023, preventive market $243B, Grand View chart",
+  "p26 U.S. fitness market $302B by 2034",
+  "p33 TechReport chart 'telehealth use cases in 2023' (dated; source page now redirects to techreport home)",
+  "p41 chart 'Share of U.S. adults interested in select weight loss methods'",
+  "p49 FitXpress video link (YouTube 452QOv0O2Hw, live)",
+  "cover design (triangles): 2024 design, not touched in a quick refresh"
+ ],
+ "order": [
+  "1:2",
+  "1:3",
+  "10:286",
+  "198:1348",
+  "198:1356",
+  "198:1408",
+  "39:268",
+  "42:317",
+  "42:381",
+  "47:4",
+  "49:89",
+  "56:16",
+  "56:27",
+  "56:44",
+  "80:2",
+  "83:90",
+  "83:170",
+  "88:203",
+  "90:239",
+  "92:265",
+  "107:328",
+  "107:359",
+  "121:844",
+  "203:693",
+  "125:322",
+  "125:391",
+  "137:319",
+  "137:401",
+  "137:450",
+  "137:573",
+  "137:612",
+  "137:750",
+  "158:417",
+  "158:451",
+  "158:472",
+  "163:735",
+  "163:766",
+  "163:917",
+  "163:1018",
+  "166:1076",
+  "168:1321",
+  "168:1607",
+  "168:1685",
+  "180:573",
+  "180:622",
+  "180:733",
+  "182:795",
+  "182:846",
+  "206:3850"
+ ]
+}
