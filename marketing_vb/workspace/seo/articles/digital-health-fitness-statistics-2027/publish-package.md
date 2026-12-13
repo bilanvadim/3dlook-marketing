@@ -4,9 +4,9 @@ product: fitxpress
 status: ready_for_review
 created: 2026-12-13
 generated_by: scripts/article_package.py (mechanics) + seo-publisher meta.md (judgment)
-source_final: "final.md (1353 prose words, lint FAIL)"
+source_final: "final.md (1353 prose words, lint PASS)"
 word_count: 1353
-stop_rule: STOP  # 5 ❌ суммарно (порог 2)
+stop_rule: STOP  # 3 ❌ суммарно (порог 2)
 ---
 
 # Publish Package — digital-health-fitness-statistics-2027
@@ -18,10 +18,10 @@ stop_rule: STOP  # 5 ❌ суммарно (порог 2)
 **Slug:** `digital-health-fitness-statistics-2027`
 **Category:** GLP-1 & Weight Loss Programs
 
-## Механический чек-лист (14/19, считал скрипт)
+## Механический чек-лист (16/19, считал скрипт)
 
-- [✗] **lint_verdict** — article_lint: FAIL
-- [✗] **detector_clean** — ai_density 0.81/1000, hard_fails [{'category': 'claims_discipline', 'count': 1, 'hits': [{'marker': 'Diagnostic', 'line': 122, 'example': '<!-- FACT-12 FAIR Health Telehealth Tracker condition-category shares (mental health 53.7%, overweight and obesity 3.9%, endocrine and me...'}]}], house_rules []
+- [x] **lint_verdict** — article_lint: PASS
+- [x] **detector_clean** — ai_density 0.4/1000, hard_fails [], house_rules []
 - [x] **keyword_h1** — «digital health and fitness statistics» в H1: «Digital Health and Fitness Statistics for 2027: 14 Market Figures»
 - [x] **keyword_h2** — keyword в 1 H2 (норма 1-2)
 - [x] **claims_traceable** — claims_used: ['FACT-01', 'FACT-02', 'FACT-03', 'FACT-04', 'FACT-05', 'FACT-06', 'FACT-07', 'FACT-08', 'FACT-09', 'FACT-10', 'FACT-11', 'FACT-12', 'FACT-13', 'FACT-14', 'FXS-MEDICAL', 'FXS-OUTPUTS']
@@ -95,11 +95,10 @@ Files: meta.md (this file) + publish-package.md (hand-assembled by coordinator, 
 workspace/seo/articles/digital-health-fitness-statistics-2027/final.md
 mode: article
 
-[FAIL] hard bans (detect-ai-tells)
-         hard fail: claims_discipline x1  e.g. 'Diagnostic'
+[ok  ] hard bans (detect-ai-tells)
          . detector_words: 2472
-         . ai_density: 0.81
-         . verdict: HARD FAILS (1)
+         . ai_density: 0.4
+         . verdict: CLEAN
          . rhythm_variation: 0.52
 [ok  ] prose length
          prose words 1353 vs target 1500 (band 1275-1724)
@@ -134,21 +133,19 @@ mode: article
          . near_duplicate_pairs: ['L64~L98 (0.83)', 'L68~L98 (0.75)', 'L78~L102 (0.64)', 'L46~L94 (0.58)', 'L50~L94 (0.57)']
          . repeated_phrases: ['weight management market x3', 'the health fitness x3', 'source and year x3', 'health fitness association x3', 'grand view research x3', 'billion by 2030 x3']
 
-VERDICT: FAIL  (1 gate(s) failed)
+VERDICT: PASS
+Mechanics are clean. Judgment is still open: run quality-controller on whether
+the argument holds and whether each section earns its place.
 ```
 
 ## detect-ai-tells.py, verbatim (--summary)
 
 ```
 SEO / blog article · en · 2472 words
-AI density: 0.81/1000 (budget 6.0) -> low
-VERDICT: HARD FAILS (1) — fix every hard_fails entry and the house-rule violations; the rest of the draft is sound (density 0.8/1000 (budget 6.0)).
-
-HARD FAILS:
-  [claims_discipline] x1: 'Diagnostic' (L122)
+AI density: 0.4/1000 (budget 6.0) -> low
+VERDICT: CLEAN — check the positive side (voice, varied rhythm, a stated boundary) and ship.
 
 TOP SOFT MARKERS:
-  1x 'diagnostic' (L122)
   1x 'rather than' (L122)
 ```
 
