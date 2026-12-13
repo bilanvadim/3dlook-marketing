@@ -4,22 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>3DLOOK homepage v5</title>
-<meta name="claude:search" content="Interactive HTML prototype of a company homepage for mobile 3D body scanning. A point-cloud 3D model of a woman rotates in the hero, can be dragged, and flows through four product sections on scroll with measurement callouts, tape rings and a wrist and finger zoom. Dark navy and electric blue website mock-up with logo marquee, how-it-works steps, FAQ and demo form.">
+<meta name="claude:search" content="Interactive HTML prototype of a company homepage for mobile 3D body scanning. A point-cloud woman stands in a dashed phone frame in the hero, turns on drag, lifts her dots under the cursor, passes over the client logo strip and flows through four product sections on scroll with measurement callouts, tape rings, and a hand with a wrist ring and a finger ring. Dark navy and electric blue website mock-up with logo marquee, how-it-works steps, FAQ and demo form.">
 <meta name="description" content="3D body scanning from two smartphone photos. Body measurements, body composition estimates and 3D models for your product, through an API and SDKs.">
 <!--
-  Homepage v5 (2026-12-11): Kristina's Figma (nSO7lnnQqCaTRokR841Ew1, frame 5386:13929 «1440_Home Page») built as HTML/CSS,
-  with the motion agreed on the 2026-12-11 call:
-  - a female point-cloud 3D model (average body) in the hero: idle rotation, drag to rotate, points spread apart under the cursor;
-  - on scroll the same body flows into each product section, settles into pose, then callouts appear
-    (FitXpress: body composition cards · Mobile Tailor: tape rings + girth cards · AI Wrist: zoom to the arm, ring on the wrist ·
-    Finger: zoom to the hand, ring on the finger);
+  Homepage v5.1 (2026-12-13): Kristina's Figma (nSO7lnnQqCaTRokR841Ew1, frame 5386:13929 «1440_Home Page») built as HTML/CSS,
+  with the motion agreed on the 2026-12-11 call and Vadim's 2026-12-13 notes («дівчина точно як у Крістіни, випирає з рамки,
+  поверх логотипів»):
+  - the hero girl IS Kristina's picture (layer 5837:5853), drawn on a mesh bent by a depth map (2.5D): at rest it is the Figma
+    picture, it turns a little on drag, tilts after the cursor, lifts its dots under the cursor and takes a scan beam;
+    it assembles from its own dots on load; the dashed frame sits behind it, so the arms run out of the frame and the frame's
+    bottom edge cuts the legs, as in the Figma;
+  - one sticky stage above the logo strip and under the text: the girl passes over the logos;
+    FitXpress cards · Mobile Tailor tape rings from her silhouette · at AI Wrist she breaks up into dots that fly into
+    Kristina's hand (layer 5889:2146) in the wrist frame, with the ring on the wrist · Finger: zoom to the hand, ring on a finger;
   - logo strip as a moving divider; Finger section after AI Wrist; «Other measurements» note ends the product list → form;
   - Process step shows a code-style API response; step 03 shows the client app screen with BMI, body fat, lean mass, BMR.
-  Model: tools/make-hero-v5-mesh.py (MakeHuman base mesh + female-young targets + rig weights, all CC0 1.0), hero-body-v5.json.
-  Every value on the cards describes that one model: girths measured on its mesh, weight from its volume (167 cm, 56.5 kg),
-  body composition illustrative. Navigation, footer columns and link targets follow the architecture approved 2026-10-22.
+  Data: tools/make-hero-v6-girl.py → hero-girl-v6.json + a/girl-tex.webp + a/hand-tex.webp (sources in src/).
+  Card values are one illustrative example woman (167 cm, 56.5 kg), the same on the cards, the API response and the app screen.
+  Navigation, footer columns and link targets follow the architecture approved 2026-10-22.
   URL parameters (local preview): ?nogl=1 image fallback.
 -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -4 46 46"%3E%3Crect x="-2" y="-4" width="46" height="46" rx="10" fill="%23143DFF"/%3E%3Cpath d="M16.9108 9.58289L23.2652 20.2775C23.6 20.8421 24.0759 21.31 24.6462 21.635C25.2166 21.96 25.8617 22.131 26.5181 22.1312H32.311C32.535 22.1304 32.7547 22.0702 32.9478 21.9567C33.1409 21.8433 33.3004 21.6806 33.41 21.4853C33.5197 21.29 33.5756 21.0691 33.5719 20.8452C33.5683 20.6212 33.5053 20.4023 33.3894 20.2106L21.8036 1.18762C21.6912 1.00224 21.5329 0.848966 21.344 0.742588C21.1551 0.636209 20.942 0.580322 20.7252 0.580322C20.5084 0.580322 20.2953 0.636209 20.1064 0.742588C19.9175 0.848966 19.7592 1.00224 19.6468 1.18762L16.9242 5.68827C16.569 6.27522 16.3802 6.9477 16.3778 7.63373C16.3755 8.31975 16.5597 8.99351 16.9108 9.58289Z" fill="%23fff"/%3E%3Cpath d="M16.0686 19.3906L13.4975 14.9345C13.3853 14.7462 13.2261 14.5902 13.0355 14.4819C12.8449 14.3735 12.6294 14.3166 12.4102 14.3166C12.191 14.3166 11.9755 14.3735 11.7849 14.4819C11.5943 14.5902 11.4351 14.7462 11.3229 14.9345L0.182719 33.2624C0.0665978 33.4544 0.00358897 33.6737 0.000148835 33.898C-0.0032913 34.1224 0.0529597 34.3436 0.16314 34.539C0.27332 34.7344 0.433469 34.897 0.62718 35.0102C0.820891 35.1233 1.0412 35.183 1.26554 35.183H6.66185C7.31278 35.1824 7.95262 35.0144 8.51993 34.6953C9.08724 34.3761 9.56297 33.9165 9.90142 33.3604L16.0285 23.2585C16.3826 22.677 16.5732 22.0108 16.5803 21.3301C16.5873 20.6493 16.4106 19.9793 16.0686 19.3906Z" fill="%23fff"/%3E%3Cpath d="M41.2365 33.2535L38.7902 29.243C38.451 28.6893 37.9755 28.2318 37.4091 27.9143C36.8427 27.5968 36.2044 27.4298 35.555 27.4294H22.2269C21.5758 27.4291 20.9356 27.5967 20.3682 27.916C19.8007 28.2352 19.3251 28.6953 18.9873 29.2519L16.5632 33.2624C16.4471 33.4544 16.3841 33.6737 16.3806 33.8981C16.3772 34.1224 16.4335 34.3436 16.5436 34.539C16.6538 34.7344 16.814 34.897 17.0077 35.0102C17.2014 35.1234 17.4217 35.183 17.646 35.183H40.1582C40.3835 35.1832 40.6048 35.1232 40.7991 35.0093C40.9935 34.8953 41.1539 34.7316 41.2639 34.5349C41.3738 34.3382 41.4292 34.1157 41.4244 33.8905C41.4196 33.6652 41.3547 33.4453 41.2365 33.2535Z" fill="%23fff"/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/Satoshi-Medium.otf" as="font" type="font/otf" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
@@ -74,6 +79,12 @@ h1,h2,h3,p{margin:0}
 /* header */
 .nav{position:fixed;inset:0 0 auto 0;z-index:60;height:96px;display:flex;align-items:center;transition:background .3s,height .3s,backdrop-filter .3s}
 .nav.solid{height:76px;background:rgba(2,2,10,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.06)}
+.nav.solid.light{background:rgba(249,249,247,.86);border-bottom-color:rgba(0,0,0,.07)}
+.nav.light .wrap,.nav.light .logo,.nav.light .top-i{color:#000}
+.nav.light .top-i[aria-expanded]::after{border-color:#000}
+.nav.light .top-i:hover{background:rgba(0,0,0,.05)}
+.nav.light .wrap>.btn{border-color:#000;color:#000}.nav.light .wrap>.btn:hover{background:#000;color:#fff}
+.nav.light .menu-btn{border-color:rgba(0,0,0,.45);color:#000}
 .nav .wrap{display:flex;align-items:center;gap:28px;color:#fff}
 .logo{display:inline-flex;color:#fff}.logo svg{width:166px;height:auto}
 .menu{flex:1;display:flex;justify-content:center}
@@ -120,10 +131,12 @@ h1,h2,h3,p{margin:0}
 /* story: hero + logos + products, one dark field with the sticky 3D stage */
 .story{position:relative;background:var(--night);color:#fff;border-radius:0 0 40px 40px;isolation:isolate;overflow:clip}
 .glow{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(20,61,255,.55),rgba(20,61,255,.18) 55%,transparent);filter:blur(30px);pointer-events:none;z-index:-1}
-.stage{position:sticky;top:0;height:100vh;height:100svh;margin-bottom:-100vh;margin-bottom:-100svh;z-index:0;overflow:hidden}
+.stage{position:sticky;top:0;height:100vh;height:100svh;margin-bottom:-100vh;margin-bottom:-100svh;z-index:2;overflow:hidden}
 .stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab;outline:none}
 .stage canvas.grab{cursor:grabbing}
-.frame{position:absolute;border:1.5px dashed rgba(255,255,255,.26);border-radius:46px;pointer-events:none;opacity:0;transition:opacity .4s}
+.frame{position:absolute;left:0;top:0;overflow:visible;pointer-events:none;opacity:0;transform-origin:50% 50%}
+.frame rect{fill:none;stroke:rgba(255,255,255,.36);stroke-width:1.5;stroke-dasharray:9 7}
+.beam{position:absolute;left:0;top:0;height:1px;pointer-events:none;opacity:0;background:linear-gradient(90deg,transparent,rgba(130,155,255,.9) 16%,#fff 50%,rgba(130,155,255,.9) 84%,transparent);box-shadow:0 0 16px 2px rgba(70,100,255,.6)}
 .ov{position:absolute;inset:0;pointer-events:none}
 .ov>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .ov line{stroke:rgba(255,255,255,.55);stroke-width:1}
@@ -146,14 +159,17 @@ h1,h2,h3,p{margin:0}
 .card .pt>div{flex:1}
 .card .pt .row{padding:0}
 .card .mini{font-size:11px;color:var(--muted)}
-.note{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-size:13px;color:rgba(186,191,219,.7);white-space:nowrap;opacity:0;transition:opacity .4s;pointer-events:none}
-.hint{position:absolute;font-size:13px;color:rgba(255,255,255,.75);display:flex;gap:8px;align-items:center;opacity:0;transition:opacity .5s;pointer-events:none}
+.hint{position:absolute;left:0;top:0;font-size:13px;color:rgba(255,255,255,.75);display:flex;gap:8px;align-items:center;opacity:0;transition:opacity .5s;pointer-events:none}
 .hint.on{opacity:1}
 .hint svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6}
-.fb{position:absolute;opacity:0;transition:opacity .4s;pointer-events:none;object-fit:contain}
+.fbw{position:absolute;overflow:hidden;opacity:0;transition:opacity .4s;pointer-events:none}.fbw img{width:100%;height:auto}
 .nogl .stage canvas{display:none}
 
-.story-c{position:relative;z-index:1;pointer-events:none}
+.story-c{position:relative;pointer-events:none}
+.story-c>section{position:relative;z-index:3}
+.story-c>.logos{z-index:auto}
+.logos .wrap{position:relative;z-index:3}
+.logos .marquee{position:relative;z-index:1}
 .story-c a,.story-c button,.story-c .txt,.story-c .logos{pointer-events:auto}
 
 /* product nav on the right */
@@ -390,7 +406,10 @@ dialog .form .form{padding:0;box-shadow:none;background:none}
 @media (max-width:900px){
   .hero{align-items:flex-start;max-height:none;padding:120px 0 0;min-height:calc(100svh + 10px)}
   .hero .txt{padding-bottom:68svh}
-  .prod{display:block;min-height:0;padding:40px 0 75svh}
+  .proof{flex-direction:column;align-items:flex-start;gap:8px}
+  .proof span:first-child::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--blue)}
+  .other-note .txt{background:rgba(2,2,8,.82);border:1px solid rgba(255,255,255,.08);border-radius:24px;padding:24px 22px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+    .prod{display:block;min-height:0;padding:40px 0 75svh}
   .prod .txt{background:rgba(2,2,8,.72);border:1px solid rgba(255,255,255,.08);border-radius:24px;padding:28px 22px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);width:100%}
   .checks{grid-template-columns:1fr}
   .inds{margin-bottom:30px}
@@ -462,7 +481,7 @@ dialog .form .form{padding:0;box-shadow:none;background:none}
           <div class="mm drop" id="mm-resources"><div class="box">
             <a class="item" href="https://3dlook.ai/content-hub/">Content Hub<small>Guides, comparisons and product updates</small></a>
             <a class="item" href="https://3dlook.ai/case-studies/">Case studies<small>How clients use 3DLOOK body scanning</small></a>
-            <a class="item" href="https://3dlook.ai/content-hub/category/ebooks/">eBooks<small>Long-form guides on health and retail</small></a>
+            <a class="item" href="https://3dlook.ai/ebook-the-next-big-leap-in-health/">eBook<small>The Next Big Leap in Health, 2027 Edition</small></a>
           </div></div></li>
         <li><button class="top-i" type="button" aria-expanded="false" aria-controls="mm-company">Company</button>
           <div class="mm drop" id="mm-company"><div class="box">
@@ -504,7 +523,7 @@ dialog .form .form{padding:0;box-shadow:none;background:none}
   <details><summary>Resources</summary>
     <a class="lnk" href="https://3dlook.ai/content-hub/">Content Hub</a>
     <a class="lnk" href="https://3dlook.ai/case-studies/">Case studies</a>
-    <a class="lnk" href="https://3dlook.ai/content-hub/category/ebooks/">eBooks</a>
+    <a class="lnk" href="https://3dlook.ai/ebook-the-next-big-leap-in-health/">eBook</a>
   </details>
   <details><summary>Company</summary>
     <a class="lnk" href="https://3dlook.ai/about-us/">About us</a>
@@ -532,12 +551,12 @@ dialog .form .form{padding:0;box-shadow:none;background:none}
     <div class="glow" style="width:1240px;height:1280px;left:-1050px;top:4200px"></div>
 
     <div class="stage" id="stage" aria-hidden="true">
-      <div class="frame" id="frame"></div>
-      <img class="fb" id="fb-girl" src="a/girl.webp" alt="" width="620" height="1102">
+      <svg class="frame" id="frame" width="364" height="776" viewBox="0 0 364 776"><rect x=".75" y=".75" width="362.5" height="774.5" rx="48"/></svg>
+      <div class="fbw" id="fbw"><img src="a/girl.webp" alt="" width="620" height="1102"></div>
       <canvas id="gl" tabindex="-1"></canvas>
+      <div class="beam" id="beam"></div>
       <div class="ov" id="ov"><svg id="wires"></svg></div>
-      <div class="hint" id="hint"><svg viewBox="0 0 24 24"><path d="M4 12h16M4 12l4-4M4 12l4 4M20 12l-4-4M20 12l-4 4"/></svg>Drag to rotate</div>
-      <p class="note" id="note"></p>
+      <div class="hint" id="hint"><svg viewBox="0 0 24 24"><path d="M4 12h16M4 12l4-4M4 12l4 4M20 12l-4-4M20 12l-4 4"/></svg>Drag to turn</div>
     </div>
 
     <div class="story-c">
@@ -547,7 +566,7 @@ dialog .form .form{padding:0;box-shadow:none;background:none}
             <h1 id="h1">3D body scanning from two smartphone photos</h1>
             <p class="lead">Body measurements, body composition estimates and 3D models, delivered into your product.</p>
             <p class="proof"><span>2 smartphone photos</span><span>API &amp; SDK</span><span>No integration fee</span></p>
-            <div class="cta-row"><a class="btn" href="#demo" data-demo>Book a Demo</a><a class="btn ghost" href="#fitxpress">See products</a></div>
+            <div class="cta-row"><a class="btn" href="#demo" data-demo>Book a demo</a><a class="btn ghost" href="#fitxpress">See products</a></div>
           </div>
         </div>
       </section>
@@ -675,7 +694,7 @@ dialog .form .form{padding:0;box-shadow:none;background:none}
                     <div class="trk"><i style="--x:30%"></i></div><div class="sc"><span>Normal</span><span>Overweight</span><span>Obese</span></div></div>
                   <div class="two"><div class="tile"><div class="l">Body Fat</div><div class="v"><span data-n="26" data-d="0">26</span><small>%</small></div></div>
                     <div class="tile"><div class="l">Lean mass</div><div class="v"><span data-n="92" data-d="0">92</span><small>lb</small></div></div></div>
-                  <div class="tile"><div class="l">BMR</div><div class="v"><span data-n="1297" data-d="0">1297</span><small>kcal/day</small></div></div>
+                  <div class="tile"><div class="l">BMR</div><div class="v"><span data-n="1297" data-d="0">1,297</span><small>kcal/day</small></div></div>
                   <div class="tile"><div class="l" style="text-align:center">Fat mass index</div><div class="trk" style="background:linear-gradient(90deg,#c9d6ff 0 20%,#9db5ff 20% 40%,#1f49ff 40% 60%,#9db5ff 60% 80%,#c9d6ff 80%)"><i style="--x:44%"></i></div><div class="sc"><span>Low</span><span>5.3 kg/m² · Healthy</span><span>High</span></div></div>
                 </div>
               </div>
@@ -764,7 +783,7 @@ dialog .form .form{padding:0;box-shadow:none;background:none}
           <details><summary>How do I get access and pricing?</summary><p>FitXpress and Mobile Tailor plans are listed on the <a href="https://3dlook.ai/pricing/">pricing page</a>, and Mobile Tailor starts with a 7-day trial. Access to the API and SDKs starts with a demo call, where the team confirms the workflow and the integration route.</p></details>
         </div>
       </div>
-      <p class="upd">Last updated: November 2026</p>
+      <p class="upd">Last updated: December 2026</p>
     </div>
   </section>
 
@@ -791,7 +810,7 @@ dialog .form .form{padding:0;box-shadow:none;background:none}
           <option value="Other">Other measurements or not sure yet</option>
         </select></label>
         <label class="consent"><input type="checkbox" id="f-consent" required><span>I agree to 3DLOOK processing my details to respond to this request, as described in the <a href="https://3dlook.ai/privacy-policy/">privacy policy</a>.</span></label>
-        <button class="btn" type="submit">Book a Demo</button>
+        <button class="btn" type="submit">Book a demo</button>
         <p class="fmsg" id="fmsg" role="status"></p>
       </form>
     </section>
@@ -824,8 +843,8 @@ dialog .form .form{padding:0;box-shadow:none;background:none}
           </div></div>
       </div>
       <div class="legal">
-        <p>3DLOOK INC. is a company located outside of the European Union. In order to comply with Art. 27 EU GDPR, GDPR-Rep.eu has been nominated as our representative in the European Union. If you want to make use of your data privacy rights, please visit: Our Public Privacy Dashboard</p>
-        <div><a href="https://3dlook.ai/terms-and-policies/">Legal</a><a href="https://3dlook.ai/privacy-policy/">Privacy Policy</a><a href="https://mtm.3dlook.me/">Mobile Tailor login</a><span>© 2026 3DLOOK Inc.</span></div>
+        <p>3DLOOK INC. is a company located outside of the European Union. In order to comply with Art. 27 EU GDPR, GDPR-Rep.eu has been nominated as our representative in the European Union. If you want to make use of your data privacy rights, please visit: <a href="https://3dlook.ai/terms-and-policies/">Our Public Privacy Dashboard</a></p>
+        <div><a href="https://3dlook.ai/sitemap/">Sitemap</a><a href="https://3dlook.ai/terms-and-policies/">Legal</a><a href="https://3dlook.ai/privacy-policy/">Privacy Policy</a><a href="https://mtm.3dlook.me/">Mobile Tailor login</a><span>© 2026 3DLOOK Inc.</span></div>
       </div>
     </footer>
   </div>
@@ -845,8 +864,14 @@ dialog .form .form{padding:0;box-shadow:none;background:none}
   $('#track').innerHTML = one(0) + one(1);
 
   // header: solid on scroll, menus
-  const nav = $('#nav');
-  const onScrollNav = () => nav.classList.toggle('solid', scrollY > 30);
+  const nav = $('#nav'), mob = $('#mob');
+  // over the light sections the bar turns light, over the dark ones (story, validation, demo + footer) it stays dark
+  const darkZones = $$('.story, .trust, .end');
+  const onScrollNav = () => {
+    nav.classList.toggle('solid', scrollY > 30);
+    const y = nav.offsetHeight / 2;
+    nav.classList.toggle('light', !mob.classList.contains('open') && !darkZones.some(z => { const r = z.getBoundingClientRect(); return r.top <= y && r.bottom >= y; }));
+  };
   addEventListener('scroll', onScrollNav, { passive: true }); onScrollNav();
   const tops = $$('.top-i[aria-controls]');
   const closeAll = except => tops.forEach(b => { if (b !== except) { b.setAttribute('aria-expanded', 'false'); $('#' + b.getAttribute('aria-controls')).classList.remove('open'); } });
@@ -859,8 +884,8 @@ dialog .form .form{padding:0;box-shadow:none;background:none}
   });
   addEventListener('keydown', e => { if (e.key === 'Escape') closeAll(); });
   document.addEventListener('click', e => { if (!e.target.closest('.menu')) closeAll(); });
-  const mb = $('.menu-btn'), mob = $('#mob');
-  mb.addEventListener('click', () => { const v = mb.getAttribute('aria-expanded') !== 'true'; mb.setAttribute('aria-expanded', v); mob.classList.toggle('open', v); nav.classList.add('solid'); });
+  const mb = $('.menu-btn');
+  mb.addEventListener('click', () => { const v = mb.getAttribute('aria-expanded') !== 'true'; mb.setAttribute('aria-expanded', v); mob.classList.toggle('open', v); nav.classList.add('solid'); onScrollNav(); });
   $$('#mob a').forEach(a => a.addEventListener('click', () => { mb.setAttribute('aria-expanded', 'false'); mob.classList.remove('open'); }));
 
   // demo form: the page form, and the same form in a dialog for the buttons above it
@@ -928,7 +953,7 @@ dialog .form .form{padding:0;box-shadow:none;background:none}
   const playCode = () => { code.classList.remove('wait'); lines.forEach((l, i) => { l.style.transitionDelay = (i * 70) + 'ms'; }); };
   const count = () => nums.forEach(n => {
     const to = +n.dataset.n, d = +n.dataset.d, t0 = performance.now();
-    const tick = t => { const k = Math.min(1, (t - t0) / 1200), e = 1 - (1 - k) ** 3; n.textContent = (to * e).toFixed(d); if (k < 1) requestAnimationFrame(tick); };
+    const tick = t => { const k = Math.min(1, (t - t0) / 1200), e = 1 - (1 - k) ** 3; n.textContent = d ? (to * e).toFixed(d) : Math.round(to * e).toLocaleString('en-US'); if (k < 1) requestAnimationFrame(tick); };
     requestAnimationFrame(tick);
   });
   if (RM || !('IntersectionObserver' in window)) { $$('.rv').forEach(e => e.classList.add('in')); code.classList.remove('wait'); }
@@ -952,15 +977,17 @@ import * as THREE from 'three';
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
   const root = document.documentElement;
   const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const stage = $('#stage'), canvas = $('#gl'), ov = $('#ov'), wires = $('#wires'), note = $('#note'), hint = $('#hint'), frame = $('#frame'), fbGirl = $('#fb-girl');
+  const stage = $('#stage'), canvas = $('#gl'), ov = $('#ov'), wires = $('#wires'), hint = $('#hint');
+  const frame = $('#frame'), frameR = $('#frame rect'), beam = $('#beam'), fbw = $('#fbw');
   const plist = $('#plist'), pl = $$('#plist a[data-i]');
   const SECS = ['hero', 'fitxpress', 'mobile-tailor', 'wrist-measurement', 'finger'].map(id => document.getElementById(id));
+  const storyEl = $('#story');
   const mobile = () => innerWidth < 900;
   const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
   const smooth = (a, b, x) => { const t = clamp((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
   const lerp = (a, b, t) => a + (b - a) * t;
 
-  // ---------- data for the callouts: one woman, 167 cm, 56.5 kg (from the model's volume), girths measured on the mesh ----------
+  // ---------- callouts: one illustrative example woman (167 cm, 56.5 kg) ----------
   const G = { bust: 34.4, underbust: 27.5, waist: 27.0, hips: 37.7, thigh: 22.2, neck: 12.0, upper_arm: 11.3, elbow: 9.0, knee: 13.5, ankle: 7.2 };
   const ICON = {
     pct: '<svg viewBox="0 0 24 24"><path d="M6 18L18 6"/><circle cx="7.5" cy="7.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/></svg>',
@@ -971,17 +998,15 @@ import * as THREE from 'three';
   const pt = (ic, l, v, u, w) => `<div class="pt"><span class="ic">${ICON[ic]}</span><div>${row(l, v, u)}<div class="bar" style="height:9px"><i style="--v:${w}%"></i></div></div></div>`;
   const CARDS = [
     { s: 1, a: 'sternum', side: 'l', dy: 30, html: `<div class="row"><span class="lab">BMI&nbsp; <span class="big">20.2</span></span><span class="tag">Normal</span></div><div class="bar"><i style="--v:34%"></i></div><div class="scale"><span>Normal</span><span>Overweight</span><span>Obese</span></div><div class="row" style="margin-top:12px"><span class="lab">BMR</span><b>1,297<small>kcal/day</small></b></div><div class="bar"><i style="--v:62%"></i></div>`, w: 190 },
-    { s: 1, a: 'navel', side: 'r', dy: -120, html: pt('pct', 'Body-fat %', '26.0', '%', 52) + pt('lean', 'Lean mass', '92.1', 'lb', 74) + pt('fat', 'Fat mass', '32.4', 'lb', 40), w: 250 },
-    { s: 1, a: 'hips', side: 'r', dy: 92, html: row('Bust', G.bust, 'in') + row('Waist', G.waist.toFixed(1), 'in') + row('Hips', G.hips, 'in'), w: 170 },
-    { s: 2, a: 'bust', side: 'l', dy: 70, cls: 'list', html: row('Bust girth', G.bust, 'in', 'bust') + row('Under-bust girth', G.underbust, 'in', 'underbust') + row('Waist girth', G.waist.toFixed(1), 'in', 'waist') + row('Hip girth', G.hips, 'in', 'hips') + row('Thigh girth', G.thigh, 'in', 'thigh'), w: 230 },
-    { s: 2, a: 'upper_arm', side: 'r', dy: -30, cls: 'list', html: row('Neck girth', G.neck.toFixed(1), 'in', 'neck') + row('Upper-arm girth', G.upper_arm, 'in', 'upper_arm') + row('Elbow girth', G.elbow.toFixed(1), 'in', 'elbow') + row('Knee girth', G.knee, 'in', 'knee') + row('Ankle girth', G.ankle, 'in', 'ankle'), w: 230 },
-    { s: 3, a: 'wrist', side: 'l', dy: -40, html: row('Wrist', '152', 'mm') + '<div class="mini">wrist circumference</div>', w: 170 },
-    { s: 4, a: 'finger', side: 'l', dy: -40, html: row('Ring finger', '52.0', 'mm') + '<div class="mini">finger circumference</div>', w: 205 }
+    { s: 1, a: 'navel', side: 'r', dy: -130, html: pt('pct', 'Body-fat %', '26.0', '%', 52) + pt('lean', 'Lean mass', '92.1', 'lb', 74) + pt('fat', 'Fat mass', '32.4', 'lb', 40), w: 250 },
+    { s: 1, a: 'hips', side: 'r', dy: 96, html: row('Bust', G.bust, 'in') + row('Waist', G.waist.toFixed(1), 'in') + row('Hips', G.hips, 'in'), w: 170 },
+    { s: 2, a: 'bust', side: 'l', dy: 300, cls: 'list', html: row('Bust girth', G.bust, 'in', 'bust') + row('Under-bust girth', G.underbust, 'in', 'underbust') + row('Waist girth', G.waist.toFixed(1), 'in', 'waist') + row('Hip girth', G.hips, 'in', 'hips') + row('Thigh girth', G.thigh, 'in', 'thigh'), w: 230 },
+    { s: 2, a: 'upper_arm', side: 'r', dy: 70, cls: 'list', html: row('Neck girth', G.neck.toFixed(1), 'in', 'neck') + row('Upper-arm girth', G.upper_arm, 'in', 'upper_arm') + row('Elbow girth', G.elbow.toFixed(1), 'in', 'elbow') + row('Knee girth', G.knee, 'in', 'knee') + row('Ankle girth', G.ankle, 'in', 'ankle'), w: 230 },
+    { s: 3, a: 'wrist', side: 'l', dy: -30, html: row('Wrist', '152', 'mm') + '<div class="mini">wrist circumference</div>', w: 170 },
+    { s: 4, a: 'finger', side: 'l', dy: -30, html: row('Finger', '52.0', 'mm') + '<div class="mini">finger circumference</div>', w: 190 }
   ];
   const RING_ORDER = ['bust', 'underbust', 'waist', 'hips', 'thigh', 'neck', 'upper_arm', 'elbow', 'knee', 'ankle'];
-  const NOTES = ['', 'Example scan. Body composition values are estimates.', 'Example scan.', 'Example scan.', 'Example scan. Finger measurement is in development.'];
 
-  // cards and wires in the DOM
   CARDS.forEach(c => {
     c.el = Object.assign(document.createElement('div'), { className: 'card ' + (c.cls || ''), innerHTML: c.html });
     c.el.style.width = c.w + 'px'; ov.append(c.el);
@@ -995,17 +1020,13 @@ import * as THREE from 'three';
   let centers = [];
   const measure = () => {
     const vh = innerHeight;
-    // desktop: a section's middle; mobile: the empty space under its text panel fills the screen
     centers = SECS.map((el, i) => { const r = el.getBoundingClientRect(), top = r.top + scrollY; return i === 0 ? 0 : mobile() ? top + r.height - vh : top + r.height / 2 - vh / 2; });
   };
   const storyPos = y => {
     if (y <= centers[0]) return 0;
-    for (let i = 0; i < centers.length - 1; i++) if (y < centers[i + 1]) { const f = (y - centers[i]) / (centers[i + 1] - centers[i]); return i + f; }
+    for (let i = 0; i < centers.length - 1; i++) if (y < centers[i + 1]) return i + (y - centers[i]) / (centers[i + 1] - centers[i]);
     return centers.length - 1 + (y - centers[centers.length - 1]) / innerHeight;
   };
-
-  // product pills follow the story
-  const storyEl = $('#story');
   const setPills = s => {
     const r = storyEl.getBoundingClientRect();
     plist.classList.toggle('on', r.top < innerHeight * .4 && r.bottom > innerHeight * .55 && s < .55);
@@ -1013,298 +1034,363 @@ import * as THREE from 'three';
     pl.forEach(a => a.classList.toggle('on', +a.dataset.i === k));
   };
 
-  // ---------- fallback without WebGL: the Figma image ----------
+  // ---------- where the figure sits at each stop, in CSS px of the stage ----------
+  // Kristina's Figma, 1440 frame: hero dashed frame 364x776 at (717,150); her girl picture is 570 px wide at (635,157),
+  // so the arms run out of the frame on both sides and the frame's bottom edge cuts the legs at the shins.
+  // AI Wrist: frame 364x612; the hand picture 462 px wide at (-23, 8) in it, the arm coming in from the top right.
+  // P = the picture point (px of the source image) that sits at screen point S; k = CSS px per source px.
+  let J = null;
+  const layout = (W, H) => {
+    const cw = Math.min(1110, W - 40), cl = (W - cw) / 2;
+    const wr = J ? J.hand.rings.wrist.c : [578, 529], fr = J ? J.hand.rings.finger.c : [322, 1100];
+    if (!mobile()) {
+      const fh = clamp(H * .8, 420, 776), f = fh / 776, fw = 364 * f;
+      const fcx = Math.max(cl + .661 * cw, cl + 470 + 264 * f), ftop = clamp((H - fh) / 2 + 30, 96, 150);
+      const k = .6057 * f, ox = fcx - 264 * f, oy = ftop + 7 * f;
+      const wh = clamp(H * .7, 380, 612), wf = wh / 612, ww = 364 * wf, wtop = (H - wh) / 2 + 16, kh = .444 * wf;
+      const hox = fcx - ww / 2 - 23 * wf, hoy = wtop - 70 * wf;
+      return {
+        cl, heroFrame: [fcx - fw / 2, ftop, fw, fh], wristFrame: [fcx - ww / 2, wtop, ww, wh], heroFrameOp: 1,
+        hero: { P: [470.5, 836], S: [ox + 470.5 * k, oy + 836 * k], k, rx: 0, ry: 0, clip: (ftop + fh - oy) / k },
+        fx: { P: [470, 700], S: [fcx, H * .5 + 6], k: k * 1.06, rx: 0, ry: 0, clip: 1800 },
+        mt: { P: [470, 852], S: [fcx + 56, H * .53], k: H * .8 / 1503, rx: .2, ry: -.22, clip: 1800 },
+        wrist: { P: wr, S: [hox + wr[0] * kh, hoy + wr[1] * kh], k: kh, rx: 0, ry: -.12 },
+        finger: { P: fr, S: [fcx - 10, H * .5], k: kh * 3.3, rx: .06, ry: .14 }
+      };
+    }
+    const ww = Math.min(W * .66, 290), wf = ww / 364, wh = 612 * wf, wtop = (H - wh) / 2 + 30, kh = .444 * wf;
+    return {
+      cl: 20, heroFrame: [W / 2 - ww / 2, H * .3, ww, wh], wristFrame: [W / 2 - ww / 2, wtop, ww, wh], heroFrameOp: 0,
+      hero: { P: [470.5, 860], S: [W / 2, H * .6], k: Math.min(H * .86 / 1503, W * .98 / 755), rx: 0, ry: 0, clip: 1800 },
+      fx: { P: [470, 760], S: [W / 2, H * .54], k: Math.min(H * .84 / 1503, W * 1.1 / 755), rx: 0, ry: 0, clip: 1800 },
+      mt: { P: [470, 852], S: [W / 2, H * .54], k: Math.min(H * .74 / 1503, W * .9 / 755), rx: .2, ry: -.2, clip: 1800 },
+      wrist: { P: wr, S: [W / 2 - ww / 2 - 23 * wf + wr[0] * kh, wtop - 70 * wf + wr[1] * kh], k: kh, rx: 0, ry: -.12 },
+      finger: { P: fr, S: [W / 2, H * .5], k: kh * 3, rx: .06, ry: .14 }
+    };
+  };
+
+  // the dashed frame (an SVG behind the canvas, so the figure covers it where she runs out of it)
+  let frameKey = '';
+  const setFrame = (x, y, w, h, o, sc = 1) => {
+    frame.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px) scale(${sc.toFixed(4)})`;
+    frame.style.opacity = o.toFixed(3);
+    const key = w.toFixed(1) + 'x' + h.toFixed(1);
+    if (key !== frameKey) {
+      frameKey = key;
+      frame.setAttribute('width', w); frame.setAttribute('height', h); frame.setAttribute('viewBox', `0 0 ${w} ${h}`);
+      frameR.setAttribute('width', w - 1.5); frameR.setAttribute('height', h - 1.5); frameR.setAttribute('rx', Math.min(48, w * .135));
+    }
+  };
+
+  // ---------- without WebGL: Kristina's picture in the same place ----------
   const fallback = () => {
     root.classList.add('nogl');
     const place = () => {
-      const m = mobile(), W = stage.clientWidth, H = stage.clientHeight, h = m ? H * .55 : H * .84, w = h * 620 / 1102;
-      Object.assign(fbGirl.style, { height: h + 'px', width: w + 'px', left: (m ? W / 2 : W * .64) - w / 2 + 'px', top: (m ? H * .42 : H * .1) + 'px' });
+      const W = stage.clientWidth, H = stage.clientHeight, Lc = layout(W, H), st = Lc.hero, k = st.k;
+      Object.assign(fbw.style, { left: st.S[0] - st.P[0] * k + 'px', top: st.S[1] - st.P[1] * k + 'px', width: 941 * k + 'px', height: Math.min(st.clip, 1672) * k + 'px' });
+      setFrame(...Lc.heroFrame, 0);
+      return Lc;
     };
-    const tick = () => { measure(); const s = storyPos(scrollY); fbGirl.style.opacity = s < 2.6 ? 1 : 0; setPills(s); };
-    place(); tick(); addEventListener('resize', () => { place(); tick(); }); addEventListener('scroll', tick, { passive: true });
+    let Lc = place();
+    const tick = () => { measure(); const s = storyPos(scrollY); fbw.style.opacity = s < 2.6 ? 1 : 0; frame.style.opacity = Lc.heroFrameOp && s < .3 ? 1 : 0; setPills(s); };
+    tick(); addEventListener('resize', () => { Lc = place(); tick(); }); addEventListener('scroll', tick, { passive: true });
   };
 
-  const ok = (() => { try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) { return false; } })();
-  if (!ok || root.classList.contains('nogl')) { fallback(); }
+  const ok = (() => { try { const c = document.createElement('canvas'); return !!c.getContext('webgl2'); } catch (e) { return false; } })();
+  if (!ok || root.classList.contains('nogl')) fallback();
   else start().catch(err => { console.warn('3D fallback:', err); fallback(); });
 
   async function start() {
-    const J = await (await fetch('hero-body-v5.json')).json();
-    const b64 = s => { const b = atob(s), u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; };
-    const q = new Int16Array(b64(J.pos).buffer), REG = b64(J.region), IDX = new Uint16Array(b64(J.idx).buffer);
-    const n = J.count, P = new Float32Array(n * 3);
-    for (let i = 0; i < n * 3; i++) { const k = i % 3; P[i] = J.min[k] + (q[i] + 32768) / 65535 * (J.max[k] - J.min[k]); }
-    const mesh = new THREE.BufferGeometry();
-    mesh.setAttribute('position', new THREE.BufferAttribute(P, 3)); mesh.setIndex(new THREE.BufferAttribute(IDX, 1)); mesh.computeVertexNormals();
-    const N = mesh.attributes.normal.array;
-
-    // anchors and loops; the wrist and finger use the woman's right arm (mirrored), which reads as the Figma arm
-    const V3 = a => new THREE.Vector3(a[0], a[1], a[2]);
-    const mir = a => [-a[0], a[1], a[2]];
-    const A = {}; for (const k in J.anchors) A[k] = V3(J.anchors[k]);
-    A.wrist = V3(mir(J.anchors.wrist)); A.finger = V3(mir(J.anchors.finger));
-    const LOOPS = {}; for (const k in J.loops) LOOPS[k] = J.loops[k].map(p => (k === 'wrist' || k === 'finger') ? V3(mir(p)) : V3(p));
-
-    // ---------- points: a lattice inside each quad of the mesh, denser on the face and hands ----------
-    const target = mobile() ? 60000 : 115000;
-    const DENS = [1, 2.2, 4.2, 1.6, .7];
-    const quads = [], tris = [];
-    for (let t = 0; t < IDX.length / 3; t++) {
-      const a = IDX[t * 3], b = IDX[t * 3 + 1], c = IDX[t * 3 + 2];
-      const t2 = t + 1;
-      if (t2 < IDX.length / 3 && IDX[t2 * 3] === a && IDX[t2 * 3 + 1] === c) { quads.push([a, b, c, IDX[t2 * 3 + 2]]); t++; }
-      else tris.push([a, b, c]);
-    }
-    const vp = i => [P[i * 3], P[i * 3 + 1], P[i * 3 + 2]];
-    const dist = (u, v) => Math.hypot(u[0] - v[0], u[1] - v[1], u[2] - v[2]);
-    let wsum = 0;
-    const qinfo = quads.map(f => { const [a, b, c, d] = f.map(vp), ab = dist(a, b), ad = dist(a, d), bc = dist(b, c), cd = dist(c, d); const area = (ab + cd) / 2 * (ad + bc) / 2, den = DENS[Math.max(REG[f[0]], REG[f[2]])]; wsum += area * den; return { u: (ab + cd) / 2, v: (ad + bc) / 2, den }; });
-    const tinfo = tris.map(f => { const [a, b, c] = f.map(vp); const e1 = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], e2 = [c[0] - a[0], c[1] - a[1], c[2] - a[2]]; const cr = [e1[1] * e2[2] - e1[2] * e2[1], e1[2] * e2[0] - e1[0] * e2[2], e1[0] * e2[1] - e1[1] * e2[0]]; const area = Math.hypot(...cr) / 2, den = DENS[REG[f[0]]]; wsum += area * den; return { area, den }; });
-    const sp = Math.sqrt(wsum / target);
-    let seed = 7; const rnd = () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
-    const pos = [], nor = [], ran = [], reg = [];
-    const push = (f, w) => {
-      let x = 0, y = 0, z = 0, nx = 0, ny = 0, nz = 0;
-      f.forEach((vi, k) => { x += P[vi * 3] * w[k]; y += P[vi * 3 + 1] * w[k]; z += P[vi * 3 + 2] * w[k]; nx += N[vi * 3] * w[k]; ny += N[vi * 3 + 1] * w[k]; nz += N[vi * 3 + 2] * w[k]; });
-      const l = Math.hypot(nx, ny, nz) || 1;
-      pos.push(x, y, z); nor.push(nx / l, ny / l, nz / l); ran.push(rnd()); reg.push(REG[f[0]]);
-    };
-    quads.forEach((f, i) => {
-      const { u, v, den } = qinfo[i], s = sp / Math.sqrt(den);
-      const nu = Math.max(1, Math.round(u / s)), nv = Math.max(1, Math.round(v / s));
-      for (let a = 0; a < nu; a++) for (let b = 0; b < nv; b++) {
-        const su = (a + .5 + (rnd() - .5) * .12) / nu, sv = (b + .5 + (rnd() - .5) * .12) / nv;
-        push(f, [(1 - su) * (1 - sv), su * (1 - sv), su * sv, (1 - su) * sv]);
-      }
-    });
-    tris.forEach((f, i) => {
-      const { area, den } = tinfo[i]; let k = area * den / (sp * sp); let m = Math.floor(k) + (rnd() < k % 1 ? 1 : 0);
-      while (m--) { let r1 = Math.sqrt(rnd()), r2 = rnd(); push(f, [1 - r1, r1 * (1 - r2), r1 * r2]); }
-    });
-    const pg = new THREE.BufferGeometry();
-    pg.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
-    pg.setAttribute('normal', new THREE.Float32BufferAttribute(nor, 3));
-    pg.setAttribute('aRand', new THREE.Float32BufferAttribute(ran, 1));
-    pg.setAttribute('aReg', new THREE.Float32BufferAttribute(reg, 1));
-
-    // ---------- scene ----------
-    const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, alpha: true, powerPreference: 'high-performance' });
-    let PR = Math.min(devicePixelRatio || 1, mobile() ? 1.75 : 2);
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+    let PR = Math.min(devicePixelRatio || 1, 2);
     renderer.setPixelRatio(PR); renderer.setClearColor(0x000000, 0);
-    const scene = new THREE.Scene();
-    const camera = new THREE.PerspectiveCamera(26, 1, .01, 30);
-    const body = new THREE.Group(); scene.add(body);
-
-    // depth-only body, a little inside the surface, hides the points on the far side
-    const occ = mesh.clone(); const op = occ.attributes.position.array;
-    for (let i = 0; i < op.length; i++) op[i] -= N[i] * .0035;
-    const occluder = new THREE.Mesh(occ, new THREE.MeshBasicMaterial({ colorWrite: false }));
-    occluder.renderOrder = 0; body.add(occluder);
-
-    const U = {
-      uTime: { value: 0 }, uSize: { value: 1.7 }, uPR: { value: PR }, uAssemble: { value: RM ? 1 : 0 }, uHover: { value: 0 }, uMouse: { value: new THREE.Vector2(9, 9) },
-      uAspect: { value: 1 }, uFade: { value: 1 }, uScan: { value: -1 }, uScanA: { value: 0 }, uRef: { value: 4.4 }, uColor: { value: new THREE.Color('#e6ebff') }, uFocus: { value: 0 }, uFocusP: { value: new THREE.Vector3() }
-    };
-    const pmat = new THREE.ShaderMaterial({
-      uniforms: U, transparent: true, depthWrite: false, depthTest: true, blending: THREE.AdditiveBlending,
-      vertexShader: `
-        uniform float uTime,uSize,uPR,uAssemble,uHover,uAspect,uScan,uScanA,uRef,uFocus,uFade; uniform vec2 uMouse; uniform vec3 uFocusP;
-        attribute float aRand; attribute float aReg; varying float vB; varying float vA;
-        void main(){
-          vec3 p = position;
-          vec3 j = vec3(fract(aRand*13.17)-.5, fract(aRand*7.31)-.5, fract(aRand*3.71)-.5);
-          float t = clamp(uAssemble*1.7 - aRand*.7, 0., 1.); t = t*t*(3.-2.*t);
-          p = mix(p + j*vec3(1.6,.9,1.6) + vec3(0.,.25,0.), p, t);
-          vec4 mv = modelViewMatrix*vec4(p,1.);
-          vec4 cl = projectionMatrix*mv; vec2 nd = cl.xy/cl.w;
-          vec2 d = (nd-uMouse)*vec2(uAspect,1.);
-          float fall = uHover*exp(-dot(d,d)/.03);
-          vec3 n = normalize(normalMatrix*normal);
-          vec3 r = normalize(j+vec3(.0001));
-          mv.xyz += (n*.022 + r*.012)*fall*(.6+.8*fract(aRand*91.7));
-          gl_Position = projectionMatrix*mv;
-          float dist = -mv.z;
-          gl_PointSize = uSize*uPR*clamp(pow(uRef/dist,.42),.75,2.1)*(1.+fall*.35);
-          vec3 v = normalize(-mv.xyz);
-          float f = abs(dot(n,v));
-          float rim = pow(1.-f,2.3);
-          float key = max(dot(n,normalize(vec3(-.35,.55,.75))),0.);
-          vB = .13 + .62*rim + .32*key*key;
-          vB += uScanA*exp(-pow((position.y-uScan)/.022,2.))*1.1;
-          vB *= .82 + .36*fract(aRand*17.3);
-          if(aReg>2.5 && aReg<3.5) vB *= .78;
-          if(aReg>3.5) vB *= .4;
-          float near = smoothstep(.42,.22,distance(position,uFocusP)) * step(1.5,aReg) * step(aReg,2.5);
-          vB *= mix(1., .07 + .93*near, uFocus);
-          vB += fall*.25;
-          vB *= uFade;
-          vA = t;
-        }`,
-      fragmentShader: `
-        uniform vec3 uColor; varying float vB; varying float vA;
-        void main(){ vec2 c = gl_PointCoord-.5; float d = dot(c,c); if(d>.25) discard; float a = smoothstep(.25,.04,d); gl_FragColor = vec4(uColor*vB*a*vA,1.); }`
+    const loader = new THREE.TextureLoader();
+    const tex = url => loader.loadAsync(url).then(t => {
+      t.premultiplyAlpha = true; t.generateMipmaps = true; t.minFilter = THREE.LinearMipmapLinearFilter; t.magFilter = THREE.LinearFilter;
+      t.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy()); t.needsUpdate = true; return t;
     });
-    const points = new THREE.Points(pg, pmat); points.renderOrder = 2; points.frustumCulled = false; body.add(points);
+    const [data, texG, texH] = await Promise.all([fetch('hero-girl-v6.json').then(r => { if (!r.ok) throw new Error('hero data ' + r.status); return r.json(); }), tex('a/girl-tex.webp'), tex('a/hand-tex.webp')]);
+    J = data;
+    const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 
-    // tape rings (Mobile Tailor): dashed rings of dots just outside the body
+    const scene = new THREE.Scene();
+    const FOV = 20, D = 6, fovR = FOV * Math.PI / 180;
+    const camera = new THREE.PerspectiveCamera(FOV, 1, .1, 50); camera.position.set(0, 0, D);
+
+    // ---------- the two pictures as 2.5D meshes (grid bent by the depth map) ----------
+    const VS = `varying vec2 vUv; varying vec3 vL;
+      void main(){ vUv = uv; vL = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }`;
+    const FS_COLOR = `uniform sampler2D map; uniform float uOp, uClip, uLift, uHover, uR, uScanY, uScanA, uEdge; uniform vec2 uMouse;
+      varying vec2 vUv; varying vec3 vL;
+      void main(){
+        vec4 t = texture2D(map, vUv);
+        float e = smoothstep(0., uEdge, vUv.x) * smoothstep(0., uEdge, 1. - vUv.x) * smoothstep(0., uEdge, vUv.y) * smoothstep(0., uEdge, 1. - vUv.y);
+        float a = uOp * e * smoothstep(uClip - .008, uClip + .008, vL.y);
+        if (t.a * a < .003) discard;
+        float hv = uHover * (1. - smoothstep(uR * .3, uR, distance(gl_FragCoord.xy, uMouse)));
+        vec3 c = mix(t.rgb, min(t.rgb, vec3(.065) * t.a), max(uLift, hv));      // dots lifted off: only the dark body stays
+        float lum = dot(t.rgb, vec3(.3333));
+        float line = exp(-pow((vL.y - uScanY) / .0032, 2.));
+        float trail = exp(-pow((vL.y - uScanY) / .06, 2.)) * step(uScanY, vL.y);
+        c += uScanA * (vec3(.45, .6, 1.) * line * .9 * t.a + vec3(.25, .42, 1.) * trail * lum * 1.5);
+        gl_FragColor = vec4(c, t.a) * a;
+      }`;
+    const FS_DEPTH = `uniform sampler2D map; uniform float uOp, uClip; varying vec2 vUv; varying vec3 vL;
+      void main(){ if (texture2D(map, vUv).a * uOp * smoothstep(uClip - .008, uClip + .008, vL.y) < .5) discard; gl_FragColor = vec4(0.); }`;
+    const toL = (M, p) => new THREE.Vector3((p[0] - M.w / 2) / 1000, -(p[1] - M.h / 2) / 1000, (p[2] || 0) / 1000);
+    const buildModel = (M, map, edge) => {
+      const [gx, gy] = M.grid, dz = b64(M.depth), n = gx * gy;
+      const pos = new Float32Array(n * 3), uv = new Float32Array(n * 2), idx = new Uint16Array((gx - 1) * (gy - 1) * 6);
+      for (let j = 0; j < gy; j++) for (let i = 0; i < gx; i++) {
+        const k = j * gx + i, px = Math.min(M.w, Math.max(0, (i + .5) * M.w / gx)), py = (j + .5) * M.h / gy;
+        const x = i === 0 ? 0 : i === gx - 1 ? M.w : px, y = j === 0 ? 0 : j === gy - 1 ? M.h : py;
+        pos[k * 3] = (x - M.w / 2) / 1000; pos[k * 3 + 1] = -(y - M.h / 2) / 1000; pos[k * 3 + 2] = dz[k] / 255 * M.zmax / 1000;
+        uv[k * 2] = x / M.w; uv[k * 2 + 1] = 1 - y / M.h;
+      }
+      let q = 0;
+      for (let j = 0; j < gy - 1; j++) for (let i = 0; i < gx - 1; i++) {
+        const a = j * gx + i, b = a + 1, c = a + gx, d = c + 1;
+        idx[q++] = a; idx[q++] = c; idx[q++] = b; idx[q++] = b; idx[q++] = c; idx[q++] = d;
+      }
+      const geo = new THREE.BufferGeometry();
+      geo.setAttribute('position', new THREE.BufferAttribute(pos, 3)); geo.setAttribute('uv', new THREE.BufferAttribute(uv, 2)); geo.setIndex(new THREE.BufferAttribute(idx, 1));
+      const U = { map: { value: map }, uOp: { value: 0 }, uClip: { value: -9 }, uLift: { value: 0 }, uHover: { value: 0 }, uR: { value: 90 }, uMouse: { value: new THREE.Vector2(-1e4, -1e4) }, uScanY: { value: 9 }, uScanA: { value: 0 }, uEdge: { value: edge } };
+      const mC = new THREE.Mesh(geo, new THREE.ShaderMaterial({ uniforms: U, vertexShader: VS, fragmentShader: FS_COLOR, transparent: true, depthWrite: false,
+        blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor, blendSrcAlpha: THREE.OneFactor, blendDstAlpha: THREE.OneMinusSrcAlphaFactor }));
+      const mD = new THREE.Mesh(geo, new THREE.ShaderMaterial({ uniforms: U, vertexShader: VS, fragmentShader: FS_DEPTH, colorWrite: false }));
+      mD.renderOrder = 0; mC.renderOrder = 1; mD.frustumCulled = mC.frustumCulled = false;
+      const outer = new THREE.Group(), inner = new THREE.Group(); inner.add(mD, mC); outer.add(inner); scene.add(outer);
+      return { M, U, outer, inner, L: p => toL(M, p) };
+    };
+    const girl = buildModel(J.girl, texG, .001), hand = buildModel(J.hand, texH, .09);
+    const place = (mod, st, H, W, dx = 0, dy = 0, drx = 0, dry = 0) => {
+      const u = 2 * D * Math.tan(fovR / 2) / H;
+      mod.outer.position.set((st.S[0] + dx - W / 2) * u, -(st.S[1] + dy - H / 2) * u, 0);
+      mod.outer.rotation.set(st.rx + drx, st.ry + dry, 0, 'YXZ');
+      mod.outer.scale.setScalar(st.k * 1000 * u);
+      mod.inner.position.copy(mod.L(st.P)).multiplyScalar(-1);
+      mod.outer.updateMatrixWorld(true);
+    };
+    const mixSt = (a, b, f) => ({ P: [lerp(a.P[0], b.P[0], f), lerp(a.P[1], b.P[1], f)], S: [lerp(a.S[0], b.S[0], f), lerp(a.S[1], b.S[1], f)],
+      k: Math.exp(lerp(Math.log(a.k), Math.log(b.k), f)), rx: lerp(a.rx, b.rx, f), ry: lerp(a.ry, b.ry, f) });
+
+    // ---------- dots: the picture's own printed dots, for the assemble, the cursor and the girl → hand flight ----------
+    const dots = M => {
+      const a = new Int16Array(b64(M.dots).buffer), out = new Float32Array(M.count * 3);
+      for (let i = 0; i < M.count; i++) {
+        const x = (a[i * 3] + 32768) / 65535 * M.w, y = (a[i * 3 + 1] + 32768) / 65535 * M.h, z = (a[i * 3 + 2] + 32768) / 65535 * M.zmax;
+        out[i * 3] = (x - M.w / 2) / 1000; out[i * 3 + 1] = -(y - M.h / 2) / 1000; out[i * 3 + 2] = z / 1000 + .0012;
+      }
+      return out;
+    };
+    const gp = dots(J.girl), hp = dots(J.hand), gb = b64(J.girl.bright), hb = b64(J.hand.bright), N = J.girl.count, nH = J.hand.count;
+    const aH = new Float32Array(N * 3), aB = new Float32Array(N * 2), aR = new Float32Array(N);
+    let seed = 11; const rnd = () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+    for (let i = 0; i < N; i++) { const h = (i * 7919) % nH; aH[i * 3] = hp[h * 3]; aH[i * 3 + 1] = hp[h * 3 + 1]; aH[i * 3 + 2] = hp[h * 3 + 2]; aB[i * 2] = gb[i] / 255; aB[i * 2 + 1] = hb[h] / 255; aR[i] = rnd(); }
+    const pg = new THREE.BufferGeometry();
+    pg.setAttribute('position', new THREE.BufferAttribute(gp, 3)); pg.setAttribute('aH', new THREE.BufferAttribute(aH, 3));
+    pg.setAttribute('aB', new THREE.BufferAttribute(aB, 2)); pg.setAttribute('aR', new THREE.BufferAttribute(aR, 1));
+    const PU = { mG: { value: new THREE.Matrix4() }, mH: { value: new THREE.Matrix4() }, uAsm: { value: RM ? 1 : 0 }, uMorph: { value: 0 }, uVisA: { value: RM ? 0 : 1 }, uVisM: { value: 0 },
+      uHover: { value: 0 }, uR: { value: 90 }, uMouse: { value: new THREE.Vector2(-1e4, -1e4) }, uRes: { value: new THREE.Vector2(1, 1) }, uCam: { value: camera.position },
+      uPt: { value: 1.4 }, uPR: { value: PR }, uOpG: { value: 0 }, uOpH: { value: 0 }, uFade: { value: 1 }, uClipG: { value: -9 } };
+    const points = new THREE.Points(pg, new THREE.ShaderMaterial({
+      uniforms: PU, transparent: true, depthWrite: false, depthTest: true, blending: THREE.AdditiveBlending,
+      vertexShader: `uniform mat4 mG, mH; uniform float uAsm, uMorph, uVisA, uVisM, uHover, uR, uPt, uPR, uOpG, uOpH, uFade, uClipG; uniform vec2 uMouse, uRes; uniform vec3 uCam;
+        attribute vec3 aH; attribute vec2 aB; attribute float aR; varying float vA; varying vec3 vC;
+        void main(){
+          vec3 j = vec3(fract(aR * 13.17), fract(aR * 7.31), fract(aR * 3.71)) - .5;
+          vec3 wg = (mG * vec4(position, 1.)).xyz, wh = (mH * vec4(aH, 1.)).xyz;
+          float tm = clamp(uMorph * 1.5 - aR * .5, 0., 1.); tm = tm * tm * (3. - 2. * tm);
+          float arc = sin(3.14159 * tm);
+          vec3 p = mix(wg, wh, tm) + j * vec3(.6, .5, .7) * arc;
+          float ta = clamp(uAsm * 1.55 - aR * .55, 0., 1.); ta = 1. - pow(1. - ta, 3.);
+          p = mix(wg + j * vec3(3.2, 2.2, 2.4) + vec3(.35, .15, 0.), p, ta);
+          vec4 cp = projectionMatrix * viewMatrix * vec4(p, 1.);
+          vec2 sp = (cp.xy / cp.w * .5 + .5) * uRes;
+          float hv = uHover * (1. - smoothstep(uR * .3, uR, distance(sp, uMouse)));
+          p += (normalize(uCam - p) * (.035 + .06 * fract(aR * 91.7)) + j * .045) * hv;
+          gl_Position = projectionMatrix * viewMatrix * vec4(p, 1.);
+          gl_Position.z -= .002 * gl_Position.w;
+          float onFig = mix(uOpG, uOpH, tm);
+          float vis = max(max(uVisA, uVisM * (.35 + .65 * arc)), hv * onFig) * uFade * mix(smoothstep(uClipG - .008, uClipG + .008, position.y), 1., tm);
+          vA = vis * mix(aB.x, aB.y, tm) * (1.15 + .5 * arc);
+          vC = mix(vec3(1.), vec3(.62, .74, 1.), clamp(max(arc, max(hv, 1. - ta)), 0., 1.));
+          gl_PointSize = uPt * uPR * (1. + hv * .7 + arc * .6 + (1. - ta) * .8);
+        }`,
+      fragmentShader: `varying float vA; varying vec3 vC;
+        void main(){ vec2 c = gl_PointCoord - .5; float d = dot(c, c); if (d > .25) discard; gl_FragColor = vec4(vC * vA * smoothstep(.25, .02, d), 1.); }`
+    }));
+    points.renderOrder = 3; points.frustumCulled = false; scene.add(points);
+
+    // ---------- Mobile Tailor: dashed tape rings around the girl, measured on her silhouette ----------
     const ringMat = new THREE.ShaderMaterial({
       uniforms: { uDraw: { value: 0 }, uOp: { value: 0 }, uPR: { value: PR }, uSz: { value: 2.4 } }, transparent: true, depthWrite: false, depthTest: true, blending: THREE.AdditiveBlending,
-      vertexShader: `attribute float aT; uniform float uPR,uSz; varying float vT; void main(){ vT=aT; vec4 mv=modelViewMatrix*vec4(position,1.); gl_Position=projectionMatrix*mv; gl_PointSize=uSz*uPR; }`,
-      fragmentShader: `uniform float uDraw,uOp; varying float vT; void main(){ if(vT>uDraw) discard; vec2 c=gl_PointCoord-.5; float d=dot(c,c); if(d>.25) discard; gl_FragColor=vec4(vec3(1.)*uOp*smoothstep(.25,.03,d),1.); }`
+      vertexShader: `attribute float aT; uniform float uPR, uSz; varying float vT; void main(){ vT = aT; vec4 mv = modelViewMatrix * vec4(position, 1.); gl_Position = projectionMatrix * mv; gl_Position.z -= .001 * gl_Position.w; gl_PointSize = uSz * uPR; }`,
+      fragmentShader: `uniform float uDraw, uOp; varying float vT; void main(){ if (vT > uDraw) discard; vec2 c = gl_PointCoord - .5; float d = dot(c, c); if (d > .25) discard; gl_FragColor = vec4(vec3(1.) * uOp * smoothstep(.25, .03, d), 1.); }`
     });
     const rings = {};
     RING_ORDER.forEach(k => {
-      const pts = LOOPS[k], c = pts.reduce((s, p) => s.add(p), new THREE.Vector3()).multiplyScalar(1 / pts.length);
-      const curve = new THREE.CatmullRomCurve3(pts.map(p => p.clone().sub(c).multiplyScalar(1.05).add(c)), true);
-      const M = 260, arr = [], at = [];
-      for (let q = 0; q < M; q++) if (q % 8 < 5) { arr.push(curve.getPointAt(q / M)); at.push(q / M); }
+      const R = J.girl.rings[k], c = girl.L(R.c), n = new THREE.Vector3(Math.cos(R.ang), Math.sin(R.ang), 0);
+      const rx = R.r * 1.07 / 1000, rz = (Math.max(R.z, R.r * .55) * 1.18 + 10) / 1000, M = 340, arr = [], at = [];
+      for (let q = 0; q < M; q++) if (q % 9 < 6) {
+        const t = Math.PI / 2 + q / M * Math.PI * 2;
+        arr.push(c.clone().addScaledVector(n, rx * Math.cos(t)).add(new THREE.Vector3(0, 0, rz * Math.sin(t)))); at.push(q / M);
+      }
       const g = new THREE.BufferGeometry().setFromPoints(arr); g.setAttribute('aT', new THREE.Float32BufferAttribute(at, 1));
-      const mat = ringMat.clone(); mat.uniforms.uPR.value = PR;
-      const l = new THREE.Points(g, mat); l.renderOrder = 3; l.frustumCulled = false; body.add(l); rings[k] = { l, draw: 0 };
+      const l = new THREE.Points(g, ringMat.clone()); l.renderOrder = 2; l.frustumCulled = false; girl.inner.add(l); rings[k] = { l, draw: 0 };
     });
-    // glowing bands on the wrist and the ring finger
-    const band = (k, r, sc = 1.08) => {
-      const pts = LOOPS[k], c = pts.reduce((s, p) => s.add(p), new THREE.Vector3()).multiplyScalar(1 / pts.length);
-      const curve = new THREE.CatmullRomCurve3(pts.filter((_, i) => i % 3 === 0).map(p => p.clone().sub(c).multiplyScalar(sc).add(c)), true);
-      const core = new THREE.Mesh(new THREE.TubeGeometry(curve, 96, r, 10, true), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false }));
-      const halo = new THREE.Mesh(new THREE.TubeGeometry(curve, 96, r * 2.2, 10, true), new THREE.MeshBasicMaterial({ color: 0x6f8cff, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false }));
-      core.renderOrder = halo.renderOrder = 4; body.add(core, halo); return { core, halo };
-    };
-    const wristBand = band('wrist', .0019), fingerBand = band('finger', .00065, 1.12);
 
-    // ---------- story states ----------
-    // tgt: look-at point in model space · d: camera distance · rot: model turn · el: camera height angle · roll · sx/sy: screen shift
-    const ST = () => {
-      const m = mobile();
-      return [
-        { tgt: [0, .91, 0], d: m ? 6.2 : 4.6, rot: null, el: .02, roll: 0, sx: m ? 0 : .14, sy: m ? -.2 : .035, frame: 1 },
-        { tgt: [0, .98, 0], d: m ? 4.6 : 3.6, rot: 0, el: .04, roll: 0, sx: m ? 0 : .16, sy: m ? -.12 : .04, frame: 0 },
-        { tgt: [0, .86, 0], d: m ? 5.6 : 4.5, rot: -.62, el: .32, roll: 0, sx: m ? 0 : .17, sy: m ? -.1 : 0, frame: 0 },
-        { tgt: A.wrist.toArray(), d: m ? 1.0 : .8, rot: .95, el: .12, roll: -.5, sx: m ? .04 : .18, sy: m ? -.12 : .02, frame: 1 },
-        { tgt: A.finger.toArray(), d: m ? .6 : .46, rot: 1.2, el: .22, roll: -.62, sx: m ? .04 : .18, sy: m ? -.12 : .02, frame: 1 }
-      ];
+    // ---------- AI Wrist and Finger: a solid ring (as in Kristina's wrist frame) with a soft halo ----------
+    const bandMat = op => new THREE.ShaderMaterial({
+      uniforms: { uOp: { value: 0 }, uHalo: { value: op } }, transparent: true, depthWrite: false, depthTest: true,
+      blending: op ? THREE.AdditiveBlending : THREE.NormalBlending,
+      vertexShader: `varying vec3 vN, vV; void main(){ vec4 mv = modelViewMatrix * vec4(position, 1.); vN = normalize(normalMatrix * normal); vV = normalize(-mv.xyz); gl_Position = projectionMatrix * mv; }`,
+      fragmentShader: `uniform float uOp, uHalo; varying vec3 vN, vV;
+        void main(){ float f = abs(dot(normalize(vN), normalize(vV)));
+          vec3 c = uHalo > 0. ? vec3(.38, .5, 1.) * pow(1. - f, 1.5) : mix(vec3(.5, .55, .7), vec3(1.), pow(f, .55));
+          gl_FragColor = vec4(c * uOp, uHalo > 0. ? 1. : uOp); }`
+    });
+    const band = (R, tube, sc) => {
+      const c = hand.L(R.c), n = new THREE.Vector3(Math.cos(R.ang), Math.sin(R.ang), 0), rz = Math.max(R.z, R.r * .8) + 4, pts = [];
+      for (let q = 0; q < 72; q++) { const t = q / 72 * Math.PI * 2; pts.push(c.clone().addScaledVector(n, R.r * sc / 1000 * Math.cos(t)).add(new THREE.Vector3(0, 0, rz * sc / 1000 * Math.sin(t)))); }
+      const curve = new THREE.CatmullRomCurve3(pts, true);
+      const core = new THREE.Mesh(new THREE.TubeGeometry(curve, 180, tube, 14, true), bandMat(0));
+      const halo = new THREE.Mesh(new THREE.TubeGeometry(curve, 180, tube * 2.8, 14, true), bandMat(1));
+      core.renderOrder = 4; halo.renderOrder = 5; core.frustumCulled = halo.frustumCulled = false; hand.inner.add(core, halo);
+      return { core, halo };
     };
-    let states = ST();
+    const wristBand = band(J.hand.rings.wrist, .0105, 1.1), fingerBand = band(J.hand.rings.finger, .0068, 1.14);
+
+    // card anchors (picture px + depth) → the screen
+    const AN = {};
+    for (const k in J.girl.anchors) AN[k] = { mod: girl, v: girl.L(J.girl.anchors[k]) };
+    for (const k in J.hand.anchors) AN[k] = { mod: hand, v: hand.L(J.hand.anchors[k]) };
+    const tmp = new THREE.Vector3();
 
     // ---------- interaction ----------
-    let W = 1, H = 1, idle = 0, user = 0, vel = 0, drag = null, hoverT = 0, used = false, last = performance.now(), t0 = last, slow = 0, visible = true;
-    const mouse = new THREE.Vector2(9, 9);
+    let W = 1, H = 1, Lc = null, asm = RM ? 1 : 0, user = 0, vel = 0, drag = null, hoverT = 0, used = false, last = performance.now(), t0 = last, slow = 0, visible = true, lastDrag = 0;
+    const mouse = new THREE.Vector2(-1e4, -1e4), mN = new THREE.Vector2(), pm = new THREE.Vector2();
     const resize = () => {
       W = stage.clientWidth; H = stage.clientHeight;
-      renderer.setSize(W, H, false); camera.aspect = W / H; U.uAspect.value = W / H; camera.updateProjectionMatrix();
-      states = ST(); measure();
+      renderer.setSize(W, H, false); camera.aspect = W / H; camera.updateProjectionMatrix();
+      PU.uRes.value.set(W * PR, H * PR); Lc = layout(W, H); measure();
     };
     new ResizeObserver(resize).observe(stage); resize();
     addEventListener('load', measure);
-    const ndc = e => { const r = canvas.getBoundingClientRect(); return [(e.clientX - r.left) / r.width * 2 - 1, -((e.clientY - r.top) / r.height * 2 - 1)]; };
+    const project = a => { tmp.copy(a.v).applyMatrix4(a.mod.inner.matrixWorld).project(camera); return [(tmp.x * .5 + .5) * W, (-tmp.y * .5 + .5) * H]; };
     canvas.addEventListener('pointerdown', e => { drag = { x: e.clientX, t: performance.now() }; vel = 0; canvas.setPointerCapture(e.pointerId); canvas.classList.add('grab'); used = true; });
     canvas.addEventListener('pointermove', e => {
-      const [x, y] = ndc(e); mouse.set(x, y); hoverT = 1;
-      if (drag) { const now = performance.now(), dx = e.clientX - drag.x; user += dx * .008; vel = dx * .008 / Math.max(8, now - drag.t) * 16; drag.x = e.clientX; drag.t = now; }
+      const r = canvas.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+      mouse.set(x * PR, (H - y) * PR); mN.set(x / W * 2 - 1, y / H * 2 - 1); hoverT = e.pointerType === 'mouse' ? 1 : 0;
+      if (drag) { const now = performance.now(), dx = e.clientX - drag.x; user = clamp(user + dx * .005, -.55, .55); vel = dx * .005 / Math.max(8, now - drag.t) * 16; drag.x = e.clientX; drag.t = now; lastDrag = now; }
     });
     const up = () => { drag = null; canvas.classList.remove('grab'); };
     canvas.addEventListener('pointerup', up); canvas.addEventListener('pointercancel', up);
-    canvas.addEventListener('pointerleave', () => { hoverT = 0; });
+    canvas.addEventListener('pointerleave', () => { hoverT = 0; mN.set(0, 0); });
     new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(storyEl);
 
-    const wrap = a => Math.atan2(Math.sin(a), Math.cos(a));
-    const tmp = new THREE.Vector3(), up3 = new THREE.Vector3();
-    const project = v => { tmp.copy(v).applyMatrix4(body.matrixWorld).project(camera); return [(tmp.x * .5 + .5) * W, (-tmp.y * .5 + .5) * H, tmp.z]; };
     let ringIdx = 0, ringT = 0;
-
     const frameFn = now => {
       requestAnimationFrame(frameFn);
-      const dt = Math.min(.05, (now - last) / 1000); last = now;
+      const last0 = last, dt = Math.min(.05, (now - last) / 1000); last = now;
       const s = storyPos(scrollY);
       setPills(s);
       if (!visible || document.hidden) return;
-      const T = (now - t0) / 1000;
-
-      // assemble on load, scan beam in the hero
-      if (!RM) U.uAssemble.value = Math.min(1, U.uAssemble.value + dt / 2.4);
-      const asm = U.uAssemble.value;
-      occluder.visible = asm > .97;
+      const T = (now - t0) / 1000, m = mobile();
+      if (!RM) asm = clamp((T - .1) / 2.2, 0, 1);
       const heroW = 1 - smooth(0, .6, s);
-      const cyc = (T - 1.2) % 7.5;
-      U.uScan.value = 1.78 - clamp(cyc / 2.6, 0, 1) * 1.9; U.uScanA.value = RM ? 0 : heroW * (cyc > 0 && cyc < 2.6 ? 1 : 0);
 
-      // story blend
-      const i = clamp(Math.floor(s), 0, states.length - 1), j = Math.min(states.length - 1, i + 1), f = smooth(.18, .82, s - i);
-      const A0 = states[i], A1 = states[j];
-      if (!RM && !drag) idle += dt * .2 * heroW;
-      if (!drag) { user += vel; vel *= Math.pow(.05, dt); if (s > .5) user *= Math.pow(.25, dt); }
-      const heroRot = wrap(idle + user);
-      const r0 = A0.rot === null ? heroRot : A0.rot + user, r1 = A1.rot === null ? heroRot : A1.rot + user;
-      body.rotation.y = lerp(r0, r1, f);
-      body.updateMatrixWorld();
-      const tg = new THREE.Vector3(lerp(A0.tgt[0], A1.tgt[0], f), lerp(A0.tgt[1], A1.tgt[1], f), lerp(A0.tgt[2], A1.tgt[2], f)).applyMatrix4(body.matrixWorld);
-      const d = Math.exp(lerp(Math.log(A0.d), Math.log(A1.d), f)), el = lerp(A0.el, A1.el, f), roll = lerp(A0.roll, A1.roll, f);
-      camera.position.set(tg.x, tg.y + Math.sin(el) * d, tg.z + Math.cos(el) * d);
-      up3.set(Math.sin(roll), Math.cos(roll), 0); camera.up.copy(up3); camera.lookAt(tg);
-      const sx = lerp(A0.sx, A1.sx, f), sy = lerp(A0.sy, A1.sy, f);
-      camera.setViewOffset(W, H, -sx * W, sy * H, W, H);
-      camera.updateMatrixWorld();
-      U.uRef.value = 4.4; U.uTime.value = T;
-      // dim the rest of the body when zoomed on the hand
-      const zoom = smooth(2.3, 3, s);
-      U.uFocus.value = zoom; U.uFade.value = mobile() ? .22 + .78 * smooth(.04, .26, s) : 1; U.uFocusP.value.copy(s < 3.5 ? A.wrist : A.finger);
+      // stop i → i+1
+      const i = clamp(Math.floor(s), 0, 4), j = Math.min(4, i + 1), f = smooth(.18, .82, s - i), ff = smooth(.05, .5, s - i);
+      const gS = [Lc.hero, Lc.fx, Lc.mt, Lc.mt, Lc.mt], hS = [Lc.wrist, Lc.wrist, Lc.wrist, Lc.wrist, Lc.finger];
+      const FR = [[...Lc.heroFrame, Lc.heroFrameOp], [...Lc.heroFrame, 0], [...Lc.heroFrame, 0], [...Lc.wristFrame, 1], [...Lc.wristFrame, 1]];
+      const g = mixSt(gS[i], gS[j], f), h = mixSt(hS[i], hS[j], f);
 
-      // hover spreads the points near the cursor
-      U.uHover.value += ((hoverT && !drag ? 1 : drag ? .5 : 0) - U.uHover.value) * Math.min(1, dt * 6);
-      U.uMouse.value.copy(mouse);
+      // pointer: a slow parallax tilt, drag turns her (limited, springs back), idle sway in the hero
+      const hov = hoverT && !drag && !m;
+      pm.x += ((hov ? mN.x : 0) - pm.x) * Math.min(1, dt * 2.5); pm.y += ((hov ? mN.y : 0) - pm.y) * Math.min(1, dt * 2.5);
+      if (!drag) { user = clamp(user + vel, -.55, .55); vel *= Math.pow(.02, dt); if (now - lastDrag > 500) user += (0 - user) * Math.min(1, dt * 1.6); }
+      const idle = RM ? 0 : .12 * Math.sin(T * .33) * heroW;
+      const wI = 1 - .55 * smooth(.3, 1.4, s);
+      place(girl, g, H, W, pm.x * 12 * wI, pm.y * 8 * wI, -pm.y * .05 * wI, (user + idle + pm.x * .1) * wI);
+      place(hand, h, H, W, pm.x * 10, pm.y * 6, -pm.y * .05, user * .6 + pm.x * .1 + (RM ? 0 : .06 * Math.sin(T * .4)));
+      PU.mG.value.copy(girl.inner.matrixWorld); PU.mH.value.copy(hand.inner.matrixWorld);
 
-      // the dashed frame (as in Figma) around the figure in the hero and the zooms
-      const fr = Math.max(A0.frame * (1 - f), A1.frame * f) * (s < .5 ? heroW * (mobile() ? 0 : 1) : 1) * asm;
-      const fw = mobile() ? Math.min(W * .62, 300) : Math.min(H * .43, 380), fh = fw * 2.13;
-      Object.assign(frame.style, { width: fw + 'px', height: Math.min(fh, H * .86) + 'px', left: (W / 2 + sx * W - fw / 2) + 'px', top: (H / 2 + sy * H - Math.min(fh, H * .86) / 2) + 'px', opacity: (fr * .9).toFixed(3) });
+      // the dashed frame: Figma hero frame, then Kristina's wrist frame; her arms and legs run out of it
+      const fa = FR[i], fb = FR[j];
+      const fop = lerp(fa[4], fb[4], i === 2 ? smooth(.55, .9, s - i) : ff) * smooth(.12, .55, asm);
+      setFrame(lerp(fa[0], fb[0], f) + pm.x * 4, lerp(fa[1], fb[1], f) + pm.y * 3, lerp(fa[2], fb[2], f), lerp(fa[3], fb[3], f), fop * .95, .975 + .025 * smooth(.1, .7, asm));
 
-      // rings: drawn on in the Mobile Tailor screen, one highlighted at a time with its row
+      // girl: assembles from her dots, legs cut by the frame in the hero, dissolves into the hand at AI Wrist
+      const fade = m ? (.25 + .75 * smooth(.04, .26, s)) * (1 - smooth(4.25, 4.6, s)) : 1;
+      const opG = smooth(.66, .97, asm) * (1 - smooth(2.4, 2.56, s)) * fade;
+      const opH = smooth(2.8, 2.96, s) * fade;
+      const clipPx = lerp(Lc.hero.clip, 1800, smooth(.03, .3, s));
+      girl.U.uOp.value = opG; girl.U.uClip.value = -(clipPx - J.girl.h / 2) / 1000; girl.U.uLift.value = smooth(2.28, 2.44, s);
+      hand.U.uOp.value = opH; hand.U.uLift.value = 1 - smooth(2.84, 2.98, s);
+      girl.outer.visible = opG > .002; hand.outer.visible = opH > .002;
+      PU.uAsm.value = asm; PU.uVisA.value = RM ? 0 : 1 - smooth(.8, 1, asm); PU.uMorph.value = smooth(2.34, 2.9, s); PU.uVisM.value = smooth(2.26, 2.4, s) * (1 - smooth(2.88, 2.99, s));
+      PU.uOpG.value = opG; PU.uOpH.value = opH; PU.uFade.value = fade; PU.uClipG.value = girl.U.uClip.value;
+      PU.uPt.value = clamp(2.5 * lerp(g.k, h.k, PU.uMorph.value), 1.05, 2.6); PU.uPR.value = PR;
+      points.visible = PU.uVisA.value > .001 || PU.uVisM.value > .001 || opG > .01 || opH > .01;
+
+      // hover: the dots under the cursor lift off the body
+      const hv = hoverT && !drag && !m ? 1 : 0;
+      for (const U of [girl.U, PU]) { U.uHover.value += (hv - U.uHover.value) * Math.min(1, dt * 5); U.uMouse.value.copy(mouse); U.uR.value = 92 * PR; }
+      hand.U.uHover.value = girl.U.uHover.value; hand.U.uMouse.value.copy(mouse); hand.U.uR.value = 80 * PR;
+
+      // scan beam over the hero
+      const cyc = (T - 2.3) % 8.5, sweep = clamp(cyc / 2.6, 0, 1);
+      const topY = -(95 - J.girl.h / 2) / 1000, botY = girl.U.uClip.value;
+      const scanY = lerp(topY, Math.max(botY, -(1604 - J.girl.h / 2) / 1000), sweep);
+      const scanA = RM || T < 2.3 ? 0 : heroW * (cyc > 0 && cyc < 2.6 ? smooth(0, .12, sweep) * (1 - smooth(.88, 1, sweep)) : 0);
+      girl.U.uScanY.value = scanY; girl.U.uScanA.value = scanA;
+      if (!m && scanA > .01) {
+        tmp.set(girl.L(g.P).x, scanY, 0).applyMatrix4(girl.inner.matrixWorld).project(camera);
+        const by = (-tmp.y * .5 + .5) * H, fr0 = Lc.heroFrame;
+        Object.assign(beam.style, { transform: `translate(${(fr0[0] - 26).toFixed(1)}px,${by.toFixed(1)}px)`, width: fr0[2] + 52 + 'px', opacity: (scanA * fop).toFixed(3) });
+      } else beam.style.opacity = 0;
+
+      // Mobile Tailor rings: drawn on, one highlighted at a time with its row
       const mtW = 1 - clamp(Math.abs(s - 2) * 3.2, 0, 1);
       ringT += dt; if (ringT > 1.25) { ringT = 0; ringIdx = (ringIdx + 1) % RING_ORDER.length; }
       RING_ORDER.forEach((k, n) => {
-        const R = rings[k]; R.draw += ((mtW > .4 ? 1 : 0) - R.draw) * Math.min(1, dt * (2.2 - n * .12));
-        const u = R.l.material.uniforms; u.uDraw.value = R.draw * 1.001; u.uOp.value = mtW * (n === ringIdx ? 1 : .5); u.uSz.value = n === ringIdx ? 3.1 : 2.3; u.uPR.value = PR;
+        const R = rings[k]; R.draw += ((mtW > .4 ? 1 : 0) - R.draw) * Math.min(1, Math.min(.1, (now - last0) / 1000) * (2.2 - n * .12));
+        const u = R.l.material.uniforms; u.uDraw.value = R.draw * 1.001; u.uOp.value = mtW * (n === ringIdx ? 1 : .55) * opG; u.uSz.value = n === ringIdx ? 3.1 : 2.3; u.uPR.value = PR;
         R.l.visible = mtW > .01;
       });
       listRows.forEach(r => r.classList.toggle('hi', r.dataset.k === RING_ORDER[ringIdx]));
-      const wmW = 1 - clamp(Math.abs(s - 3) * 3.2, 0, 1), fiW = 1 - clamp(Math.abs(s - 4) * 3.2, 0, 1);
-      const pulse = .75 + .25 * Math.sin(T * 3);
-      wristBand.core.material.opacity = wmW * .95; wristBand.halo.material.opacity = wmW * .22 * pulse;
-      fingerBand.core.material.opacity = fiW * .95; fingerBand.halo.material.opacity = fiW * .22 * pulse;
+      const wmW = 1 - clamp(Math.abs(s - 3) * 3.2, 0, 1), fiW = 1 - clamp(Math.abs(s - 4) * 3.2, 0, 1), pulse = .75 + .25 * Math.sin(T * 3);
+      wristBand.core.material.uniforms.uOp.value = wmW * opH; wristBand.halo.material.uniforms.uOp.value = wmW * .55 * pulse * opH;
+      fingerBand.core.material.uniforms.uOp.value = fiW * opH; fingerBand.halo.material.uniforms.uOp.value = fiW * .55 * pulse * opH;
 
       renderer.render(scene, camera);
 
       // callout cards follow their anchors
-      const m = mobile(), gap = m ? 34 : 110;
+      const gap = m ? 34 : 110, minX = m ? 10 : Lc.cl + 470;
       CARDS.forEach((c, k) => {
-        const w = 1 - clamp(Math.abs(s - c.s) * 3.4, 0, 1);
-        const on = w > .55 && asm > .97;
+        const w = 1 - clamp(Math.abs(s - c.s) * 3.4, 0, 1), on = w > .55 && asm > .97;
         c.el.classList.toggle('on', on);
         c.el.style.transitionDelay = on ? (k % 3) * 120 + 'ms' : '0ms';
-        const [ax, ay] = project(A[c.a]);
+        const [ax, ay] = project(AN[c.a]);
         const cw = c.el.offsetWidth * (m ? .82 : 1), ch = c.el.offsetHeight * (m ? .82 : 1);
         let x = c.side === 'l' ? ax - gap - cw : ax + gap, y = ay + c.dy * (m ? .7 : 1) - ch / 2;
-        x = clamp(x, 10, W - cw - 10); y = clamp(y, 84, H - ch - 40);
+        x = clamp(x, minX, W - cw - 10); y = clamp(y, 84, H - ch - 40);
         c.el.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)` + (m ? ' scale(.82)' : '');
         c.el.style.transformOrigin = '0 0';
         const ex = c.side === 'l' ? x + cw : x, ey = clamp(ay, y + 14, y + ch - 14);
         c.line.setAttribute('x1', ax); c.line.setAttribute('y1', ay); c.line.setAttribute('x2', ex); c.line.setAttribute('y2', ey);
         c.dot.setAttribute('cx', ax); c.dot.setAttribute('cy', ay);
-        const lo = on ? 1 : 0; c.line.style.opacity = lo; c.dot.style.opacity = lo;
-        c.line.style.transition = c.dot.style.transition = 'opacity .45s';
+        c.line.style.opacity = c.dot.style.opacity = on ? 1 : 0;
       });
-      const ni = Math.round(s); const nw = 1 - clamp(Math.abs(s - ni) * 3.4, 0, 1);
-      note.textContent = NOTES[clamp(ni, 0, 4)] || ''; note.style.opacity = ni >= 1 && ni <= 4 && nw > .55 ? 1 : 0;
-      note.style.left = (W / 2 + sx * W) + 'px';
 
-      // drag hint in the hero until the first drag
-      const [hx, hy] = project(new THREE.Vector3(0, -.02, 0));
-      hint.style.left = (hx - 60) + 'px'; hint.style.top = Math.min(H - 40, hy + 14) + 'px';
-      hint.classList.toggle('on', !used && s < .25 && asm > .99 && !RM);
+      // drag hint under the girl, until the first drag
+      const hf = Lc.heroFrame;
+      hint.style.transform = `translate(${(hf[0] + hf[2] / 2 - 52).toFixed(1)}px,${Math.min(H - 34, hf[1] + hf[3] - 40).toFixed(1)}px)`;
+      hint.classList.toggle('on', !used && !m && s < .12 && asm > .99 && !RM);
 
-      // a slow GPU: fewer pixels
       if (dt > .034) slow++; else slow = Math.max(0, slow - 1);
-      if (slow > 90 && PR > 1) { PR = 1; renderer.setPixelRatio(PR); U.uPR.value = PR; resize(); slow = 0; }
+      if (slow > 90 && PR > 1) { PR = 1; renderer.setPixelRatio(PR); resize(); slow = 0; }
     };
     requestAnimationFrame(frameFn);
     measure();
