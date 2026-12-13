@@ -205,7 +205,8 @@ context_pack:
         - "ai-in-fitness-industry (confirmed live, 2026-07-31) — fit for figures 8, 9"
         - "/fitxpress/for-telehealth-and-weight-loss/ vertical landing page — NOT verified live this run; confirm before using as secondary CTA (page-builder hierarchy exists per CLAUDE.md §16, but liveness unchecked)"
     internal_link_targets:
-      sideways: ["glp-1-market", "ai-in-fitness-industry", "the-potential-of-ai-in-telehealth", "ai-body-data-wellness-platforms"]
+      sideways: ["https://3dlook.ai/content-hub/glp-1-market/", "https://3dlook.ai/content-hub/ai-in-fitness-industry/", "https://3dlook.ai/content-hub/the-potential-of-ai-in-telehealth/", "https://3dlook.ai/content-hub/ai-body-data-wellness-platforms/"]
+      down: ["https://3dlook.ai/ebook-the-next-big-leap-in-health/"]
       trust: ["fitxpress-data-privacy-security-regulatory-faq (only if the product note touches compliance)"]
 
   published_inventory:

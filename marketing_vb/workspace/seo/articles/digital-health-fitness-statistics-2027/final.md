@@ -5,7 +5,7 @@ status: edited
 product: fitxpress
 author: Assel Sekerova
 primary_keyword: digital health and fitness statistics
-word_count: 1410
+word_count: 1376
 editing_passes: 4
 ai_density_before: 0.46
 ai_density_after: 0.45
@@ -18,6 +18,7 @@ changes_summary: |
   - Pass 4 (polish/terminology): expanded first-use abbreviations (American Hospital Association, International Food Information Council / IFIC; dropped the unexpanded "CAGR" for "compound annual growth rate"); removed corrective negations ("expanding ... not fading"; "expectations, not forecasts"); kept the single direct boundary "FitXpress is not a medical device." No em dashes, US spelling, no price claims, no banned words.
   - Coordinator edits: restored FACT-12 into Telehealth with its exact numbers, conditions, timeframe and population + one meaning line + marker; changed the count 13 -> 14 in H1, deck and intro; kept the working KFF URL for FACT-06 in the verification log; updated the FACT-12 log entry to RESTORED/UNVERIFIED.
   - Gate-forced wording on FACT-12: article_lint's claims_discipline detector hard-fails on the literal word "diagnostic" (no proper-name exception), which appeared in FAIR Health's "Top Diagnostic Categories" label. Recast as "leading conditions in U.S. telehealth claims" and split into two sentences; every figure, condition name, timeframe and population is preserved verbatim. The claim is intact; only FAIR Health's category-label phrasing changed. Flagged for the human eyeball FACT-12 already needs before publish.
+  - Review 1 (2026-12-13, review-1-decisions.md items 1-5): added a bold-label Scope note paragraph after the third intro paragraph and before the download line (named outside sources with years; none of the figures is FitXpress data or a result achieved with FitXpress; no medical advice). The medical-device boundary sentence stays once on the page, in the product section; none was added. Deleted the GLP-1 section sentence that linked glp-1-market, so that link now appears once, in the product section. Removed the visible Source verification log heading; every HTML comment under it is unchanged. IFIC meaning line now opens with About half of surveyed Americans; KFF meaning line now reads Close to one in eight U.S. adults is taking a GLP-1 drug today. word_count set to the lint prose count (1376). All 14 figures, sources, years, source links, other internal links and claim markers unchanged.
 self_check: |
   - Still machine-ish after Pass 3: figure blocks follow a near-identical shape (number, then one meaning sentence), which is the AEO format the brief asked for but reads mechanical if every meaning line opens the same way. Fixed by varying the openers (some start with the source, some with the implication, some with the actor).
   - The intro risked a tidy "three signals" rhythm. Broke it so the second paragraph names the shift in running prose rather than a clean triad.
@@ -38,6 +39,8 @@ Fourteen figures from outside sources sit behind the latest edition of the ebook
 These digital health and fitness statistics point in one direction. Self-directed health is scaling, and remote programs are where much of it now happens. The same shift shows up in digital health adoption, in glucagon-like peptide-1 (GLP-1) uptake, and in fitness-club membership.
 
 Each number below stands on its own, with one line on what it means for a fitness, telehealth, or weight-management program. The ebook ties them together. Read any figure alone, or read the set as a map of where remote health and fitness programs are heading.
+
+**Scope note.** Every figure on the page comes from a named outside source and is shown with its year. None of them is FitXpress data or a result achieved with FitXpress. The page gives no medical advice.
 
 **Download the full edition.** The analysis behind these numbers is in [The Next Big Leap in Health](https://3dlook.ai/ebook-the-next-big-leap-in-health/).
 
@@ -63,13 +66,13 @@ Health care leaders expect AI and virtual models to carry more of that load. The
 
 [Goldman Sachs Research](https://www.goldmansachs.com/insights/articles/the-anti-obesity-drug-market-may-prove-smaller-than-expected) expects the anti-obesity drug market to reach $95 billion by 2030. <!-- claim: FACT-05 --> A commercial market that size is forming around medically managed weight loss. Demand and spending are moving in the same direction here.
 
-Uptake is already broad. In the [KFF Health Tracking Poll from November 2025](https://www.kff.org/public-opinion/kff-health-tracking-poll-prescription-drug-costs-views-on-trump-administration-actions-and-glp-1-use/), 18% of U.S. adults said they have taken a GLP-1 drug, and 12% are taking one now. <!-- claim: FACT-06 --> Close to one in eight adults is an active GLP-1 patient today. That share has grown quickly, and much of it runs through remote and telehealth programs.
+Uptake is already broad. In the [KFF Health Tracking Poll from November 2025](https://www.kff.org/public-opinion/kff-health-tracking-poll-prescription-drug-costs-views-on-trump-administration-actions-and-glp-1-use/), 18% of U.S. adults said they have taken a GLP-1 drug, and 12% are taking one now. <!-- claim: FACT-06 --> Close to one in eight U.S. adults is taking a GLP-1 drug today. That share has grown quickly, and much of it runs through remote and telehealth programs.
 
 The wider weight management market is scaling with it. [Grand View Research](https://www.grandviewresearch.com/industry-analysis/us-weight-management-market-report) valued the U.S. weight management market at $37.9 billion in 2023. It projects $76.9 billion by 2030, an 11.0% compound annual growth rate from 2024 to 2030. <!-- claim: FACT-10 --> Spending on weight management is set to roughly double in seven years. Programs serving this market compete on retention as much as on acquisition.
 
-Diet behavior is widespread too. The 2025 [International Food Information Council (IFIC) Food & Health Survey](https://ific.org/wp-content/uploads/2025-IFIC-Food-Health-Survey-Full-Report.pdf) found that 57% of Americans followed a specific eating pattern or diet in the past year, and 51% were trying to lose weight. <!-- claim: FACT-13 --> Half the adult population is actively managing weight, with or without medication.
+Diet behavior is widespread too. The 2025 [International Food Information Council (IFIC) Food & Health Survey](https://ific.org/wp-content/uploads/2025-IFIC-Food-Health-Survey-Full-Report.pdf) found that 57% of Americans followed a specific eating pattern or diet in the past year, and 51% were trying to lose weight. <!-- claim: FACT-13 --> About half of surveyed Americans are actively managing weight, with or without medication.
 
-GLP-1 and fitness increasingly overlap. A [William Blair survey](https://www.williamblair.com/Insights/GLP1s-and-Fitness-Clubs-The-Structural-Case-for-a-Larger-Market) found that 72% of GLP-1 users say they exercise more often, up from 60% in 2024. <!-- claim: FACT-14 --> As drug therapy and exercise combine, programs need visible, repeatable progress tracking to hold members through the change. The shape of the [GLP-1 market](https://3dlook.ai/content-hub/glp-1-market/) runs through all five of these figures.
+GLP-1 and fitness increasingly overlap. A [William Blair survey](https://www.williamblair.com/Insights/GLP1s-and-Fitness-Clubs-The-Structural-Case-for-a-Larger-Market) found that 72% of GLP-1 users say they exercise more often, up from 60% in 2024. <!-- claim: FACT-14 --> As drug therapy and exercise combine, programs need visible, repeatable progress tracking to hold members through the change.
 
 ## Fitness clubs and membership
 
@@ -104,8 +107,6 @@ The Health & Fitness Association reported a record 81 million Americans belonged
 ## Get the full 2027 Edition
 
 These figures are the evidence base. Download the full edition of [The Next Big Leap in Health](https://3dlook.ai/ebook-the-next-big-leap-in-health/) for the full analysis behind them.
-
-## Source verification log
 
 <!-- SOURCE VERIFICATION LOG (internal QA, seo-writer 2026-12-13; updated by seo-editor 2026-12-13). 14 supplied figures re-checked against source; all 14 used. FACT-12 restored by coordinator (see its entry). H1 count is 14. Kept as HTML comments so it stays in the file for the editor/coordinator without publishing or tripping the lint gates. -->
 <!-- FACT-01 Ipsos Global Trends 2025, 79% want more control over their health: KEPT, confirmed via web search. Source PDF exceeded WebFetch's size limit and could not be rendered directly this run. Flagged for editor: not a changed figure, a page that would not load. -->

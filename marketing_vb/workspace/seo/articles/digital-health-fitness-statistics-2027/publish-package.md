@@ -4,9 +4,9 @@ product: fitxpress
 status: ready_for_review
 created: 2026-12-13
 generated_by: scripts/article_package.py (mechanics) + seo-publisher meta.md (judgment)
-source_final: "final.md (1353 prose words, lint PASS)"
-word_count: 1353
-stop_rule: STOP  # 3 ❌ суммарно (порог 2)
+source_final: "final.md (1376 prose words, lint PASS)"
+word_count: 1376
+stop_rule: OK
 ---
 
 # Publish Package — digital-health-fitness-statistics-2027
@@ -18,7 +18,7 @@ stop_rule: STOP  # 3 ❌ суммарно (порог 2)
 **Slug:** `digital-health-fitness-statistics-2027`
 **Category:** GLP-1 & Weight Loss Programs
 
-## Механический чек-лист (16/19, считал скрипт)
+## Механический чек-лист (19/19, считал скрипт)
 
 - [x] **lint_verdict** — article_lint: PASS
 - [x] **detector_clean** — ai_density 0.4/1000, hard_fails [], house_rules []
@@ -26,19 +26,19 @@ stop_rule: STOP  # 3 ❌ суммарно (порог 2)
 - [x] **keyword_h2** — keyword в 1 H2 (норма 1-2)
 - [x] **claims_traceable** — claims_used: ['FACT-01', 'FACT-02', 'FACT-03', 'FACT-04', 'FACT-05', 'FACT-06', 'FACT-07', 'FACT-08', 'FACT-09', 'FACT-10', 'FACT-11', 'FACT-12', 'FACT-13', 'FACT-14', 'FXS-MEDICAL', 'FXS-OUTPUTS']
 - [x] **no_banned_claims** — banned claims + superseded figures gates
-- [x] **word_count** — 1353 слов против target 1500 (полоса линтера ±15%; жёсткие ±10% = ok)
-- [✗] **links_4_directions** — направления: {'up': 0, 'sideways': 0, 'down': 0, 'trust': 0}; обязательные по паку: ['up', 'sideways', 'down', 'trust']
+- [x] **word_count** — 1376 слов против target 1500 (полоса линтера ±15%; жёсткие ±10% = ok)
+- [x] **links_4_directions** — направления: {'up': 0, 'sideways': 4, 'down': 1, 'trust': 0}; обязательные по паку: ['sideways', 'down']
 - [x] **medical_framing** — «FitXpress is not a medical device.» ×1; «positioned as» ×0
 - [x] **no_named_entities** — клиенты/конкуренты: нет
 - [x] **no_stale_urls** — устаревшие URL: нет
 - [x] **links_live** — 19 ссылок, ❌ 0, ⚠️ 6; ⚠️ https://www.adjust.com/blog/get-the-mobile-app-retention-benchmarks-for-2023/ → 429 (бот-защита, проверить глазами) · https://www.fortunebusinessinsights.com/industry-reports/telemedicine-market-101067 → 403 (бот-защита, проверить глазами) · https://www.goldmansachs.com/insights/articles/the-anti-obesity-drug-market-may-prove-smaller-than-expected → 403 (бот-защита, проверить глазами) · https://www.grandviewresearch.com/industry-analysis/preventive-healthcare-technologies-and-services-market → 403 (бот-защита, проверить глазами) · https://www.grandviewresearch.com/industry-analysis/us-weight-management-market-report → 403 (бот-защита, проверить глазами) · https://www.healthandfitness.org/81-million-americans-were-members-of-a-fitness-facility-in-2025-new-hfa-report-finds/ → 403 (бот-защита, проверить глазами)
 - [x] **accuracy_discipline** — {'accuracy_figures_present': False, 'links_to_framework': False}
 - [x] **m1_abbreviations** — gate 8 (M1)
-- [x] **sentence_length** — mean 13.7
-- [x] **cta_placement** — n/a: в паке нет down-лендинга
+- [x] **sentence_length** — mean 13.6
+- [x] **cta_placement** — ссылки на лендинг на [13.8, 99.0]% тела; ранний ≤30%: да; финальный в последней H2: да (blog-style-guide §5, два CTA)
 - [x] **faq_present** — FAQ: 3 вопросов
-- [✗] **boundary_section** — «does not do»-секция: False; scope note сверху: False
-- [✗] **scope_note_early** — курсивная scope note в первых строках
+- [x] **boundary_section** — «does not do»-секция: False; scope note сверху: True
+- [x] **scope_note_early** — курсивная scope note в первых строках
 
 ## Суждение seo-publisher — 9/9 judgment-пунктов ok (meta.md, verbatim без frontmatter)
 
@@ -96,13 +96,13 @@ workspace/seo/articles/digital-health-fitness-statistics-2027/final.md
 mode: article
 
 [ok  ] hard bans (detect-ai-tells)
-         . detector_words: 2472
+         . detector_words: 2487
          . ai_density: 0.4
          . verdict: CLEAN
          . rhythm_variation: 0.52
 [ok  ] prose length
-         prose words 1353 vs target 1500 (band 1275-1724)
-         . prose_words: 1353
+         prose words 1376 vs target 1500 (band 1275-1724)
+         . prose_words: 1376
          . target: 1500
 [ok  ] claim traceability
          . claims_used: ['FACT-01', 'FACT-02', 'FACT-03', 'FACT-04', 'FACT-05', 'FACT-06', 'FACT-07', 'FACT-08', 'FACT-09', 'FACT-10', 'FACT-11', 'FACT-12', 'FACT-13', 'FACT-14', 'FXS-MEDICAL', 'FXS-OUTPUTS']
@@ -110,14 +110,14 @@ mode: article
 [ok  ] banned claims
 [ok  ] superseded figures
 [ok  ] internal links
-         . links_total: 7
+         . links_total: 6
          . links_distinct: 5
          . asset_urls: 0
-         . directions: {'up': 0, 'sideways': 0, 'down': 0, 'trust': 0}
+         . directions: {'up': 0, 'sideways': 4, 'down': 1, 'trust': 0}
 [ok  ] keyword placement
          . keyword: digital health and fitness statistics
          . occurrences: 5
-         . h2_count: 11
+         . h2_count: 10
          . in_first_paragraph: True
 [ok  ] abbreviations (M1)
 [ok  ] accuracy discipline
@@ -125,12 +125,12 @@ mode: article
          . links_to_framework: False
 [ok  ] sentence length
          . limits: article (mean <= 16, <= 6% over 25, <= 1 over 35)
-         . sentences: 92
-         . mean_words: 13.7
+         . sentences: 94
+         . mean_words: 13.6
          . p90_words: 20
-         . over_25: 2 (2.2%)
+         . over_25: 2 (2.1%)
          . over_35: 0
-         . near_duplicate_pairs: ['L64~L98 (0.83)', 'L68~L98 (0.75)', 'L78~L102 (0.64)', 'L46~L94 (0.58)', 'L50~L94 (0.57)']
+         . near_duplicate_pairs: ['L67~L101 (0.83)', 'L71~L101 (0.75)', 'L81~L105 (0.64)', 'L49~L97 (0.58)', 'L53~L97 (0.57)']
          . repeated_phrases: ['weight management market x3', 'the health fitness x3', 'source and year x3', 'health fitness association x3', 'grand view research x3', 'billion by 2030 x3']
 
 VERDICT: PASS
@@ -141,14 +141,14 @@ the argument holds and whether each section earns its place.
 ## detect-ai-tells.py, verbatim (--summary)
 
 ```
-SEO / blog article · en · 2472 words
+SEO / blog article · en · 2487 words
 AI density: 0.4/1000 (budget 6.0) -> low
 VERDICT: CLEAN — check the positive side (voice, varied rhythm, a stated boundary) and ship.
 
 TOP SOFT MARKERS:
-  1x 'rather than' (L122)
+  1x 'rather than' (L123)
 ```
 
 ## Article
 
-Текст НЕ дублируется в пакете: единственный источник — `final.md` (1353 prose words) рядом с этим файлом.
+Текст НЕ дублируется в пакете: единственный источник — `final.md` (1376 prose words) рядом с этим файлом.
