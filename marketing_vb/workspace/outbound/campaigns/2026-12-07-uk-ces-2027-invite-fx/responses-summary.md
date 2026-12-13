@@ -1,18 +1,23 @@
-# Responses Summary — 2026-12-07-uk-ces-2027-invite-fx (as of 2026-12-10)
+# Responses Summary — 2026-12-07-uk-ces-2027-invite-fx (as of 2026-12-12)
 
 ## Counts
-- Total responses: 1
-- Interested: 0
+- Total responses: 2
+- Interested: 1 (50%) ← **передать сейлзам**
 - Maybe-later: 0
 - Referrals: 0
 - Decline: 0
 - Negative: 0
-- Questions: 1 (100%) ← требует личного ответа Вадима
+- Questions: 1 (50%) (требует личного ответа Вадима)
 - OOO: 0
 
 ## Interested — for sales handoff
 
-None.
+### Emre Yücel — Founder & CEO — RealWorks Teknoloji A.S. (HaloScape)
+- Replied to: Message 1
+- Their message: «Hello Katerina. Nice to e-meet you» followed 26 minutes later by «It would be great to meet at ces»
+- Extracted intent: wants to meet Katerina in person at CES 2027; no specific topic or question raised, just a plain acceptance of the meeting invite
+- Suggested next step: confirm booth 55630 (Digital Health area, Venetian Expo, January 6-9) as the meeting point, with the online calendar as a fallback if he is not on-site every day. Draft reply is ready in `responses-classified.csv`, no `[CHECK: ...]` needed — booth number and dates are already confirmed in the hypothesis
+- Full thread: `messages/eemreyucel.md` + response in CSV
 
 ## Questions — Vadim needs to reply personally
 
@@ -27,9 +32,10 @@ None.
 
 ## Negative responses — pattern check
 
-No negative responses in this batch (1 response total). Nothing to pattern-check.
+No negative responses in this batch (2 responses total). Nothing to pattern-check.
 
 ## Recommendations
 
-- Single response so far for this campaign; the lead is a CES 2027 exhibitor (DRESIO, wearable MSK/health tech) rather than a typical FitXpress ICP segment — his questions are substantive and technical (COO + Head of R&D), so this is worth Vadim's personal reply rather than a templated one.
-- Before sending, Vadim should confirm with product/data whether lean muscle distribution and fat distribution breakdowns (beyond body fat percentage) are things we can state in writing to a prospective technical partner.
+- Emre Yücel (RealWorks Teknoloji / HaloScape) is a clean interested lead for an in-person CES meeting — pass to sales / Hlib for sending via Closely once the draft is reviewed; no outstanding fact-check on this one.
+- Curtis Wong (DRESIO) still needs Vadim's personal read before the drafted reply goes out: confirm in writing whether lean muscle distribution and fat distribution breakdowns are outputs we can commit to, beyond body fat percentage.
+- Small sample (2 responses, both from CES exhibitors rather than typical FitXpress ICP segments) — no messaging pattern to flag yet.
