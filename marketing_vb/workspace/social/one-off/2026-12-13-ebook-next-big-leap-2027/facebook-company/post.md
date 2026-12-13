@@ -4,7 +4,7 @@ platform: facebook
 article_slug: ebook-the-next-big-leap-in-health
 product: fitxpress
 format: video
-status: draft
+status: approved  # Vadim, 2026-12-13, no edits
 created: 2026-12-13
 ---
 
