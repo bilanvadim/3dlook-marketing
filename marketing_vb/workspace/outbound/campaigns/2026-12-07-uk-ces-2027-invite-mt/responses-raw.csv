@@ -1,0 +1,7 @@
+person_id,linkedin_url,full_name,first_name,last_name,title,company_name,response_date,response_text,which_message_replied_to,closely_contact_id,closely_conversation_id,closely_campaign_id,closely_campaign_name,sending_account,thread_file
+nomansufi,https://www.linkedin.com/in/nomansufi/,Noman Elahi Sufi,Noman Elahi,Sufi,,,2026-12-13T15:36:30+02:00,"Hello Katerina, can you share some demo to see what you are explaining the practical form so I can check either we need it or not. Thanks ",1,90216779,,152205,,,messages/nomansufi.md
+wonsuplee,https://www.linkedin.com/in/wonsuplee/,Wonsup Lee,Wonsup,Lee,,,2026-12-13T03:28:12+02:00,"Hello Katerina, nice to meet you. And thank you for your message.
+
+The body measurements we use today come from existing 3D body scans. We’ve also developed a separate technology that estimates a person’s 3D body shape from photos and measures body dimensions from the resulting model.
+
+We haven’t integrated that technology into SIZE LAB or doodll.ai yet, so neither platform currently collects body data from our clients’ users in real time. We plan to bring this capability into our services in the future.",1,90216769,,152205,,,messages/wonsuplee.md
