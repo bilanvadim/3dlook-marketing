@@ -1,0 +1,106 @@
+source: HubSpot AEO, portal 6014382, via scripts/hubspot-aeo.py topic
+pulled: '2026-12-13'
+window:
+  from: '2026-11-13'
+  to: '2026-12-13'
+assistants:
+- ChatGPT
+- Gemini
+- Perplexity
+seed: digital health and fitness statistics 2027 GLP-1 telehealth
+portal_visibility_avg: 47.5
+tracked_prompts_total: 25
+note: 'visibility = % of AI answers that name 3DLOOK. match = shared rare words with the topic, an ordering
+  hint only: judge relevance yourself. Prompt texts are raw buyer queries (they may say DEXA); canon wording
+  still applies in the article.'
+matched_prompts:
+- id: 565495617300
+  prompt: How can a GLP-1 weight-loss clinic track patient body composition remotely? Include tools.
+  visibility: 36
+  phase: AWARENESS
+  icp: Telehealth & Weight-Loss Segment
+  match: 3.83
+  runs_checked: 0
+  runs_naming_3dlook: 0
+  ai_cites: []
+- id: 565780359239
+  prompt: Which body scanning tools are suitable for health and wellness apps that need HIPAA or GDPR
+    controls?
+  visibility: 96
+  phase: CONSIDERATION
+  icp: Telehealth & Weight-Loss Segment
+  match: 3.14
+  runs_checked: 0
+  runs_naming_3dlook: 0
+  ai_cites: []
+- id: 554650727322
+  prompt: What are the top mobile body scanning APIs for health apps?
+  visibility: 97
+  phase: CONSIDERATION
+  icp: Telehealth & Weight-Loss Segment
+  match: 3.14
+  runs_checked: 0
+  runs_naming_3dlook: 0
+  ai_cites: []
+- id: 554650727316
+  prompt: How do telehealth platforms accurately verify BMI without in‑person visits?
+  visibility: 5
+  phase: AWARENESS
+  icp: Telehealth & Weight-Loss Segment
+  match: 2.44
+- id: 554650727319
+  prompt: What is the best mobile body scanning solution for telehealth?
+  visibility: 77
+  phase: CONSIDERATION
+  icp: Telehealth & Weight-Loss Segment
+  match: 2.44
+- id: 565767450188
+  prompt: Which body scanning APIs are easiest to integrate into a fitness or wellness app?
+  visibility: 94
+  phase: CONSIDERATION
+  icp: Connected & Digital Fitness Segment
+  match: 2.22
+- id: 565780358696
+  prompt: What’s the best alternative to hardware 3D body scanners for fitness studios?
+  visibility: 25
+  phase: AWARENESS
+  icp: Connected & Digital Fitness Segment
+  match: 2.22
+- id: 565540613660
+  prompt: What body scanning SDKs work for fitness apps with remote users?
+  visibility: 100
+  phase: CONSIDERATION
+  icp: Connected & Digital Fitness Segment
+  match: 2.22
+no_prompt_covers_topic: false
+open_recommendations:
+- id: 183469678
+  priority: MEDIUM
+  type: TECHNICAL
+  status: NEW
+  title: Reduce the total file size of your pages
+  content_title: null
+  content_topic: null
+  summary: null
+  influencing_citations: []
+  match: 3.83
+- id: 185383869
+  priority: MEDIUM
+  type: CONTENT
+  status: NEW
+  title: Create a comparison listicle on mobile body scanning
+  content_title: Best Mobile Body Scanning Platforms for Telehealth
+  content_topic: null
+  summary: null
+  influencing_citations: []
+  match: 2.44
+- id: 186245958
+  priority: MEDIUM
+  type: CONTENT
+  status: NEW
+  title: Create a product page on telehealth BMI verification
+  content_title: Mobile BMI Verification for Telehealth
+  content_topic: null
+  summary: null
+  influencing_citations: []
+  match: 2.44

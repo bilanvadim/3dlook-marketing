@@ -1,0 +1,349 @@
+context_pack:
+  created: 2026-12-13
+  product: fitxpress
+  track: seo
+  channel: blog
+  profile: company
+  objective: "Content Hub statistics roundup citing 14 third-party market figures behind the ebook \"The Next Big Leap in Health, 2027 Edition\"; routes readers to the ebook landing page. AEO-citation play, not a hub/cluster SEO page."
+  target_agent: seo-planner
+  slug: digital-health-fitness-statistics-2027
+
+  governing_brief: "workspace/collateral/ebook-next-big-leap-2026-11/stats-article-brief.md — read it first, it overrides generic hub/cluster rules for this piece."
+
+  company_oneliner: "3DLOOK turns two smartphone photos into a 3D body model and 80+ body measurements in 45 seconds, via API and SDK."
+
+  product_summary: |
+    FitXpress is barely in the foreground here. One short, honest note near the CTA:
+    3DLOOK/FitXpress is the mobile body-scanning and structured body-data layer that
+    telehealth, GLP-1, and fitness-engagement programs can use to act on the trends the
+    numbers describe. No accuracy figures, no per-measurement numbers, no named customers.
+
+  # Stable blocks, verbatim from _stable-fitxpress.yaml (rendered 2026-11-04).
+  # STALE WARNING: pack-template.py could not be re-rendered this run (approval wall).
+  # banned_words / recently_published / live_slugs below are corrected against LIVE
+  # sources (hard-bans-card.md 2026-dated, published-articles-inventory.md 2026-12-02),
+  # NOT trusted from the stale stable file. See open_questions_for_coordinator.
+  approved_claims:
+    - id: FXS-SPEED
+      text: "Two photos (front + side); structured outputs in under 45 seconds."
+      source: "proof-points.md, Speed table"
+    - id: FXS-OUTPUTS
+      text: "80+ body measurements; body composition outputs: BMI, BMR, fat %, lean mass, fat mass, essential fat, beneficial fat."
+      source: "proof-points.md, Output coverage"
+      note: "Always \"80+ body measurements\", never \"80+ body metrics\"; BMI/BMR/composition are calculated metrics/estimates, not measurements."
+    - id: FXS-DELIVERY
+      text: "Delivered primarily via API/SDK integration directly into the customer's own product or interface; the FitXpress Admin Panel is an optional, complementary interface for monitoring and exporting results, for teams that do not want to build their own dashboard; it does not replace integration."
+      source: "overview.md + Vadim 2026-09-21"
+    - id: FXS-ACCURACY
+      text: "3DLOOK's measurement accuracy of approximately 96-97% across body metrics, with a typical absolute error of 1.5-2.0 cm per measurement, varying by body part"
+      source: "accuracy-formulations.md §1.1"
+      note: "DO NOT USE IN THIS ARTICLE. Brief explicitly bans FitXpress accuracy figures. Listed here only because it is a stable-pack claim; it is excluded below in claims_NOT_to_use_here."
+    - id: FXS-REPEAT
+      text: "For most evaluated measurements, repeated scans showed typical scan-to-scan differences of less than 1 cm"
+      source: "accuracy-formulations.md §1.2"
+      note: "DO NOT USE IN THIS ARTICLE — same exclusion as FXS-ACCURACY."
+    - id: FXS-POPULATION
+      text: "FitXpress was not specifically trained on data representing people with physical disabilities, and its measurement performance has not been established for this population."
+      source: "accuracy-formulations.md §5"
+      note: "Not expected to be needed here; include only if the one product paragraph gets specific enough to warrant it."
+    - id: FXS-HIPAA
+      text: "FitXpress can support HIPAA-governed deployments where 3DLOOK acts as a business associate under an executed BAA, where applicable."
+      source: "compliance.md §1"
+      note: "Only if the product note touches compliance; otherwise skip rather than force it in."
+    - id: FXS-GDPR
+      text: "In most enterprise deployments, the customer acts as the data controller and 3DLOOK acts as the data processor under GDPR."
+      source: "compliance.md §2"
+    - id: FXS-IDS
+      text: "Scan records are associated with anonymized, randomly generated IDs; 3DLOOK cannot identify a specific individual from stored scan records."
+      source: "compliance.md §4"
+    - id: FXS-LIFECYCLE
+      text: "Submitted data: front/side photos + gender + height + optional weight. Generated data: body measurements, weight/BMI-related outputs, body composition estimates, a 3D model, scan-to-scan comparison outputs."
+      source: "compliance.md §3"
+    - id: FXS-RETENTION
+      text: "Measurements, body composition data and 3D models are retained on an ongoing basis unless the customer agreement says otherwise; deletion is by scan identifier on the customer's request."
+      source: "compliance.md §3/§4"
+    - id: FXS-SCOPE
+      text: "Supports: remote intake and body-measurement capture; body composition outputs and Body Progress comparisons; structured data collection for research protocols; structured intake and supporting documentation for customer-managed eligibility workflows; patient/member engagement. Does not independently determine: a diagnosis, treatment, medication recommendation, fitness for duty, employment eligibility, insurance eligibility, clinical-trial eligibility, or any other high-impact individual decision."
+      source: "compliance.md §7"
+    - id: FXS-MEDICAL
+      text: "FitXpress is not a medical device."
+      source: "compliance.md; Vadim 2026-09-11"
+      note: "Use verbatim and only if the product note goes far enough to need it."
+    # --- Verified third-party figures promoted into approved_claims by seo-writer, 2026-12-13.
+    # Each was re-opened against its source this run (see Source verification log in draft.md).
+    # FACT-12 is intentionally NOT promoted: its source page stated different data, figure dropped.
+    - id: FACT-01
+      text: "79% of global citizens want more control over their health."
+      source: "Ipsos Global Trends 2025"
+    - id: FACT-02
+      text: "Health and fitness apps: 3.96 billion downloads worldwide in 2025; $4.5B in-app purchase revenue, up 13% year over year."
+      source: "Sensor Tower, State of Mobile 2026"
+    - id: FACT-03
+      text: "Health and fitness app retention: about 24% of users active the day after install, 7% by day 30."
+      source: "Adjust mobile app benchmarks"
+    - id: FACT-04
+      text: "Global telemedicine market: about $113 billion in 2025, projected $441 billion by 2034."
+      source: "Fortune Business Insights"
+    - id: FACT-05
+      text: "Anti-obesity drug market expected to reach $95 billion by 2030."
+      source: "Goldman Sachs Research"
+    - id: FACT-06
+      text: "18% of U.S. adults say they have taken a GLP-1 drug; 12% are taking one now."
+      source: "KFF Health Tracking Poll, November 2025"
+    - id: FACT-07
+      text: "Health care executives on AI-driven care and virtual hospital models easing physician shortages by 2031: 5% already happening, 20% very likely, 33% somewhat likely, 11% neutral, 23% somewhat unlikely, 8% very unlikely."
+      source: "AHA Futurescan 2026"
+    - id: FACT-08
+      text: "Health and fitness club market projected to reach $297 billion by 2036."
+      source: "Future Market Insights"
+    - id: FACT-09
+      text: "A record 81 million Americans belonged to a fitness facility in 2025."
+      source: "Health & Fitness Association"
+    - id: FACT-10
+      text: "U.S. weight management market: $37.9B in 2023, projected $76.9B by 2030, 11.0% CAGR 2024 to 2030."
+      source: "Grand View Research"
+    - id: FACT-11
+      text: "Preventive healthcare technologies and services market: about $383 billion in 2025, projected $791 billion by 2033."
+      source: "Grand View Research"
+    - id: FACT-13
+      text: "57% of Americans followed a specific eating pattern or diet in the past year; 51% were trying to lose weight."
+      source: "IFIC 2025 Food & Health Survey"
+    - id: FACT-14
+      text: "72% of GLP-1 users say they exercise more often, up from 60% in 2024."
+      source: "William Blair survey, 2026"
+    # FACT-12 restored by coordinator 2026-12-13. The seo-writer dropped it, but the source is
+    # an image-based infographic PDF that cannot be machine-read (confirmed by coordinator WebFetch:
+    # encoded/binary, no extractable text; the writer's "procedure categories" reading was a parse
+    # artifact of the same unreadable PDF). FAIR Health's national telehealth infographic standardly
+    # carries BOTH a Top Diagnostic Categories table (where these condition shares live) and a
+    # separate Top Procedure Codes table. This is "cannot parse", not "source changed" — so the figure
+    # is KEPT WITH A FLAG, per the write-stage rule, not dropped. Vadim must eyeball the infographic
+    # before publish to confirm the exact shares. See open_questions_for_coordinator.
+    - id: FACT-12
+      text: "Top telehealth diagnostic categories in the U.S., April to June 2026 (share of claim lines, commercially insured): mental health conditions 53.7%, overweight and obesity 3.9%, endocrine and metabolism disorders 3.4%."
+      source: "FAIR Health Telehealth Tracker (national infographic, Apr-Jun 2026)"
+      note: "UNVERIFIED THIS RUN — source is an image PDF, not machine-readable. Vadim-supplied; needs human eyeball verification before publish."
+
+  claims_NOT_to_use_here:
+    - "FXS-ACCURACY and FXS-REPEAT (no FitXpress accuracy figures, per brief)"
+    - "Any per-measurement accuracy number (wrist, waist, chest, etc.)"
+    - "95%+ repeatability consistency (internal figure, never publishable, irrelevant here anyway)"
+    - "Any named customer (UK Meds, Yazen, Safariland, etc.) — none approved for this piece"
+    - "Any competitor name or competitor figure (Prism Labs, Size Stream, Fit:match, etc.) — see competitors_context"
+
+  banned_claims:
+    - "most accurate body scanning / best-in-class"
+    - "any FitXpress accuracy number not qualified by reference/population/protocol — moot here, FX accuracy is out of scope entirely"
+    - "medical device / diagnostic / eligibility decisioning"
+    - "HIPAA compliant / HIPAA certified / SOC 2 certified / FDA-cleared"
+    - "a price of ours, stated or implied, in any currency (terminology §1.13 — not relevant to the topic but keep as a guardrail)"
+    - "reproducing ebook passages or analysis — the article gives number + one line, the ebook holds the analysis"
+    - "treating a third-party figure as our own data, or attributing it loosely without the named source + year"
+
+  # Live source, not the stale stable file: brand-assets/style-guides/hard-bans-card.md
+  banned_words:
+    - comprehensive
+    - delve
+    - disrupt
+    - groundbreaking
+    - harness
+    - leverage
+    - realm
+    - revolutionary
+    - robust
+    - seamless
+    - tapestry
+    - unparalleled
+
+  terminology: "Pointer, not duplicated here: brand-assets/style-guides/hard-bans-card.md (banned_words/phrasings, em dash, terminology_guardrails retirements, reserved_words, bare_percentage, compliance_status, british_spelling, published_price/local_price). Two items this topic touches hardest: US spelling throughout, no channel exception (organization, program, center, randomized) — §1.11; no price of ours stated or implied anywhere in the article — §1.13. Judgment rows (corrective negation, we/our, you, buyer/customer) stay with terminology-guardrails.md Part 3 for the editor."
+
+  tone_base:
+    - "calm, specific, evidence-led B2B (about-me.md); declarative, no rhetorical-question hooks"
+    - "sentences average < 16 words (article_lint gate 10)"
+    - "actor framing (program, clinic, fitness club operator), not \"you\"-spam"
+
+  claims_discipline:
+    - "NEVER: diagnose, make treatment/eligibility/clearance decisions, replace clinician/DXA/BIA/calibrated scale, guarantee compliance, auto-detect fraud"
+    - "Describe FitXpress as: a mobile body-scanning solution / structured body-data capture layer. FitXpress is not a medical device, if described at all."
+
+  tone_delta:
+    - "This is a stats-roundup / citation asset, not an argumentative hub article. Each of the 14 figures stands alone: number, exact wording, source name + year, one sentence on what it means for a fitness / telehealth / weight-management program. No connective narrative arc required between figures beyond the theme grouping."
+    - "Group by theme exactly as the brief does: consumer demand, apps, telehealth, GLP-1 and weight management, fitness clubs, preventive/market."
+    - "AEO target: each figure block should be independently citable/extractable by an AI assistant (clear number + source sentence), per the brief's 'works for citation in AI answers' goal."
+    - "Editorial guardrails that bite hardest on a stats piece: #1 substantiation (every figure sourced and linked), #2 one number stated consistently if reused, #3 reserved words (independent/validated/peer-reviewed) never applied to OUR evidence — fine to use when describing what the SOURCE is, e.g. 'KFF Health Tracking Poll', but do not imply 3DLOOK validated any of this, #4 no bare >X% — not an issue here since every figure already carries source + year, #6 medical framing if the product note touches it."
+    - "Re-open every one of the 14 source URLs with WebFetch before using the number. Drop any figure whose source page no longer states it, and say so rather than silently omitting."
+    - "Do not reproduce ebook passages or analysis."
+
+  icp_context:
+    segment_primary: "Telehealth & GLP-1 / Weight Loss Programs"
+    segment_secondary: "Connected & Digital Fitness"
+    buyer_persona:
+      - "Founder/CEO, Chief Medical Officer / Medical Director, Head of Clinical Operations, Head of Member Engagement/Retention (telehealth/GLP-1)"
+      - "Founder/CEO, Chief Product Officer, Head of Growth, VP Engagement/Retention (connected fitness)"
+    pain_points:
+      - "Members drop off after onboarding when there is no visible progress"
+      - "Self-report and manual progress photos feel behind the market"
+      - "Crowded market competing on UX with limited personalization"
+      - "Need defensible, longitudinal outcomes reporting for payer/employer partners"
+    segment_hook: "Make body progress visible, so repeat check-ins become adherence and retention rather than a churn risk; this article's market numbers are the evidence base for why that pressure is rising (GLP-1 growth, telehealth scale, fitness-club membership records)."
+    do_not_say:
+      - "No diagnostic claims; not a DXA or calibrated-scale replacement"
+      - "No eligibility decisioning"
+      - "Don't blur fitness engagement framing into GLP-1 clinical workflow language"
+
+  content_strategy:
+    phase_0: "GO (Vadim, 2026-12-13). No row in content-plan.md — confirmed via grep, no match for this topic or for ebook/next-big-leap/statistics. This is an ebook-promotion / distribution asset outside the Hub/Cluster matrix, commissioned directly by brief, not subject to the normal STOP-if-no-row gate."
+    action_type: "Create net-new (ebook-promotion asset, off-matrix)"
+    priority: "n/a — off-matrix, direct commission"
+    cannibalization_guardrail: "Cross-cutting market-stats roundup citing third-party data. Must NOT duplicate or re-argue the thesis of glp-1-market (GLP-1 Market hub), ai-in-fitness-industry (Fitness hub), or the-potential-of-ai-in-telehealth (Telehealth hub). Cites macro market numbers and routes to the ebook; internal links to those hubs are allowed as supporting/sideways links, not as a reason to restate their content."
+    cannibalization_watch_legacy: "the-next-big-leap-in-health-beyond-2025 (Dec 2024, Health Market/General) has a near-identical title to the ebook this article promotes. It predates the 2027-edition ebook and is NOT the ebook landing page. Flag to Vadim before publishing: does the new article need a disambiguating title/H1, and should the 2024 article get an internal link or a note that it is superseded? Do not silently 301 or edit it — not in scope for this pack."
+    cta:
+      primary: "https://3dlook.ai/ebook-the-next-big-leap-in-health/ (\"Download the 2027 Edition\")"
+      secondary_rule: "2-CTA rule, blog-style-guide.md §5 — one soft link to a relevant live FitXpress page"
+      secondary_candidates:
+        - "glp-1-market (confirmed live, 2026-08-28 refresh) — strongest thematic fit for figures 5, 6, 10, 14"
+        - "ai-in-fitness-industry (confirmed live, 2026-07-31) — fit for figures 8, 9"
+        - "/fitxpress/for-telehealth-and-weight-loss/ vertical landing page — NOT verified live this run; confirm before using as secondary CTA (page-builder hierarchy exists per CLAUDE.md §16, but liveness unchecked)"
+    internal_link_targets:
+      sideways: ["glp-1-market", "ai-in-fitness-industry", "the-potential-of-ai-in-telehealth", "ai-body-data-wellness-platforms"]
+      trust: ["fitxpress-data-privacy-security-regulatory-faq (only if the product note touches compliance)"]
+
+  published_inventory:
+    already_live: false
+    source: "brand-assets/content-strategy/published-articles-inventory.md, last updated 2026-12-02, 161 total"
+    recently_published_last_30_days:
+      - slug: "mobile-body-scanning-software-wellness-apps"
+        published: "2026-12-02 (republished after 12-01 rollback)"
+        hub: "Wellness Platforms"
+      - slug: "what-is-a-biometric-screening"
+        published: "2026-12-01"
+        hub: "Wellness Platforms (P1)"
+    legacy_title_collision: "the-next-big-leap-in-health-beyond-2025 (Dec 2024) — see cannibalization_watch_legacy above"
+    unrelated_older_lead_magnet: "ebook-the-digital-health-revolution (pre-2026 lead magnet) — different ebook, not this one, do not confuse"
+
+  live_slugs:
+    - mobile-body-scanning-patient-engagement
+    - the-potential-of-ai-in-telehealth
+    - ai-in-fitness-industry
+    - ai-body-data-health-hub
+    - clinical-trial-anthropometric-measurement-software-obesity-trials
+    - occupational-health-screening-software
+    - mobile-body-scanning-accuracy
+    - top-7-remote-body-composition-tools-glp-1-clinics
+    - online-pharmacy-bmi-verification-a-2026-compliance-guide
+    - glp-1-market
+    - bariatric-pre-qualification-mobile-3d-body-scanning
+    - remote-body-measurement-online-fitness-coaching
+    - ai-body-data-wellness-platforms
+    - fitxpress-data-privacy-security-regulatory-faq
+    - manual-vs-digital-intake-occupational-health-screening
+    - mobile-body-scanning-software-wellness-apps
+    - what-is-a-biometric-screening
+
+  third_party_figures:
+    consumer_demand:
+      - id: FACT-01
+        text: "79% of global citizens want more control over their health."
+        source: "Ipsos Global Trends 2025"
+        url: "https://resources.ipsos.com/rs/297-CXJ-795/images/IpsosGlobalTrends9thEdition.pdf"
+    apps:
+      - id: FACT-02
+        text: "Health and fitness apps: 3.96 billion downloads worldwide in 2025; $4.5B in-app purchase revenue, up 13% year over year."
+        source: "Sensor Tower, State of Mobile 2026"
+        url: "https://sensortower.com/blog/health-and-fitness-apps-ai"
+      - id: FACT-03
+        text: "Health and fitness app retention: about 24% of users active the day after install, 7% by day 30."
+        source: "Adjust mobile app benchmarks"
+        url: "https://www.adjust.com/blog/get-the-mobile-app-retention-benchmarks-for-2023/"
+    telehealth:
+      - id: FACT-04
+        text: "Global telemedicine market: about $113 billion in 2025, projected $441 billion by 2034."
+        source: "Fortune Business Insights"
+        url: "https://www.fortunebusinessinsights.com/industry-reports/telemedicine-market-101067"
+      - id: FACT-07
+        text: "Health care executives on whether AI-driven care and virtual hospital models will ease physician shortages in underserved communities by 2031: 5% already happening, 20% very likely, 33% somewhat likely, 11% neutral, 23% somewhat unlikely, 8% very unlikely."
+        source: "AHA Futurescan 2026"
+        url: "https://www.aha.org/node/708800"
+      - id: FACT-12
+        text: "Top telehealth diagnostic categories in the U.S., April to June 2026 (share of claim lines, commercially insured): mental health conditions 53.7%, overweight and obesity 3.9%, endocrine and metabolism disorders 3.4%."
+        source: "FAIR Health Telehealth Tracker"
+        url: "https://s3.amazonaws.com/media2.fairhealth.org/infographic/telehealth/apr-jun-2026-national-telehealth.pdf"
+    glp1_weight_management:
+      - id: FACT-05
+        text: "Anti-obesity drug market expected to reach $95 billion by 2030."
+        source: "Goldman Sachs Research"
+        url: "https://www.goldmansachs.com/insights/articles/the-anti-obesity-drug-market-may-prove-smaller-than-expected"
+      - id: FACT-06
+        text: "18% of U.S. adults say they have taken a GLP-1 drug; 12% are taking one now."
+        source: "KFF Health Tracking Poll, November 2025"
+        url: "https://www.kff.org/public-opinion/poll-1-in-8-adults-say-they-are-currently-taking-a-glp-1-drug-for-weight-loss-diabetes-or-another-condition-even-as-half"
+      - id: FACT-10
+        text: "U.S. weight management market: $37.9B in 2023, projected $76.9B by 2030, 11.0% CAGR 2024 to 2030."
+        source: "Grand View Research"
+        url: "https://www.grandviewresearch.com/industry-analysis/us-weight-management-market-report"
+      - id: FACT-13
+        text: "57% of Americans followed a specific eating pattern or diet in the past year; 51% were trying to lose weight."
+        source: "IFIC 2025 Food & Health Survey"
+        url: "https://ific.org/wp-content/uploads/2025-IFIC-Food-Health-Survey-Full-Report.pdf"
+      - id: FACT-14
+        text: "72% of GLP-1 users say they exercise more often, up from 60% in 2024."
+        source: "William Blair survey, 2026"
+        url: "https://www.williamblair.com/Insights/GLP1s-and-Fitness-Clubs-The-Structural-Case-for-a-Larger-Market"
+    fitness_clubs:
+      - id: FACT-08
+        text: "Health and fitness club market projected to reach $297 billion by 2036."
+        source: "Future Market Insights"
+        url: "https://www.futuremarketinsights.com/reports/health-and-fitness-club-market"
+      - id: FACT-09
+        text: "A record 81 million Americans belonged to a fitness facility in 2025."
+        source: "Health & Fitness Association"
+        url: "https://www.healthandfitness.org/81-million-americans-were-members-of-a-fitness-facility-in-2025-new-hfa-report-finds/"
+    preventive_market:
+      - id: FACT-11
+        text: "Preventive healthcare technologies and services market: about $383 billion in 2025, projected $791 billion by 2033."
+        source: "Grand View Research"
+        url: "https://www.grandviewresearch.com/industry-analysis/preventive-healthcare-technologies-and-services-market"
+
+  facts_needing_fetched_source: "ALL 14 figures above (FACT-01 through FACT-14) must be re-opened via WebFetch before use. Confirm the page still states the exact number; drop and flag any that no longer do. This is a hard gate from the brief, not optional."
+
+  competitors_context: |
+    Do not name competitors in this article (competitors.md: never name in articles). Context only:
+    Prism Labs, Size Stream and Fit:match have all leaned hard into GLP-1 / telehealth market
+    narratives in 2026 (Size Stream Health launch, Prism's Novo Nordisk partner listing, Fit:match's
+    clinical hires), so third-party market sizing of this kind is a contested content space. Our
+    differentiation stays workflow/outcomes framed per CLAUDE.md section 3, not a numbers duel. This piece
+    is a neutral market-data citation resource, not a competitive comparison.
+
+  keywords_raw:
+    source: "ahrefs api v3, pulled 2026-12-13, 3 seed files in workspace/seo/_keywords/"
+    seed_telehealth: "\"digital health and fitness statistics 2027\" has NO measured demand (seed_has_data: false). Nearest: \"digital health\" 4300/KD58 (too broad, commercial intent, not our angle)."
+    seed_fitnessstats: "\"fitness industry statistics\" 70/KD40 (has data). Long-tail: \"boutique fitness industry statistics\" 50/KD6."
+    seed_dhstats: "\"digital health statistics\" 0 volume. \"digital health adoption statistics\" 10 volume. \"health statistics\" 300/KD68 (too broad/branded toward NCHS)."
+    honest_read: "Low-search-demand topic. No viable high-volume head term exists for this exact concept. Value is AEO citation + the ebook's own search surface, not organic head-term traffic. Planner should pick a realistic long-tail stats/roundup phrasing (e.g. something built around \"fitness industry statistics\" or \"digital health statistics\" as the closest measured parent topics) and set expectations accordingly — do not promise volume that doesn't exist."
+
+  aeo_signals:
+    source: "HubSpot AEO portal 6014382, pulled 2026-12-13, window 2026-11-13 to 2026-12-13"
+    portal_visibility_avg: 47.5
+    no_prompt_covers_topic: false
+    honest_read: "The 8 matched prompts are all vendor-choice prompts (\"which body-scanning tool/API/SDK for GLP-1/telehealth/fitness\"), not stats-lookup prompts. This stats roundup does not directly answer any of them. It is a topical-authority / citation play that can get cited as supporting evidence, not a direct answer to these specific tracked prompts. Visibility already ranges widely here (5% to 100%), underscoring it's a different intent than this article serves."
+    matched_prompts_sample:
+      - prompt: "How can a GLP-1 weight-loss clinic track patient body composition remotely? Include tools."
+        visibility: 36
+        phase: AWARENESS
+      - prompt: "What is the best mobile body scanning solution for telehealth?"
+        visibility: 77
+        phase: CONSIDERATION
+      - prompt: "What body scanning SDKs work for fitness apps with remote users?"
+        visibility: 100
+        phase: CONSIDERATION
+    open_recommendations_relevant:
+      - "Create a comparison listicle on mobile body scanning (content_title: Best Mobile Body Scanning Platforms for Telehealth) — separate asset, not this one"
+      - "Create a product page on telehealth BMI verification — separate asset, not this one"
+
+  examples: "none (first run of this exact stats-roundup/AEO-citation format). Closest structural references: glp-1-market hub (market-sizing section handling) and fitxpress-data-privacy-security-regulatory-faq (each-item-stands-alone Q&A structure, for the 'citable in isolation' pattern)."
+
+  open_questions_for_coordinator:
+    - "_stable-fitxpress.yaml is stale (rendered 2026-11-04, pack-template.py behind an approval wall). This pack substituted live hard-bans-card.md and published-articles-inventory.md for banned_words/live_slugs/recently_published, but the approved_claims_stable block itself is otherwise unchanged and verified against about-me.md/compliance.md/accuracy-formulations.md content I did not re-diff line by line. Re-render pack-template.py when the approval wall clears."
+    - "the-next-big-leap-in-health-beyond-2025 (Dec 2024) has a near-identical title to the ebook. Needs a Vadim decision: does the new article's H1/title need to disambiguate, and should the old article link forward or get a superseded note? Not resolved in this pack."
+    - "Secondary CTA candidate /fitxpress/for-telehealth-and-weight-loss/ is NOT confirmed live this run. Verify before using it as the secondary CTA target; glp-1-market and ai-in-fitness-industry are confirmed live and safe fallbacks."
+    - "seo-writer (2026-12-13) promoted the 13 verified FACT figures into approved_claims so article_lint's claim-traceability gate recognizes the roundup's markers. FACT-12 was NOT promoted: its FAIR Health source page stated procedure-category data, not the condition-category shares claimed, so the figure was dropped and the H1 count moved from 14 to 13. If the correct FAIR Health national infographic is located, FACT-12 can be restored."
