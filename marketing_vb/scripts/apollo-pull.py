@@ -86,6 +86,7 @@ BASE = (os.environ.get("APOLLO_BASE_URL") or "https://api.apollo.io/api/v1").rst
 HERMES_ENV = Path.home() / ".hermes" / ".env"
 PAUSE = float(os.environ.get("APOLLO_PAUSE", "0.4"))   # seconds between calls
 PER_PAGE = 100
+TITLE_CHUNK = 50
 CANDIDATES = "apollo-candidates.csv"
 
 # The Sales Navigator export's columns, in its order, then Apollo's own.
@@ -377,17 +378,31 @@ def cmd_search(args) -> int:
             params["person_titles[]"] = titles
             if args.strict_titles:
                 params["include_similar_titles"] = False
-        people, page, total = [], 1, 0
+        # Apollo answers 422 SEARCH_PARAMS_INVALID above ~100 person_titles[] (133 titles,
+        # 2026-12-14 latam-glp1-programs; 55 worked the same day). Send them in chunks and
+        # merge by person id.
+        chunks = ([titles[i:i + TITLE_CHUNK] for i in range(0, len(titles), TITLE_CHUNK)]
+                  if titles else [None])
+        people, seen_ids = [], set()
         try:
-            while True:
-                params["page"] = page
-                res = call("/mixed_people/api_search", params)
-                batch = res.get("people") or []
-                total = res.get("total_entries") or len(batch)
-                people += batch
-                if len(batch) < PER_PAGE or len(people) >= min(total, args.max_per_company):
-                    break
-                page += 1
+            for chunk in chunks:
+                if chunk is not None:
+                    params["person_titles[]"] = chunk
+                got, page = 0, 1
+                while True:
+                    params["page"] = page
+                    res = call("/mixed_people/api_search", params)
+                    batch = res.get("people") or []
+                    total = res.get("total_entries") or len(batch)
+                    got += len(batch)
+                    for person in batch:
+                        pid = person.get("id") or id(person)
+                        if pid not in seen_ids:
+                            seen_ids.add(pid)
+                            people.append(person)
+                    if len(batch) < PER_PAGE or got >= min(total, args.max_per_company):
+                        break
+                    page += 1
         except ApolloError as e:
             print(f"✗ {t['company_name']}: {e}", file=sys.stderr)
             return 1

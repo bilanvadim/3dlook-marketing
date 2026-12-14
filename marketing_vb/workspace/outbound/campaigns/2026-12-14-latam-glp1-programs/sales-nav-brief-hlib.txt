@@ -1,0 +1,103 @@
+SALES NAVIGATOR: выгрузка для кампании «Латинская Америка, GLP-1 программы» (аккаунт Кати Бойчук, FitXpress)
+
+Что нужно: люди из 39 компаний ниже, только по должностям из списка (раздел 2). Не выгружать компанию целиком.
+Колонки: компания, имя, фамилия, должность, LinkedIn URL, локация. Email не нужен.
+
+1. КОМПАНИИ (39), фильтр Current company
+Рядом сайт, чтобы найти правильную страницу компании в LinkedIn. Пометка [БОЛЬШАЯ ГРУППА] объяснена в разделе 3.
+
+Бразилия (18)
+- Sabin Clinic (Grupo Sabin) [БОЛЬШАЯ ГРУППА] | https://sabin.com.br/sabin-clinic
+- Telemedicina Morsch | https://telemedicinamorsch.com.br/
+- Liti | https://liti.health/
+- Drogaria Sao Paulo (DPSP) [БОЛЬШАЯ ГРУППА] | https://www.drogariasaopaulo.com.br/jornada-glp1
+- RD Saude (Raia Drogasil, Vitat Cuida) [БОЛЬШАЯ ГРУППА] | https://vitat.com.br/vitat-cuida/sobrepeso
+- Instituto GL | https://institutogl.com.br/
+- Hospital Israelita Albert Einstein (obesity center) [БОЛЬШАЯ ГРУППА] | https://www.einstein.br/n/en/services/einstein-obesity-prevention-and-treatment-center
+- Hospital Alemao Oswaldo Cruz (Obesity and Diabetes Center) [БОЛЬШАЯ ГРУППА] | https://www.hospitaloswaldocruz.org.br/
+- Rede D'Or Sao Luiz (obesity centers) [БОЛЬШАЯ ГРУППА] | https://www.rededorsaoluiz.com.br/doencas/obesidade
+- Hapvida NotreDame Intermedica [БОЛЬШАЯ ГРУППА] | https://www2.hapvida.com.br/
+- Amil [БОЛЬШАЯ ГРУППА] | https://institucional.amil.com.br/
+- Bradesco Saude [БОЛЬШАЯ ГРУППА] | https://www.bradescosaude.com.br/
+- Unimed Curitiba [БОЛЬШАЯ ГРУППА] | https://www.unimedcuritiba.com.br/
+- Althera | https://althera.com.br/
+- NIRC (Nucleo Integrado de Readequacao Corporal) | https://nirc.com.br/
+- Unimed Guarulhos [БОЛЬШАЯ ГРУППА] | https://www.unimed.coop.br/site/web/guarulhos/medicina-preventiva-programa-obesidade
+- Unimed Sobral [БОЛЬШАЯ ГРУППА] | https://www.unimed.coop.br/site/web/sobral/vida-leve2
+- Unimed Marilia [БОЛЬШАЯ ГРУППА] | https://www.unimed.coop.br/site/web/marilia/emagrecersaudavel
+
+Чили (7)
+- Clinica Santa Maria (Chile) [БОЛЬШАЯ ГРУППА] | https://www.clinicasantamaria.cl/
+- Clinica Alemana (Chile) [БОЛЬШАЯ ГРУППА] | https://www.clinicaalemana.cl/programas/vivir-liviano
+- RedSalud (Chile) [БОЛЬШАЯ ГРУППА] | https://www.redsalud.cl/
+- Mettabolic (Chile) | https://mettabolic.cl/
+- NuClinic (Chile) | https://nuclinic.cl/
+- Trivita Salud (Chile) | https://trivitasalud.cl/
+- Clinica Bupa Santiago (Chile) [БОЛЬШАЯ ГРУППА] | https://www.clinicabupasantiago.cl/
+
+Аргентина (4)
+- MedFlow Peso | https://peso.medflow.com.ar/
+- OCMI (Argentina) | https://www.ocmi.com.ar/
+- Hospital Italiano de Buenos Aires [БОЛЬШАЯ ГРУППА] | https://www.hospitalitaliano.org.ar/
+- Hospital Aleman (Buenos Aires) [БОЛЬШАЯ ГРУППА] | https://www.hospitalaleman.org.ar/
+
+Мексика (4)
+- Obesity Solutions | https://obesitysolutions.com.mx/
+- Avena | https://www.avena.io/
+- Obesity Control Center (Tijuana) | https://www.obesitycontrolcenter.com/
+- Obesity Health [БОЛЬШАЯ ГРУППА] | https://www.obesityhealth.com.mx/
+
+Колумбия (3)
+- Fundacion Valle del Lili [БОЛЬШАЯ ГРУППА] | https://valledellili.org/
+- Keralty / Colsanitas (Colombia) [БОЛЬШАЯ ГРУППА] | https://www.colsanitas.com/
+- Clinica del Occidente (Bogota) | https://www.clinicadeloccidente.com/
+
+Перу (2)
+- Auna / Clinica Delgado [БОЛЬШАЯ ГРУППА] | https://auna.org/pe
+- Clinica Anglo Americana (Peru) | https://clinicaangloamericana.pe/
+
+Эквадор (1)
+- Hospital Vozandes (Quito) | https://hospitalvozandes.com/
+
+Заметки по компаниям:
+- Sabin Clinic: это новое цифровое подразделение Grupo Sabin (Бразилия). Брать людей Sabin Clinic и роли уровня всей группы Sabin.
+- RD Saude: группа Raia Drogasil, программа Vitat Cuida. Нужны люди, которые ведут Vitat / услуги здоровья, не аптеки.
+- Drogaria Sao Paulo: группа DPSP (Drogaria Sao Paulo + Pacheco).
+- Einstein, Oswaldo Cruz, Rede D'Or, Valle del Lili, Hospital Italiano, Hospital Aleman, Clinica Alemana, Santa Maria, Anglo Americana, Vozandes: нужен центр / программа по ожирению и метаболизму, не вся больница.
+- Auna: Перу (Clinica Delgado), не Колумбия и не Мексика.
+- Keralty / Colsanitas: Колумбия, не Испания.
+- Clinica Bupa Santiago: только Чили.
+- Unimed Curitiba, Unimed Guarulhos, Unimed Sobral, Unimed Marilia: это четыре отдельных кооператива, у каждого своя страница в LinkedIn. Unimed do Brasil и другие Unimed не нужны.
+- Obesity Control Center: Тихуана, Мексика.
+- Liti, Althera, Avena, MedFlow Peso, Trivita Salud, Mettabolic, NuClinic, OCMI, NIRC, Instituto GL, Obesity Solutions: маленькие компании, тут можно брать шире (см. запасной вариант, Senior и Manager).
+
+2. ДОЛЖНОСТИ, фильтр Current job title (Boolean)
+
+"Chief Executive Officer" OR "Founder" OR "Co-Founder" OR "Fundador" OR "Fundadora" OR "Cofundador" OR "Cofundadora" OR "Sócio-Fundador" OR "Sócia-Fundadora" OR "Managing Director" OR "General Manager" OR "Country Manager" OR "Diretor Geral" OR "Diretora Geral" OR "Director General" OR "Directora General" OR "Gerente General" OR "Chief Medical Officer" OR "Medical Director" OR "Diretor Médico" OR "Diretora Médica" OR "Director Médico" OR "Directora Médica" OR "Coordenador Médico" OR "Coordenadora Médica" OR "Coordinador Médico" OR "Coordinadora Médica" OR "Chief Clinical Officer" OR "Clinical Director" OR "Diretor Clínico" OR "Diretora Clínica" OR "Director Clínico" OR "Directora Clínica" OR "Head of Clinical Operations" OR "Director of Clinical Operations" OR "Gerente de Operações Clínicas" OR "Gerente de Operaciones Clínicas" OR "Head of Care" OR "Head of Patient Care" OR "Care Coordination Manager" OR "Gerente de Coordenação do Cuidado" OR "Gerente de Gestão do Cuidado" OR "Coordenador do Cuidado" OR "Coordenadora do Cuidado" OR "Gerente de Coordinación de Cuidados" OR "Coordinador de Cuidados" OR "Coordinadora de Cuidados" OR "Lead Physician" OR "Head of Obesity" OR "Coordenador de Obesidade" OR "Coordenadora de Obesidade" OR "Coordinador de Obesidad" OR "Coordinadora de Obesidad" OR "Head of Weight Management" OR "Head of Metabolic Health" OR "Head of Nutrition" OR "Lead Dietitian" OR "Coordenador de Nutrição" OR "Coordenadora de Nutrição" OR "Gerente de Nutrição" OR "Coordinador de Nutrición" OR "Coordinadora de Nutrición" OR "Jefe de Nutrición" OR "Jefa de Nutrición" OR "Head of Coaching" OR "Head of Health Coaching" OR "Head of Patient Experience" OR "Chief Product Officer" OR "Head of Product" OR "VP Product" OR "Product Director" OR "Product Lead" OR "Head de Produto" OR "Diretor de Produto" OR "Diretora de Produto" OR "Gerente de Produto" OR "Director de Producto" OR "Directora de Producto" OR "Gerente de Producto" OR "Chief Digital Officer" OR "Head of Digital" OR "Head of Digital Health" OR "Head of Telemedicine" OR "Diretor de Saúde Digital" OR "Diretora de Saúde Digital" OR "Director de Salud Digital" OR "Directora de Salud Digital" OR "Gerente de Telemedicina" OR "Coordenador de Telemedicina" OR "Coordenadora de Telemedicina" OR "Diretor de Inovação" OR "Diretora de Inovação" OR "Director de Innovación" OR "Directora de Innovación" OR "Gerente de Gestão de Saúde" OR "Gerente de Saúde Populacional" OR "Gerente de Promoção da Saúde" OR "Gerente de Medicina Preventiva" OR "Superintendente Médico" OR "Superintendente Médica" OR "Superintendente de Saúde" OR "Gerente Médico" OR "Gerente Médica" OR "Coordenador de Linha de Cuidado" OR "Coordenadora de Linha de Cuidado" OR "Director de Salud Poblacional" OR "Directora de Salud Poblacional" OR "Gerente de Programas de Salud" OR "Jefe de Medicina Preventiva" OR "Jefa de Medicina Preventiva" OR "Head of Pharmacy" OR "Gerente de Serviços Farmacêuticos" OR "Director de Servicios Farmacéuticos" OR "Directora de Servicios Farmacéuticos" OR "Chief Operating Officer" OR "Head of Partnerships" OR "Partnerships Director" OR "Head of Business Development" OR "Head de Parcerias" OR "Gerente de Parcerias" OR "Diretor de Novos Negócios" OR "Diretora de Novos Negócios" OR "Director de Alianzas" OR "Directora de Alianzas" OR "Gerente de Alianzas" OR "Director de Desarrollo de Negocios" OR "Directora de Desarrollo de Negocios" OR "Chief Technology Officer" OR "Head of Engineering" OR "Diretor de Tecnologia" OR "Diretora de Tecnologia" OR "Director de Tecnología" OR "Directora de Tecnología"
+
+Исключить:
+
+NOT ("Engineer" OR "Developer" OR "Designer" OR "Recruiter" OR "Accountant" OR "Support" OR "Intern" OR "Assistant" OR "Scrum Master" OR "QA")
+
+Если Boolean слишком длинный и Sales Navigator его не принимает: разбей на 3-4 части (английские, португальские, испанские должности) и сделай несколько поисков по тем же компаниям.
+
+Если Boolean не сработает, запасной вариант через фильтры:
+- Seniority: Owner / Partner, CXO, Vice President, Director; для компаний до 50 человек ещё Senior и Manager.
+- Function: Healthcare Services, Operations, Product Management, Business Development, Engineering (только руководители).
+- Брать: основатели и CEO, медицинские директора и руководители клинических операций, руководители и координаторы программ по ожирению / снижению веса / питанию / линии ухода (linha de cuidado), руководители продукта, digital и телемедицины, руководители профилактики и здоровья населения в страховых и планах здоровья, партнёрства и BD, CTO.
+- Не брать: маркетинг, CRM, growth, юристы, HR, финансы, продажи, рядовые врачи, медсёстры, фармацевты в аптеках, разработчики, дизайнеры.
+
+3. БОЛЬШИЕ ГРУППЫ (23 компаний с пометкой)
+В них программа по весу — одна услуга из многих, поэтому вся сеть не нужна.
+- Брать: тех, кто ведёт программу по ожирению / снижению веса, и роли уровня всей группы (CEO, CMO, COO, Chief Digital / Product, Head of Digital Health, Head of Telemedicine, партнёрства).
+- Не брать: руководителей отдельных клиник, отделений, больниц, аптек, регионов, если они не ведут саму программу.
+- Ориентир: до 30 человек на такую компанию, в кампанию пойдут максимум 15.
+
+4. ГЕОГРАФИЯ
+Локация человека: Латинская Америка (Бразилия, Мексика, Чили, Аргентина, Колумбия, Перу, Эквадор). США, Испания и Португалия не нужны.
+
+5. ПОВТОРЫ
+Liti и Instituto GL уже были в прошлой кампании Кати. Выгружай всех подходящих, дубли уберём у себя по реестру.
+
+6. ЧЕМ БОЛЬШЕ, ТЕМ ЛУЧШЕ
+Задача этой кампании — максимум подходящих людей. Если по компании должности дают мало, а люди по смыслу подходят (ведут программу, продукт, digital, клинические операции), бери.
