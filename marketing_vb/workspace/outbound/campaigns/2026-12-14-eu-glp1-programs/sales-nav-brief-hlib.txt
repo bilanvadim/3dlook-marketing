@@ -1,0 +1,134 @@
+SALES NAVIGATOR: выгрузка для кампании «Европа, GLP-1 программы» (аккаунт Лены, FitXpress)
+
+Что нужно: люди из 58 компаний ниже, только по должностям из списка (раздел 2). Не выгружать компанию целиком.
+Колонки: компания, имя, фамилия, должность, LinkedIn URL, локация. Email не нужен.
+
+1. КОМПАНИИ (58), фильтр Current company
+Рядом сайт, чтобы найти правильную страницу компании в LinkedIn. Пометка [БОЛЬШАЯ ГРУППА] объяснена в разделе 3.
+
+Швеция (16)
+- Supernormal | https://supernormal.health/
+- Digidoktor | https://www.digidoktor.se/
+- DrVikt | https://www.drvikt.se/
+- Lipio | https://www.lipio.se/
+- Min Doktor | https://www.mindoktor.se/
+- Kry (Sweden / Norway) | https://www.kry.se/
+- Sundly | https://www.sundly.se/
+- Viktenheten | https://www.viktenheten.se/
+- Modulate | https://www.modulate.se/
+- VIV-IQ | https://www.viviq.se/
+- MedFacilis | https://www.medfacilis.se/
+- Vikto | https://www.vikto.se/
+- Dr Alette | https://www.dralette.se/
+- ReceptOnline | https://www.receptonline.se/
+- Aleris [БОЛЬШАЯ ГРУППА] | https://www.aleris.se/
+- Capio (Sweden) [БОЛЬШАЯ ГРУППА] | https://www.capio.se/
+
+Ирландия (8)
+- Webdoctor.ie | https://www.webdoctor.ie/
+- SmartScripts | https://smartscripts.ie/
+- myBMI | https://my-bmi.ie/
+- Healthwave | https://healthwave.ie/
+- HealthHero Ireland | https://www.healthhero.ie/
+- McCabes Pharmacy | https://www.mccabespharmacy.com/
+- Boots Ireland [БОЛЬШАЯ ГРУППА] | https://boots.ie/
+- Irish Life Health | https://www.irishlife.ie/
+
+Испания (8)
+- Oladoctor | https://oladoctor.com/
+- SaludOnNet | https://www.saludonnet.com/
+- Lumina Salud | https://www.luminasalud.com/
+- Balance (Metodo Balance) | https://metodobalance.es/
+- Clinica Universidad de Navarra | https://www.cun.es/
+- Quironsalud [БОЛЬШАЯ ГРУППА] | https://www.quironsalud.com/
+- Sanitas (Metodo Drop) [БОЛЬШАЯ ГРУППА] | https://www.sanitas.es/
+- Clinicas Dorsia [БОЛЬШАЯ ГРУППА] | https://www.dorsia.es/
+
+Нидерланды (5)
+- Goodweigh (Fellos) | https://www.goodweigh.nl/
+- Wellis | https://www.getwellis.com/
+- Weight Doctors Nederland (Quole) | https://www.weight-doctors.nl/
+- The Body Clinic (NL) | https://www.bodyclinic.nl/
+- De Gezichtskliniek | https://www.degezichtskliniek.nl/
+
+Дания (3)
+- FIT for LIVET | https://www.fitforlivet.dk/
+- Endolet | https://www.endolet.dk/
+- Embla | https://joinembla.com/
+
+Польша (3)
+- Medicover (Poland obesity clinic) [БОЛЬШАЯ ГРУППА] | https://www.medicover.pl/
+- Holi | https://www.klinikaholi.pl/
+- LUX MED [БОЛЬШАЯ ГРУППА] | https://www.luxmed.pl/
+
+Финляндия (2)
+- Medilux | https://medilux.fi/
+- Mehilainen (Eat Lighter program) [БОЛЬШАЯ ГРУППА] | https://www.mehilainen.fi/
+
+Франция (2)
+- Qare (Qare Shape) | https://www.qare.fr/
+- Annette | https://www.annette.care/
+
+Германия (2)
+- Wellster Healthtech (GoLighter) | https://www.golighter.de/
+- TeleClinic | https://www.teleclinic.com/
+
+Чехия (1)
+- EUC Klinika [БОЛЬШАЯ ГРУППА] | https://euc.cz/
+
+Эстония (1)
+- Confido (Estonia) | https://www.confido.ee/
+
+Исландия (1)
+- Sidekick Health (incl. zanadio) | https://www.linkedin.com/company/sidekick-health
+
+Италия (1)
+- Holifya | https://holifya.com/
+
+Латвия (1)
+- Medon (Latvia) [БОЛЬШАЯ ГРУППА] | https://medon.lv/
+
+Норвегия (1)
+- Dr.Dropin | https://www.drdropin.no/
+
+Португалия (1)
+- CUF [БОЛЬШАЯ ГРУППА] | https://www.cuf.pt/
+
+Румыния (1)
+- MedLife [БОЛЬШАЯ ГРУППА] | https://www.medlife.ro/
+
+Швейцария (1)
+- DocMorris | https://www.docmorris.de/
+
+Заметки по компаниям:
+- DocMorris: нужна немецкая/швейцарская DocMorris вместе с TeleClinic (это одна группа).
+- Boots Ireland: только ирландская Boots (локация людей Ireland), не британская.
+- Kry: Швеция и Норвегия. Embla: только Дания, без UK.
+- Medicover и LUX MED: Польша. Sanitas и Quironsalud: Испания. Capio и Aleris: Швеция.
+- Sidekick Health: вместе с zanadio (Германия).
+
+2. ДОЛЖНОСТИ, фильтр Current job title (Boolean)
+
+"Chief Executive Officer" OR "Founder" OR "Co-Founder" OR "Managing Director" OR "General Manager" OR "Country Manager" OR "Geschäftsführer" OR "Chief Medical Officer" OR "Medical Director" OR "Ärztlicher Leiter" OR "Directeur Médical" OR "Director Médico" OR "Direttore Sanitario" OR "Medisinsk direktør" OR "Medisch Directeur" OR "Dyrektor Medyczny" OR "Medicinsk chef" OR "Lääketieteellinen johtaja" OR "Chief Clinical Officer" OR "Clinical Director" OR "Head of Clinical Operations" OR "Director of Clinical Operations" OR "Head of Medical Operations" OR "Head of Clinical Services" OR "Head of Care" OR "Head of Patient Care" OR "Lead Physician" OR "Head of Obesity" OR "Head of Weight Management" OR "Head of Metabolic Health" OR "Head of Nutrition" OR "Lead Dietitian" OR "Head of Dietetics" OR "Head of Coaching" OR "Head of Health Coaching" OR "Head of Patient Experience" OR "Chief Product Officer" OR "Head of Product" OR "VP Product" OR "Product Director" OR "Product Lead" OR "Chief Digital Officer" OR "Head of Digital" OR "Head of Digital Health" OR "Head of Telemedicine" OR "Superintendent Pharmacist" OR "Chief Pharmacist" OR "Head of Pharmacy" OR "Head of Clinical Governance" OR "Chief Operating Officer" OR "Head of Partnerships" OR "Partnerships Director" OR "Head of Business Development" OR "Chief Technology Officer" OR "Head of Engineering"
+
+Исключить:
+
+NOT ("Engineer" OR "Developer" OR "Designer" OR "Recruiter" OR "Accountant" OR "Support" OR "Intern" OR "Assistant" OR "Scrum Master" OR "QA")
+
+Если Boolean не сработает, запасной вариант через фильтры:
+- Seniority: Owner / Partner, CXO, Vice President, Director; для компаний до 50 человек ещё Senior и Manager.
+- Function: Healthcare Services, Operations, Product Management, Business Development, Engineering (только руководители).
+- Брать: основатели и CEO, медицинские директора и руководители клинических операций, руководители программ по ожирению / снижению веса / питанию / коучингу, руководители продукта и digital, главные фармацевты и Head of Pharmacy, партнёрства и BD, CTO.
+- Не брать: маркетинг, CRM, growth, retention, юристы, privacy / DPO, HR, финансы, продажи, рядовые врачи, медсёстры, фармацевты в аптеках, разработчики, дизайнеры.
+
+3. БОЛЬШИЕ ГРУППЫ (13 компаний с пометкой)
+В них программа по весу — одна услуга из многих, поэтому вся сеть не нужна.
+- Брать: тех, кто ведёт программу по ожирению / снижению веса, и роли уровня всей группы (CEO, CMO, COO, Chief Digital / Product, Head of Digital Health, Head of Telemedicine, партнёрства).
+- Не брать: руководителей отдельных клиник, отделений, больниц, аптек, регионов (Lead Physician, Head of Care, Clinical Director, General Manager, Country Manager филиала), если они не ведут саму программу.
+- Ориентир: до 30 человек на такую компанию, в кампанию пойдут максимум 15.
+
+4. ГЕОГРАФИЯ
+Локация человека: континентальная Европа и Ирландия. Великобритания не нужна (её ведёт другой аккаунт).
+
+5. ПОВТОРЫ
+Часть компаний уже была в прошлых кампаниях Лены (Capio, Mehilainen, Medicover, Kry, Min Doktor и другие). Выгружай всех подходящих, дубли уберём у себя по реестру.
