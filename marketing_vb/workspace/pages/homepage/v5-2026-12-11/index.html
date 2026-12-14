@@ -1017,15 +1017,19 @@ import * as THREE from 'three';
   const listRows = $$('.card.list .row');
 
   // ---------- scroll position → story position s (0 hero, 1 FX, 2 MT, 3 wrist, 4 finger) ----------
-  let centers = [];
+  // The stops are measured against the stage height (100svh), which stays put while a phone's address bar slides in and out
+  // as you scroll back up; innerHeight does not, and the stops used to jump with it. Re-measured whenever the page height changes.
+  let centers = [], measuredH = 0;
+  const stageH = () => stage.clientHeight || innerHeight;
   const measure = () => {
-    const vh = innerHeight;
+    const vh = stageH();
+    measuredH = document.documentElement.scrollHeight;
     centers = SECS.map((el, i) => { const r = el.getBoundingClientRect(), top = r.top + scrollY; return i === 0 ? 0 : mobile() ? top + r.height - vh : top + r.height / 2 - vh / 2; });
   };
   const storyPos = y => {
     if (y <= centers[0]) return 0;
     for (let i = 0; i < centers.length - 1; i++) if (y < centers[i + 1]) return i + (y - centers[i]) / (centers[i + 1] - centers[i]);
-    return centers.length - 1 + (y - centers[centers.length - 1]) / innerHeight;
+    return centers.length - 1 + (y - centers[centers.length - 1]) / stageH();
   };
   const setPills = s => {
     const r = storyEl.getBoundingClientRect();
@@ -1118,19 +1122,23 @@ import * as THREE from 'three';
     const FOV = 20, D = 6, fovR = FOV * Math.PI / 180;
     const camera = new THREE.PerspectiveCamera(FOV, 1, .1, 50); camera.position.set(0, 0, D);
 
-    // ---------- the two pictures as 2.5D meshes (grid bent by the depth map) ----------
-    // uZ = 1 draws the front shell, a negative uZ mirrors it into the back half, so a turned body keeps its volume.
-    // vSh re-lights the picture: its light is baked for the rest pose, a turned surface gets brighter or darker by how it now faces the camera.
-    const VS = `attribute vec3 aN; uniform float uZ; varying vec2 vUv; varying vec3 vL; varying float vSh;
+    // ---------- the two pictures as 3D surfaces: each picture on a front and a back surface ----------
+    // The girl's two surfaces come from a real 3D body fitted to her silhouette (a face profile, a bust, a back, feet);
+    // the hand's back is its front mirrored. vSh re-lights the picture as it turns: Kristina's render is lit almost only
+    // by a rim light (brightness against facing measured on the picture: .125 + (1 - n.z)^1.15), so the rim moves to the
+    // new silhouette and the side that turns to the viewer darkens. At rest the ratio is 1: the picture pixel for pixel.
+    const VS = `attribute vec3 aN; attribute float aF; varying vec2 vUv; varying vec3 vL, vN; varying float vSh, vRim;
+      float rim(float c){ return .125 + pow(1. - clamp(c, 0., 1.), 1.15); }
       void main(){
-        vUv = uv; vec3 p = vec3(position.xy, position.z * uZ); vL = p;
-        vec3 n = normalize(vec3(aN.xy, aN.z / uZ)), nv = normalize(normalMatrix * n);
-        vSh = mix(1., clamp(max(nv.z, 0.) / max(n.z, .14), 0., 1.3), .85);
-        gl_Position = projectionMatrix * modelViewMatrix * vec4(p, 1.); }`;
+        vUv = uv; vL = position; vN = aN;
+        vec3 nv = normalize(normalMatrix * aN);
+        vRim = rim(nv.z);
+        vSh = mix(1., clamp(vRim / rim(aF), .3, 2.), .92);
+        gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }`;
     const CUT = `float q = (uCut.x - vL.y) / (uCut.x - uCut.y);
         float keep = uCutDir > 0. ? smoothstep(uCut.z, uCut.z + .014, q) : 1. - smoothstep(uCut.z - .014, uCut.z, q);`;
-    const FS_COLOR = `uniform sampler2D map; uniform float uZ, uOp, uClip, uLift, uHover, uR, uScanY, uScanA, uEdge, uCutDir, uCutGlow; uniform vec2 uMouse; uniform vec3 uCut;
-      varying vec2 vUv; varying vec3 vL; varying float vSh;
+    const FS_COLOR = `uniform sampler2D map; uniform float uOp, uClip, uLift, uHover, uR, uScanY, uScanA, uEdge, uCutDir, uCutGlow, uBack; uniform vec2 uMouse; uniform vec3 uCut;
+      varying vec2 vUv; varying vec3 vL, vN; varying float vSh, vRim;
       void main(){
         vec4 t = texture2D(map, vUv);
         float e = smoothstep(0., uEdge, vUv.x) * smoothstep(0., uEdge, 1. - vUv.x) * smoothstep(0., uEdge, vUv.y) * smoothstep(0., uEdge, 1. - vUv.y);
@@ -1138,7 +1146,15 @@ import * as THREE from 'three';
         float a = uOp * e * keep * smoothstep(uClip - .008, uClip + .008, vL.y);
         if (t.a * a < .003) discard;
         float hv = uHover * (1. - smoothstep(uR * .3, uR, distance(gl_FragCoord.xy, uMouse)));
-        vec3 c = mix(t.rgb, min(t.rgb, vec3(.065) * t.a), max(uLift, hv)) * (uZ > 0. ? vSh : .3 * min(vSh, 1.));      // dots lifted off: only the dark body stays; the back half stays in shadow
+        vec3 c = mix(t.rgb, min(t.rgb, vec3(.065) * t.a), max(uLift, hv)) * vSh;      // dots lifted off: only the dark body stays
+        if (uBack > .5) {
+          // the back and the far sides: the picture has nothing there, so the same printed-dot scan is laid on the body itself
+          // (a dot lattice in body space, projected along the surface normal) and lit by the same rim light
+          vec3 w = pow(abs(normalize(vN)), vec3(4.)); w /= w.x + w.y + w.z;
+          vec3 g = vL * 215.;
+          float d = w.x * smoothstep(.27, .05, length(fract(g.yz) - .5)) + w.y * smoothstep(.27, .05, length(fract(g.xz) - .5)) + w.z * smoothstep(.27, .05, length(fract(g.xy) - .5));
+          c = vec3(.06 + .95 * d) * vRim * .95 * t.a * (1. - .9 * max(uLift, hv));
+        }
         float lum = dot(t.rgb, vec3(.3333));
         float line = exp(-pow((vL.y - uScanY) / .0032, 2.));
         float trail = exp(-pow((vL.y - uScanY) / .06, 2.)) * step(uScanY, vL.y);
@@ -1150,12 +1166,14 @@ import * as THREE from 'three';
       void main(){ ${CUT} if (texture2D(map, vUv).a * uOp * keep * smoothstep(uClip - .008, uClip + .008, vL.y) < .5) discard; gl_FragColor = vec4(0.); }`;
     const toL = (M, p) => new THREE.Vector3((p[0] - M.w / 2) / 1000, -(p[1] - M.h / 2) / 1000, (p[2] || 0) / 1000);
     const buildModel = (M, map, edge) => {
-      const [gx, gy] = M.grid, dz = b64(M.depth), n = gx * gy;
-      const pos = new Float32Array(n * 3), uv = new Float32Array(n * 2), idx = new Uint16Array((gx - 1) * (gy - 1) * 6);
+      const [gx, gy] = M.grid, n = gx * gy, u16 = t => new Uint16Array(b64(t).buffer), dec = v => (M.zr[0] + v / 65535 * (M.zr[1] - M.zr[0])) / 1000;
+      const dF = u16(M.depth), dB = M.depthB ? u16(M.depthB) : null;
+      const pos = new Float32Array(n * 3), posB = new Float32Array(n * 3), uv = new Float32Array(n * 2), idx = new Uint16Array((gx - 1) * (gy - 1) * 6);
       for (let j = 0; j < gy; j++) for (let i = 0; i < gx; i++) {
         const k = j * gx + i, px = Math.min(M.w, Math.max(0, (i + .5) * M.w / gx)), py = (j + .5) * M.h / gy;
         const x = i === 0 ? 0 : i === gx - 1 ? M.w : px, y = j === 0 ? 0 : j === gy - 1 ? M.h : py;
-        pos[k * 3] = (x - M.w / 2) / 1000; pos[k * 3 + 1] = -(y - M.h / 2) / 1000; pos[k * 3 + 2] = dz[k] / 255 * M.zmax / 1000;
+        pos[k * 3] = posB[k * 3] = (x - M.w / 2) / 1000; pos[k * 3 + 1] = posB[k * 3 + 1] = -(y - M.h / 2) / 1000;
+        pos[k * 3 + 2] = dec(dF[k]); posB[k * 3 + 2] = dB ? dec(dB[k]) : -.6 * dec(dF[k]);
         uv[k * 2] = x / M.w; uv[k * 2 + 1] = 1 - y / M.h;
       }
       let q = 0;
@@ -1163,22 +1181,34 @@ import * as THREE from 'three';
         const a = j * gx + i, b = a + 1, c = a + gx, d = c + 1;
         idx[q++] = a; idx[q++] = c; idx[q++] = b; idx[q++] = b; idx[q++] = c; idx[q++] = d;
       }
-      // surface normals of the depth map (local units), for the re-lighting when she turns
-      const nrm = new Float32Array(n * 3), Z = (i, j) => pos[(clamp(j, 0, gy - 1) * gx + clamp(i, 0, gx - 1)) * 3 + 2];
-      const sx = 2 * M.w / gx / 1000, sy = 2 * M.h / gy / 1000;
-      for (let j = 0; j < gy; j++) for (let i = 0; i < gx; i++) {
-        const k = j * gx + i, nx = -(Z(i + 1, j) - Z(i - 1, j)) / sx, ny = (Z(i, j + 1) - Z(i, j - 1)) / sy, l = Math.hypot(nx, ny, 1);
-        nrm[k * 3] = nx / l; nrm[k * 3 + 1] = ny / l; nrm[k * 3 + 2] = 1 / l;
-      }
-      const geo = new THREE.BufferGeometry();
-      geo.setAttribute('position', new THREE.BufferAttribute(pos, 3)); geo.setAttribute('uv', new THREE.BufferAttribute(uv, 2)); geo.setAttribute('aN', new THREE.BufferAttribute(nrm, 3)); geo.setIndex(new THREE.BufferAttribute(idx, 1));
+      // outward normals of both surfaces (local units) and the front's facing at rest, for the re-lighting
+      const sx = 2 * M.w / gx / 1000, sy = 2 * M.h / gy / 1000, aF = new Float32Array(n);
+      const normals = (P, sgn) => {
+        const out = new Float32Array(n * 3), Z = (i, j) => P[(clamp(j, 0, gy - 1) * gx + clamp(i, 0, gx - 1)) * 3 + 2];
+        for (let j = 0; j < gy; j++) for (let i = 0; i < gx; i++) {
+          const k = j * gx + i, nx = -sgn * (Z(i + 1, j) - Z(i - 1, j)) / sx, ny = sgn * (Z(i, j + 1) - Z(i, j - 1)) / sy, l = Math.hypot(nx, ny, 1);
+          out[k * 3] = nx / l; out[k * 3 + 1] = ny / l; out[k * 3 + 2] = sgn / l;
+        }
+        return out;
+      };
+      const nF = normals(pos, 1), nB = normals(posB, -1);
+      for (let k = 0; k < n; k++) aF[k] = nF[k * 3 + 2];
+      const geom = (P, N) => {
+        const g = new THREE.BufferGeometry();
+        g.setAttribute('position', new THREE.BufferAttribute(P, 3)); g.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
+        g.setAttribute('aN', new THREE.BufferAttribute(N, 3)); g.setAttribute('aF', new THREE.BufferAttribute(aF, 1)); g.setIndex(new THREE.BufferAttribute(idx, 1));
+        return g;
+      };
+      const geo = geom(pos, nF), geoB = geom(posB, nB);
       const U = { map: { value: map }, uOp: { value: 0 }, uClip: { value: -9 }, uLift: { value: 0 }, uHover: { value: 0 }, uR: { value: 90 }, uMouse: { value: new THREE.Vector2(-1e4, -1e4) }, uScanY: { value: 9 }, uScanA: { value: 0 }, uEdge: { value: edge },
-        uZ: { value: 1 }, uCut: { value: new THREE.Vector3(1, -1, -1) }, uCutDir: { value: 1 }, uCutGlow: { value: 0 } };
-      const UB = Object.assign({}, U, { uZ: { value: -.6 } });
-      const color = u => new THREE.ShaderMaterial({ uniforms: u, vertexShader: VS, fragmentShader: FS_COLOR, transparent: true, depthWrite: false, side: THREE.DoubleSide,
+        uCut: { value: new THREE.Vector3(1, -1, -1) }, uCutDir: { value: 1 }, uCutGlow: { value: 0 }, uBack: { value: 0 } };
+      const UB = Object.assign({}, U, { uBack: { value: 1 } });
+      // the back surface is pushed back a hair in depth, so where the two meet at the silhouette the front always wins (no flicker)
+      const off = back => back ? { polygonOffset: true, polygonOffsetFactor: 2, polygonOffsetUnits: 4 } : {};
+      const color = back => new THREE.ShaderMaterial({ uniforms: back ? UB : U, vertexShader: VS, fragmentShader: FS_COLOR, transparent: true, depthWrite: false, side: THREE.DoubleSide, ...off(back),
         blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor, blendSrcAlpha: THREE.OneFactor, blendDstAlpha: THREE.OneMinusSrcAlphaFactor });
-      const depth = u => new THREE.ShaderMaterial({ uniforms: u, vertexShader: VS, fragmentShader: FS_DEPTH, colorWrite: false, side: THREE.DoubleSide });
-      const mD = new THREE.Mesh(geo, depth(U)), mBD = new THREE.Mesh(geo, depth(UB)), mC = new THREE.Mesh(geo, color(U)), mBC = new THREE.Mesh(geo, color(UB));
+      const depth = back => new THREE.ShaderMaterial({ uniforms: U, vertexShader: VS, fragmentShader: FS_DEPTH, colorWrite: false, side: THREE.DoubleSide, ...off(back) });
+      const mD = new THREE.Mesh(geo, depth(false)), mBD = new THREE.Mesh(geoB, depth(true)), mC = new THREE.Mesh(geo, color(false)), mBC = new THREE.Mesh(geoB, color(true));
       mD.renderOrder = mBD.renderOrder = 0; mC.renderOrder = mBC.renderOrder = 1;
       for (const o of [mD, mBD, mC, mBC]) o.frustumCulled = false;
       const outer = new THREE.Group(), inner = new THREE.Group(); inner.add(mD, mBD, mC, mBC); outer.add(inner); scene.add(outer);
@@ -1201,7 +1231,7 @@ import * as THREE from 'three';
     const dots = M => {
       const a = new Int16Array(b64(M.dots).buffer), out = new Float32Array(M.count * 3);
       for (let i = 0; i < M.count; i++) {
-        const x = (a[i * 3] + 32768) / 65535 * M.w, y = (a[i * 3 + 1] + 32768) / 65535 * M.h, z = (a[i * 3 + 2] + 32768) / 65535 * M.zmax;
+        const x = (a[i * 3] + 32768) / 65535 * M.w, y = (a[i * 3 + 1] + 32768) / 65535 * M.h, z = M.zr[0] + (a[i * 3 + 2] + 32768) / 65535 * (M.zr[1] - M.zr[0]);
         out[i * 3] = (x - M.w / 2) / 1000; out[i * 3 + 1] = -(y - M.h / 2) / 1000; out[i * 3 + 2] = z / 1000 + .0012;
       }
       return out;
@@ -1265,7 +1295,8 @@ import * as THREE from 'three';
     const rings = {};
     RING_ORDER.forEach(k => {
       const R = J.girl.rings[k], c = girl.L(R.c), n = new THREE.Vector3(Math.cos(R.ang), Math.sin(R.ang), 0);
-      const rx = R.r * 1.07 / 1000, rz = (Math.max(R.z, R.r * .55) * 1.18 + 10) / 1000, M = 340, arr = [], at = [];
+      c.z = (R.cz || 0) / 1000;
+      const rx = R.r * 1.07 / 1000, rz = (Math.max(R.z, R.r * .55) * 1.12 + 9) / 1000, M = 340, arr = [], at = [];
       for (let q = 0; q < M; q++) if (q % 9 < 6) {
         const t = Math.PI / 2 + q / M * Math.PI * 2;
         arr.push(c.clone().addScaledVector(n, rx * Math.cos(t)).add(new THREE.Vector3(0, 0, rz * Math.sin(t)))); at.push(q / M);
@@ -1316,7 +1347,7 @@ import * as THREE from 'three';
     canvas.addEventListener('pointermove', e => {
       const r = canvas.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
       mouse.set(x * PR, (H - y) * PR); mN.set(x / W * 2 - 1, y / H * 2 - 1); hoverT = e.pointerType === 'mouse' ? 1 : 0;
-      if (drag) { const now = performance.now(), dx = e.clientX - drag.x; user = clamp(user + dx * .005, -.55, .55); vel = dx * .005 / Math.max(8, now - drag.t) * 16; drag.x = e.clientX; drag.t = now; lastDrag = now; }
+      if (drag) { const now = performance.now(), dx = e.clientX - drag.x; user = clamp(user + dx * .005, -.85, .85); vel = dx * .005 / Math.max(8, now - drag.t) * 16; drag.x = e.clientX; drag.t = now; lastDrag = now; }
     });
     const up = () => { drag = null; canvas.classList.remove('grab'); };
     canvas.addEventListener('pointerup', up); canvas.addEventListener('pointercancel', up);
@@ -1328,6 +1359,7 @@ import * as THREE from 'three';
     const frameFn = now => {
       requestAnimationFrame(frameFn);
       const last0 = last, dt = Math.min(.05, (now - last) / 1000); last = now;
+      if (document.documentElement.scrollHeight !== measuredH) measure();
       const sRaw = storyPos(scrollY);
       setPills(sRaw);
       if (!visible || document.hidden) { sS = sRaw; return; }
@@ -1348,8 +1380,8 @@ import * as THREE from 'three';
       // pointer: a slow parallax tilt, drag turns her (limited, springs back), idle sway in the hero
       const hov = hoverT && !drag && !m;
       pm.x += ((hov ? mN.x : 0) - pm.x) * Math.min(1, dt * 2.5); pm.y += ((hov ? mN.y : 0) - pm.y) * Math.min(1, dt * 2.5);
-      if (!drag) { user = clamp(user + vel, -.55, .55); vel *= Math.pow(.02, dt); if (now - lastDrag > 500) user += (0 - user) * Math.min(1, dt * 1.6); }
-      const idle = RM ? 0 : .12 * Math.sin(T * .33) * heroW;
+      if (!drag) { user = clamp(user + vel, -.85, .85); vel *= Math.pow(.02, dt); if (now - lastDrag > 500) user += (0 - user) * Math.min(1, dt * 1.6); }
+      const idle = RM ? 0 : .16 * Math.sin(T * .33) * heroW;
       const wI = 1 - .55 * smooth(.3, 1.4, s);
       place(girl, g, H, W, pm.x * 12 * wI, pm.y * 8 * wI, -pm.y * .05 * wI, (user + idle + pm.x * .1) * wI);
       place(hand, h, H, W, pm.x * 10, pm.y * 6, -pm.y * .05, user * .6 + pm.x * .1 + (RM ? 0 : .06 * Math.sin(T * .4)));
@@ -1411,10 +1443,13 @@ import * as THREE from 'three';
 
       // callout cards follow their anchors
       const gap = m ? 34 : 110, minX = m ? 10 : Lc.cl + 470;
+      // a card comes in only once the scene has (nearly) caught up with the scroll, and holds a little past its range,
+      // so a fast scroll back up glides past the stops instead of flashing every card on the way
+      const settled = Math.abs(sRaw - sS) < .1;
       CARDS.forEach((c, k) => {
-        const on = Math.abs(s - c.s) < .34 && asm > .97 && (c.s < 3 || edgeH > (c.s === 3 ? qW : qF) + .05);
-        c.el.classList.toggle('on', on);
-        c.el.style.transitionDelay = on ? (k % 3) * 120 + 'ms' : '0ms';
+        const was = c.el.classList.contains('on'), near = Math.abs(s - c.s), handOk = c.s < 3 || edgeH > (c.s === 3 ? qW : qF) + .05;
+        const on = asm > .97 && handOk && (was ? near < .4 : near < .3 && settled);
+        if (on !== was) { c.el.classList.toggle('on', on); c.el.style.transitionDelay = on ? (k % 3) * 120 + 'ms' : '0ms'; }
         const [ax, ay] = project(AN[c.a]);
         const cw = c.el.offsetWidth * (m ? .82 : 1), ch = c.el.offsetHeight * (m ? .82 : 1);
         let x = (c.side === 'l' ? ax - gap - cw : ax + gap) + (c.dx || 0) * (m ? 0 : 1), y = ay + c.dy * (m ? .7 : 1) - ch / 2;

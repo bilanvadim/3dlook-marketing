@@ -16,9 +16,12 @@ the page draws it on a mesh bent by a depth map, so at rest it is the Figma pict
 and it can still turn a little, take the light of the scan beam, lift its dots under the cursor and
 break up into dots that fly to the next scene.
 
-Depth: distance to the silhouette edge, then each pixel takes the edge distance of the ridge it climbs
-to (only up steep slopes, so a limb does not inherit the torso's ridge along its own axis), and the
-profile of a round limb of that radius: z = sqrt(R^2 - (R - d)^2).
+Depth of the girl (v5.3, Vadim 2026-12-13 «раніше була об'ємною, а зараз коли повертаєш вона пласка»):
+front AND back surfaces from the real 3D woman of v5 (hero-body-v5.json, MakeHuman CC0), pinned to the
+girl's heights and stretched row by row onto her silhouette (body_depth), so a turned girl has a face
+profile, a bust, a back and feet. Arms, hands and the hand picture use the inflated silhouette: distance
+to the edge, the edge distance of the ridge each pixel climbs to (only up steep slopes), and the profile
+of a round limb of that radius: z = sqrt(R^2 - (R - d)^2).
 Dots: local maxima of brightness (the printed dots of the picture), sub-pixel centroid, brightness.
 Rings: cross-sections of the silhouette at body landmarks (torso rows, legs, arms perpendicular to the
 arm axis), with the depth at the centre as the ring's front-back radius.
@@ -91,6 +94,117 @@ def depth_map(mask, flat=.82, half=2):
     return z * mask
 
 
+def runs(row):
+    """[start, end) runs of True in a 1-D bool array."""
+    d = np.diff(np.concatenate([[0], row.astype(np.int8), [0]]))
+    return list(zip(np.nonzero(d == 1)[0], np.nonzero(d == -1)[0]))
+
+
+def body_depth(mask, body_json, bal, half=2):
+    """Front and back depth (image px, +z towards the viewer) of the girl from a real 3D body.
+
+    The 3D woman of v5 (MakeHuman CC0, arms already lowered to the Figma pose) is projected from the front,
+    her heights are pinned to the girl's (head top, neck, bust, under-bust, waist, hips, thigh, knee, ankle,
+    soles), and each row of her front-view depth is stretched onto the girl's row, body part by body part.
+    So the picture stays exactly the picture and the depth under it has a nose, a bust, a back and feet.
+    Arms and hands hang a little differently in the two figures, so they keep a round cross-section (the
+    inflated silhouette depth, front and back); so do pixels the body does not cover. Returns (front, back, covered)."""
+    B = json.load(open(body_json))
+    mn, mx = np.array(B['min']), np.array(B['max'])
+    q = np.frombuffer(base64.b64decode(B['pos']), '<i2').reshape(-1, 3).astype(np.float64)
+    P = (q + 32768) / 65535 * (mx - mn) + mn
+    T = np.frombuffer(base64.b64decode(B['idx']), '<u2').reshape(-1, 3)
+    # heights: body metres -> picture px (y down), pinned at the measured levels of both figures
+    pins = [(1.6779, 101), (1.4493, 322), (1.2255, 540), (1.1086, 600), (1.0782, 652), (.8605, 872),
+            (.7479, 960), (.4342, 1178), (.1214, 1462), (0.0, 1604)]
+    my = np.array([a for a, _ in pins])[::-1]; ky = np.array([b for _, b in pins])[::-1]
+    S = 967.0                                            # px per metre at the head-to-neck span
+    H, W = mask.shape; h2, w2 = H // half, W // half
+    X = (470.5 + P[:, 0] * S) / half
+    Y = np.where(P[:, 1] > my[-1], ky[-1] - (P[:, 1] - my[-1]) * S, np.interp(P[:, 1], my, ky)) / half
+    Z = P[:, 2] * S
+    zf = np.full((h2, w2), -1e9); zb = np.full((h2, w2), 1e9)
+    for a, b, c in T:
+        xs, ys, zs = X[[a, b, c]], Y[[a, b, c]], Z[[a, b, c]]
+        x0, x1 = int(max(0, np.floor(xs.min()))), int(min(w2 - 1, np.ceil(xs.max())))
+        y0, y1 = int(max(0, np.floor(ys.min()))), int(min(h2 - 1, np.ceil(ys.max())))
+        if x1 < x0 or y1 < y0:
+            continue
+        gx, gy = np.meshgrid(np.arange(x0, x1 + 1) + .5, np.arange(y0, y1 + 1) + .5)
+        d = (ys[1] - ys[2]) * (xs[0] - xs[2]) + (xs[2] - xs[1]) * (ys[0] - ys[2])
+        if abs(d) < 1e-9:
+            continue
+        l0 = ((ys[1] - ys[2]) * (gx - xs[2]) + (xs[2] - xs[1]) * (gy - ys[2])) / d
+        l1 = ((ys[2] - ys[0]) * (gx - xs[2]) + (xs[0] - xs[2]) * (gy - ys[2])) / d
+        l2 = 1 - l0 - l1
+        ins = (l0 >= -1e-6) & (l1 >= -1e-6) & (l2 >= -1e-6)
+        if not ins.any():
+            continue
+        z = l0 * zs[0] + l1 * zs[1] + l2 * zs[2]
+        sub_f = zf[y0:y1 + 1, x0:x1 + 1]; sub_b = zb[y0:y1 + 1, x0:x1 + 1]
+        np.maximum(sub_f, np.where(ins, z, -1e9), out=sub_f); np.minimum(sub_b, np.where(ins, z, 1e9), out=sub_b)
+    cov = zf > -1e8
+    m2 = np.array(Image.fromarray(mask.astype(np.uint8) * 255).resize((w2, h2), Image.BILINEAR)) > 127
+    F = np.zeros((h2, w2)); Bk = np.zeros((h2, w2)); got = np.zeros((h2, w2), bool)
+    cols = np.arange(w2)
+    for r in range(h2):
+        kr = [(a, b) for a, b in runs(m2[r]) if b - a >= 2]
+        mr = [(a, b) for a, b in runs(cov[r]) if b - a >= 2]
+        if not kr or not mr:
+            continue
+        # the same body parts in the same order (arm, torso, arm / leg, leg): stretch part onto part;
+        # otherwise (an arm touches the body in one figure only) read the body straight down, nearest covered pixel
+        paired = len(kr) == len(mr) and all(abs((A + B_) - (a + b)) / 2 < .75 * ((B_ - A) + (b - a)) for (A, B_), (a, b) in zip(kr, mr))
+        cr = np.nonzero(cov[r])[0]
+        for n, (A, B_) in enumerate(kr):
+            xk = np.arange(A, B_)
+            if paired:
+                a, b = mr[n]
+                s_ = float(np.clip((B_ - A) / max(1, b - a), .75, 1.33))
+                xm = np.clip(np.round(a + (xk + .5 - A) / (B_ - A) * (b - a) - .5).astype(int), a, b - 1)
+            else:
+                s_ = 1.0
+                j = np.clip(np.searchsorted(cr, xk), 1, len(cr) - 1)
+                near = np.where(np.abs(cr[j - 1] - xk) <= np.abs(cr[j] - xk), cr[j - 1], cr[j])
+                xm = np.where(cov[r, xk], xk, near)
+                xm = np.where(np.abs(xm - xk) <= 14, xm, -1)
+            ok = xm >= 0
+            xs_ = np.where(ok, xm, 0)
+            f_, b_ = zf[r, xs_], zb[r, xs_]
+            mid = (f_ + b_) / 2
+            F[r, A:B_] = np.where(ok, mid + (f_ - mid) * s_, 0); Bk[r, A:B_] = np.where(ok, mid + (b_ - mid) * s_, 0)
+            got[r, A:B_] = ok
+    # arms and hands: a round cross-section from the silhouette, just behind the picture plane
+    b2 = np.array(Image.fromarray(bal.astype(np.float32)).resize((w2, h2), Image.BILINEAR))
+    arm = np.zeros((h2, w2), bool)
+    for r in range(330 // half, 1060 // half):
+        kr = [(a, b) for a, b in runs(m2[r]) if b - a >= 2]
+        if len(kr) >= 3:
+            for a, b in (kr[0], kr[-1]):
+                if abs((a + b) / 2 - 470.5 / half) > 175 / half:
+                    arm[r, a:b] = True
+    # smooth the row-by-row stretch (normalized inside the covered part), then centre the torso on z = 0
+    def vblur(a, r):                                     # vertical box blur, rows only
+        c = np.cumsum(np.pad(a, ((r + 1, r), (0, 0)), mode='edge'), 0)
+        return (c[2 * r + 1:] - c[:-2 * r - 1]) / (2 * r + 1)
+    def nblur(a, w, r, rv):
+        a2, w2_ = vblur(box_blur(a * w, r), rv), vblur(box_blur(w.astype(np.float64), r), rv)
+        return a2 / np.maximum(w2_, 1e-6)
+    wgt = got.astype(np.float64)
+    wgt[arm] = 0
+    F = nblur(F, wgt, 2, 5); Bk = nblur(Bk, wgt, 2, 5)
+    got &= ~arm
+    z0 = float(np.median(((F + Bk) / 2)[652 // half - 4:652 // half + 4, 470 // half - 10:470 // half + 10]))
+    F -= z0; Bk -= z0
+    # the arms (and anything the body missed) take the round depth; a soft seam where they meet the shoulders
+    use = got.astype(np.float64)
+    use = vblur(box_blur(use, 2), 3)
+    F = use * F + (1 - use) * (b2 * .9 - 8); Bk = use * Bk + (1 - use) * (-b2 * .9 - 8)
+    Bk = np.minimum(Bk, F - 1)
+    up = lambda a: np.array(Image.fromarray(a.astype(np.float32)).resize((W, H), Image.BILINEAR))
+    return up(F), up(Bk), np.array(Image.fromarray((got * 255).astype(np.uint8)).resize((W, H), Image.BILINEAR)) > 127
+
+
 def dots(L, mask, th=62):
     """Printed dots: 3x3 local maxima above th, sub-pixel centroid, brightness 0..1."""
     c = L[1:-1, 1:-1]
@@ -107,24 +221,31 @@ def dots(L, mask, th=62):
     return xs + cx / wsum, ys + cy / wsum, L[ys, xs] / 255.0
 
 
-def pack(name, rgba, mask, flat, th, grid_step=8):
+def pack(name, rgba, mask, flat, th, grid_step=8, body=None):
+    """body = (front, back) depth from body_depth(); without it the back is left to the page (mirrored front)."""
     H, W = mask.shape
     L = rgba[..., :3].astype(np.float32).mean(-1)
-    z = depth_map(mask, flat)
+    z, zb = body if body is not None else (depth_map(mask, flat), None)
     x, y, b = dots(L, mask, th)
     zd = z[np.clip(y.round().astype(int), 0, H - 1), np.clip(x.round().astype(int), 0, W - 1)]
     gx, gy = W // grid_step + 1, H // grid_step + 1
-    zs = np.array(Image.fromarray(z.astype(np.float32)).resize((gx, gy), Image.BILINEAR))
-    zmax = float(zs.max())
+    grid = lambda a: np.array(Image.fromarray(a.astype(np.float32)).resize((gx, gy), Image.BILINEAR))
+    zs = grid(z)
+    zbs = grid(zb) if zb is not None else None
+    lo = float(min(zs.min(), zbs.min() if zbs is not None else 0)); hi = float(max(zs.max(), zbs.max() if zbs is not None else 0))
     q = lambda v, lo, hi: np.clip(np.round((v - lo) / (hi - lo) * 65535) - 32768, -32768, 32767).astype(np.int16)
-    print(f'{name}: {W}x{H}, depth max {zmax:.0f}px, {len(x)} dots, grid {gx}x{gy}', file=sys.stderr)
-    return z, {
-        'w': W, 'h': H, 'grid': [gx, gy], 'zmax': round(zmax, 2),
-        'depth': b64(np.round(zs / zmax * 255).astype(np.uint8)),
+    u16 = lambda a: np.round((a - lo) / (hi - lo) * 65535).clip(0, 65535).astype('<u2')
+    print(f'{name}: {W}x{H}, depth {lo:.0f}..{hi:.0f}px, {len(x)} dots, grid {gx}x{gy}', file=sys.stderr)
+    out = {
+        'w': W, 'h': H, 'grid': [gx, gy], 'zr': [round(lo, 2), round(hi, 2)],
+        'depth': b64(u16(zs)),
         'count': int(len(x)),
-        'dots': b64(np.stack([q(x, 0, W), q(y, 0, H), q(zd, 0, zmax)], 1)),
+        'dots': b64(np.stack([q(x, 0, W), q(y, 0, H), q(zd, lo, hi)], 1)),
         'bright': b64(np.round(b * 255).astype(np.uint8)),
     }
+    if zbs is not None:
+        out['depthB'] = b64(u16(zbs))
+    return z, zb, out
 
 
 def span_at(mask, y, x_hint):
@@ -158,7 +279,8 @@ def cut_along(mask, p, ang):
 def main():
     girl = np.array(Image.open(os.path.join(D, 'src/girl-figma-5837-5853.png')).convert('RGBA'))
     gmask = girl[..., 3] > 127
-    gz, G = pack('girl', girl, gmask, .8, 62)
+    gF, gB, _ = body_depth(gmask, os.path.join(D, 'hero-body-v5.json'), depth_map(gmask, .8))
+    gz, gzb, G = pack('girl', girl, gmask, .8, 62, body=(gF, gB))
 
     hand = np.array(Image.open(os.path.join(D, 'src/hand-figma-5889-2146.png')).convert('RGB'))
     hL = hand.astype(np.float32).mean(-1)
@@ -175,7 +297,7 @@ def main():
     hmask = ~bg
     alpha = np.array(Image.fromarray((hmask * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.2)))
     hand_rgba = np.dstack([hand, alpha]).astype(np.uint8)
-    hz, Hd = pack('hand', hand_rgba, hmask, .8, 62)
+    hz, _, Hd = pack('hand', hand_rgba, hmask, .8, 62)
 
     os.makedirs(os.path.join(D, 'a'), exist_ok=True)
     Image.fromarray(girl).save(os.path.join(D, 'a/girl-tex.webp'), quality=90, method=6)
@@ -185,13 +307,14 @@ def main():
     def row_ring(y, xh):
         a, b = span_at(gmask, y, xh)
         cx = (a + b) / 2
-        zmax = float(gz[int(y), int(a):int(b) + 1].max())
-        return {'c': [round(cx, 1), y], 'ang': 0, 'r': round((b - a) / 2, 1), 'z': round(zmax, 1)}
+        f, bk = float(gz[int(y), int(a):int(b) + 1].max()), float(gzb[int(y), int(a):int(b) + 1].min())
+        return {'c': [round(cx, 1), y], 'ang': 0, 'r': round((b - a) / 2, 1), 'z': round((f - bk) / 2, 1), 'cz': round((f + bk) / 2, 1)}
 
     def limb_ring(p, ang):
         c, r = cut_along(gmask, p, ang)
+        f, bk = float(gz[int(c[1]), int(c[0])]), float(gzb[int(c[1]), int(c[0])])
         return {'c': [round(float(c[0]), 1), round(float(c[1]), 1)], 'ang': round(ang, 3), 'r': round(float(r), 1),
-                'z': round(max(float(gz[int(c[1]), int(c[0])]), .85 * float(r)), 1)}
+                'z': round(max((f - bk) / 2, .85 * float(r)), 1), 'cz': round((f + bk) / 2, 1)}
 
     # arm axis on the viewer's right: shoulder joint to wrist
     arm_ang = math.atan2(790 - 640, 825 - 500)           # shoulder (640, 500) to wrist (790, 825), from +y
@@ -251,7 +374,7 @@ def main():
     for k, a in anchors.items():
         dr.ellipse([a[0] - 6, a[1] - 6, a[0] + 6, a[1] + 6], outline=(60, 255, 60), width=2); dr.text((a[0] + 8, a[1] + 4), k, fill=(120, 255, 120))
     dbg.save(os.path.join(os.environ.get('DBG', '/tmp'), 'girl-landmarks.png'))
-    zimg = (gz / gz.max() * 255).astype(np.uint8)
+    zimg = (np.clip((gz - gz.min()) / np.ptp(gz), 0, 1) * 255).astype(np.uint8)
     Image.fromarray(zimg).save(os.path.join(os.environ.get('DBG', '/tmp'), 'girl-depth.png'))
     hd = Image.fromarray(hand_rgba[..., :3]).convert('RGB'); dr = ImageDraw.Draw(hd)
     for k, r in Hd['rings'].items():
