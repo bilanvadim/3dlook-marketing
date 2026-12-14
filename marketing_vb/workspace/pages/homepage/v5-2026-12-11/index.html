@@ -1124,94 +1124,297 @@ import * as THREE from 'three';
 
     // ---------- the two pictures as 3D surfaces: each picture on a front and a back surface ----------
     // The girl's two surfaces come from a real 3D body fitted to her silhouette (a face profile, a bust, a back, feet);
-    // the hand's back is its front mirrored. vSh re-lights the picture as it turns: Kristina's render is lit almost only
-    // by a rim light (brightness against facing measured on the picture: .125 + (1 - n.z)^1.15), so the rim moves to the
-    // new silhouette and the side that turns to the viewer darkens. At rest the ratio is 1: the picture pixel for pixel.
-    const VS = `attribute vec3 aN; attribute float aF; varying vec2 vUv; varying vec3 vL, vN; varying float vSh, vRim;
-      float rim(float c){ return .125 + pow(1. - clamp(c, 0., 1.), 1.15); }
+    // the hand's back is its front pushed back. Kristina's render is a 3D point cloud: a black body, printed dots of the
+    // same brightness and density on any side, and a glow along the silhouette (measured on the picture). So as the model
+    // turns, the picture stays where it is not stretched; where a steep side turns to the viewer (the picture would smear
+    // there) and on the back, the body is drawn the way the render draws it: black, the glow wherever the surface now
+    // meets the silhouette, and the same dots (the shell dots below). At rest nothing changes: the picture pixel for pixel.
+    // the glow lives only on the outline: on surface that faces the viewer at a grazing angle (seen from inside: black body)
+    // the render's rim light, measured on Kristina's picture against the body's facing: fill ~.5 up to nz .15, then falling
+    // off (.34 at .3, .18 at .4, .06 at .5, none from .6); a surface turned away from the viewer gets none
+    const GLOW = `float glow(float c){ float d = max(c - .15, 0.); return c < 0. ? 0. : .5 * exp(-d * d / .06); }
+      float keepTex(float fz, float f0){ return 1. - smoothstep(1.25, 1.9, fz / max(f0, .03)); }
+      // coverage: the picture's own soft edge wherever the picture shows; where the body is drawn as a body (a side turned to
+      // the viewer, the back facing the viewer) the shell's own outline, so the side has no see-through notches
+      float cover(float ta, float w, float back, float fz){ return back > .5 ? mix(ta, 1., smoothstep(0., .2, fz)) : mix(1., ta, w); }`;
+    const VS = `varying vec2 vUv; varying vec3 vL, vM0, vM1, vM2;
       void main(){
-        vUv = uv; vL = position; vN = aN;
-        vec3 nv = normalize(normalMatrix * aN);
-        vRim = rim(nv.z);
-        vSh = mix(1., clamp(vRim / rim(aF), .3, 2.), .92);
+        vUv = uv; vL = position; vM0 = normalMatrix[0]; vM1 = normalMatrix[1]; vM2 = normalMatrix[2];
         gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }`;
+    // the surface's facing per pixel, from the model's normal map (front; the back mirrors it): now (fz) and at rest (f0)
+    const NRM = `vec3 nT = texture2D(uNrm, vUv).xyz * 2. - 1.;
+        float f0 = nT.z, fz = normalize(mat3(vM0, vM1, vM2) * nT).z;`;
     const CUT = `float q = (uCut.x - vL.y) / (uCut.x - uCut.y);
         float keep = uCutDir > 0. ? smoothstep(uCut.z, uCut.z + .014, q) : 1. - smoothstep(uCut.z - .014, uCut.z, q);`;
-    const FS_COLOR = `uniform sampler2D map; uniform float uOp, uClip, uLift, uHover, uR, uScanY, uScanA, uEdge, uCutDir, uCutGlow, uBack; uniform vec2 uMouse; uniform vec3 uCut;
-      varying vec2 vUv; varying vec3 vL, vN; varying float vSh, vRim;
+    const FS_COLOR = `uniform sampler2D map, uNrm; uniform float uOp, uClip, uLift, uHover, uR, uScanY, uScanA, uEdge, uCutDir, uCutGlow, uBack; uniform vec2 uMouse; uniform vec3 uCut;
+      varying vec2 vUv; varying vec3 vL, vM0, vM1, vM2;
+      ${GLOW}
       void main(){
         vec4 t = texture2D(map, vUv);
         float e = smoothstep(0., uEdge, vUv.x) * smoothstep(0., uEdge, 1. - vUv.x) * smoothstep(0., uEdge, vUv.y) * smoothstep(0., uEdge, 1. - vUv.y);
         ${CUT}
         float a = uOp * e * keep * smoothstep(uClip - .008, uClip + .008, vL.y);
-        if (t.a * a < .003) discard;
+        ${NRM}
+        float w = uBack > .5 ? 0. : keepTex(fz, f0), cv = cover(t.a, w, uBack, fz);
+        if (cv * a < .003) discard;
         float hv = uHover * (1. - smoothstep(uR * .3, uR, distance(gl_FragCoord.xy, uMouse)));
-        vec3 c = mix(t.rgb, min(t.rgb, vec3(.065) * t.a), max(uLift, hv)) * vSh;      // dots lifted off: only the dark body stays
-        if (uBack > .5) {
-          // the back and the far sides: the picture has nothing there, so the same printed-dot scan is laid on the body itself
-          // (a dot lattice in body space, projected along the surface normal) and lit by the same rim light
-          vec3 w = pow(abs(normalize(vN)), vec3(4.)); w /= w.x + w.y + w.z;
-          vec3 g = vL * 215.;
-          float d = w.x * smoothstep(.27, .05, length(fract(g.yz) - .5)) + w.y * smoothstep(.27, .05, length(fract(g.xz) - .5)) + w.z * smoothstep(.27, .05, length(fract(g.xy) - .5));
-          c = vec3(.06 + .95 * d) * vRim * .95 * t.a * (1. - .9 * max(uLift, hv));
-        }
+        vec3 pic = mix(t.rgb, min(t.rgb, vec3(.065) * t.a), max(uLift, hv))      // dots lifted off: only the dark body stays
+          + vec3(glow(fz) - glow(f0)) * t.a;                                      // relit: its rim light moves with the turn
+        pic = max(pic, 0.);
+        vec3 c = mix(vec3(glow(fz)) * cv, pic, w);
         float lum = dot(t.rgb, vec3(.3333));
         float line = exp(-pow((vL.y - uScanY) / .0032, 2.));
         float trail = exp(-pow((vL.y - uScanY) / .06, 2.)) * step(uScanY, vL.y);
         c += uScanA * (vec3(.45, .6, 1.) * line * .9 * t.a + vec3(.25, .42, 1.) * trail * lum * 1.5);
         c += uCutGlow * t.a * (vec3(.42, .58, 1.) * exp(-pow((q - uCut.z) / .008, 2.)) * 1.4 + vec3(.2, .32, .9) * exp(-pow((q - uCut.z) / .05, 2.)) * lum);
-        gl_FragColor = vec4(c, t.a) * a;
+        gl_FragColor = vec4(c, cv) * a;
       }`;
-    const FS_DEPTH = `uniform sampler2D map; uniform float uOp, uClip, uCutDir; uniform vec3 uCut; varying vec2 vUv; varying vec3 vL;
-      void main(){ ${CUT} if (texture2D(map, vUv).a * uOp * keep * smoothstep(uClip - .008, uClip + .008, vL.y) < .5) discard; gl_FragColor = vec4(0.); }`;
+    const FS_DEPTH = `uniform sampler2D map, uNrm; uniform float uOp, uClip, uCutDir, uBack; uniform vec3 uCut; varying vec2 vUv; varying vec3 vL, vM0, vM1, vM2;
+      ${GLOW}
+      void main(){ ${CUT}
+        ${NRM}
+        float w = uBack > .5 ? 0. : keepTex(fz, f0);
+        if (cover(texture2D(map, vUv).a, w, uBack, fz) * uOp * keep * smoothstep(uClip - .008, uClip + .008, vL.y) < .5) discard; gl_FragColor = vec4(0.); }`;
     const toL = (M, p) => new THREE.Vector3((p[0] - M.w / 2) / 1000, -(p[1] - M.h / 2) / 1000, (p[2] || 0) / 1000);
-    const buildModel = (M, map, edge) => {
-      const [gx, gy] = M.grid, n = gx * gy, u16 = t => new Uint16Array(b64(t).buffer), dec = v => (M.zr[0] + v / 65535 * (M.zr[1] - M.zr[0])) / 1000;
-      const dF = u16(M.depth), dB = M.depthB ? u16(M.depthB) : null;
-      const pos = new Float32Array(n * 3), posB = new Float32Array(n * 3), uv = new Float32Array(n * 2), idx = new Uint16Array((gx - 1) * (gy - 1) * 6);
-      for (let j = 0; j < gy; j++) for (let i = 0; i < gx; i++) {
-        const k = j * gx + i, px = Math.min(M.w, Math.max(0, (i + .5) * M.w / gx)), py = (j + .5) * M.h / gy;
-        const x = i === 0 ? 0 : i === gx - 1 ? M.w : px, y = j === 0 ? 0 : j === gy - 1 ? M.h : py;
-        pos[k * 3] = posB[k * 3] = (x - M.w / 2) / 1000; pos[k * 3 + 1] = posB[k * 3 + 1] = -(y - M.h / 2) / 1000;
-        pos[k * 3 + 2] = dec(dF[k]); posB[k * 3 + 2] = dB ? dec(dB[k]) : -.6 * dec(dF[k]);
-        uv[k * 2] = x / M.w; uv[k * 2 + 1] = 1 - y / M.h;
-      }
-      let q = 0;
-      for (let j = 0; j < gy - 1; j++) for (let i = 0; i < gx - 1; i++) {
-        const a = j * gx + i, b = a + 1, c = a + gx, d = c + 1;
-        idx[q++] = a; idx[q++] = c; idx[q++] = b; idx[q++] = b; idx[q++] = c; idx[q++] = d;
-      }
-      // outward normals of both surfaces (local units) and the front's facing at rest, for the re-lighting
-      const sx = 2 * M.w / gx / 1000, sy = 2 * M.h / gy / 1000, aF = new Float32Array(n);
-      const normals = (P, sgn) => {
-        const out = new Float32Array(n * 3), Z = (i, j) => P[(clamp(j, 0, gy - 1) * gx + clamp(i, 0, gx - 1)) * 3 + 2];
-        for (let j = 0; j < gy; j++) for (let i = 0; i < gx; i++) {
-          const k = j * gx + i, nx = -sgn * (Z(i + 1, j) - Z(i - 1, j)) / sx, ny = sgn * (Z(i, j + 1) - Z(i, j - 1)) / sy, l = Math.hypot(nx, ny, 1);
-          out[k * 3] = nx / l; out[k * 3 + 1] = ny / l; out[k * 3 + 2] = sgn / l;
-        }
-        return out;
+    // ---------- shell dots: the render's own dots on the back and on the steep sides ----------
+    // Laid on the true surface at the density measured on the picture (M.rho dots per px^2 of surface): hexagonal rows,
+    // spaced along each row by surface length, so a steep side gets as many dots per area as a front-facing one.
+    // Brightness drawn from the picture's own dots; size from its dot radius (M.dotSigma). Each dot takes the per-pixel
+    // normal the surface shades with: a front dot shows only where the picture is put away (keepTex), a back dot
+    // wherever the back faces the viewer.
+    const SHR = { value: new THREE.Vector2(1, 1) };
+    const SHELL_VS = `attribute vec3 aN; attribute float aF, aB; uniform float uOp, uClip, uCutDir, uK, uPR, uSig, uHover, uR; uniform vec3 uCut; uniform vec2 uMouse, uRes;
+      varying float vA, vS, vP;
+      ${GLOW}
+      void main(){
+        vec3 vL = position, nv = normalize(normalMatrix * aN);
+        ${CUT}
+        gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.);
+        vec2 sp = (gl_Position.xy / gl_Position.w * .5 + .5) * uRes;
+        float hv = uHover * (1. - smoothstep(uR * .3, uR, distance(sp, uMouse)));
+        float w = aF < -.5 ? 0. : keepTex(nv.z, aF);
+        float st = uSig * uK * uPR, sd = max(st, .62);
+        vS = sd; vP = ceil(sd * 5.);
+        vA = aB * st * st / (sd * sd) * (1. - w) * smoothstep(.05, .25, nv.z) * uOp * keep * smoothstep(uClip - .008, uClip + .008, position.y) * (1. - hv);
+        gl_PointSize = vP;
+        if (vA < .004) gl_Position = vec4(2., 2., 2., 1.);
+      }`;
+    const SHELL_FS = `varying float vA, vS, vP;
+      void main(){ vec2 c = (gl_PointCoord - .5) * vP; gl_FragColor = vec4(vec3(vA * exp(-dot(c, c) / (2. * vS * vS))), 1.); }`;
+    const alphaOf = (M, map) => {
+      const cw = Math.ceil(M.w / 2), ch = Math.ceil(M.h / 2), cv = document.createElement('canvas'); cv.width = cw; cv.height = ch;
+      const cx = cv.getContext('2d', { willReadFrequently: true }); cx.drawImage(map.image, 0, 0, cw, ch);
+      const al = cx.getImageData(0, 0, cw, ch).data;
+      return Object.assign((x, y) => { const i = Math.floor(y / 2), j = Math.floor(x / 2); return i >= 0 && j >= 0 && i < ch && j < cw ? al[(i * cw + j) * 4 + 3] : 0; }, { cw, ch, al });
+    };
+    const shellDots = (M, alpha, S, U) => {
+      // a hexagonal lattice of rows across the picture; along each row the dots sit every p px of SURFACE length (the row
+      // is walked in 1 px steps over the shell), and where the surface also slopes up or down, extra dots fill between rows
+      const br = b64(M.bright), p = Math.sqrt(2 / (Math.sqrt(3) * M.rho)), rs = p * Math.sqrt(3) / 2;
+      let sd = 7; const rnd = () => { sd |= 0; sd = sd + 0x6D2B79F5 | 0; let t = Math.imul(sd ^ sd >>> 15, 1 | sd); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+      const out = [], nrm = [], fac = [], bri = [];
+      const zAt = (P, x, y) => { const L = S.locate(x, y); return L && P[L[0] * 3 + 2] * L[3] + P[L[1] * 3 + 2] * L[4] + P[L[2] * 3 + 2] * L[5]; };
+      const put = (P, N, back, x, y) => {
+        const L = S.locate(x, y); if (!L) return;                        // the whole shell, to its outline: a turned side has no bare band
+        const W3 = (A, o) => A[L[0] * 3 + o] * L[3] + A[L[1] * 3 + o] * L[4] + A[L[2] * 3 + o] * L[5];
+        const [nx, ny, nz] = (back ? S.atB : S.at)(x, y), f0 = nz;          // the same per-pixel normal the surface shades with
+        if (!back && f0 > .86) return;                                    // the picture holds here at any turn
+        out.push((x - M.w / 2) / 1000 + nx * .0009, -(y - M.h / 2) / 1000 + ny * .0009, W3(P, 2) / 1000 + nz * .0009); nrm.push(nx, ny, nz);
+        fac.push(back ? -1 : f0); bri.push(br[Math.floor(rnd() * br.length)] / 255);
       };
-      const nF = normals(pos, 1), nB = normals(posB, -1);
-      for (let k = 0; k < n; k++) aF[k] = nF[k * 3 + 2];
-      const geom = (P, N) => {
+      const lay = (P, N, back) => {
+        for (let r = 0, y = rs / 2; y < M.h; r++, y += rs) {
+          let next = (r % 2) * p / 2 + rnd() * p * .3, acc = 0, zp = null;
+          for (let x = 0; x < M.w; x++) {
+            const z = zAt(P, x, y);
+            if (z === null || z === undefined || z === false) { zp = null; continue; }
+            if (zp === null) { zp = z; continue; }
+            const dl = Math.hypot(1, z - zp); acc += dl; zp = z;
+            // every dot that falls on this 1 px step (a steep side holds many), each where its arc length lands
+            for (; acc >= next; next += p * (1 + (rnd() - .5) * .12)) {
+              const xd = x - (acc - next) / dl, jy = (rnd() - .5) * p * .1;
+              put(P, N, back, xd, y + jy);
+              const z0 = zAt(P, xd, y - 1.5), z1 = zAt(P, xd, y + 1.5);
+              if (typeof z0 !== 'number' || typeof z1 !== 'number') continue;
+              const extra = Math.min(12, Math.hypot(1, (z1 - z0) / 3) - 1);
+              for (let e = 1, ne = Math.floor(extra + rnd()); e <= ne; e++) put(P, N, back, xd + (e % 2 - .5) * p * .5, y + jy + e * rs / (ne + 1));
+            }
+          }
+        }
+      };
+      lay(S.PF, S.nF, false); lay(S.PB, S.nB, true);
+      const g = new THREE.BufferGeometry();
+      g.setAttribute('position', new THREE.Float32BufferAttribute(out, 3)); g.setAttribute('aN', new THREE.Float32BufferAttribute(nrm, 3));
+      g.setAttribute('aF', new THREE.Float32BufferAttribute(fac, 1)); g.setAttribute('aB', new THREE.Float32BufferAttribute(bri, 1));
+      const pts = new THREE.Points(g, new THREE.ShaderMaterial({ uniforms: U, vertexShader: SHELL_VS, fragmentShader: SHELL_FS,
+        transparent: true, depthWrite: false, depthTest: true, blending: THREE.AdditiveBlending }));
+      pts.renderOrder = 2;
+      return pts;
+    };
+    const buildModel = (M, map, edge) => {
+      const [gx, gy] = M.grid, n = gx * gy, u16 = t => new Uint16Array(b64(t).buffer), dec = v => M.zr[0] + v / 65535 * (M.zr[1] - M.zr[0]);
+      const dF = u16(M.depth), dB = M.depthB ? u16(M.depthB) : null, alpha = alphaOf(M, map);
+      const nodeX = i => i === 0 ? 0 : i === gx - 1 ? M.w : (i + .5) * M.w / gx, nodeY = j => j === 0 ? 0 : j === gy - 1 ? M.h : (j + .5) * M.h / gy;
+      const cellOf = (v, cnt, node, size) => { let i = Math.min(cnt - 2, Math.max(0, Math.floor(v * cnt / size - .5))); if (v < node(i) && i > 0) i--; if (v > node(i + 1) && i < cnt - 2) i++; return i; };
+      // The shell: a front and a back surface over the picture's grid, cut along the picture's outline (marching squares:
+      // each cell keeps only its part inside the outline), the two surfaces sharing their vertices ON the outline at the
+      // body's mid-depth. So the body is closed all round: turned, its side is a surface (with dots), never an opening into
+      // the back. Cells outside the outline are not drawn at all.
+      const AL = 10;                                                 // the outline: alpha 10/255, so the soft edge and the rim glow stay inside
+      const In = new Uint8Array(n); for (let k = 0; k < n; k++) In[k] = alpha(nodeX(k % gx), nodeY(k / gx | 0)) >= AL ? 1 : 0;
+      const zf = k => dec(dF[k]), zb = k => Math.min(dB ? dec(dB[k]) : -.6 * dec(dF[k]), zf(k));
+      const PF = [], PB = [], vtx = new Int32Array(n).fill(-1), cross = new Map(), rim = [];
+      const vNode = k => { if (vtx[k] < 0) { vtx[k] = PF.length / 3; const x = nodeX(k % gx), y = nodeY(k / gx | 0); PF.push(x, y, zf(k)); PB.push(x, y, zb(k)); } return vtx[k]; };
+      const vCross = (a, b) => {                                      // a inside, b outside: where the outline crosses the grid line
+        const key = Math.min(a, b) * n + Math.max(a, b);
+        if (cross.has(key)) return cross.get(key);
+        const ax = nodeX(a % gx), ay = nodeY(a / gx | 0), bx = nodeX(b % gx), by = nodeY(b / gx | 0), len = Math.hypot(bx - ax, by - ay);
+        let t = 1; for (let u = .04; u < 1.0001; u += .04) if (alpha(ax + (bx - ax) * u, ay + (by - ay) * u) < AL) { t = u; break; }
+        t = Math.min(1, t + 1.5 / len);                                // a hair outside, so no bulge of the outline is clipped
+        const v = PF.length / 3, x = ax + (bx - ax) * t, y = ay + (by - ay) * t, z = (zf(a) + zb(a)) / 2;
+        PF.push(x, y, z); PB.push(x, y, z); rim.push(v); cross.set(key, v); return v;
+      };
+      const tF = [], tB = [], cellT = new Array((gx - 1) * (gy - 1));
+      for (let j = 0; j < gy - 1; j++) for (let i = 0; i < gx - 1; i++) {
+        const c = [j * gx + i, j * gx + i + 1, (j + 1) * gx + i + 1, (j + 1) * gx + i];
+        if (!(In[c[0]] | In[c[1]] | In[c[2]] | In[c[3]])) continue;
+        const poly = [];
+        for (let m = 0; m < 4; m++) {
+          const a = c[m], b = c[(m + 1) % 4];
+          if (In[a]) poly.push(vNode(a));
+          if (In[a] !== In[b]) poly.push(In[a] ? vCross(a, b) : vCross(b, a));
+        }
+        const list = [];
+        for (let m = 1; m < poly.length - 1; m++) { list.push(tF.length); tF.push(poly[0], poly[m + 1], poly[m]); tB.push(poly[0], poly[m], poly[m + 1]); }
+        cellT[j * (gx - 1) + i] = list;
+      }
+      const nv = PF.length / 3, loc = P => { const o = new Float32Array(nv * 3); for (let v = 0; v < nv; v++) { o[v * 3] = (P[v * 3] - M.w / 2) / 1000; o[v * 3 + 1] = -(P[v * 3 + 1] - M.h / 2) / 1000; o[v * 3 + 2] = P[v * 3 + 2] / 1000; } return o; };
+      const pos = loc(PF), posB = loc(PB), uv = new Float32Array(nv * 2);
+      for (let v = 0; v < nv; v++) { uv[v * 2] = PF[v * 3] / M.w; uv[v * 2 + 1] = 1 - PF[v * 3 + 1] / M.h; }
+      // smooth outward normals from the faces; on the outline the front's and the back's average: the side faces sideways
+      const vnorm = (P, T) => {
+        const N = new Float32Array(nv * 3);
+        for (let t = 0; t < T.length; t += 3) {
+          const a = T[t] * 3, b = T[t + 1] * 3, c = T[t + 2] * 3;
+          const ux = P[b] - P[a], uy = P[b + 1] - P[a + 1], uz = P[b + 2] - P[a + 2], wx = P[c] - P[a], wy = P[c + 1] - P[a + 1], wz = P[c + 2] - P[a + 2];
+          const x = uy * wz - uz * wy, y = uz * wx - ux * wz, z = ux * wy - uy * wx;
+          for (const q of [a, b, c]) { N[q] += x; N[q + 1] += y; N[q + 2] += z; }
+        }
+        return N;
+      };
+      const unit = N => { for (let v = 0; v < nv; v++) { const l = Math.hypot(N[v * 3], N[v * 3 + 1], N[v * 3 + 2]) || 1; N[v * 3] /= l; N[v * 3 + 1] /= l; N[v * 3 + 2] /= l; } };
+      const nF = vnorm(pos, tF), nB = vnorm(posB, tB); unit(nF); unit(nB);
+      for (const v of rim) for (let o = 0; o < 3; o++) nF[v * 3 + o] = nB[v * 3 + o] = nF[v * 3 + o] + nB[v * 3 + o];
+      unit(nF); unit(nB);
+      const aF = new Float32Array(nv); for (let v = 0; v < nv; v++) aF[v] = nF[v * 3 + 2];
+      // where a picture point lies on the shell: its triangle (vertex ids) and barycentric weights, or null outside
+      const locate = (x, y) => {
+        const i = cellOf(x, gx, nodeX, M.w), j = cellOf(y, gy, nodeY, M.h), list = cellT[j * (gx - 1) + i];
+        if (!list) return null;
+        for (const t of list) {
+          const a = tF[t], b = tF[t + 1], c = tF[t + 2];
+          const x0 = PF[a * 3], y0 = PF[a * 3 + 1], x1 = PF[b * 3], y1 = PF[b * 3 + 1], x2 = PF[c * 3], y2 = PF[c * 3 + 1];
+          const d = (y1 - y2) * (x0 - x2) + (x2 - x1) * (y0 - y2); if (Math.abs(d) < 1e-9) continue;
+          const l0 = ((y1 - y2) * (x - x2) + (x2 - x1) * (y - y2)) / d, l1 = ((y2 - y0) * (x - x2) + (x0 - x2) * (y - y2)) / d, l2 = 1 - l0 - l1;
+          if (l0 >= -1e-4 && l1 >= -1e-4 && l2 >= -1e-4) return [a, b, c, l0, l1, l2];
+        }
+        return null;
+      };
+      // Per-pixel normals of the front (2 px texels), for the handover from the picture to the model and for the rim glow.
+      // Taken from the mesh, they showed its 8 px cells: a turned side ended the picture in teeth. Here the depth is the
+      // grid's, bilinear, and over the last px before the outline it rounds off to the body's mid-depth (a quarter circle as
+      // wide as the body is thick there), so the side turns smoothly until it faces sideways at the outline.
+      const [nm, nmB] = (() => {
+        const { cw, ch, al } = alpha, N = cw * ch, ins = new Uint8Array(N), d = new Float32Array(N), Z = new Float32Array(N);
+        for (let k = 0; k < N; k++) { ins[k] = al[k * 4 + 3] >= AL ? 1 : 0; d[k] = ins[k] ? 1e6 : 0; }
+        const D1 = 2, D2 = 2 * Math.SQRT2;                             // chamfer distance to the outline, in picture px
+        for (let v = 0; v < ch; v++) for (let u = 0; u < cw; u++) { const k = v * cw + u; if (!ins[k]) continue; let m = d[k];
+          if (u > 0) m = Math.min(m, d[k - 1] + D1);
+          if (v > 0) { m = Math.min(m, d[k - cw] + D1); if (u > 0) m = Math.min(m, d[k - cw - 1] + D2); if (u < cw - 1) m = Math.min(m, d[k - cw + 1] + D2); }
+          d[k] = m; }
+        for (let v = ch - 1; v >= 0; v--) for (let u = cw - 1; u >= 0; u--) { const k = v * cw + u; if (!ins[k]) continue; let m = d[k];
+          if (u < cw - 1) m = Math.min(m, d[k + 1] + D1);
+          if (v < ch - 1) { m = Math.min(m, d[k + cw] + D1); if (u < cw - 1) m = Math.min(m, d[k + cw + 1] + D2); if (u > 0) m = Math.min(m, d[k + cw - 1] + D2); }
+          d[k] = m; }
+        // bilinear depth of the grid at each texel: the cell and the weights per column and per row, the node depths decoded once
+        const ci = new Int32Array(cw), cx = new Float32Array(cw), cj = new Int32Array(ch), cy = new Float32Array(ch), NF = new Float32Array(n), NB = new Float32Array(n);
+        for (let u = 0; u < cw; u++) { const x = u * 2 + 1, i = cellOf(x, gx, nodeX, M.w); ci[u] = i; cx[u] = clamp((x - nodeX(i)) / (nodeX(i + 1) - nodeX(i)), 0, 1); }
+        for (let v = 0; v < ch; v++) { const y = v * 2 + 1, j = cellOf(y, gy, nodeY, M.h); cj[v] = j; cy[v] = clamp((y - nodeY(j)) / (nodeY(j + 1) - nodeY(j)), 0, 1); }
+        for (let k = 0; k < n; k++) { NF[k] = zf(k); NB[k] = zb(k); }
+        const bil = (u, v, A) => {
+          const k = cj[v] * gx + ci[u], tx = cx[u], ty = cy[v];
+          return (A[k] * (1 - tx) + A[k + 1] * tx) * (1 - ty) + (A[k + gx] * (1 - tx) + A[k + gx + 1] * tx) * ty;
+        };
+        const ZB = new Float32Array(N);
+        for (let v = 0; v < ch; v++) for (let u = 0; u < cw; u++) {
+          const k = v * cw + u, f = bil(u, v, NF), b = bil(u, v, NB), mid = (f + b) / 2;
+          if (!ins[k]) { Z[k] = ZB[k] = mid; continue; }
+          const t = Math.min(Math.max(d[k] - 1, 0) / clamp((f - b) / 2, 3, 40), 1), g = Math.sqrt(1 - (1 - t) * (1 - t));
+          Z[k] = mid + (f - mid) * g; ZB[k] = mid + (b - mid) * g;
+        }
+        return [build(Z, 1), build(ZB, -1)];
+        function build(Z, sg) {
+        let nx = new Float32Array(N), ny = new Float32Array(N), nz = new Float32Array(N);
+        for (let v = 0; v < ch; v++) for (let u = 0; u < cw; u++) {
+          const k = v * cw + u; if (!ins[k]) continue;
+          const zx = (Z[v * cw + Math.min(u + 1, cw - 1)] - Z[v * cw + Math.max(u - 1, 0)]) / 4, zy = (Z[Math.min(v + 1, ch - 1) * cw + u] - Z[Math.max(v - 1, 0) * cw + u]) / 4;
+          const l = Math.hypot(zx, zy, 1); nx[k] = -sg * zx / l; ny[k] = sg * zy / l; nz[k] = sg / l;
+        }
+        // two 3x3 averages inside the outline smooth the 2 px steps; then the normals spread a few texels outward, so the
+        // texture's filtering at the soft edge never pulls in an empty texel
+        for (let pass = 0; pass < 2; pass++) {
+          const ax = new Float32Array(N), ay = new Float32Array(N), az = new Float32Array(N);
+          for (let v = 0; v < ch; v++) for (let u = 0; u < cw; u++) {
+            const k = v * cw + u; if (!ins[k]) continue; let sx = 0, sy = 0, sz = 0;
+            const v0 = v > 0 ? v - 1 : 0, v1 = v < ch - 1 ? v + 1 : v, u0 = u > 0 ? u - 1 : 0, u1 = u < cw - 1 ? u + 1 : u;
+            for (let vv = v0; vv <= v1; vv++) for (let uu = u0, q = vv * cw + u0; uu <= u1; uu++, q++) if (ins[q]) { sx += nx[q]; sy += ny[q]; sz += nz[q]; }
+            const l = Math.hypot(sx, sy, sz) || 1; ax[k] = sx / l; ay[k] = sy / l; az[k] = sz / l;
+          }
+          nx = ax; ny = ay; nz = az;
+        }
+        const have = ins.slice();
+        for (let it = 0; it < 3; it++) {
+          const add = [];
+          for (let v = 0; v < ch; v++) for (let u = 0; u < cw; u++) {
+            const k = v * cw + u; if (have[k]) continue; let sx = 0, sy = 0, sz = 0, c = 0;
+            const take = q => { if (have[q]) { sx += nx[q]; sy += ny[q]; sz += nz[q]; c++; } };
+            if (u > 0) take(k - 1); if (u < cw - 1) take(k + 1); if (v > 0) take(k - cw); if (v < ch - 1) take(k + cw);
+            if (c) { const l = Math.hypot(sx, sy, sz) || 1; add.push(k, sx / l, sy / l, sz / l); }
+          }
+          for (let a = 0; a < add.length; a += 4) { const k = add[a]; nx[k] = add[a + 1]; ny[k] = add[a + 2]; nz[k] = add[a + 3]; have[k] = 1; }
+        }
+        const px = new Uint8Array(N * 4);                              // rows bottom-up: the texture's v runs up the picture
+        for (let v = 0; v < ch; v++) for (let u = 0; u < cw; u++) {
+          const k = v * cw + u, o = ((ch - 1 - v) * cw + u) * 4;
+          px[o] = (nx[k] * .5 + .5) * 255; px[o + 1] = (ny[k] * .5 + .5) * 255; px[o + 2] = (have[k] ? nz[k] : sg) * 127.5 + 127.5; px[o + 3] = 255;
+        }
+        const tex = new THREE.DataTexture(px, cw, ch, THREE.RGBAFormat);
+        tex.magFilter = tex.minFilter = THREE.LinearFilter; tex.generateMipmaps = false; tex.needsUpdate = true;
+        const at = (x, y) => { const k = clamp(Math.floor(y / 2), 0, ch - 1) * cw + clamp(Math.floor(x / 2), 0, cw - 1); return have[k] ? [nx[k], ny[k], nz[k]] : [0, 0, sg]; };
+        return { tex, at };
+        }
+      })();
+      const geom = (P, N, T) => {
         const g = new THREE.BufferGeometry();
         g.setAttribute('position', new THREE.BufferAttribute(P, 3)); g.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
-        g.setAttribute('aN', new THREE.BufferAttribute(N, 3)); g.setAttribute('aF', new THREE.BufferAttribute(aF, 1)); g.setIndex(new THREE.BufferAttribute(idx, 1));
+        g.setAttribute('aN', new THREE.BufferAttribute(N, 3)); g.setAttribute('aF', new THREE.BufferAttribute(aF, 1)); g.setIndex(new THREE.BufferAttribute(new Uint32Array(T), 1));
         return g;
       };
-      const geo = geom(pos, nF), geoB = geom(posB, nB);
+      const geo = geom(pos, nF, tF), geoB = geom(posB, nB, tB);
       const U = { map: { value: map }, uOp: { value: 0 }, uClip: { value: -9 }, uLift: { value: 0 }, uHover: { value: 0 }, uR: { value: 90 }, uMouse: { value: new THREE.Vector2(-1e4, -1e4) }, uScanY: { value: 9 }, uScanA: { value: 0 }, uEdge: { value: edge },
-        uCut: { value: new THREE.Vector3(1, -1, -1) }, uCutDir: { value: 1 }, uCutGlow: { value: 0 }, uBack: { value: 0 } };
-      const UB = Object.assign({}, U, { uBack: { value: 1 } });
+        uCut: { value: new THREE.Vector3(1, -1, -1) }, uCutDir: { value: 1 }, uCutGlow: { value: 0 }, uBack: { value: 0 },
+        uK: { value: 1 }, uPR: { value: PR }, uRes: SHR, uSig: { value: M.dotSigma || .7 }, uNrm: { value: nm.tex } };
+      const UB = Object.assign({}, U, { uBack: { value: 1 }, uNrm: { value: nmB.tex } });
       // the back surface is pushed back a hair in depth, so where the two meet at the silhouette the front always wins (no flicker)
       const off = back => back ? { polygonOffset: true, polygonOffsetFactor: 2, polygonOffsetUnits: 4 } : {};
       const color = back => new THREE.ShaderMaterial({ uniforms: back ? UB : U, vertexShader: VS, fragmentShader: FS_COLOR, transparent: true, depthWrite: false, side: THREE.DoubleSide, ...off(back),
         blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor, blendSrcAlpha: THREE.OneFactor, blendDstAlpha: THREE.OneMinusSrcAlphaFactor });
-      const depth = back => new THREE.ShaderMaterial({ uniforms: U, vertexShader: VS, fragmentShader: FS_DEPTH, colorWrite: false, side: THREE.DoubleSide, ...off(back) });
+      const depth = back => new THREE.ShaderMaterial({ uniforms: back ? UB : U, vertexShader: VS, fragmentShader: FS_DEPTH, colorWrite: false, side: THREE.DoubleSide, ...off(back) });
       const mD = new THREE.Mesh(geo, depth(false)), mBD = new THREE.Mesh(geoB, depth(true)), mC = new THREE.Mesh(geo, color(false)), mBC = new THREE.Mesh(geoB, color(true));
       mD.renderOrder = mBD.renderOrder = 0; mC.renderOrder = mBC.renderOrder = 1;
-      for (const o of [mD, mBD, mC, mBC]) o.frustumCulled = false;
-      const outer = new THREE.Group(), inner = new THREE.Group(); inner.add(mD, mBD, mC, mBC); outer.add(inner); scene.add(outer);
+      const sh = shellDots(M, alpha, { PF, PB, nF, nB, locate, at: nm.at, atB: nmB.at }, U);
+      for (const o of [mD, mBD, mC, mBC, sh]) o.frustumCulled = false;
+      const outer = new THREE.Group(), inner = new THREE.Group(); inner.add(mD, mBD, mC, mBC, sh); outer.add(inner); scene.add(outer);
       return { M, U, outer, inner, L: p => toL(M, p) };
     };
     const girl = buildModel(J.girl, texG, .001), hand = buildModel(J.hand, texH, .09);
@@ -1338,7 +1541,7 @@ import * as THREE from 'three';
     const resize = () => {
       W = stage.clientWidth; H = stage.clientHeight;
       renderer.setSize(W, H, false); camera.aspect = W / H; camera.updateProjectionMatrix();
-      PU.uRes.value.set(W * PR, H * PR); Lc = layout(W, H); measure();
+      PU.uRes.value.set(W * PR, H * PR); SHR.value.set(W * PR, H * PR); girl.U.uPR.value = hand.U.uPR.value = PR; Lc = layout(W, H); measure();
     };
     new ResizeObserver(resize).observe(stage); resize();
     addEventListener('load', measure);
@@ -1381,11 +1584,12 @@ import * as THREE from 'three';
       const hov = hoverT && !drag && !m;
       pm.x += ((hov ? mN.x : 0) - pm.x) * Math.min(1, dt * 2.5); pm.y += ((hov ? mN.y : 0) - pm.y) * Math.min(1, dt * 2.5);
       if (!drag) { user = clamp(user + vel, -.85, .85); vel *= Math.pow(.02, dt); if (now - lastDrag > 500) user += (0 - user) * Math.min(1, dt * 1.6); }
-      const idle = RM ? 0 : .16 * Math.sin(T * .33) * heroW;
+      const idle = RM ? 0 : .12 * Math.sin(T * .33) * heroW;
       const wI = 1 - .55 * smooth(.3, 1.4, s);
       place(girl, g, H, W, pm.x * 12 * wI, pm.y * 8 * wI, -pm.y * .05 * wI, (user + idle + pm.x * .1) * wI);
       place(hand, h, H, W, pm.x * 10, pm.y * 6, -pm.y * .05, user * .6 + pm.x * .1 + (RM ? 0 : .06 * Math.sin(T * .4)));
       PU.mG.value.copy(girl.inner.matrixWorld); PU.mH.value.copy(hand.inner.matrixWorld);
+      girl.U.uK.value = g.k; hand.U.uK.value = h.k;
 
       // the dashed frame: Figma hero frame, then Kristina's wrist frame; her arms and legs run out of it
       const fa = FR[i], fb = FR[j];

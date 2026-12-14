@@ -144,45 +144,92 @@ def body_depth(mask, body_json, bal, half=2):
         sub_f = zf[y0:y1 + 1, x0:x1 + 1]; sub_b = zb[y0:y1 + 1, x0:x1 + 1]
         np.maximum(sub_f, np.where(ins, z, -1e9), out=sub_f); np.minimum(sub_b, np.where(ins, z, 1e9), out=sub_b)
     cov = zf > -1e8
+    # the head: close the slit between the lips (and any other narrow pit of the front surface), so the face is one smooth
+    # surface with its nose, brows and chin; the slit read as a row of steps across the mouth
+    hy = int(330 / half)
+    zh = np.where(cov[:hy], zf[:hy], np.nan)
+    zh = np.where(np.isnan(zh), -1e9, zh)
+    k = 7
+    pad = np.pad(zh, k // 2, mode='edge')
+    dil = np.max(np.stack([pad[i:i + hy, j:j + w2] for i in range(k) for j in range(k)]), 0)
+    pad = np.pad(dil, k // 2, mode='edge')
+    clo = np.min(np.stack([pad[i:i + hy, j:j + w2] for i in range(k) for j in range(k)]), 0)
+    zf[:hy] = np.where(cov[:hy], np.maximum(zf[:hy], clo), zf[:hy])
     m2 = np.array(Image.fromarray(mask.astype(np.uint8) * 255).resize((w2, h2), Image.BILINEAR)) > 127
+    cx0 = 470.5 / half
+
+    def parts(m):
+        """Per row: the extent of the body without the arms (arms = the outer runs of a row with 3+ runs that hang
+        away from the centre), and the arm pixels."""
+        ext = np.full((m.shape[0], 2), np.nan); arm = np.zeros(m.shape, bool)
+        for r in range(m.shape[0]):
+            kr = [(a, b) for a, b in runs(m[r]) if b - a >= 2]
+            if not kr:
+                continue
+            if len(kr) >= 3:
+                for a, b in (kr[0], kr[-1]):
+                    if abs((a + b) / 2 - cx0) > 150 / half and b - a < 130 / half:
+                        arm[r, a:b] = True
+                kr = [(a, b) for a, b in kr if not arm[r, a]]
+            if kr:
+                ext[r] = kr[0][0], kr[-1][1]
+        return ext, arm
+
+    def smooth_rows(v, med=31, box=8):
+        """Running median (drops the few rows where one figure's armpit or crotch is not yet the other's), then a box blur."""
+        ok = ~np.isnan(v)
+        idx = np.arange(len(v))
+        v = np.interp(idx, idx[ok], v[ok])
+        h = med // 2
+        pad = np.pad(v, h, mode='edge')
+        v = np.array([np.median(pad[i:i + med]) for i in range(len(v))])
+        for _ in range(2):
+            c = np.cumsum(np.pad(v, (box + 1, box), mode='edge'))
+            v = (c[2 * box + 1:] - c[:-2 * box - 1]) / (2 * box + 1)
+        return v
+
+    # a smooth 2D warp from the girl to the body: per row a centre shift and a width scale, both varying slowly with height,
+    # so no row can jump (the row-by-row part matching of 12-13 left steps at the armpits, the crotch and the ankles)
+    ep, armP = parts(m2); eb, _ = parts(cov)
+    cp = smooth_rows(ep.mean(1)); cb = smooth_rows(eb.mean(1))
+    ratio = smooth_rows(np.clip((eb[:, 1] - eb[:, 0]) / np.maximum(ep[:, 1] - ep[:, 0], 1), .6, 1.6))
+    # the body's depth, carried a little past its own outline along each row (the warp may land just outside it)
+    zfF, zbF, cF = zf.copy(), zb.copy(), cov.copy()
+    for _ in range(24):
+        for sh in (1, -1):
+            nf = np.roll(zfF, sh, 1); nb = np.roll(zbF, sh, 1); nc = np.roll(cF, sh, 1)
+            take = ~cF & nc
+            zfF[take] = nf[take]; zbF[take] = nb[take]; cF |= take
     F = np.zeros((h2, w2)); Bk = np.zeros((h2, w2)); got = np.zeros((h2, w2), bool)
-    cols = np.arange(w2)
+    xs_ = np.arange(w2) + .5
     for r in range(h2):
-        kr = [(a, b) for a, b in runs(m2[r]) if b - a >= 2]
-        mr = [(a, b) for a, b in runs(cov[r]) if b - a >= 2]
-        if not kr or not mr:
+        sel = m2[r] & ~armP[r]
+        if not sel.any():
             continue
-        # the same body parts in the same order (arm, torso, arm / leg, leg): stretch part onto part;
-        # otherwise (an arm touches the body in one figure only) read the body straight down, nearest covered pixel
-        paired = len(kr) == len(mr) and all(abs((A + B_) - (a + b)) / 2 < .75 * ((B_ - A) + (b - a)) for (A, B_), (a, b) in zip(kr, mr))
-        cr = np.nonzero(cov[r])[0]
-        for n, (A, B_) in enumerate(kr):
-            xk = np.arange(A, B_)
-            if paired:
-                a, b = mr[n]
-                s_ = float(np.clip((B_ - A) / max(1, b - a), .75, 1.33))
-                xm = np.clip(np.round(a + (xk + .5 - A) / (B_ - A) * (b - a) - .5).astype(int), a, b - 1)
-            else:
-                s_ = 1.0
-                j = np.clip(np.searchsorted(cr, xk), 1, len(cr) - 1)
-                near = np.where(np.abs(cr[j - 1] - xk) <= np.abs(cr[j] - xk), cr[j - 1], cr[j])
-                xm = np.where(cov[r, xk], xk, near)
-                xm = np.where(np.abs(xm - xk) <= 14, xm, -1)
-            ok = xm >= 0
-            xs_ = np.where(ok, xm, 0)
-            f_, b_ = zf[r, xs_], zb[r, xs_]
-            mid = (f_ + b_) / 2
-            F[r, A:B_] = np.where(ok, mid + (f_ - mid) * s_, 0); Bk[r, A:B_] = np.where(ok, mid + (b_ - mid) * s_, 0)
-            got[r, A:B_] = ok
-    # arms and hands: a round cross-section from the silhouette, just behind the picture plane
+        xb = cb[r] + (xs_ - cp[r]) * ratio[r] - .5
+        x0 = np.clip(np.floor(xb).astype(int), 0, w2 - 2); fr = np.clip(xb - x0, 0, 1)
+        ok = cF[r, x0] & cF[r, x0 + 1] & sel
+        f_ = zfF[r, x0] * (1 - fr) + zfF[r, x0 + 1] * fr
+        b_ = zbF[r, x0] * (1 - fr) + zbF[r, x0 + 1] * fr
+        t = float(np.clip(1 / ratio[r], .8, 1.25))         # a wider girl is a little thicker too
+        mid = (f_ + b_) / 2
+        F[r] = np.where(ok, mid + (f_ - mid) * t, 0); Bk[r] = np.where(ok, mid + (b_ - mid) * t, 0)
+        got[r] = ok
+    # arms and hands: a round cross-section from the silhouette, just behind the picture plane. The arm goes up to the
+    # shoulder cap: above the armpit, whatever lies outside the torso's side line (taken just below the armpit) is arm,
+    # so the seam between the round arm and the body runs along the arm instead of across it
     b2 = np.array(Image.fromarray(bal.astype(np.float32)).resize((w2, h2), Image.BILINEAR))
-    arm = np.zeros((h2, w2), bool)
-    for r in range(330 // half, 1060 // half):
-        kr = [(a, b) for a, b in runs(m2[r]) if b - a >= 2]
-        if len(kr) >= 3:
-            for a, b in (kr[0], kr[-1]):
-                if abs((a + b) / 2 - 470.5 / half) > 175 / half:
-                    arm[r, a:b] = True
+    arm = armP.copy()
+    xs_i = np.arange(w2)
+    for side in (0, 1):
+        half_ = (xs_i < cx0) if side == 0 else (xs_i >= cx0)
+        rows = np.nonzero((armP & half_[None, :]).any(1))[0]
+        if not len(rows):
+            continue
+        ya = int(rows.min())
+        xe = float(np.nanmedian(ep[ya:ya + 8, side]))
+        out = (xs_i < xe) if side == 0 else (xs_i >= xe)
+        arm[:ya] |= m2[:ya] & out[None, :] & half_[None, :]
     # smooth the row-by-row stretch (normalized inside the covered part), then centre the torso on z = 0
     def vblur(a, r):                                     # vertical box blur, rows only
         c = np.cumsum(np.pad(a, ((r + 1, r), (0, 0)), mode='edge'), 0)
@@ -193,13 +240,30 @@ def body_depth(mask, body_json, bal, half=2):
     wgt = got.astype(np.float64)
     wgt[arm] = 0
     F = nblur(F, wgt, 2, 5); Bk = nblur(Bk, wgt, 2, 5)
+    # where no body pixel was near (the arms), carry the nearest body value along the row, so the blend into the
+    # round arm below starts from the body's own depth instead of from zero (that made a crease down the shoulder)
+    have = vblur(box_blur(wgt, 2), 5) > .05
+    for _ in range(40):
+        for sh in (1, -1):
+            nf, nb, nh = np.roll(F, sh, 1), np.roll(Bk, sh, 1), np.roll(have, sh, 1)
+            take = ~have & nh
+            F[take] = nf[take]; Bk[take] = nb[take]; have |= take
     got &= ~arm
     z0 = float(np.median(((F + Bk) / 2)[652 // half - 4:652 // half + 4, 470 // half - 10:470 // half + 10]))
     F -= z0; Bk -= z0
     # the arms (and anything the body missed) take the round depth; a soft seam where they meet the shoulders
+    # the arms hang in the body's own mid-plane: their round cross-section is centred on the torso's mid-depth at that height
+    mids = np.full(h2, np.nan)
+    for r in range(h2):
+        sel = got[r]
+        if sel.sum() > 6:
+            mids[r] = np.median(((F + Bk) / 2)[r, sel])
+    ok = ~np.isnan(mids); ii = np.arange(h2)
+    mids = np.interp(ii, ii[ok], mids[ok])
+    c = np.cumsum(np.pad(mids, (21, 20), mode='edge')); mids = (c[41:] - c[:-41]) / 41
     use = got.astype(np.float64)
-    use = vblur(box_blur(use, 2), 3)
-    F = use * F + (1 - use) * (b2 * .9 - 8); Bk = use * Bk + (1 - use) * (-b2 * .9 - 8)
+    use = vblur(box_blur(use, 5), 12)
+    F = use * F + (1 - use) * (mids[:, None] + b2 * .9); Bk = use * Bk + (1 - use) * (mids[:, None] - b2 * .9)
     Bk = np.minimum(Bk, F - 1)
     up = lambda a: np.array(Image.fromarray(a.astype(np.float32)).resize((W, H), Image.BILINEAR))
     return up(F), up(Bk), np.array(Image.fromarray((got * 255).astype(np.uint8)).resize((W, H), Image.BILINEAR)) > 127
@@ -235,13 +299,27 @@ def pack(name, rgba, mask, flat, th, grid_step=8, body=None):
     lo = float(min(zs.min(), zbs.min() if zbs is not None else 0)); hi = float(max(zs.max(), zbs.max() if zbs is not None else 0))
     q = lambda v, lo, hi: np.clip(np.round((v - lo) / (hi - lo) * 65535) - 32768, -32768, 32767).astype(np.int16)
     u16 = lambda a: np.round((a - lo) / (hi - lo) * 65535).clip(0, 65535).astype('<u2')
-    print(f'{name}: {W}x{H}, depth {lo:.0f}..{hi:.0f}px, {len(x)} dots, grid {gx}x{gy}', file=sys.stderr)
+    # the printed dots of the render, measured where the surface faces the viewer: dots per px^2 of the true surface
+    # (the render is a 3D point cloud, so the density is the same on any side) and the dot's Gaussian radius.
+    # The page uses both to lay the same dots on the back and on the sides when the model turns.
+    gyz, gxz = np.gradient(box_blur(z.astype(np.float64), 3))
+    sec = np.sqrt(1 + gxz ** 2 + gyz ** 2)
+    core = np.array(Image.fromarray((mask * 255).astype(np.uint8)).filter(ImageFilter.MinFilter(13))) > 127
+    face = core & (sec < 1 / .85)
+    xi, yi = np.clip(x.round().astype(int), 0, W - 1), np.clip(y.round().astype(int), 0, H - 1)
+    rho = float(face[yi, xi].sum() / sec[face].sum())
+    sel = face[yi, xi] & (b > np.median(b)) & (xi > 2) & (yi > 2) & (xi < W - 3) & (yi < H - 3)
+    c0 = L[yi[sel], xi[sel]]; c1 = (L[yi[sel], xi[sel] - 1] + L[yi[sel], xi[sel] + 1] + L[yi[sel] - 1, xi[sel]] + L[yi[sel] + 1, xi[sel]]) / 4
+    rr = float(np.clip(np.median(c1 / np.maximum(c0, 1)), .05, .9))
+    sig = float(np.sqrt(-1 / (2 * np.log(rr))))
+    print(f'{name}: {W}x{H}, depth {lo:.0f}..{hi:.0f}px, {len(x)} dots, grid {gx}x{gy}, {rho:.4f} dots/px2 of surface, dot sigma {sig:.2f}px', file=sys.stderr)
     out = {
         'w': W, 'h': H, 'grid': [gx, gy], 'zr': [round(lo, 2), round(hi, 2)],
         'depth': b64(u16(zs)),
         'count': int(len(x)),
         'dots': b64(np.stack([q(x, 0, W), q(y, 0, H), q(zd, lo, hi)], 1)),
         'bright': b64(np.round(b * 255).astype(np.uint8)),
+        'rho': round(rho, 5), 'dotSigma': round(sig, 3),
     }
     if zbs is not None:
         out['depthB'] = b64(u16(zbs))
@@ -297,7 +375,8 @@ def main():
     hmask = ~bg
     alpha = np.array(Image.fromarray((hmask * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.2)))
     hand_rgba = np.dstack([hand, alpha]).astype(np.uint8)
-    hz, _, Hd = pack('hand', hand_rgba, hmask, .8, 62)
+    hzF = depth_map(hmask, .8)
+    hz, _, Hd = pack('hand', hand_rgba, hmask, .8, 62, body=(hzF, -.6 * hzF))
 
     os.makedirs(os.path.join(D, 'a'), exist_ok=True)
     Image.fromarray(girl).save(os.path.join(D, 'a/girl-tex.webp'), quality=90, method=6)
@@ -345,12 +424,14 @@ def main():
         if best is None or r < best[1]:
             best = (c, r)
     wc, wr = best
-    # the fingers touch, so the mask cannot split them: the outer finger, read off the picture (edges at x 293 and 350)
-    fc, fr = np.array([322.0, 1100.0]), 28.5
+    # the fingers touch, so the mask cannot split them: the outer (index) finger, read off the picture's rim lines.
+    # Where a ring is worn (Vadim 2026-12-14): on the base phalanx, between the web (y ~970) and the middle joint
+    # (y ~1045); its rims there are at x 304 and 377. The 12-13 ring at y 1100 sat on the middle phalanx.
+    fc, fr = np.array([339.5, 1008.0]), 36.5
     Hd['rings'] = {
         'wrist': {'c': [round(float(wc[0]), 1), round(float(wc[1]), 1)], 'ang': round(hang, 3), 'r': round(float(wr), 1), 'z': round(float(hz[int(wc[1]), int(wc[0])]), 1)},
         # the fingers merge into one blob in the depth map, so the ring takes the deepest point across the finger
-        'finger': {'c': [round(float(fc[0]), 1), round(float(fc[1]), 1)], 'ang': -.09, 'r': round(float(fr), 1),
+        'finger': {'c': [round(float(fc[0]), 1), round(float(fc[1]), 1)], 'ang': -.16, 'r': round(float(fr), 1),
                    'z': round(float(hz[int(fc[1]), int(fc[0] - fr):int(fc[0] + fr) + 1].max()), 1)},
     }
     Hd['anchors'] = {'wrist': Hd['rings']['wrist']['c'] + [Hd['rings']['wrist']['z']], 'finger': Hd['rings']['finger']['c'] + [Hd['rings']['finger']['z']]}
