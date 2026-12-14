@@ -3,11 +3,15 @@
 
 WHY THIS EXISTS
 ---------------
-The site chat runs on the HubSpot Customer Agent «3DLOOK Assistant» since 2026-12-03, with email
-capture set to «After answering the first question». An email the visitor types in their FIRST
-message is not captured: no contact is created, but the agent still says «Thank you. Our team will
-get back to you…». The conversation stays in the inbox as «Unknown Visitor». Guidelines cannot fix
-this (tested 2026-12-03, round 8). Vadim chose a daily check instead of asking for email up front.
+The site chat runs on the HubSpot Customer Agent «3DLOOK Assistant» since 2026-12-03. A lead can
+end without a contact: the agent says «Thank you. Our team will get back to you…» but nothing is
+saved, and the conversation stays in the inbox as «Unknown Visitor». Vadim chose a daily check
+instead of asking for email up front.
+- 2026-12-03..14, email capture «After answering the first question»: an email typed in the
+  visitor's FIRST message was never captured (guidelines could not fix it, round 8).
+- Since 2026-12-14, email capture «Don't ask for their email» (the automatic ask blocked answers
+  until the visitor gave an email). The agent now collects the details itself when the visitor
+  shows intent, and in 1 of 4 test leads it said the closing line without saving (round 12.1).
 
 WHAT IT DOES
   run      AI-agent conversations from the last --hours (default 26). A conversation is a lost lead
@@ -17,6 +21,8 @@ WHAT IT DOES
            (state file). --dry-run prints instead of posting. --test-to CHANNEL posts there
            without mentions and without touching state.
   seed     mark every lost lead found now as already posted (used once, to skip test chats).
+           After a test round that deletes its test contacts, mark only the test threads (visitor
+           emails tca.3dlook.test+…) in the state file: `seed` would also swallow real lost leads.
 
 STATE (outside the repo; the repo is public): ~/.hermes/.chat-lost-leads-state.json
 Cron: daily 06:15 UTC. Silent when nothing is found.

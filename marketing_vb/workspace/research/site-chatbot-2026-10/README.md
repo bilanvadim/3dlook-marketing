@@ -1,7 +1,14 @@
 ---
 product: fitxpress | mobile_tailor
-status: paused (Vadim, 2026-10-14). Decisions pending, see the end of this file
+status: superseded. Since 2026-12-03 the chat is the HubSpot Customer Agent «3DLOOK Assistant»; this file is the 2026-10-14 audit, kept for history
 ---
+
+> **Status 2026-12-14.** The scripted bot "Jason" described below is switched off. Since 2026-12-03 the chat on every page,
+> Mobile Tailor and Wrist Measurement included, is the HubSpot Customer Agent «3DLOOK Assistant»: it answers from site
+> pages and collects the lead in the chat. Since 2026-12-14 it no longer asks for an email before answering; it asks for
+> name, work email, company and use case once the visitor wants a demo, a call or pricing for their volume. Chats where
+> a visitor typed an email but no contact was created are posted daily by `scripts/chat-lost-leads.py`. The setup rounds
+> (v2 to v12.1) stay local in `data/`.
 
 # Site chatbot on 3dlook.ai: audit and proposal (2026-10-14)
 
