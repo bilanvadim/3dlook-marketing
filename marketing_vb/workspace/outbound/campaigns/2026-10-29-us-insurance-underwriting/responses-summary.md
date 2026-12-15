@@ -1,14 +1,15 @@
-# Responses Summary — 2026-10-29-us-insurance-underwriting (as of 2026-12-07)
+# Responses Summary — 2026-10-29-us-insurance-underwriting (as of 2026-12-14)
 
 ## Counts
-- Total responses: 3
+- Total responses: 4
 - Interested: 0
 - Maybe-later: 0
 - Referrals: 0
-- Decline: 1 (33%)
+- Decline: 1 (25%)
 - Negative: 0
-- Questions: 2 (требуют личного ответа Вадима перед отправкой — accuracy claim, photo-capture flow)
+- Questions: 2 (50%, требуют личного ответа Вадима перед отправкой — accuracy claim, photo-capture flow)
 - OOO: 0
+- Other/unclear: 1 (25%, left the company, no successor named)
 
 ## Interested — for sales handoff
 
@@ -36,7 +37,7 @@ None in this batch.
 
 ## Negative responses — pattern check
 
-0 negative out of 3 (0%). Nothing to flag.
+0 negative out of 4 (0%). Nothing to flag.
 
 ## Decline — for the record
 
@@ -46,8 +47,19 @@ None in this batch.
 - Reading: she disclaims ownership of the alitheia rules-designer angle the opener was built on; she did not name a colleague who does own it, so there is no referral to add. Treated as `decline`, confidence `medium` because the reply is ambiguous between "wrong person, ask elsewhere" and "not interested" — no further contact recommended without new information.
 - Suggested reply draft: none (decline is on the empty-drafts list in the reply kit).
 
+## Other/unclear — left the company, no successor named
+
+### Karna Trautman — Chief Product Officer - Simplified Solutions — Prudential Financial
+- Replied to: Message 1
+- Their message: «Hi Nick, I am no longer at Simplified. Thanks for reaching out.»
+- Reading: per the reply kit's "left the company" rule (5 of 72 repliers in the pooled pattern), a departure reply with a named successor is a `referral`; without one it is `other/unclear`. Karna names no one, so there is no `referral_to` and no automatic Message 1 / Message 2 to queue for a successor.
+- Suggested reply draft: none (other/unclear is on the empty-drafts list in the reply kit).
+- Action: exclude Karna Trautman from further outreach at Prudential Financial / Simplified Solutions; nothing new goes into the outbound registry from this reply. If a successor at Simplified Solutions surfaces later (e.g. from a people-extractor refresh), that would start a fresh `referral` cycle, not an edit to this row.
+- Full thread: `messages/karnatrautman.md` + response in CSV
+
 ## Recommendations
 
 - David Peters and Russell Kolmin are both responses needing Vadim's personal sign-off before Hlib sends anything: confirm the accuracy figures/framing for David, and the capture-flow description for Russell, then each goes to Hlib via the morning sheet import same as any other `question` draft.
 - Jennifer Dalton needs no further action; she is excluded from future `alitheia`-angle outreach at Munich Re Life US per the decline category, but the registry entry (step 9, `outbound-registry.py reply`) should join on her `linkedin_url` since no new contact was named.
-- Sample size is 3: no messaging pattern conclusions should be drawn from this batch alone.
+- Karna Trautman needs no further action either; she left Simplified Solutions and named no successor, so step 9 should exclude her by `linkedin_url` and there is no new person to add this round.
+- Sample size is 4: no messaging pattern conclusions should be drawn from this batch alone.

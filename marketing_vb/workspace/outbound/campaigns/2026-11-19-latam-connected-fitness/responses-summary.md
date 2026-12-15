@@ -1,13 +1,13 @@
-# Responses Summary — 2026-11-19-latam-connected-fitness (as of 2026-11-30)
+# Responses Summary — 2026-11-19-latam-connected-fitness (as of 2026-12-14)
 
 ## Counts
-- Total responses: 1
+- Total responses: 2
 - Interested: 0
 - Maybe-later: 0
-- Referrals: 1 (100%)
+- Referrals: 1 (50%)
 - Decline: 0
 - Negative: 0
-- Questions: 0
+- Questions: 1 (50%) (требует личного ответа / решения по каналу)
 - OOO: 0
 
 ## Interested — for sales handoff
@@ -25,13 +25,26 @@ None this round.
 - Full thread: `messages/gigliola-aycardi-batista-b1a5b21b6.md` + response in CSV
 
 ## Questions — Vadim needs to reply personally
-None this round.
+
+### Cristián Deppe Alcalde — CEO, Cono Sur (CL/AR/PY/UY) — Smart Fit
+- Replied to: Message 1
+- Question: «Could you send me a short summary of your proposal at cdeppe@smartfit.com?»
+- This matches reply-kit answer A4 («send me something I can share with the team») — the draft below attaches the FitXpress 2-pager Drive link, not an email, because Closely cannot attach files or send email on its own.
+- **Flag before sending:** he asked for the summary at his email address, cdeppe@smartfit.com, not for a reply on LinkedIn. Decide whether Hlib replies on LinkedIn with the Drive link (per the kit's default) or someone emails him directly — the draft carries a `[CHECK: …]` line for this, delete it only once decided.
+- Suggested draft answer (Kateryna, edit to taste):
+> «Hi Cristián, thanks for the quick reply. Here is a two-page overview of FitXpress you can forward: https://drive.google.com/file/d/1klMAX33al59T7H0oiTSDPq6wJ3ODvWd5/view Happy to walk through specifics for Smart Fit's Cono Sur markets on a short call if useful. Kateryna»
+- Full thread: `messages/cristián-deppe-alcalde-9b934621.md` + response in CSV
 
 ## Negative responses — pattern check
-None this round (0 of 1).
+None this round (0 of 2).
 
 ## Recommendations
-- Before sending anything from this response: confirm the delivery channel for the referral
-  (LinkedIn profile vs. email) — this is new territory for the referral flow, which was built
-  around LinkedIn-to-LinkedIn handoffs.
-- Single data point, too small to say anything about messaging performance for this campaign yet.
+- Before sending anything from either response, resolve the delivery-channel question: both the
+  Bodytech referral and the Smart Fit question were asked to go to an email address rather than
+  continue on LinkedIn, and the reply kit's default channel is LinkedIn with a Drive link. Decide
+  once (email vs. LinkedIn reply) so Hlib is not guessing per-lead.
+- Two data points from one campaign, both the opener (Message 1) landing with a named, senior
+  decision-maker (a VP and a regional CEO) who want the information routed onward rather than a
+  call booked directly. Too small a sample to call this a pattern yet, but worth watching as more
+  replies come in: the opener may be generating interest at a level above where the actual
+  evaluation happens.
