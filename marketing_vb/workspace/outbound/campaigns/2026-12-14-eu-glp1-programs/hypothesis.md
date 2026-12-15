@@ -5,6 +5,7 @@ market: Continental Europe (EU, EEA, Switzerland; UK excluded)
 created: 2026-12-14
 status: approved
 approved: 2026-12-14
+amended: 2026-12-15
 use_case: fx-telehealth-weight-loss
 angle_source: https://3dlook.ai/fitxpress/for-glp-1-programs/
 cap_per_group: 50
@@ -23,7 +24,7 @@ learnings: 2026-10-30
 
 > **Read this first.**
 > 1. **One idea, taken from the page.** A GLP-1 program follows patients between clinic visits mostly by scale weight. Weight shows how much a patient lost, not how much of the loss was fat and how much lean mass. FitXpress adds a guided two-photo scan to the program's own app at intake and at each scheduled check-in: 80+ body measurements, fat and lean mass estimates beside weight, one timestamped record per scan for the care team, dated progress views for the patient. Clinic assessments stay wherever the protocol requires them.
-> 2. **Broad on purpose (Vadim 2026-12-14: as many companies as possible).** Six sub-segments, every organization type that runs or supports a GLP-1 or medical weight-loss program in Continental Europe: telehealth prescribers (A), pharmacies that prescribe through their own online doctors or run a weight-loss program with follow-up (B, narrowed by Vadim 2026-12-14), private obesity and metabolic clinics (C), digital obesity programs and GLP-1 companion apps (D), corporate-health, employer and insurer obesity programs (E), multi-site medical-aesthetic and longevity chains with a supervised GLP-1 program (F, medium fit). About 110 candidates in 20+ countries; expected 65-80 IN; step 2 proceeds at 40. Large multi-site health groups get at most 15 people each, program owners and group-level roles only (Vadim 2026-12-14).
+> 2. **Broad on purpose (Vadim 2026-12-14: as many companies as possible).** Six sub-segments, every organization type that runs or supports a GLP-1 or medical weight-loss program in Continental Europe: telehealth prescribers (A), pharmacies that prescribe through their own online doctors or run a weight-loss program with follow-up (B, narrowed by Vadim 2026-12-14), private obesity and metabolic clinics (C), digital obesity programs and GLP-1 companion apps (D), corporate-health, employer and insurer obesity programs (E), multi-site medical-aesthetic and longevity chains with a supervised GLP-1 program (F, medium fit). About 110 candidates in 20+ countries; expected 65-80 IN; step 2 proceeds at 40 (step 2 found 58 IN; 57 after Boots Ireland left on 2026-12-15). Large multi-site health groups work under the same 50 cap as everyone, and heads of their individual clinics, hospitals and regions are in as route-ins (Vadim 2026-12-15).
 > 3. **What is new against Olena's earlier campaigns.** 2026-07-21 pitched "verified BMI" and "objective" data to general telehealth; 2026-10-07 went to nutrition and coaching networks with no medication; 2026-10-19 to longevity memberships. This campaign is the first `olena` campaign on the GLP-1 page, the first to include prescribing pharmacies, clinic chains, corporate-health providers and GLP-1 companion apps, and the first with the page's pilot design. About 25 companies return with a new angle and their history shown; only people `olena` never messaged are invited.
 > 4. **Two hard lines in every message.** The scan never decides or supports a decision on prescribing, eligibility, dosing, reimbursement or continuation, and copy never cites a regulator, a payer, a test purchase or the press. Weight-loss medication appears only as "GLP-1" or "weight-loss medication": no drug, molecule or manufacturer name.
 > 5. **No European weight-management client can be named.** Proof is the page's anonymized lines and 3DLOOK-wide scale (Rules).
@@ -43,9 +44,19 @@ learnings: 2026-10-30
 
 1. **UK stays out,** including the EU business of UK-HQ sellers (Juniper, Voy, Numan, HeliosX, Second Nature, Simple Online Pharmacy, Medino and the rest of `katerina`'s registry). They stay with `katerina`.
 2. **The other proposed defaults stand:** the evidence floor in place of $2M+ revenue; re-opened companies with new people only; people who accepted in July and stayed silent are not re-invited; Yazen's direct competitors stay in, with Yazen never named or hinted at; sub-segment F stays in; English only; no currency figure in any message, "No integration fee" at most once, in Message 2; `900/700`; the page link in every Message 2; the page's lean-mass figure (about 25% of weight lost) stays out of every message.
-3. **Large health groups: at most 15 people per company, program owners and group-level roles only.** Terveystalo, Mehiläinen, Medicover, LUX MED, Aleris, Capio and similar multi-site groups. Branch, clinic and ward roles (Lead Physician, Head of Care, Clinical Director, General Manager, Country Manager) are out at these groups. The pipeline reads one cap per campaign (`cap_per_group: 50`) and has no per-company override, so the 15 is a validator rule (Target buyer persona) and a count the coordinator repeats before `promote` and `build-import`.
+3. **Large health groups:** replaced on 2026-12-15 (see Vadim's decisions 2026-12-15).
 4. **Sub-segment B narrowed:** only pharmacies that prescribe through their own or their group's online doctors, or that run a weight-loss program with follow-up. Retail and mail-order chains that fill prescriptions written elsewhere are out. Target lowered to about 10 candidates and 5 IN.
 5. **The 34,000-scan line is not used for Yazen's direct competitors in Yazen's markets.** Those companies get the 112,100 line only (Rules).
+
+## Vadim's decisions 2026-12-15 (validation checkpoint; replace item 3 of 2026-12-14)
+
+1. **`cap_per_group: 50` at every company, large health groups included** ("50 на групу"). It is the only cap, and the code enforces it at `promote` and `build-import`.
+2. **Heads of individual units at large groups are in** ("давай окремих керівників також візьмемо"): heads of single clinics, hospitals, health centers, regions and sites (CEO, VD, verksamhetschef, clinic or hospital director, regional head), heads of divisions or business areas that run related care, site-level clinical leads in weight-adjacent specialties, and country heads outside the group's home market. Lane: `referral` by default, where the ask is who owns the group's weight program or an introduction to them; `clinical` (the validator may tag it `retention`) where the person runs a weight-adjacent clinical unit. They do not own the group's program, and no message suggests they do (Rules: unit heads at large groups). Still out at large groups: heads of unrelated divisions and units (elderly care, labs, dental, psychiatry, eye clinics, divisions that run a single public-sector contract), M&A-only roles unless they are group business development, engineering beyond two per account, rank-and-file clinicians, store-level pharmacists.
+3. **The home market counts as group level.** Central roles of the group's home-country business (Capio Sweden, Aleris Sweden, Kry Sweden and the like) are group-level roles.
+4. **People located in the UK are out (FAIL), whatever the company.**
+5. **Boots Ireland is out of the campaign** (UK parent; a possible `katerina` account).
+6. **Clínica Universidad de Navarra, SaludOnNet and Medon stay in.**
+7. **More than 50 PASS at one group:** program owners and group-level roles first, then heads of weight-adjacent clinical units, then other unit heads by size of unit; the overflow is WEAK with the reason "cap 50".
 
 ## Vertical
 
@@ -81,9 +92,9 @@ Product decisions in the EU, EEA or Switzerland. Named leads below come from a d
 - Desk leads: De Gezichtskliniek (NL; online ordering for weight-loss injections), M1 Med Beauty (DE), Clínicas Dorsia (ES), others from the country queries. Longevity memberships from `2026-10-19-eu-everlab-similar` re-open only where they now run a GLP-1 program.
 - **Target: 12 candidates, about 7 IN** (in, Vadim 2026-12-14).
 
-**Large health groups (Vadim 2026-12-14).** Terveystalo, Mehiläinen, Medicover, LUX MED, Aleris, Capio and every similar group: a private healthcare, occupational-health or pharmacy group with five or more hospitals, clinics, health centers or pharmacies, where the weight program is one service among many. In this list that also means Pihlajalinna, Enel-Med, MedLife, Regina Maria, Falck, Avonova, Feelgood, Medbase, Swiss Medical Network, Hirslanden, Schön Klinik, Centro Medico Santagostino and CUF where they are IN, and any other company that meets the definition. Step 2 marks them `large_group=yes`; step 4 keeps at most 15 people per group, program owners and group-level roles only (Target buyer persona).
+**Large health groups (Vadim 2026-12-14).** Terveystalo, Mehiläinen, Medicover, LUX MED, Aleris, Capio and every similar group: a private healthcare, occupational-health or pharmacy group with five or more hospitals, clinics, health centers or pharmacies, where the weight program is one service among many. In this list that also means Pihlajalinna, Enel-Med, MedLife, Regina Maria, Falck, Avonova, Feelgood, Medbase, Swiss Medical Network, Hirslanden, Schön Klinik, Centro Medico Santagostino and CUF where they are IN, and any other company that meets the definition. Step 2 marks them `large_group=yes`. The 50 cap applies to them as to every company; step 4 takes program owners, group-level roles (the home-country business included) and heads of individual units, and ranks them above 50 (Target buyer persona, Vadim 2026-12-15).
 
-**Totals:** about 108 candidates (A 40, B 10, C 15, D 18, E 13, F 12), expected **65-80 IN** (about A 30, B 5, C 10, D 13, E 7, F 7) including about 20 re-opens. Step 2 proceeds at 40 verified IN.
+**Totals:** about 108 candidates (A 40, B 10, C 15, D 18, E 13, F 12), expected **65-80 IN** (about A 30, B 5, C 10, D 13, E 7, F 7) including about 20 re-opens. Step 2 proceeds at 40 verified IN. Step 2 (2026-12-14) found 90 candidates and 58 IN; Boots Ireland left on 2026-12-15, which leaves 57.
 
 ### Per-country targets (candidates)
 
@@ -170,7 +181,7 @@ Counts are people in `olena-registry.json` (2026-12-14), not confirmed sends. A 
 
 Not re-opened: **Oviva** (declined 2026-08-27; out until at least February 2027, Vadim 2026-10-07); **Mavie Work** (an interested reply on 2026-10-19 is an open warm thread for the reply kit, not a cold re-invite); nutrition networks with no medication (RNPC, Dietplus, Naturhouse, Metabolic Balance, Het 1 op 1 Dieet), unless step 2 finds a medical arm.
 
-Terveystalo, Mehiläinen and Capio return as large health groups: at most 15 new people each (Vadim 2026-12-14). Terveystalo took 39% of July's sends.
+Terveystalo, Mehiläinen and Capio return as large health groups under the 50 cap, unit heads included (Vadim 2026-12-15); only people `olena` never messaged. Terveystalo took 39% of July's sends, so the share of the largest group is reported (Success metrics).
 
 ## Feature screen (step 2 writes it into `notes` on every row)
 
@@ -184,7 +195,7 @@ Terveystalo, Mehiläinen and Capio return as large health groups: at most 15 new
 - `parent=` and `deal=` (role and date where there is one)
 - `history=` campaign and date for re-opens
 - `route=` for any row whose parent or HQ may belong to another profile
-- `large_group=yes|no`: yes for a private healthcare, occupational-health or pharmacy group with five or more hospitals, clinics, health centers or pharmacies where the weight program is one service among many (Terveystalo, Mehiläinen, Medicover, LUX MED, Aleris, Capio and similar); step 4 applies the 15-person cap and the group-level rule to these rows
+- `large_group=yes|no`: yes for a private healthcare, occupational-health or pharmacy group with five or more hospitals, clinics, health centers or pharmacies where the weight program is one service among many (Terveystalo, Mehiläinen, Medicover, LUX MED, Aleris, Capio and similar); step 4 applies the large-group rule (Target buyer persona) to these rows under the 50 cap
 - `yazen_market=yes|no`: yes when the company's weight program serves patients in Sweden, Norway, Denmark, the Netherlands, Spain or Germany; these companies never get the 34,000 line (Rules)
 - `b_basis=own-prescribing|group-prescribing|follow-up-program` on every B row, with the URL that shows it
 
@@ -213,16 +224,16 @@ A Continental European GLP-1 or medical weight-loss program adds a guided two-ph
 
 ## What earlier campaigns teach this one
 
-- **`2026-07-21-eu-telehealth-weightloss`**: 0 of 307 first messages carried a product specific; 39% of sends went to one account (Terveystalo); Oviva's Head of Privacy answered a compliance-led message with "Not interested". Here: the Message 1 gate holds, the cap is 50 per company with lanes ranked and 15 at large health groups (Vadim 2026-12-14), and no privacy or legal staff are contacted.
+- **`2026-07-21-eu-telehealth-weightloss`**: 0 of 307 first messages carried a product specific; 39% of sends went to one account (Terveystalo); Oviva's Head of Privacy answered a compliance-led message with "Not interested". Here: the Message 1 gate holds, the cap is 50 per company with lanes ranked, large groups included (Vadim 2026-12-15), the share of the largest group is reported, and no privacy or legal staff are contacted.
 - **`2026-10-07-eu-weight-loss-nutrition`**: the two interested replies came from center owners who already had an in-center body-composition device and a weekly review, and one asked in French. MSG-4 is central here; English only stands (Vadim 2026-12-14).
 - **`2026-11-19-eu-connected-fitness`**: Vadim's process for `olena` (Apollo first by titles, Hlib's Sales Navigator pull added; his checkpoints are the hypothesis and the messages), the 900/700 cap, "no integration fee" once in Message 2, and repeats at one company when they fit (Vadim 2026-11-20).
 - **Vadim, 2026-11-18:** Message 1 explains the pain, how FitXpress fixes it and what the buyer gets, never only "two photos".
 
 ## Target buyer persona
 
-**Who buys:** the owner of the GLP-1 program and the patient app it runs in. At small and mid-size providers (A, D, F) that is the founder, CEO or managing director, the CMO or medical director, and the head of product or digital. At pharmacies that prescribe or run a follow-up program (B) it is the head of the pharmacy's online-doctor or telemedicine service, the head of pharmacy or chief pharmacist at group level (the superintendent pharmacist in Ireland), and the head of digital or product for the weight-loss line. At clinic chains (C) it is the medical director or head of the obesity center and the director of clinical operations. At corporate-health groups and insurers (E) it is the head of the weight or obesity program, the group medical director and the group head of digital health. At large health groups only program owners and group-level roles buy (rule below).
+**Who buys:** the owner of the GLP-1 program and the patient app it runs in. At small and mid-size providers (A, D, F) that is the founder, CEO or managing director, the CMO or medical director, and the head of product or digital. At pharmacies that prescribe or run a follow-up program (B) it is the head of the pharmacy's online-doctor or telemedicine service, the head of pharmacy or chief pharmacist at group level (the superintendent pharmacist in Ireland), and the head of digital or product for the weight-loss line. At clinic chains (C) it is the medical director or head of the obesity center and the director of clinical operations. At corporate-health groups and insurers (E) it is the head of the weight or obesity program, the group medical director and the group head of digital health. At large health groups program owners and group-level roles buy; heads of individual units route (rule below).
 
-**Who routes (PPL-1, PPL-4):** every IN account gets at least one person below C-level where the export has one: the clinical operations lead, the lead dietitian or head of nutrition, the head of coaching or care team, the obesity physician who leads the program, the head of pharmacy operations. Practitioner and clinical-program titles gave most of the positive replies in the pooled data (PPL-4). At large health groups the route-in is the program owner or a group-level clinical lead, never a branch lead.
+**Who routes (PPL-1, PPL-4):** every IN account gets at least one person below C-level where the export has one: the clinical operations lead, the lead dietitian or head of nutrition, the head of coaching or care team, the obesity physician who leads the program, the head of pharmacy operations. Practitioner and clinical-program titles gave most of the positive replies in the pooled data (PPL-4). At large health groups heads of individual clinics, hospitals and regions are route-ins too (rule below).
 
 - **Why these titles, not others:** the decision is "a new step in our patients' check-ins", which the program owner and the clinical lead make together; prescribing-side review belongs to the pharmacist or prescribing lead. Partnerships and business development replied most often of any function (PPL-3) and carry the vendor and platform conversations in D and E.
 - **What they care about:** what the care team has at each remote check-in; patients staying in the program past the first months; time clinicians and pharmacists spend per review; a consistent, dated record of each check-in for the care team to review; patient-facing progress inside their own brand; no hardware to ship.
@@ -237,13 +248,18 @@ A Continental European GLP-1 or medical weight-loss program adds a guided two-ph
 - **CTO, Head of Engineering, Head of Mobile:** `technical-integration`, at most two per company, never the only person at an account (engineering 1/90, PPL-3).
 - **C-level at groups over about 500 staff (CEO, CFO, COO of a hospital group, pharmacy chain or corporate-health group):** `referral`, never P1 for title alone (PPL-1).
 - **Freelance or contracted prescribers on a telehealth platform** (profiles that name the platform as one of several engagements): `referral`, after the account's buyers, at most five per company.
-- **Large health groups: at most 15 people each, program owners and group-level roles only (Vadim 2026-12-14).** A large group is a private healthcare, occupational-health or pharmacy group with five or more hospitals, clinics, health centers or pharmacies, where the weight program is one service among many: Terveystalo, Mehiläinen, Medicover, LUX MED, Aleris, Capio and every similar group (step 2 marks them `large_group=yes` in `notes`). At these groups only two kinds of people PASS: (a) owners of the group's weight or obesity program, including the physician, dietitian or coach who leads it; (b) group-level roles: group CMO or medical director, group clinical operations, group product, digital, digital health or telemedicine, group partnerships or business development, group C-level as `referral`, and at most two engineering leads as `technical-integration`. Every role tied to one country business, region, hospital, clinic, ward, store or site FAILs, whatever the title says (Lead Physician, Head of Care, Clinical Director, Medical Director, General Manager, Country Manager, Chief Pharmacist and store pharmacists included), unless the profile shows the person owns the group's weight program. Rank the PASS people: (a) first, then group clinical roles, then product and digital, then partnerships, then `technical-integration`, then `referral`. The first 15 stay PASS; the rest become WEAK with the reason "large-group cap 15 (Vadim 2026-12-14)". Every row of one group carries the same company name. `scripts/outbound_pack.py` enforces only `cap_per_group: 50` (one number per campaign, no per-company override), so this rule is the only thing that holds the 15: the coordinator recounts each large group before `promote` and `build-import`, and promoting a WEAK person at a large group means demoting a PASS one.
+- **Large health groups (Vadim 2026-12-14, amended 2026-12-15).** A large group is a private healthcare, occupational-health or pharmacy group with five or more hospitals, clinics, health centers or pharmacies, where the weight program is one service among many: Terveystalo, Mehiläinen, Medicover, LUX MED, Aleris, Capio and every similar group (step 2 marks them `large_group=yes` in `notes`). `cap_per_group: 50` applies to them as to every company. Every row of one group carries the same company name.
+  - **PASS (a), program owners:** owners of the group's weight or obesity program, including the physician, dietitian or coach who leads it.
+  - **PASS (b), group-level roles:** group CMO or medical director, group clinical operations, group product, digital, digital health or telemedicine, group partnerships or business development, group C-level as `referral`, at most two engineering leads per account as `technical-integration`. Central roles of the group's home-country business count as group level: Capio, Aleris and Kry in Sweden; Mehiläinen and Terveystalo in Finland; LUX MED in Poland; CUF in Portugal; Sanitas and Quirónsalud in Spain. Where the home market is unclear (Medicover), group central functions are group level and country businesses are units.
+  - **PASS (c), heads of individual units:** heads of single clinics, hospitals, health centers, regions and sites (CEO, VD, verksamhetschef, clinic or hospital director, regional head); heads of divisions or business areas that run related care (primary care, occupational health, digital care, specialist outpatient care); site-level clinical leads in weight-adjacent specialties (obesity, bariatric surgery, metabolic medicine, diabetes, endocrinology, nutrition and dietetics, lifestyle medicine); country heads outside the home market. Lane `referral` by default; `clinical` (the validator may tag it `retention`) when the person runs a weight-adjacent clinical unit.
+  - **FAIL at a large group:** heads of unrelated divisions and units (elderly care, labs, dental, psychiatry, eye clinics, divisions that run a single public-sector contract such as a contracted emergency hospital); M&A-only roles unless they are group business development; engineering beyond two per account; rank-and-file clinicians; store-level pharmacists; anyone located in the UK.
+  - **Above 50 PASS at one group:** rank (a) and (b) first, then heads of weight-adjacent clinical units, then other unit heads by size of unit (hospital or region before a single clinic or center). The overflow becomes WEAK with the reason "cap 50".
 - **Head of Compliance & Risk and other compliance titles** (`icp-detail.md` §2 lists Head of Compliance & Risk as a pharmacy buyer): not pulled by title. §2 leads with compliance and defensibility; this campaign's No decision support rule removes that lead, and a compliance-led message in 2026-07-21 drew "Not interested" from a privacy head. A compliance or risk lead the export brings at an A or B account is `referral` PASS, routed to the head of pharmacy or prescribing review. Clinical governance leads stay in the titles block as the nearest buyer.
-- **Not the buyer:** marketing, brand, content, social and PR; CRM, retention, lifecycle and growth marketing (PPL-3 0/44, HYP-6); performance marketing and user acquisition; sales reps and account executives below head level; customer service; non-clinical operations and facilities (PPL-3 0/55); finance below the CFO; HR; legal, privacy and data-protection counsel (2026-07-21 lesson); engineers below lead; pharmacists, nurses and doctors in branches, stores or wards with no program role (at large health groups every branch-level role, rule above); investors and board members.
+- **Not the buyer:** marketing, brand, content, social and PR; CRM, retention, lifecycle and growth marketing (PPL-3 0/44, HYP-6); performance marketing and user acquisition; sales reps and account executives below head level; customer service; non-clinical operations and facilities (PPL-3 0/55); finance below the CFO; HR; legal, privacy and data-protection counsel (2026-07-21 lesson); engineers below lead; pharmacists, nurses and doctors in branches, stores or wards with no program role (at large health groups: rank-and-file clinicians and store pharmacists; heads of individual units are in, rule above); investors and board members.
 
 ### Target buyer persona: Sales Navigator pull for step 3
 
-**Pull by title filter inside the approved company list, never by company alone.** Geography: people located in the EU, EEA or Switzerland; a UK-located person at an IN company stays on `olena` (one company, one profile). Order (as in 2026-11-19): Apollo first by these titles on every IN account; Hlib's Sales Navigator title pull is added when it arrives. Only people `olena` has never messaged.
+**Pull by title filter inside the approved company list, never by company alone.** Geography: people located in the EU, EEA or Switzerland; people located in the UK FAIL, whatever the company (Vadim 2026-12-15). Order (as in 2026-11-19): Apollo first by these titles on every IN account; Hlib's Sales Navigator title pull is added when it arrives. Only people `olena` has never messaged.
 
 ```titles
 Chief Executive Officer
@@ -270,6 +286,8 @@ Head of Clinical Operations
 Director of Clinical Operations
 Head of Medical Operations
 Head of Clinical Services
+Verksamhetschef
+Klinikchef
 Head of Care
 Head of Patient Care
 Lead Physician
@@ -303,7 +321,7 @@ Chief Technology Officer
 Head of Engineering
 ```
 
-**`cap_per_group: 50`** (default for every campaign; only Vadim changes it; the only cap the code reads). **Large health groups: 15** (Vadim 2026-12-14), held by the large-group rule above because the pipeline has no per-company cap. A title filter cannot see branch level: at large groups the pull returns branch and clinic leads, and step 4 fails them under that rule. Other long accounts (DocMorris, Redcare) stay under 50: past 50 the validator ranks by lane (program owners, clinical leads and pharmacy leads first) and Vadim decides. Continental pharmacy license titles (Apothekenleiter, beherend apotheker, läkemedelsansvarig, apotekschef) are store-level and are not pulled; Superintendent Pharmacist is the Irish company-level role. Localized medical-director titles cover DE, FR, ES, IT, NO, NL, PL, SE and FI; elsewhere the English titles are used.
+**`cap_per_group: 50`** (default for every campaign; only Vadim changes it; the only cap the code reads), large health groups included (Vadim 2026-12-15). At large groups the title filter also returns heads of single clinics, hospitals and regions: step 4 keeps them as unit heads under the large-group rule above and fails unrelated divisions and rank-and-file staff. Above 50 at a large group the validator ranks as that rule says; at other long accounts (DocMorris, Redcare) it ranks by lane (program owners, clinical leads and pharmacy leads first). The overflow is WEAK with the reason "cap 50" and Vadim decides. Continental pharmacy license titles (Apothekenleiter, beherend apotheker, läkemedelsansvarig, apotekschef) are store-level and are not pulled; Superintendent Pharmacist is the Irish company-level role. Localized medical-director titles cover DE, FR, ES, IT, NO, NL, PL, SE and FI; elsewhere the English titles are used.
 
 ## Message angle: lanes and account facts
 
@@ -312,14 +330,44 @@ Every person gets exactly one lane. Lane notes are instructions to the writer; n
 **The angle, for every lane (a target; each writer finds new words for each person):** how this company follows patients between clinic visits today (scale weight entered by the patient, a scale photo, a clinic device at some visits) and what a guided phone scan adds at each remote check-in inside the company's own app or web flow: what comes back, who reviews it and what the patient sees. Facts about the company come only from Account facts.
 
 **Lanes:**
-- **`program`** Target: the remote check-in the program already runs and the place a guided scan would take in it (intake baseline, scheduled check-ins, the progress view in the app). Founders, CEOs and managing directors of small and mid-size providers, product and digital heads, country managers outside large health groups, heads of patient experience. Question targets: what the care team has at a remote check-in besides weight; where a scan would sit between intake and the scheduled check-ins; the progress views the app shows patients today; how the program would judge a new check-in step. Message 2 value: the pilot design in its parts (Rules), continued program participation counted against the comparable cohort and never promised.
-- **`clinical`** Target: what clinicians, dietitians and coaches review at a remote check-in, and fat and lean mass estimates beside weight between clinic visits, with the team deciding whether further assessment is needed. CMOs, medical and clinical directors, clinical operations, obesity physicians who lead a program, lead dietitians, heads of nutrition, coaching and care. Question targets: how lean mass change is followed between clinic visits; what a dietitian or coach has in front of them at a remote check-in; when the protocol sends a patient for an in-clinic assessment; how body measurements enter coaching conversations. Message 2 value: one dated record per check-in that clinicians, dietitians and coaches review, and the medical-device line (Rules).
+- **`program`** Target: the remote check-in the program already runs and the place a guided scan would take in it (intake baseline, scheduled check-ins, the progress view in the app). Founders, CEOs and managing directors of small and mid-size providers, product and digital heads, country managers (at large groups only the home market's; other country heads are unit heads in `referral`), heads of patient experience. Question targets: what the care team has at a remote check-in besides weight; where a scan would sit between intake and the scheduled check-ins; the progress views the app shows patients today; how the program would judge a new check-in step. Message 2 value: the pilot design in its parts (Rules), continued program participation counted against the comparable cohort and never promised.
+- **`clinical`** Target: what clinicians, dietitians and coaches review at a remote check-in, and fat and lean mass estimates beside weight between clinic visits, with the team deciding whether further assessment is needed. CMOs, medical and clinical directors, clinical operations, obesity physicians who lead a program, lead dietitians, heads of nutrition, coaching and care, and at large groups heads of weight-adjacent clinical units (Rules: unit heads at large groups). Question targets: how lean mass change is followed between clinic visits; what a dietitian or coach has in front of them at a remote check-in; when the protocol sends a patient for an in-clinic assessment; how body measurements enter coaching conversations. Message 2 value: one dated record per check-in that clinicians, dietitians and coaches review, and the medical-device line (Rules).
 - **`pharmacy`** Target (B, and prescribing leads at A): the follow-up review the pharmacy's own prescribers or pharmacists run at a scheduled follow-up or a repeat prescription, and what they have there: standardized front and side photos taken with pose and framing guidance, 80+ body measurements and fat and lean mass estimates beside weight, and a Smart Scales weight estimate the team compares with the entered weight against thresholds the pharmacy or program sets; the prescriber decides. Heads of the pharmacy's online-doctor or telemedicine service, heads of pharmacy and chief pharmacists at group level, superintendent pharmacists (Ireland), clinical governance leads, prescribing leads at A. Question targets: what a reviewer has at a scheduled follow-up besides the entered weight; how consistent the photo sets are from one follow-up to the next; how review thresholds are set and who sets them; what the team sees between in-pharmacy weight checks. Message 2 value: the two integration options (the capture SDK alone, the pharmacy keeping the photos, or the full FitXpress record; `fx-online-pharmacy-bmi.md`, Vadim 2026-12-03) and the medical-device line.
 - **`partnership`** Target (D and E vendors, platforms and pharmacy groups that serve many prescribers, clinics or employers): one integration their client programs could switch on under their own brand. Question targets: how client programs request new check-in features; what employers or partner clinics ask for beyond weight; how add-on features are packaged for partners. Message 2 value: web and mobile SDKs and the API, one record per scan back to the platform under each client's brand, the pilot design for one client cohort, the GDPR sentence.
 - **`technical-integration`** Target: integration and vendor review, technical tone. Question targets: how a new SDK step enters the intake flow; how a structured record reaches the patient record; how a new data processor is reviewed. Message 2 value: SDK with API as the recommended setup (pose and framing validation runs in the SDK's capture layer), the GDPR sentence, photo handling and random identifiers in `compliance.md` forms; documents through legal@3dlook.me.
-- **`referral`** Target: what the scan is and why it matters for this company's program, then one question about the person's own work. Question targets: the person's own work where it touches remote follow-up, built from their title. Message 2 value: a line that continues their question, the call offer with the calendar link, and an easy out pointing to one of five targets: the owner of the weight-loss program; the clinical lead for remote follow-up; the head of pharmacy or prescribing review; whoever reviews new patient-app vendors; the partnerships owner. Pick the target that fits the person; the same target may repeat at one company (Vadim 2026-11-20).
+- **`referral`** Target: what the scan is and why it matters for this company's program, then one question about the person's own work. Unit heads at large groups follow the Rules' unit-head rule and their group's topic bank. Question targets: the person's own work where it touches remote follow-up, built from their title. Message 2 value: a line that continues their question, the call offer with the calendar link, and an easy out pointing to one of five targets: the owner of the weight-loss program; the clinical lead for remote follow-up; the head of pharmacy or prescribing review; whoever reviews new patient-app vendors; the partnerships owner. Pick the target that fits the person; the same target may repeat at one company (Vadim 2026-11-20).
 
 **Question discipline at one company.** Each person's question is built from their own title and fits that person. Pains, questions, value points, easy-out targets and wording may repeat at one company when they fit each person (Vadim 2026-11-20).
+
+**Angle tags from step 4.** The validator tags people with its default angles. Read them as lanes: `product` is `program`; `retention` is `clinical` (`pharmacy` for pharmacists and prescribing-review roles in B); `referral` and `technical-integration` as named; partnerships and business development titles take `partnership` whatever their tag. `retention` is only a tag here: the word and a retention angle stay out of every message (HYP-6, banned terms).
+
+### Unit-head topics at large groups (writer notes)
+
+Heads of individual units at large groups do not own the group's weight program. Each gets one question about their own unit, built from a topic below and their own title and unit, and in Message 2 an easy out toward whoever owns the group's weight program or digital care. The topics are targets, never sentences to copy; each names a point where a guided phone scan plugs into the unit's work. A unit's name, town or specialty comes only from the person's profile line and Account facts; no message states what a unit offers unless one of them says so.
+
+**Quota.** A topic may repeat for at most about a fifth of a group's unit heads. Sentences may repeat between colleagues when they fit (Vadim 2026-11-20); the whole skeleton may not: no two unit heads at one group get the same opener, question form and closer in the same order.
+
+**Capio** (the largest pool; home market Sweden; Capio Sweden's central roles are group level). Unit types in the export: primary care health centers, specialist clinics, regions, hospitals, the national primary-care division.
+- Health-center heads: how the center follows a patient with obesity between doctor and nurse visits, and what the nurse has besides weight at a follow-up.
+- Health-center heads: patients who started weight-loss medication with another provider and come to the center for other care, and what the center sees of their progress.
+- Health-center heads: lifestyle counseling at the center (nurses, dietitians, physiotherapists), and how change in waist and body shape is followed between sessions.
+- Region heads: whether follow-up of patients with obesity runs the same way across the region's centers, and how a new remote step would be tried at a few centers first.
+- Hospital and specialist-clinic heads in weight-adjacent care (diabetes, endocrinology, obesity surgery): what the clinic has between visits for a patient whose care depends on weight and body composition change.
+- Division heads (primary care, digital care): how a remote follow-up step would move from a few units to the whole division.
+- Never: the 34,000 line (Yazen market); a Capio service the person's profile or Account facts do not name; public funding, the region's rules, prescribing or eligibility.
+
+**Aleris** (home market Sweden; country heads in Norway and Denmark are unit heads). Unit types in the export: specialist clinics, business areas, rehabilitation clinics.
+- Specialist-clinic heads in weight-adjacent care: what the clinic has between visits besides weight.
+- Rehabilitation-clinic heads, where weight or body measurements are part of the program: how a patient's progress is followed between sessions.
+- Business-area heads: how a new remote follow-up step would be tried in one clinic before the whole business area.
+- Country heads in Norway and Denmark: how the country business chooses and tries a new remote follow-up step.
+- Never: the 34,000 line (Yazen market); psychiatry, senior care or labs; an Aleris service the person's profile or Account facts do not name.
+
+**Mehiläinen and Terveystalo** (home market Finland). Unit chief physicians and unit medical directors: how their unit follows patients in obesity care between visits. Occupational-health unit heads: what an employer weight program at their unit has besides weight at a follow-up.
+
+**Kry** (home market Sweden). Health-center and business-area heads: how a digital-first provider's own health centers follow a patient between video and in-person visits. Never: the 34,000 line (Yazen market).
+
+**CUF, Sanitas, Quirónsalud, LUX MED, Medicover, MedLife, EUC Klinika, Clínicas Dorsia and every other large group.** Hospital and clinic heads and site clinical leads: the unit's follow-up between visits for patients in obesity, metabolic or nutrition care. Country heads outside the home market: how the country business picks a new remote follow-up step. The Yazen-market rule applies wherever Account facts mark it; Clínicas Dorsia keeps the body-promise bans.
 
 ### Account facts
 
@@ -353,7 +401,8 @@ English only, every country (standing decision for `olena`, 2026-09-14). US spel
 - **Out of cold copy:** anti-fraud live human validation (iOS and Android SDK only; its public name carries a word this campaign bans; replies only), real-time voice guidance (native apps in testing, `roadmap.md`), clothing detection, any 2027 feature.
 - **Proof without names.** No 3DLOOK client is named, and nothing implies that any company on this list, or any competitor of theirs, uses FitXpress. The 34,000 line never carries a country, a region or "European".
 - **The 34,000 line and Yazen's markets (Vadim 2026-12-14).** No message to a company whose weight program serves patients in Sweden, Norway, Denmark, the Netherlands, Spain or Germany carries the 34,000 line, in any lane or sub-segment. Those companies get "112,100 scans in 2025 across all 3DLOOK customers" as their scale proof. Step 2 marks them `yazen_market=yes`, and their Account facts bullets carry "Never: the 34,000 line".
-- **Several people at one company.** Name the company in every Message 1. Never mention colleagues, other teams, a sister brand or a conversation that did not happen. Pains, questions, value points, easy outs and whole sentences may repeat between colleagues when they fit each person (Vadim 2026-11-20). Identical Message 2 sentences at two different companies stay a hard gate check.
+- **Several people at one company.** Name the company in every Message 1. Never mention colleagues, other teams, a sister brand or a conversation that did not happen. Pains, questions, value points, easy outs and whole sentences may repeat between colleagues when they fit each person (Vadim 2026-11-20); at large groups the topic bank's quota applies to unit heads (Message angle). Identical Message 2 sentences at two different companies stay a hard gate check.
+- **Unit heads at large groups (Vadim 2026-12-15).** They run one clinic, hospital, health center, region or site, or a country business outside the group's home market, and do not own the group's weight program. Message 1: the company named; one line on what a guided phone scan adds to remote follow-up in a weight program like the group's; one question about the person's own unit from the group's topic bank, never a bare question about who owns something. Message 2: a value line that continues that question and an easy out toward whoever owns the group's weight program or digital care, worded fresh for each person, then the compliance line, the page link and the call offer as the Message 2 rule orders them. Never suggest the person can buy, approve or roll out anything for the group; never suggest the group runs or plans a weight program at their unit, or that anyone at the group knows about the message; never describe their unit beyond their own profile line and Account facts. Heads of weight-adjacent clinical units in `clinical` keep this framing with that lane's question targets.
 - **Never name one prospect in another prospect's copy.** A company's own brand and app may be named in its own copy.
 - **Only new people.** Nobody `olena` has messaged before is in this campaign. At re-opened companies, copy never refers to earlier messages to the company or its people.
 - **Owners, deals and figures.** Never mention funding, investors, owners, parents, acquisitions, mergers, revenue, patient numbers, clinic counts or ratings, for any company.
@@ -373,11 +422,13 @@ English only, every country (standing decision for `olena`, 2026-09-14). US spel
 - **Warm threads:** Mavie Work (interested reply 2026-10-19) goes to the reply kit, never a cold re-invite. People who declined or said maybe-later to `olena` stay out as people.
 - **Pharma manufacturers and their affiliates:** out; they belong to a partner or clinical-trial conversation. **CROs and trial sites:** `fx-clinical-trials`.
 - **Pharmacies that only dispense** (Vadim 2026-12-14): retail and mail-order chains that fill GLP-1 prescriptions written elsewhere, with no own or group prescribing and no follow-up program (Apotea, Meds, Dr. Max, Gemini, DOZ and similar), unless step 2 finds either.
-- **Branch, clinic, ward and store roles at large health groups:** FAIL under the large-group rule (Target buyer persona).
+- **At large health groups:** heads of unrelated divisions and units, M&A-only roles outside group business development, rank-and-file clinicians and store-level pharmacists FAIL; heads of individual units are in (Target buyer persona, Vadim 2026-12-15).
+- **Boots Ireland** (UK parent; a possible `katerina` account): out of this campaign (Vadim 2026-12-15).
+- **People located in the UK:** FAIL, whatever the company (Vadim 2026-12-15).
 - **Compounding pharmacies, grey-market and "research peptide" sellers, and any site without an imprint, a named prescriber or a licensed pharmacy.**
-- **Doctor marketplaces and booking platforms with no program of their own** (Doctolib, Docplanner and its brands such as Doctoralia, Jameda, ZnanyLekarz). Oladoctor is IN only if step 2 shows its own program with follow-up.
+- **Doctor marketplaces and booking platforms with no program of their own** (Doctolib, Docplanner and its brands such as Doctoralia, Jameda, ZnanyLekarz). Oladoctor is IN only if step 2 shows its own program with follow-up. SaludOnNet and Medon stay in (Vadim 2026-12-15).
 - **Single-doctor practices, single-site clinics with no digital channel, franchise unit owners.**
-- **Public hospitals, university clinics and public health services:** procurement cycle; private hospital groups' obesity centers stay in C.
+- **Public hospitals, university clinics and public health services:** procurement cycle; private hospital groups' obesity centers stay in C. Clínica Universidad de Navarra, a private university clinic, stays in (Vadim 2026-12-15).
 - **Any program or app that already ships a phone-camera body scan or has announced a scanning partner:** held for Vadim as competitive displacement.
 - **Makers and distributors of scales, body-composition devices and imaging; DXA scan providers.**
 - **Nutrition and coaching programs with no medication arm** (2026-10-07 territory), unless step 2 finds a GLP-1 program.
@@ -388,7 +439,7 @@ English only, every country (standing decision for `olena`, 2026-09-14). US spel
 ## Vadim's standing decisions (already applied above)
 
 1. **No headcount floor** (2026-09-29); the revenue floor is replaced for this campaign by the evidence floor in Sub-segment (accepted by Vadim 2026-12-14).
-2. **`cap_per_group: 50` for every campaign, no waves** (2026-09-29): one closely.io import file. Large health groups in this campaign take at most 15 (Vadim 2026-12-14).
+2. **`cap_per_group: 50` for every campaign, no waves** (2026-09-29): one closely.io import file. Large health groups included (Vadim 2026-12-15).
 3. **A lane for every relevant function at an IN company** (2026-09-29); FAIL only for the wrong company, people who left, identity collisions and duplicates, along with this campaign's location and function rules.
 4. **Former employers may be named; live 3DLOOK pages may be linked as they are** (2026-09-29), within the Rules' limits.
 5. **No 3DLOOK client is named;** 112,100 scans as 3DLOOK-wide scale (2026-09-29); "3DLOOK has worked with 100+ clients" (2026-09-30).
@@ -409,7 +460,7 @@ English only, every country (standing decision for `olena`, 2026-09-14). US spel
 - **Registry and CRM:** `outbound-registry.py check --profile olena`, with `--waive-companies` only for the re-opens Vadim approves; HubSpot checked for closed-won (out) and open deals (shown with stage and owner).
 - **People reachable:** each IN account has a program owner, clinical lead or pharmacy lead in Apollo or Sales Navigator; at least 200 people reach PASS across 40+ companies. Only people `olena` has never messaged count.
 - **Relevant case:** the anonymized 34,000-scan weight-management line (never for `yazen_market=yes` companies) and the page's "including weight management programs". No nameable European reference; if a discovery call asks for one, that gap goes back to Vadim.
-- **Large groups:** step 2 lists every `large_group=yes` row in `companies.md`, so that step 4 applies the 15-person cap and the group-level rule (Target buyer persona).
+- **Large groups:** step 2 lists every `large_group=yes` row in `companies.md`; step 4 applies the large-group rule (Target buyer persona) under the 50 cap.
 - **Hypothesis gate:** Vadim approved on 2026-12-14; the coordinator runs `hypothesis-gate --campaign 2026-12-14-eu-glp1-programs --stamp` before the list is built.
 
 ## Success metrics for this campaign
@@ -418,12 +469,14 @@ Baselines are `olena`'s own (`learnings.md` HYP-2); HYP-1 says a new angle alone
 
 | Metric | Target | Basis |
 |---|---|---|
-| IN companies | 65-80 (40 minimum) | step-2 gate |
-| Invites sent | 325-400 (floor 250) | about 5 per IN company; cap 50, and 15 at large health groups |
+| IN companies | 57 (58 verified at step 2, Boots Ireland out 2026-12-15); the plan was 65-80 | step-2 gate of 40 passed |
+| Invites sent | about 220-260 (floor 200) | 146 PASS at the first validation (2026-12-15), plus about 75-110 heads of individual units at large groups under the 2026-12-15 decisions (most at Capio and Aleris); Capio may reach the cap of 50, about a fifth of all sends |
 | Acceptance | ≥ 27.0% | `olena` 256/948 |
-| Replied / accepted | ≥ 8.6% (about 8 replies on about 95 accepted) | `olena` 22/256 |
-| Positive replies | ≥ 2 (stretch 4) | `olena` 2/157 = 1.3%, which predicts 1-2 at this volume |
-| Qualified leads | ≥ 2 discovery calls at different accounts | |
+| Replied / accepted | ≥ 8.6% (about 5-6 replies on about 60-70 accepted) | `olena` 22/256 |
+| Positive replies | ≥ 1 (stretch 3) | `olena` 2/157 = 1.3%, which predicts about 1 on 60-70 accepted |
+| Qualified leads | ≥ 1 discovery call (stretch 2 at different accounts) | |
+| Unit heads at large groups (test of Vadim 2026-12-15) | replied/accepted and positive/accepted for unit heads at large groups, each with its denominator, next to the other `referral` people | PPL-2: `referral` 21/475 replied |
+| Concentration | share of sends at the largest group, reported | July: Terveystalo 39% of sends |
 | Per sub-segment read | replied/accepted and positive/accepted for A-F, each with its denominator (B is about 5 companies, too few for a verdict) | HYP-4: no segment choice from past rates; clinical obesity care (C) is `[watch]` at 3/87 positive |
 | HYP-6 test | `program` lane: replies that arrive after Message 2, over `program` Message 2s sent; ≥ 1 per 25 keeps the pilot-measure framing; 0 of 25+ adds it to HYP-6; under 25 sent, no read | Message 2 replied/sent 8/192 = 4.2% in pipeline v2 (MSG-1) |
 | HYP-7 read | acceptance reported separately for invites sent after `olena`'s 2026-10-30 profile fix | |
@@ -437,7 +490,7 @@ Baselines are `olena`'s own (`learnings.md` HYP-2); HYP-1 says a new angle alone
 - HYP-7: the campaign sends after `olena`'s 2026-10-30 profile fix; its acceptance is part of that read.
 - HYP-3, HYP-5: not applicable (Australia, LatAm).
 - PPL-1: every IN account gets a route-in below C-level (clinical operations, lead dietitian, coaching lead, obesity physician, pharmacy lead); C-level at groups over about 500 staff is `referral`, never P1 for title alone.
-- PPL-2: non-buyers in relevant functions at IN accounts are `referral` PASS with an easy out picked from five targets.
+- PPL-2: non-buyers in relevant functions at IN accounts are `referral` PASS with an easy out picked from five targets. Heads of individual units at large groups are `referral` route-ins (Vadim 2026-12-15); their replies are read separately (Success metrics).
 - PPL-3: no marketing, CRM, retention, growth or non-clinical operations; engineering only as `technical-integration`, at most two per company; partnerships and BD carry D and E.
 - PPL-4: the titles block leads with the practitioner and clinical-program roles that gave most positive replies (dietitian, coaching lead, obesity physician, clinical operations, director of clinical programs).
 - PPL-5 [watch]: no stale-contact filter; the Account facts round before step 5 re-checks that P1 people are in post.
@@ -447,7 +500,8 @@ Baselines are `olena`'s own (`learnings.md` HYP-2); HYP-1 says a new angle alone
 - MSG-4: central here: the clinic method and the scale stay, answered once on the page's terms, never naming a device, maker or method.
 - MSG-5 [watch]: the page URL in Message 2 is the forwardable item; the 2-pager stays in replies.
 - MSG-6: compliance and platform questions are answered from `compliance.md`, never improvised.
-- MSG-7: openers come from dated Account facts; no opener from a template that fits any provider.
+- MSG-7: openers come from dated Account facts; no opener from a template that fits any provider. With 40-50 unit heads possible at Capio and Aleris, a topic bank per group with a quota keeps them off one skeleton (the lesson of the large referral pools in 2026-10-06 UK weight management and 2026-10-11 AU sport).
+- HYP-6: `retention` is only the validator's tag for `clinical` people; no message takes a retention angle or uses the word.
 - Departure from `icp-detail.md` §1/§2: the $2M+ revenue floor is replaced by an evidence floor (accepted by Vadim 2026-12-14), and retention, growth and member-engagement titles from §1 are not pulled (PPL-3, HYP-6).
 - Departure from `icp-detail.md` §2 positioning: §2 is UK-priority BMI verification led through compliance and defensibility. Sub-segment B here is Continental pharmacies that prescribe through their own or their group's online doctors or run a follow-up program (Vadim 2026-12-14), approached through their follow-up review, with no compliance or defensibility lead (No decision support rule). §2's buyer Head of Compliance & Risk is not pulled by title; one found at an A or B account is `referral` (Target buyer persona gives the reason).
 - Departure from `icp-detail.md` §5: §5 is pre-qualification at bariatric and metabolic clinics. Sub-segment C reuses its clinic types for remote follow-up between visits; pre-qualification is not offered.
@@ -457,7 +511,7 @@ Baselines are `olena`'s own (`learnings.md` HYP-2); HYP-1 says a new angle alone
 
 1. **UK:** out, the EU business of UK-HQ sellers included; they stay with `katerina`.
 2. **Size floor:** the evidence floor, accepted.
-3. **Re-opens:** accepted; new people only, July's accepted-but-silent people not re-invited, Oviva and Mavie Work out. Terveystalo, Mehiläinen and Capio come back under the large-group cap of 15.
+3. **Re-opens:** accepted; new people only, July's accepted-but-silent people not re-invited, Oviva and Mavie Work out. Terveystalo, Mehiläinen and Capio come back under the 50 cap, unit heads included (Vadim 2026-12-15).
 4. **Yazen's markets:** its direct competitors stay in; the 34,000 line is not used for them (Rules).
 5. **Sub-segment F:** in, under the body-promise bans.
 6. **Language:** English only; non-English replies answered in English or handed to Vadim.
@@ -469,7 +523,12 @@ Baselines are `olena`'s own (`learnings.md` HYP-2); HYP-1 says a new angle alone
 
 **Interpretations made in the 2026-12-14 revision (Vadim may narrow them; none blocks step 2):**
 - The 34,000 rule covers every company whose program serves patients in Yazen's six markets, in every sub-segment, which keeps the call mechanical: no writer has to judge whether a clinic or employer program is a "direct" competitor.
-- The large-group definition includes pharmacy chains with five or more pharmacies, where store pharmacists are branch-level.
+- The large-group definition includes pharmacy chains with five or more pharmacies; their store pharmacists stay out.
+
+**Interpretations made in the 2026-12-15 revision (Vadim may narrow them):**
+- Heads of divisions or business areas that run related care (primary care, occupational health, digital care, specialist outpatient care) count as unit heads; heads of unrelated divisions stay out.
+- "Public-sector contracts" means a division that runs a single public-sector contract (a contracted emergency hospital, for example). Primary care centers in a regional patient-choice system are units and stay in.
+- Medicover's home market is unclear: its central functions are group level and its country businesses are units.
 
 ## Coordinator notes (outside every card)
 
@@ -477,6 +536,7 @@ Baselines are `olena`'s own (`learnings.md` HYP-2); HYP-1 says a new angle alone
 - Desk leads in Sub-segment are unverified except where a source is cited; step 2 verifies every row and finds the rest from the country queries.
 - The `### Account facts` placeholder is deliberate: a fresh round fills it before step 5, including "Never: the 34,000 line" on every `yazen_market=yes` company.
 - Revision 2026-12-14: Vadim's decisions and the QC fixes from `workspace/_quality/outbound/2026-12-14-hypothesis-generator-eu-glp1-programs.md` applied; status approved.
+- Revision 2026-12-15: Vadim's validation-checkpoint decisions applied (cap 50 at large groups, unit heads in, home market as group level, UK-located people out, Boots Ireland out, three companies kept); status stays approved (amended 2026-12-15). The scope hash changed, so the list needs a fresh stamp before re-validation.
 
 ## Sources
 

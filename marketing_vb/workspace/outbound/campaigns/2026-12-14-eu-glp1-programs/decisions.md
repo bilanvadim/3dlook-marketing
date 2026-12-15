@@ -1,51 +1,51 @@
 person_id | decision | priority | angle | wave | reason
-nazila-sandberg-21a45a73 | FAIL | | | | clinic head, large group
-maria-bejhem-33724362 | FAIL | | | | psychiatry unit head, large group
-lina-vigren-6b788961 | FAIL | | | | region and clinic CEO, large group
-karin-hult-steinberg-0bb81563 | WEAK | | referral | 1 | CEO of Capio Närsjukvård, the national primary-care division where weight care would sit: a division head, neither group-level nor branch, and the card is silent on division heads.
-monica-östrand-0ba6a963 | FAIL | | | | clinic head, empty profile
+nazila-sandberg-21a45a73 | WEAK | | referral | 1 | Unit head (Capio vårdcentral Liljeforstorg) with an empty profile: unit heads are in since 2026-12-15, but nothing confirms the row.
+maria-bejhem-33724362 | FAIL | | | | psychiatry unit, unrelated
+lina-vigren-6b788961 | PASS | 3 | referral | 1 | Unit head (region): Regionchef for Capio's Skåne specialist clinics and VD of Capio Gastro Center Skåne: referral to the owner of Capio's weight program.
+karin-hult-steinberg-0bb81563 | PASS | 3 | referral | 1 | Unit head (division): CEO of Capio Närsjukvård, the primary-care business: referral to the owner of Capio's weight program.
+monica-östrand-0ba6a963 | FAIL | | | | empty profile, other company page
 cristian-c-b9417066 | PASS | 3 | referral | 1 | Corporate Business Development Director at MedLife group level: group partnerships lane, routes to whoever owns a weight program.
 leoallebeck | PASS | 2 | product | 1 | CEO of Supernormal, a Swedish obesity-treatment program: owns the program and the app it runs in.
-sima-niklund-1743b367 | FAIL | | | | clinic head, large group
+sima-niklund-1743b367 | PASS | 3 | referral | 1 | Unit head at Capio, earlier also a Capio verksamhetschef: referral to the weight-program owner.
 cristo-manuel-pérez-rosquete-47323b67 | FAIL | | | | identity and access security
-gunnel-anderzzon-7635b268 | FAIL | | | | clinic head, large group
-roger-larsson-3a810669 | FAIL | | | | clinic head, large group
-hogback-tina-31469368 | FAIL | | | | clinic head, large group
-marita-borg-6518136a | FAIL | | | | clinic head, empty profile
-pahl-marie-2b7b556a | FAIL | | | | clinic head, large group
+gunnel-anderzzon-7635b268 | WEAK | | referral | 1 | cap 50: unit head at Capio, unit not named and no earlier Capio role in the row, ranked below named units and heads with Capio tenure.
+roger-larsson-3a810669 | FAIL | | | | palliative home-care unit, unrelated
+hogback-tina-31469368 | PASS | 3 | referral | 1 | Unit head at Capio, earlier also a Capio verksamhetschef: referral to the weight-program owner.
+marita-borg-6518136a | WEAK | | referral | 1 | Unit head at Aleris with an empty profile: nothing confirms the row.
+pahl-marie-2b7b556a | PASS | 3 | referral | 1 | Unit head at Aleris (verksamhetschef, earlier also at Aleris): referral to the weight-program owner.
 milosz-sokol | PASS | 3 | product | 1 | Head of Customer Engagement Platforms at Medicover, formerly global e-commerce: group-level owner of the patient-facing digital platforms.
-mamma-aleris-senaste-åkerlind-1b302270 | FAIL | | | | business-area head, empty profile
-mitra-iranmahd-47b96870 | FAIL | | | | clinic head, empty profile
-eleanor-wettergren-93a9a070 | FAIL | | | | clinic head, large group
+mamma-aleris-senaste-åkerlind-1b302270 | FAIL | | | | garbled name, empty profile
+mitra-iranmahd-47b96870 | FAIL | | | | empty profile, headline names another employer
+eleanor-wettergren-93a9a070 | WEAK | | referral | 1 | cap 50: unit head at Capio, unit not named and no earlier Capio role in the row, ranked below named units and heads with Capio tenure.
 eva-erman-75bbb271 | FAIL | | | | consultant headline, likely left
 bartosz-hoński-3902281 | PASS | 3 | product | 1 | Corporate Data Engineering and Digital Experience Director at Medicover: group-level digital, where a patient-app step is decided.
-jessica-ekberg-collin-30163730 | PASS | 3 | referral | 1 | Head of Business Development at Aleris Sverige, formerly a digital health specialist: central BD lane, routes to the program owner.
+jessica-ekberg-collin-30163730 | PASS | 3 | referral | 1 | Head of Business Development at Aleris Sverige, the home market (group level per Vadim 2026-12-15), formerly a digital health specialist: routes to the program owner.
 javier-zapata-victori-7ab6b4 | FAIL | | | | CISO, security
-stephan-uhrenbacher-b2115b | FAIL | | | | empty profile, COO unverified
+stephan-uhrenbacher-b2115b | FAIL | | | | empty profile, COO title held by Kaspar Niklaus
 howard-kim-66217a | PASS | 3 | technical-integration | 1 | Co-founder of Webdoctor.ie with an engineering background: technical lane next to the account's four clinical and operations buyers.
 otto-bitterli-2918b8 | FAIL | | | | different company, Swiss insurer
 sofiapalmquist | PASS | 3 | referral | 1 | Group CEO of Aleris: C-level at a large group, referral to the program owner (PPL-1).
-susana-quintanilla | WEAK | | referral | 1 | Director general of Sanitas Hospitales and Bupa Peru: a division head, neither group-level nor branch, and the card is silent on division heads.
+susana-quintanilla | PASS | 3 | referral | 1 | Unit head (division): director general of Sanitas Hospitales and Bupa Peru, a division that runs related care: referral to the digital health owner.
 marek-kozicki-691300 | FAIL | | | | IT project management
 sharen-mccabe-30b348 | WEAK | | referral | 1 | Owner title at McCabes Pharmacy, which would be group level, but the profile is empty and nothing confirms it.
-dariusz-rodak-588aa9 | FAIL | | | | corporate development, M&A
-szymon-brzuchalski | FAIL | | | | IT development, tech slots used
+dariusz-rodak-588aa9 | WEAK | | referral | 1 | Head of Corporate Development at Medicover: the card keeps M&A-only roles out unless they are group BD, and the row does not say which this is.
+szymon-brzuchalski | FAIL | | | | engineering beyond two per account
 laust-wilster-axelsen-2a904731 | PASS | 2 | product | 1 | Co-CEO and co-founder of Embla, formerly a CPO: owns the weight program and its app.
 dr-manuel-nothelfer-b5763b | PASS | 2 | product | 1 | Co-founder and CEO of Wellster Healthtech, the group behind its telemedicine weight programs.
 michal-rybak-luxmed | PASS | 3 | referral | 1 | COO and Vice-President of LUX MED: group C-level, referral lane (PPL-1).
-dan-olsson-7886a02 | FAIL | | | | business-area head, empty profile
+dan-olsson-7886a02 | WEAK | | referral | 1 | SVP and business-area head at Capio with an empty profile: division head, but the area is not stated and nothing confirms the row.
 skorupka | FAIL | | | | IT operations and security
 lars-andreasson-7100202 | FAIL | | | | IT director, empty profile
 tomekgarbowski | PASS | 3 | technical-integration | 1 | CIO and management board member at LUX MED: group-level technical lane (1 of 2).
 brendan-cuttriss-b9787332 | PASS | 2 | product | 1 | Founder of SmartScripts, an Irish online prescribing service: owns the product and the prescribing flow.
 wojciechkurdej | PASS | 3 | product | 1 | Corporate Head of Innovation and AI at Medicover: group-level digital, evaluates new patient-facing tools.
 bartjanbartholomeus | FAIL | | | | IT operations
-marcin-halicki-ab65562 | FAIL | | | | empty profile, CEO unverified
+marcin-halicki-ab65562 | WEAK | | referral | 1 | CEO title at LUX MED with an empty profile: nothing confirms it, and no other LUX MED row holds the title.
 malinwennergren | PASS | 3 | referral | 1 | COO of Kry: C-level at a group over 500 staff, referral lane (PPL-1).
 paulinagarstka | PASS | 2 | product | 1 | Digital Products Director at LUX MED: group-level owner of the patient digital products.
 jonassellergren | PASS | 2 | product | 1 | CPO of Min Doktor: owns the patient app the digital care runs in.
-thomas-gavin-972b902 | FAIL | | | | region head, large group
-marie-öberg-lindevall-2041323 | FAIL | | | | empty profile, CEO unverified
+thomas-gavin-972b902 | PASS | 3 | referral | 1 | Unit head (region): Regionchef Väst Norr at Capio: referral to the weight-program owner.
+marie-öberg-lindevall-2041323 | FAIL | | | | empty profile, Capio VD is Britta Wallgren
 anette-l-a2875033 | PASS | 2 | product | 1 | Head of Service Management at Confido, formerly service product manager: owns the service design a check-in step goes into.
 daniel-olsson-got | PASS | 3 | technical-integration | 1 | CIO and former Chief Digitalization Officer of Capio Sverige: group-level technical lane.
 joseluisruizrevuelta | PASS | 3 | technical-integration | 1 | CIO of Sanitas and Bupa Europe and LatAm: group-level technical lane (1 of 2).
@@ -53,314 +53,314 @@ michal-jaslan | PASS | 3 | technical-integration | 1 | Corporate Head of Data Sc
 anders-p-3542433 | FAIL | | | | finance, business control
 jorgehernandez | PASS | 3 | product | 1 | Head of UX/UI at Sanitas: group-level digital product, owns the patient app experience.
 josep-m-gost-3355ab5 | PASS | 3 | technical-integration | 1 | Co-CIO at Clínica Universidad de Navarra: technical lane next to the clinic's operations and BD leads (1 of 2).
-tonyyateshealthcarearchitect | WEAK | | technical-integration | 1 | VP Engineering at Kry, UK-located (geo:katerina): the card keeps UK-located people at IN companies on olena, the coordinator says UK people are out.
+tonyyateshealthcarearchitect | FAIL | | | | located in UK (Vadim 2026-12-15)
 lars-olof-ljungberg-643aa14 | FAIL | | | | psychiatry and senior-care division
 tomas-sudavičius-5001b45 | FAIL | | | | different company, Lithuanian pharma
-oskar-kristjansson-9b041b5 | FAIL | | | | owner title, empty profile
-malgorzata-gunerka-6a8aa86 | FAIL | | | | engineering, tech slots used
+oskar-kristjansson-9b041b5 | FAIL | | | | implausible owner title, empty profile
+malgorzata-gunerka-6a8aa86 | FAIL | | | | engineering beyond two per account
 jespersondergaardpedersen | PASS | 3 | technical-integration | 1 | Head of Technology at Embla: technical lane next to the product and clinical leads.
 hugoquodbach | FAIL | | | | finance, controlling
 robreintjens | FAIL | | | | already contacted from olena
-andreasiwarsson | FAIL | | | | rehab clinic head, large group
+andreasiwarsson | PASS | 3 | referral | 1 | Unit head of Aleris Rehab Station Stockholm: referral to the weight-program owner.
 mohan-pakkurti | PASS | 3 | technical-integration | 1 | CTO of Aleris Group: group-level technical lane.
 josé-antonio-sánchez-gutiérrez-25849b6 | PASS | 3 | referral | 1 | CEO of Clínicas Dorsia: group C-level at a clinic chain, referral to the owner of its obesity line.
 diana-b-991b325 | FAIL | | | | insurance sales agent per headline
 pablo-ros | PASS | 3 | technical-integration | 1 | Group CTO and executive board member at DocMorris: technical lane next to the product owners.
-gustaf-storm-6903b18 | FAIL | | | | hospital CEO, large group
-javieribañezmatia | WEAK | | referral | 1 | Managing Director of Sanitas Seguros, the insurance division: a division head, and insurer roles are in only where they fund an obesity program.
+gustaf-storm-6903b18 | FAIL | | | | S:t Göran, contracted emergency hospital
+javieribañezmatia | WEAK | | referral | 1 | Managing Director of Sanitas Seguros, the insurance division: not a care division, and insurer roles are in only where they fund an obesity program.
 kaspar-niklaus | PASS | 3 | referral | 1 | COO and group executive board member at DocMorris: C-level at a group over 500 staff, referral lane.
 gordon-fallon-01baa437 | PASS | 3 | technical-integration | 1 | CIO of Irish Life Health: technical lane (1 of 2).
-ingrid-norman-44606139 | FAIL | | | | clinic head, empty profile
-radu-perianu-a55150b | FAIL | | | | country lab GM, Bulgaria
-edercastro | FAIL | | | | IT architecture, tech slots used
+ingrid-norman-44606139 | WEAK | | referral | 1 | Unit head at Aleris with an empty profile: nothing confirms the row.
+radu-perianu-a55150b | FAIL | | | | lab business, Bulgaria
+edercastro | FAIL | | | | engineering beyond two per account
 elaine-mcgovern-8097aaa | PASS | 3 | referral | 1 | COO and CIO at Irish Life Health: C-level at an insurer over 500 staff, referral lane.
-kristina-envall-45b7763a | FAIL | | | | region head, large group
-ameli-norling-a295513b | WEAK | | referral | 1 | Country Manager Sweden at Kry, its home and largest market: the card fails country managers at large groups, and Kry counts as one (5+ health centres) only by my reading.
-helena-rohman-91208410 | FAIL | | | | clinic head, large group
+kristina-envall-45b7763a | PASS | 3 | referral | 1 | Unit head (region) in Capio Närsjukvård: referral to the weight-program owner.
+ameli-norling-a295513b | PASS | 3 | referral | 1 | Country Manager Sweden at Kry, the home market (group level per Vadim 2026-12-15): referral to the weight-program owner.
+helena-rohman-91208410 | PASS | 3 | referral | 1 | Unit head of Capio's inpatient rehabilitation at Sollentuna hospital: referral to the weight-program owner.
 marcin-kulpa-a8b598b | PASS | 3 | product | 1 | Hospital Product Director at LUX MED (new products, insurer cooperation): group-level owner of service products.
 shawnabeaudet | PASS | 2 | product | 1 | Co-owner and founder of De Gezichtskliniek: owns the clinic's programs and patient channel.
-olof-tegsjö-08823440 | FAIL | | | | health-centre head, large group
+olof-tegsjö-08823440 | PASS | 3 | referral | 1 | Unit head (health care center) in Capio Närsjukvård: referral to the weight-program owner.
 kristina-siepmann | FAIL | | | | customer-service automation
 lennmarken-claes-b2521541 | FAIL | | | | department head, empty profile
 augusto-redolfi-2493b411 | FAIL | | | | different company, empty profile
-michellerkearns | WEAK | | technical-integration | 1 | Head of IT at Boots Ireland: technical lane, and she is the only non-store person at the account, which the card forbids.
-ingrid-lindeborg-2a849841 | FAIL | | | | clinic head, large group
+michellerkearns | FAIL | | | | company removed (Vadim 2026-12-15)
+ingrid-lindeborg-2a849841 | FAIL | | | | duplicate of ingrid-lindeborg-505645137
 gonzalo-sanz-de-sandoval | PASS | 3 | referral | 1 | Head of Strategy, Bupa Europe and LatAm (Sanitas): group-level, referral to the digital health owner.
 jennyomatic | PASS | 3 | technical-integration | 1 | Director of Engineering at Min Doktor: technical lane next to the CPO.
-pernilla-idehed-41227442 | FAIL | | | | clinic COO, large group
+pernilla-idehed-41227442 | FAIL | | | | clinic operations manager, not head
 eduardogarciagerboles | FAIL | | | | operational excellence, non-clinical
 michalplit | FAIL | | | | process automation
-robert-beke-25398142 | FAIL | | | | laboratory division
+robert-beke-25398142 | FAIL | | | | laboratory division, unrelated
 ann-marie-nestor-631b4a12 | PASS | 3 | referral | 1 | Managing Director of Irish Life Health: C-level at the insurer, referral to the owner of its health programs.
 dorin-preda-42a09a13 | PASS | 3 | referral | 1 | Deputy CEO and executive board member of MedLife (France-based, EU): group C-level, referral lane.
-lynn-hansen-8aa09013 | FAIL | | | | clinic head, large group
-urszulaczerniawska | PASS | 3 | referral | 1 | Head of Brand and Partnerships at Holi: the partnerships half of the role carries vendor talks (PPL-3).
+lynn-hansen-8aa09013 | PASS | 3 | referral | 1 | Unit head of Capio Medicinskt Centrum Malmö and Lund (two sites): referral to the weight-program owner.
+urszulaczerniawska | WEAK | | referral | 1 | Head of Brand and Partnerships at Holi with a brand background: brand is not a buyer (PPL-3 marketing 0/52), partnerships is, so it is a call for Vadim.
 konrad-kisielewski-0591a445 | FAIL | | | | data analytics platform
 antonio-herrero-gonzález-57796614 | FAIL | | | | data governance
-nathanellesvaleklev | FAIL | | | | psychiatry clinic head
+nathanellesvaleklev | FAIL | | | | psychiatry unit, unrelated
 wojciech-mierzwicki | PASS | 3 | technical-integration | 1 | CTO at LUX MED, digital solutions for customers: group-level technical lane (2 of 2).
-erik-wiklund-3b8b3844 | PASS | 2 | product | 1 | CIO and CDO of Aleris Sweden, the group's home and main business: owns the digital care channels.
+erik-wiklund-3b8b3844 | PASS | 2 | product | 1 | CIO and CDO of Aleris Sweden, the home market (group level per Vadim 2026-12-15): owns the digital care channels.
 annika-stüff-77204616 | FAIL | | | | administration
 victor-triantafyllidis-20154615 | FAIL | | | | elderly-care business area
 kristoffer-ingebrigtsen-3225b345 | FAIL | | | | already contacted from olena
-gunilla-von-bergen-lodnert-19426b46 | FAIL | | | | health-centre head, large group
-annette-enström | FAIL | | | | clinic head, large group
-wisniewskibartosz | FAIL | | | | M&A
-engdahl-betty-82ba7b46 | FAIL | | | | clinic head, empty profile
+gunilla-von-bergen-lodnert-19426b46 | PASS | 3 | referral | 1 | Unit head of Capio Hälsocentral Dragonen: referral to the weight-program owner.
+annette-enström | PASS | 3 | referral | 1 | Unit head (verksamhetschef) at Aleris: referral to the weight-program owner.
+wisniewskibartosz | WEAK | | referral | 1 | Head of M&A and Development at LUX MED with an acquisitions-led headline: M&A-only roles are out unless they are group BD, and the row leans M&A.
+engdahl-betty-82ba7b46 | WEAK | | referral | 1 | Unit head at Capio with an empty profile: nothing confirms the row.
 francois-xavier-trancart-a8b29917 | FAIL | | | | already contacted from olena
 wouter-tromp-5376b649 | PASS | 2 | retention | 1 | Owner and medical specialist at De Gezichtskliniek: clinical owner of its treatment programs.
 mattiashogfeldt | PASS | 2 | product | 1 | CEO and founder of Digidoktor: owns the service and its patient channel.
-christine-bråthen-644b1517 | FAIL | | | | owner title, empty profile
-lisa-mardon-03593449 | FAIL | | | | clinic head, large group
-carina-sühl-öberg-4054a64a | FAIL | | | | geriatrics clinic head
-ulrica-berggren-4726724a | FAIL | | | | clinic head, large group
-britta-wallgren-3109421b | PASS | 3 | referral | 1 | Country President of Capio Sweden, Capio's core business: C-level referral to the digital care and program owners.
-marianne-calling-a163ba50 | FAIL | | | | clinic head, large group
+christine-bråthen-644b1517 | FAIL | | | | implausible owner title, empty profile
+lisa-mardon-03593449 | PASS | 3 | referral | 1 | Unit head of Capio Gullmarsplan: referral to the weight-program owner.
+carina-sühl-öberg-4054a64a | FAIL | | | | geriatrics unit, unrelated
+ulrica-berggren-4726724a | PASS | 3 | referral | 1 | Unit head at Capio, earlier a verksamhetschef in Capio Närsjukvård and a diabetes district nurse: referral to the weight-program owner.
+britta-wallgren-3109421b | PASS | 3 | referral | 1 | Country President and VD of Capio Sweden, the home market (group level per Vadim 2026-12-15): C-level referral to the digital care and program owners.
+marianne-calling-a163ba50 | PASS | 3 | referral | 1 | Unit head of Capio Närsjukvård Sjöbo: referral to the weight-program owner.
 martín-casals-0403161b | FAIL | | | | senior-care division digital
 sarah-millar-7504054b | PASS | 2 | product | 1 | Business Owner eRx at DocMorris: owns the prescription flow a weight-program check-in would sit next to.
-regina-brady-b5554350 | FAIL | | | | store-level GM
-jens-karrenbauer-7a458950 | WEAK | | retention | 1 | Head of Operations at TeleClinic: may run doctor and patient operations or only non-clinical ones (PPL-3 non-clinical ops 0/55).
-carlos-jaureguizar | WEAK | | referral | 1 | CEO of Sanitas and Bupa Europe and LatAm, UK-located (geo:katerina): the card keeps UK-located people at IN companies on olena, the coordinator says UK people are out.
-colm-walsh-66138451 | FAIL | | | | store-level GM
+regina-brady-b5554350 | FAIL | | | | company removed (Vadim 2026-12-15)
+jens-karrenbauer-7a458950 | WEAK | | retention | 1 | Head of Operations at TeleClinic: clinical or non-clinical operations is not stated (PPL-3 non-clinical ops 0/55), same call as Annette's head of operations.
+carlos-jaureguizar | FAIL | | | | located in UK (Vadim 2026-12-15)
+colm-walsh-66138451 | FAIL | | | | company removed (Vadim 2026-12-15)
 marta-diez-san | PASS | 1 | product | 1 | Customer and Digital Transformation Director at Sanitas, formerly project lead of blua, Sanitas's digital health service: group-level owner of the patient digital experience.
-per-aldén-90a07024 | FAIL | | | | physiology lab head
+per-aldén-90a07024 | FAIL | | | | physiology lab, unrelated
 adrian-schneider-21643123 | PASS | 3 | technical-integration | 1 | CIO at TeleClinic, formerly Head of Doctor Experience: technical lane with a product background (1 of 2).
 carina-nordqvist-falk-94650853 | PASS | 2 | retention | 1 | Business-area head and head of operations for digital care at Min Doktor: runs the remote care where check-ins happen.
-magnus-klingspor-45407654 | WEAK | | referral | 1 | Head of Development at Capio Partner: business or service development is not stated, and the unit is below group level.
-marita-åvall-28987353 | FAIL | | | | clinic head, large group
+magnus-klingspor-45407654 | PASS | 3 | referral | 1 | Head of Development at Capio Partner, formerly at GHP Specialty Care: division functional head in specialist care, same rule as division heads; referral.
+marita-åvall-28987353 | PASS | 3 | referral | 1 | Unit head of Capio Vårdcentral Mölndal, Capio Rehab Mölndal and Mölndalsjouren: referral to the weight-program owner.
 mathiasnickandersen | FAIL | | | | already contacted from olena
-pernillanorlin | FAIL | | | | clinic head, large group
-åsa-stadell-a5824855 | FAIL | | | | psychiatry clinic head
+pernillanorlin | PASS | 3 | referral | 1 | Unit head (verksamhetschef) at Aleris: referral to the weight-program owner.
+åsa-stadell-a5824855 | FAIL | | | | psychiatry unit, unrelated
 jovicom | FAIL | | | | workplace IT
 monica-del-mar-figuerola-martín-5a78a624 | PASS | 3 | referral | 1 | Head of International Business Development at Quirónsalud: group partnerships lane, routes to the obesity program owner.
-nurcan-kavak-02929057 | FAIL | | | | vaccination clinics head
+nurcan-kavak-02929057 | PASS | 3 | referral | 1 | Unit head of Min Doktor Vård & Vaccin: referral to the digital care owner.
 petra-lundgren-87b21056 | FAIL | | | | finance, business control
-óscar-alonso-garcía-78145526 | FAIL | | | | hospital CEO, large group
+óscar-alonso-garcía-78145526 | PASS | 3 | referral | 1 | Unit head (hospital): CEO of Hospital Quirónsalud Pontevedra: referral to the obesity program owner.
 richard-kiernan-778b4956 | FAIL | | | | retail operations, non-clinical
 florentina-stan-530b3926 | FAIL | | | | collections, likely left
-johan-rapp-23750759 | FAIL | | | | clinic head, large group
-p-ufer | WEAK | | referral | 1 | Head of BD, Strategy and Transformation at Medicover, Germany-based: group BD or Medicover Germany (a country business) is not clear.
+johan-rapp-23750759 | WEAK | | referral | 1 | cap 50: unit head at Capio, unit not named and no earlier Capio role in the row, ranked below named units and heads with Capio tenure.
+p-ufer | PASS | 3 | referral | 1 | Head of BD, Strategy and Transformation at Medicover, Germany-based: group BD or the German business's BD, PASS either way under the one rule for functional heads.
 l-richard-petersson | PASS | 2 | retention | 1 | Chief Medical Information Officer at Aleris, an MD: group-level clinical and digital lead.
-katrin-wannelöf-139a262a | FAIL | | | | region head, large group
-ingela-kyller-b9562830 | FAIL | | | | clinic head, empty profile
+katrin-wannelöf-139a262a | PASS | 3 | referral | 1 | Unit head (region) in Capio Närsjukvård: referral to the weight-program owner.
+ingela-kyller-b9562830 | WEAK | | referral | 1 | Unit head at Aleris with an empty profile: nothing confirms the row.
 tobiasadielsson | FAIL | | | | public affairs
 javifernandezal | PASS | 3 | referral | 1 | Strategy Director, Bupa Europe and LatAm (Sanitas): group-level, referral to the digital health owner.
 remcodejong2 | PASS | 2 | product | 1 | COO of Wellis Health: runs program operations at a small GLP-1 provider.
-christin-björkman-fd-källström-4389135b | WEAK | | referral | 1 | Business-area head at Kry, formerly regional head: a division head, area not stated.
-grzegorz-nowakowski | FAIL | | | | country IT, Poland
+christin-björkman-fd-källström-4389135b | WEAK | | referral | 1 | Business-area head at Kry, formerly regional head: division heads pass when the row shows related care, and this row does not name the area.
+grzegorz-nowakowski | FAIL | | | | country IT business partnering
 alvaroperlado | PASS | 3 | referral | 1 | Business Development Director EMEA at Clínica Universidad de Navarra: partnerships lane, routes to the obesity unit.
-åsa-johansson-vchef-capio-cityklin-ängelholm-71103660 | FAIL | | | | clinic head, empty profile
-anna-melin-72439412b | FAIL | | | | health-centre head, large group
+åsa-johansson-vchef-capio-cityklin-ängelholm-71103660 | WEAK | | referral | 1 | Unit head of Capio Cityklinik Ängelholm with an empty profile: nothing confirms the row.
+anna-melin-72439412b | PASS | 3 | referral | 1 | Unit head of Capio Vårdcentral Hovås/Billdal: referral to the weight-program owner.
 diana-akin-moonen-618188129 | PASS | 3 | referral | 1 | Head of Strategic Partner Management at DocMorris: partnerships lane, the function that replies most (PPL-3).
 jan-kundziołka | PASS | 2 | product | 1 | COO and co-founder of Holi: owns product and operations.
-sorina-lagnefors-424669117 | FAIL | | | | regional head, empty profile
-johan-ellegård-597053118 | FAIL | | | | hospital CEO, large group
-lena-selinder-937571117 | FAIL | | | | clinic head, large group
-ulrica-strand-413504119 | FAIL | | | | clinic head, large group
+sorina-lagnefors-424669117 | WEAK | | referral | 1 | Regional head at Aleris with an empty profile: nothing confirms the row.
+johan-ellegård-597053118 | PASS | 3 | referral | 1 | Unit head (hospital): CEO of Capio Lundby Hospital: referral to the weight-program owner.
+lena-selinder-937571117 | WEAK | | referral | 1 | cap 50: unit head at Capio, unit not named and no earlier Capio role in the row, ranked below named units and heads with Capio tenure.
+ulrica-strand-413504119 | PASS | 3 | referral | 1 | Unit head (verksamhetschef) at Aleris: referral to the weight-program owner.
 charlotte-seiler-88a18a11b | FAIL | | | | already contacted from olena
-azita-mohammadzadeh-04a71711a | FAIL | | | | health-centre head, large group
+azita-mohammadzadeh-04a71711a | PASS | 3 | referral | 1 | Unit head of Capio Vårdcentral Kista: referral to the weight-program owner.
 simona-wojcik | PASS | 3 | product | 1 | Chief Product Owner and digital-health lead at LUX MED: group-level product.
 kati-kuhn | FAIL | | | | OTC category management
-eva-britt-murman-2b7219121 | FAIL | | | | clinic head, large group
-per-olov-persson-4a4739121 | WEAK | | referral | 1 | Business-area head, Aleris Sjukvård och Rehab: a division head, not branch and not group, and the card is silent on division heads.
-daniel-magnusson-40b092124 | FAIL | | | | clinic head, large group
-annelie-backemo-4947b5123 | FAIL | | | | clinic head, large group
+eva-britt-murman-2b7219121 | PASS | 3 | referral | 1 | Unit head (verksamhetschef) at Aleris Sverige: referral to the weight-program owner.
+per-olov-persson-4a4739121 | PASS | 3 | referral | 1 | Unit head (division): business-area head, Aleris Sjukvård och Rehab, a division that runs related care: referral.
+daniel-magnusson-40b092124 | WEAK | | referral | 1 | cap 50: unit head at Capio, unit not named and no earlier Capio role in the row, ranked below named units and heads with Capio tenure.
+annelie-backemo-4947b5123 | WEAK | | referral | 1 | cap 50: unit head at Capio, unit not named and no earlier Capio role in the row, ranked below named units and heads with Capio tenure.
 magnus-höglund | FAIL | | | | IT infrastructure
-helene-elmlund-5015a4126 | FAIL | | | | clinic head, empty profile
+helene-elmlund-5015a4126 | WEAK | | referral | 1 | Unit head at Capio with an empty profile: nothing confirms the row.
 marion-allard-b4102b76 | FAIL | | | | already contacted from olena
 klotzki | FAIL | | | | already contacted from olena
 verena-dohms | FAIL | | | | already contacted from olena
 marco-brustia | PASS | 2 | product | 1 | Co-founder and CPO of Holifya: owns the app.
-maria-thyberg-1b649978 | FAIL | | | | clinic head, empty profile
+maria-thyberg-1b649978 | WEAK | | referral | 1 | Unit head at Aleris with an empty profile: nothing confirms the row.
 gretel-aess-85589278 | PASS | 3 | referral | 1 | Head of Partnerships at Confido: partnerships lane, carries corporate-client and vendor talks (PPL-3).
 christian-palm-087aa378 | PASS | 2 | product | 1 | Co-founder and Business Development Director at Supernormal: carries vendor and platform conversations (PPL-3).
-helene-janarv-a8a5ab79 | FAIL | | | | clinic head, large group
-birgitta-dackell-470648a9 | FAIL | | | | clinic head, empty profile
+helene-janarv-a8a5ab79 | WEAK | | referral | 1 | cap 50: unit head at Capio, unit not named and no earlier Capio role in the row, ranked below named units and heads with Capio tenure.
+birgitta-dackell-470648a9 | WEAK | | referral | 1 | Unit head at Aleris with an empty profile: nothing confirms the row.
 antonio-ponce-8144027b | FAIL | | | | education division operations
-fredrica-lissdaniels-3b3389ab | FAIL | | | | clinic head, empty profile
-svenbrink-ann-cathrine-755149ab | FAIL | | | | clinic head, large group
+fredrica-lissdaniels-3b3389ab | WEAK | | referral | 1 | Unit head at Capio with an empty profile: nothing confirms the row.
+svenbrink-ann-cathrine-755149ab | PASS | 3 | referral | 1 | Unit head at Capio, earlier also a Capio verksamhetschef: referral to the weight-program owner.
 tatiana-delaplace-a577a4b2 | FAIL | | | | different company, MEDLIFE SAS
-line-lantz-a1801181 | FAIL | | | | country manager, Norway
+line-lantz-a1801181 | PASS | 3 | referral | 1 | Unit head (country): Country Manager Norway at Kry, outside the home market: referral to the weight-program owner.
 peder-göransson-069313b2 | FAIL | | | | finance, business control
-conny-mathiesen-799a1081 | WEAK | | referral | 1 | Business-area head at Aleris Sverige, formerly Director Operations at Kry: a division head, area not stated.
-anna-hedlund-003b0381 | FAIL | | | | clinic head, large group
+conny-mathiesen-799a1081 | WEAK | | referral | 1 | Business-area head at Aleris Sverige: division heads pass when the row shows related care, and this row does not name the area.
+anna-hedlund-003b0381 | PASS | 3 | referral | 1 | Unit head (acting) of Capio Viksjö: referral to the weight-program owner.
 jelle-kitzen-ra-a56ab281 | FAIL | | | | finance, controlling
-charlotte-klang-olsson-89aa67b4 | FAIL | | | | clinic head, large group
+charlotte-klang-olsson-89aa67b4 | PASS | 3 | referral | 1 | Unit head of Capio Lysekil: referral to the weight-program owner.
 roberts-lasovskis | PASS | 2 | product | 1 | Co-founder and CEO of Medon: owns the patient app and the service.
 alexandra-ioakim | PASS | 2 | product | 1 | Director and Managing Partner of Weight Doctors Nederland, VP International Operations at Weight Doctors: runs the obesity program outside Germany.
 anne-walter-749967b4 | WEAK | | referral | 1 | Head of Sustainability at DocMorris, formerly Head of Chronic Care Solutions a.i.: not a buyer now, but could route to the weight line owner.
-irina-ekstrand-94758386 | FAIL | | | | clinic head, large group
+irina-ekstrand-94758386 | PASS | 3 | referral | 1 | Unit head (verksamhetschef) at Aleris: referral to the weight-program owner.
 gabimartor | FAIL | | | | facilities engineering, region
-lena-fahlsten-5b2b79b5 | FAIL | | | | clinic head, large group
+lena-fahlsten-5b2b79b5 | PASS | 3 | referral | 1 | Unit head at Capio, earlier a Capio unit manager: referral to the weight-program owner.
 malin-pedersen-3122b186 | FAIL | | | | customer relations
 pär-lindvall-bbba1387 | FAIL | | | | already contacted from olena
-anna-lindblom-65367686 | FAIL | | | | skin clinic head
+anna-lindblom-65367686 | FAIL | | | | dermatology clinic, unrelated
 emilia-wu-872911b7 | PASS | 1 | product | 1 | Head of Product at Embla, formerly product owner at PatientSky: owns the app the weight program runs in, below C-level (PPL-1).
-camilla-lorentzon-44957087 | FAIL | | | | region head, large group
+camilla-lorentzon-44957087 | PASS | 3 | referral | 1 | Unit head (region): Regionchef Sydväst, Capio Närsjukvård: referral to the weight-program owner.
 angela-hagedoorn-74930589 | FAIL | | | | already contacted from olena
-johanwranne | PASS | 3 | referral | 1 | Head of Business Development, Capio Specialist Clinics: central BD role, not a branch, routes to the program owner.
-petra-helleday | FAIL | | | | clinic head, large group
-susanne-blid-22a89188 | FAIL | | | | clinic head, large group
+johanwranne | PASS | 3 | referral | 1 | Head of Business Development, Capio Specialist Clinics: division functional head in specialist care, same rule as division heads; referral.
+petra-helleday | PASS | 3 | referral | 1 | Unit head of Aleris Specialistvård Renmarkstorget, Umeå: referral to the weight-program owner.
+susanne-blid-22a89188 | WEAK | | referral | 1 | cap 50: unit head at Capio, unit not named and no earlier Capio role in the row, ranked below named units and heads with Capio tenure.
 david-bötschi-963503b9 | FAIL | | | | pricing and analytics
-pierrou-maria-46143488 | FAIL | | | | region head, large group
-alexandra-edenström-72354aba | FAIL | | | | clinic head, empty profile
-jessica-wixell-callmer-906055ba | FAIL | | | | clinic head, large group
-javiarcos | FAIL | | | | university hospital GM
-elmlund-helene-a2995a8a | FAIL | | | | clinic head, empty profile
-jerrie-kullberg-608737bb | FAIL | | | | region head, empty profile
-jnaveallorente | FAIL | | | | IT architecture, tech slots used
-monica-edström-a5939791 | FAIL | | | | health-centre head, large group
-brian-o-keeffe-4a7378101 | WEAK | | referral | 1 | Retail Managing Director Ireland at McCabes Pharmacy, UK-located (geo:katerina): group-level by role, but the card keeps UK-located people on olena while the coordinator says UK people are out.
+pierrou-maria-46143488 | PASS | 3 | referral | 1 | Unit head (region): Regionchef Region Mitt, Capio Närsjukvård: referral to the weight-program owner.
+alexandra-edenström-72354aba | WEAK | | referral | 1 | Unit head at Capio with an empty profile: nothing confirms the row.
+jessica-wixell-callmer-906055ba | WEAK | | referral | 1 | cap 50: unit head at Capio, unit not named and no earlier Capio role in the row, ranked below named units and heads with Capio tenure.
+javiarcos | FAIL | | | | university hospital, anti-case
+elmlund-helene-a2995a8a | FAIL | | | | duplicate of helene-elmlund-5015a4126
+jerrie-kullberg-608737bb | WEAK | | referral | 1 | Regional head in Capio Närsjukvård with an empty profile: nothing confirms the row.
+jnaveallorente | FAIL | | | | engineering beyond two per account
+monica-edström-a5939791 | PASS | 3 | referral | 1 | Unit head of Capio vårdcentral Södermalm: referral to the weight-program owner.
+brian-o-keeffe-4a7378101 | FAIL | | | | located in UK (Vadim 2026-12-15)
 gerd-lundin-43a18791 | FAIL | | | | medical secretary per headline
-josefin-rödström-861100101 | FAIL | | | | health-centre head, large group
+josefin-rödström-861100101 | PASS | 3 | referral | 1 | Unit head of Capio Vårdcentral Slussen: referral to the weight-program owner.
 kristoffer-angerer-2538a292 | FAIL | | | | already contacted from olena
 arnaurequena | PASS | 2 | product | 1 | Co-founder and CEO of Lumina Salud, an online obesity and GLP-1 clinic: owns the program.
-therese-lindberg-0762a8105 | FAIL | | | | clinic head, large group
-tove-lindell-63686494 | FAIL | | | | clinic head, large group
+therese-lindberg-0762a8105 | FAIL | | | | palliative home-care unit, unrelated
+tove-lindell-63686494 | WEAK | | referral | 1 | cap 50: unit head at Capio, unit not named and no earlier Capio role in the row, ranked below named units and heads with Capio tenure.
 rachidtaouilgharbaoui | PASS | 2 | product | 1 | Founder of Wellis: owns the GLP-1 program.
 augustinfrappa | PASS | 3 | referral | 1 | Head of Business Development at Kry, formerly Head of Ecosystem Partnerships: partnerships lane (PPL-3).
-lucas-johansson-b1b487106 | FAIL | | | | clinic head, large group
+lucas-johansson-b1b487106 | PASS | 3 | referral | 1 | Unit head of Aleris specialist care Malmö and Halmstad: referral to the weight-program owner.
 lisa-m-wagner | PASS | 1 | product | 1 | Head of Product at TeleClinic, formerly at Teladoc: owns the telemedicine app, below C-level (PPL-1).
 wlukasiewicz | FAIL | | | | business services operations
-maria-carles-8a757598 | FAIL | | | | clinic head, large group
-åke-kihlberg-88642297 | FAIL | | | | region head, large group
-cecilia-nilsson-06458b108 | FAIL | | | | health-centre head, large group
+maria-carles-8a757598 | FAIL | | | | urgent-care units, unrelated
+åke-kihlberg-88642297 | PASS | 3 | referral | 1 | Unit head (region) in Capio Närsjukvård: referral to the weight-program owner.
+cecilia-nilsson-06458b108 | PASS | 3 | referral | 1 | Unit head of Capio Vårdcentral Rydsgård: referral to the weight-program owner.
 alvaro-alexander-soto-cardona-374849108 | PASS | 3 | technical-integration | 1 | Head of Engineering at Wellster Healthtech: technical lane next to the CEO.
 ali-rezai-5b4366109 | PASS | 2 | product | 1 | Deputy CEO and EVP Digital Technology and Innovation at Capio: group-level owner of digital care.
-janet-ekvall-6b1a8998 | FAIL | | | | deputy clinic head
-anna-wigenstorp-710540109 | FAIL | | | | clinic head, consulting headline
+janet-ekvall-6b1a8998 | FAIL | | | | deputy unit head
+anna-wigenstorp-710540109 | FAIL | | | | headline: available for consulting
 florian-r-25057b109 | FAIL | | | | supply chain operations
-petra-ölund-92a06099 | FAIL | | | | clinic head, large group
-davidsson-kerstin-719b0010b | FAIL | | | | clinic head, empty profile
+petra-ölund-92a06099 | PASS | 3 | referral | 1 | Unit head at Capio, earlier a Capio unit manager: referral to the weight-program owner.
+davidsson-kerstin-719b0010b | WEAK | | referral | 1 | Unit head at Aleris with an empty profile: nothing confirms the row.
 alessandracestaro1993 | PASS | 2 | product | 1 | Founder and CEO of Holifya: owns the program.
 piotr-opalacz | PASS | 2 | product | 1 | Director of Digital Product at LUX MED: group-level owner of the patient app.
-katharina-martinsson-8875439a | FAIL | | | | health-centre head, large group
+katharina-martinsson-8875439a | PASS | 3 | referral | 1 | Unit head of Kry Vårdcentral Hörby: referral to the weight-program owner.
 andrejs-mironovs-3781569b | PASS | 3 | technical-integration | 1 | Co-founder of Medon with a software background: technical lane next to the CEO and COO.
 djamelmohamed | PASS | 3 | product | 1 | Co-founder of Wellis: second founder, product lane.
 sandre-elland-77b468a0 | PASS | 3 | technical-integration | 1 | CIO at Confido, formerly head of product management at a hospital: technical lane.
-inger-zackrisson-044bbba1 | FAIL | | | | eye clinic head
-kristina-r-b62738112 | FAIL | | | | clinic head, large group
-peter-tenghamn-853a03a0 | FAIL | | | | health-centre head, large group
-dimitri-malinov | FAIL | | | | diagnostics division digital
+inger-zackrisson-044bbba1 | FAIL | | | | eye clinic, unrelated
+kristina-r-b62738112 | PASS | 3 | referral | 1 | Unit head of Aleris Axesshuset, Göteborg: referral to the weight-program owner.
+peter-tenghamn-853a03a0 | PASS | 3 | referral | 1 | Unit head of Kry Vårdcentral Laurentii: referral to the weight-program owner.
+dimitri-malinov | FAIL | | | | diagnostics division, unrelated
 ron-lurken-649a28a0 | FAIL | | | | order management operations
-elin-schwieler-5649b8a1 | FAIL | | | | clinic head, large group
+elin-schwieler-5649b8a1 | WEAK | | referral | 1 | cap 50: unit head at Capio, unit not named and no earlier Capio role in the row, ranked below named units and heads with Capio tenure.
 lahode-brigitta-b04315a4 | PASS | 2 | product | 1 | CEO of Weight Doctors, formerly director of a hair and weight business unit: owns the obesity program.
-marie-flemming-8b0525114 | FAIL | | | | clinic head, large group
+marie-flemming-8b0525114 | PASS | 3 | referral | 1 | Unit head (verksamhetschef) at Aleris Sverige: referral to the weight-program owner.
 eschmann | PASS | 3 | technical-integration | 1 | CTO at Supernormal (fractional): technical lane next to the CEO and CMO.
-adrian-voinea-47bba5115 | FAIL | | | | empty profile, CEO unverified
-annica-lindgren-033157a6 | FAIL | | | | regional deputy, large group
-marie-erlandsson-2a02151a3 | FAIL | | | | clinic head, empty profile
+adrian-voinea-47bba5115 | WEAK | | referral | 1 | CEO title at MedLife with an empty profile: nothing confirms it, and no other MedLife row holds the title.
+annica-lindgren-033157a6 | PASS | 3 | referral | 1 | Unit head of Kry's Kalmar and Nybro care centres and deputy regional manager: referral to the weight-program owner.
+marie-erlandsson-2a02151a3 | FAIL | | | | empty profile, other company page
 clément-joyon-492102193 | FAIL | | | | name collision, rental startup
-karen-dunne-a90186196 | FAIL | | | | store-level deputy GM
-sarah-lindberg-6139b219a | FAIL | | | | clinic head, large group
+karen-dunne-a90186196 | FAIL | | | | company removed (Vadim 2026-12-15)
+sarah-lindberg-6139b219a | PASS | 3 | referral | 1 | Unit head of Aleris Specialistvård Täby: referral to the weight-program owner.
 taki-archidi-bb979a133 | FAIL | | | | already contacted from olena
-anna-rosenborg-969740134 | PASS | 3 | product | 1 | CDO of Capio Specialistkliniker: central digital role at division level, not a branch.
+anna-rosenborg-969740134 | PASS | 3 | product | 1 | CDO of Capio Specialistkliniker: division functional head in specialist care, same rule as division heads; product lane.
 oleg-legenchuk-b84217167 | FAIL | | | | Ukraine, different company
-camilla-widerberg-9a2479166 | FAIL | | | | health-centre head, large group
-ingrid-lindeborg-505645137 | FAIL | | | | clinic head, large group
+camilla-widerberg-9a2479166 | PASS | 3 | referral | 1 | Unit head of Capio Olympia, Helsingborg: referral to the weight-program owner.
+ingrid-lindeborg-505645137 | PASS | 3 | referral | 1 | Unit head in Capio Närsjukvård, Capio Solna: referral to the weight-program owner.
 daniel-tizón-8a676a137 | PASS | 3 | technical-integration | 1 | Head of Artificial Intelligence at Sanitas: technical lane that evaluates AI tools (2 of 2).
-jörgen-malmenskog-8a7857137 | FAIL | | | | hospital CEO, large group
+jörgen-malmenskog-8a7857137 | PASS | 3 | referral | 1 | Unit head (hospital): VD of Capio Läkargruppen Specialistsjukhus: referral to the weight-program owner.
 anne-louise-m-55a05216a | PASS | 2 | retention | 1 | Head of Capio Go, Capio's digital care service: runs the remote care where weight-program check-ins would happen.
-gunnel-fors-53812516a | FAIL | | | | regional head, empty profile
-mahir-ismaiel-4b641213a | FAIL | | | | clinic head, large group
-sofia-sjökvist-49250b13a | FAIL | | | | clinic head, large group
-elsa-bilbault | PASS | 3 | retention | 1 | Head of Operations at Annette, whose CEO was already contacted: runs patient operations at a small program.
-robert-sjölund-b921a813a | FAIL | | | | clinic head, large group
-emma-bauer-938652170 | FAIL | | | | health-centre head, large group
-martina-liebermann-153542171 | FAIL | | | | clinic head, large group
+gunnel-fors-53812516a | WEAK | | referral | 1 | Regional head at Capio with an empty profile: nothing confirms the row.
+mahir-ismaiel-4b641213a | PASS | 3 | referral | 1 | Unit head of Capio Gastro Center Skåne, a gastroenterologist: referral (gastroenterology is not on the card's weight-adjacent list).
+sofia-sjökvist-49250b13a | PASS | 3 | referral | 1 | Unit head (verksamhetschef) at Aleris: referral to the weight-program owner.
+elsa-bilbault | WEAK | | retention | 1 | Head of Operations at Annette: clinical or non-clinical operations is not stated (PPL-3 non-clinical ops 0/55), same call as TeleClinic's head of operations.
+robert-sjölund-b921a813a | FAIL | | | | brain-health unit, unrelated
+emma-bauer-938652170 | PASS | 3 | referral | 1 | Unit head of Capio Vårdcentral Landskrona: referral to the weight-program owner.
+martina-liebermann-153542171 | PASS | 3 | referral | 1 | Unit head (verksamhetschef) at Aleris: referral to the weight-program owner.
 julian-si | PASS | 2 | product | 1 | Managing Director of TeleClinic, formerly COO and head of doctor operations: owns the telemedicine service.
-susann-malkic-733858174 | FAIL | | | | regional elderly-care head
-cathrine-theuer-700aa4174 | FAIL | | | | clinic head, large group
-catherine-viatge-14340a176 | FAIL | | | | France deputy GM, empty profile
-martina-bäck-b5b354145 | FAIL | | | | health-centre head, large group
-martin-jensen-5259a2146 | FAIL | | | | clinic head, large group
-jorunnottesen | PASS | 3 | referral | 1 | Interim Head of Business Development at Aleris Sverige: central BD lane, routes to the program owner.
+susann-malkic-733858174 | FAIL | | | | headline: Vardaga elderly care
+cathrine-theuer-700aa4174 | WEAK | | referral | 1 | cap 50: unit head at Capio, unit not named and no earlier Capio role in the row, ranked below named units and heads with Capio tenure.
+catherine-viatge-14340a176 | FAIL | | | | deputy, empty profile, entity unclear
+martina-bäck-b5b354145 | PASS | 3 | referral | 1 | Unit head of Kry Skarptorp care centre: referral to the weight-program owner.
+martin-jensen-5259a2146 | PASS | 3 | referral | 1 | Unit head in Capio Närsjukvård: referral to the weight-program owner.
+jorunnottesen | PASS | 3 | referral | 1 | Interim Head of Business Development at Aleris Sverige, the home market (group level per Vadim 2026-12-15): routes to the program owner.
 william-michael-8a425017a | FAIL | | | | property and facilities
 matthias-hoyer-709b39149 | PASS | 3 | technical-integration | 1 | CTO of TeleClinic: technical lane (2 of 2).
-christel-westin-86833314a | FAIL | | | | deputy clinic head, nurse
+christel-westin-86833314a | FAIL | | | | deputy unit head, nurse
 max-h-48251b17b | FAIL | | | | IT and security
-eva-stanley-87a64814a | FAIL | | | | clinic head, empty profile
-karin-hult-63067314a | FAIL | | | | region head, empty profile
+eva-stanley-87a64814a | WEAK | | referral | 1 | Unit head at Capio with an empty profile: nothing confirms the row.
+karin-hult-63067314a | FAIL | | | | likely duplicate of Karin Hult Steinberg, empty profile
 jannik-mahr | PASS | 3 | referral | 1 | Head of Patient Partnerships at TeleClinic: partnerships lane (PPL-3); headline also lists freelance consulting.
-jenny-lundqvist-60b86014a | FAIL | | | | health-centre head, large group
-malin-bergmark-84b560181 | FAIL | | | | clinic head, large group
-stephanie-gregory-090005151 | WEAK | | retention | 1 | VP Operations at Embla, formerly Director of Clinical Engagement, UK-located (geo:katerina): the card keeps UK-located people at IN companies on olena, the coordinator says UK people are out.
-susanne-franzon-091579150 | FAIL | | | | orthopaedics business area
+jenny-lundqvist-60b86014a | PASS | 3 | referral | 1 | Unit head of Kry Vallentuna care centre: referral to the weight-program owner.
+malin-bergmark-84b560181 | PASS | 3 | referral | 1 | Unit head of Kry Gallerian care centre and its sexual-health unit: referral to the weight-program owner.
+stephanie-gregory-090005151 | FAIL | | | | located in UK (Vadim 2026-12-15)
+susanne-franzon-091579150 | PASS | 3 | referral | 1 | Unit head (division): business-area head, Aleris specialist care orthopaedics and surgery: referral to the weight-program owner.
 nicola-beringer | PASS | 2 | product | 1 | CPO of TeleClinic: owns the telemedicine app.
-laura-eszter-vànya-623268150 | FAIL | | | | clinic operations, Hungary
+laura-eszter-vànya-623268150 | FAIL | | | | clinic operations manager, not head
 evelina-appelros-279418152 | FAIL | | | | already contacted from olena
 iryna-zahorodna-564b13182 | FAIL | | | | Ukraine country unit
 henrik-kennedy-159616182 | FAIL | | | | corporate affairs, communications
 anna-luize-rezevska | PASS | 2 | product | 1 | COO of Medon: runs the service below the CEO, the route-in (PPL-1).
 philipp-wierz-6361b9152 | PASS | 1 | product | 1 | Head of Product at DocMorris, formerly Business Owner eRx: owns the product the prescription and follow-up flows run in.
-ditte-ljungman-728222152 | FAIL | | | | region head, large group
-åsa-plath-551105183 | FAIL | | | | health-centre head, large group
-magnus-starkhammar-631a50152 | FAIL | | | | ENT clinic head, empty profile
+ditte-ljungman-728222152 | PASS | 3 | referral | 1 | Unit head (region) in Capio Närsjukvård: referral to the weight-program owner.
+åsa-plath-551105183 | PASS | 3 | referral | 1 | Unit head of Capio Vårdcentral Simrishamn: referral to the weight-program owner.
+magnus-starkhammar-631a50152 | FAIL | | | | ENT clinic, empty profile
 cozma-carla-42b6a0186 | FAIL | | | | different organization, Romania
-malin-dahlqvist-382237156 | FAIL | | | | eye clinics region head
-lena-franzen-20691b186 | FAIL | | | | clinic head, empty profile
-sofi-andré | FAIL | | | | health-centre head, large group
-lotta-lagerqvist-8294ba18a | FAIL | | | | clinic head, large group
-anna-karin-dahl-890299160 | FAIL | | | | clinic head, large group
-annette-davidsson-b7258615b | FAIL | | | | clinic head, large group
+malin-dahlqvist-382237156 | FAIL | | | | eye clinics region, unrelated
+lena-franzen-20691b186 | WEAK | | referral | 1 | Unit head at Capio with an empty profile: nothing confirms the row.
+sofi-andré | PASS | 3 | referral | 1 | Unit head of Capio vårdcentral Lundby: referral to the weight-program owner.
+lotta-lagerqvist-8294ba18a | WEAK | | referral | 1 | cap 50: unit head at Capio, unit not named and no earlier Capio role in the row, ranked below named units and heads with Capio tenure.
+anna-karin-dahl-890299160 | PASS | 3 | referral | 1 | Unit head at Capio, earlier also a Capio verksamhetschef: referral to the weight-program owner.
+annette-davidsson-b7258615b | WEAK | | referral | 1 | cap 50: unit head at Capio, unit not named and no earlier Capio role in the row, ranked below named units and heads with Capio tenure.
 uliana-yarynych-2ba31425a | FAIL | | | | Ukraine MD, empty profile
 daniela-nicolau-80a6ab25a | FAIL | | | | department head, sales background
-mette-bengmark-949a55258 | FAIL | | | | clinic head, empty profile
-emily-bjuvhag-855a49246 | FAIL | | | | health-centre head, large group
+mette-bengmark-949a55258 | WEAK | | referral | 1 | Unit head in Capio Närsjukvård with an empty profile: nothing confirms the row.
+emily-bjuvhag-855a49246 | PASS | 3 | referral | 1 | Unit head of Capio Vårdcentral Limhamn, formerly a diabetes nurse at Capio: referral to the weight-program owner.
 magdalena-elizabeta-gorgoteanu-b07506247 | FAIL | | | | department head, no detail
-urszula-kaczmarczyk-87950324b | FAIL | | | | app development, empty profile
-camilla-karlsson-bb5517254 | FAIL | | | | clinic head, empty profile
-anna-maria-hasselgren-häll-a65532254 | FAIL | | | | clinic head, large group
-josefine-svantesson-6bb254255 | FAIL | | | | health-centre head, large group
+urszula-kaczmarczyk-87950324b | FAIL | | | | engineering beyond two per account
+camilla-karlsson-bb5517254 | WEAK | | referral | 1 | Unit head at Capio with an empty profile: nothing confirms the row.
+anna-maria-hasselgren-häll-a65532254 | PASS | 3 | referral | 1 | Unit head of Aleris Christinakliniken: referral to the weight-program owner.
+josefine-svantesson-6bb254255 | PASS | 3 | referral | 1 | Unit head of Capio vårdcentral Johannelund: referral to the weight-program owner.
 s-a-846161256 | FAIL | | | | Moldova GM, empty profile
-carina-fritzell-516326256 | FAIL | | | | clinic head, empty profile
-anita-holmqvist-222651256 | FAIL | | | | clinic head, empty profile
+carina-fritzell-516326256 | WEAK | | referral | 1 | Unit head at Capio with an empty profile: nothing confirms the row.
+anita-holmqvist-222651256 | WEAK | | referral | 1 | Unit head of Capio Läkargruppen Örebro with an empty profile: nothing confirms the row.
 valentyn-nakonechnyi | FAIL | | | | Ukraine IT
 manuel-vázquez-178a881b1 | PASS | 3 | product | 1 | Data and Innovation Director, Sanitas Bupa Europe and LatAm: group-level digital, evaluates new tools.
-anna-mangare-494a07222 | FAIL | | | | clinic head, large group
+anna-mangare-494a07222 | PASS | 3 | referral | 1 | Unit head (verksamhetschef) at Aleris: referral to the weight-program owner.
 elena-faedda-sanz-858674226 | PASS | 3 | technical-integration | 1 | Co-CIO at Clínica Universidad de Navarra: technical lane (2 of 2).
 timo-scharfe-1569a51b8 | FAIL | | | | workplace IT
-ylva-hagsköld-5122b022a | FAIL | | | | clinic head, large group
-maria-nilsson-hjord-3a03411b9 | FAIL | | | | health-centre head, large group
-malin-råberg-31597822a | FAIL | | | | clinic head, large group
-florian-dietrich-169423231 | FAIL | | | | hospital and region, Germany
+ylva-hagsköld-5122b022a | PASS | 3 | referral | 1 | Unit head at Capio, earlier acting head of Capio Strömstad: referral to the weight-program owner.
+maria-nilsson-hjord-3a03411b9 | PASS | 3 | referral | 1 | Unit head of Capio Farsta vårdcentral: referral to the weight-program owner.
+malin-råberg-31597822a | WEAK | | referral | 1 | cap 50: unit head at Capio, unit not named and no earlier Capio role in the row, ranked below named units and heads with Capio tenure.
+florian-dietrich-169423231 | PASS | 3 | referral | 1 | Unit head (hospital and region) at Medicover Germany: referral to the weight-program owner.
 djillyybema | FAIL | | | | already contacted from olena
-elisabeth-akerlie-berg-833696201 | FAIL | | | | country operations, Norway
-magnus-olivesten-194635203 | FAIL | | | | region head, large group
+elisabeth-akerlie-berg-833696201 | PASS | 3 | referral | 1 | Unit head (country operations): Head of Operations at Kry Norway, outside the home market: referral to the weight-program owner.
+magnus-olivesten-194635203 | PASS | 3 | referral | 1 | Unit head (region) at Kry: referral to the weight-program owner.
 raúl-pulido-piñero-4b7784233 | FAIL | | | | title inconsistent with profile
 patrick-beschnidt-279514205 | FAIL | | | | country IT, Germany
 edvard-garder-05aba2235 | PASS | 2 | product | 1 | CEO of Confido, a physician: owns the service and its patient channel.
-stefan-kaup-64b555235 | FAIL | | | | retail category and sales
+stefan-kaup-64b555235 | PASS | 3 | referral | 1 | Head of Category Management and Cooperations at DocMorris, formerly Head of Sales Cooperations: partnerships at head level (PPL-3).
 cathrine-børsand-2a6020235 | FAIL | | | | already contacted from olena
-carola-wallebring-a04931236 | FAIL | | | | region head, large group
-martin-große | FAIL | | | | country division, Germany
-annika-rindar-769075239 | FAIL | | | | clinic head, empty profile
+carola-wallebring-a04931236 | PASS | 3 | referral | 1 | Unit head (region) at Min Doktor: referral to the digital care owner.
+martin-große | PASS | 3 | referral | 1 | Unit head (division): Head of Business Unit Clinics and Hospital, Medicover Germany: referral to the weight-program owner.
+annika-rindar-769075239 | WEAK | | referral | 1 | Unit head at Capio with an empty profile: nothing confirms the row.
 daria-kożuchowska-5b4b45208 | FAIL | | | | public NFZ contracts
 barbara-aimé-106392241 | FAIL | | | | already contacted from olena
 paweł-strychalski-b76389212 | FAIL | | | | process automation
 undefined-undefined-011327246 | FAIL | | | | no identity, empty profile
 eliza-jora-9976a8314 | FAIL | | | | department head, empty profile
 sofia-wikström-8bba79300 | FAIL | | | | child health centre, empty profile
-matilda-ardelius-holmberg-3a314130a | FAIL | | | | clinic head, large group
-hedvig-engström-jakobsson-8419b530b | FAIL | | | | clinic head, large group
-hiefa-iskandarani-261a2a311 | FAIL | | | | health-centre head, empty profile
-linda-murphy-a22497263 | FAIL | | | | clinic head, empty profile
-evelina-norin-7a4b6b262 | FAIL | | | | health-centre head, large group
+matilda-ardelius-holmberg-3a314130a | PASS | 3 | referral | 1 | Unit head of Kry Sundbyberg care centre: referral to the weight-program owner.
+hedvig-engström-jakobsson-8419b530b | PASS | 3 | referral | 1 | Unit head (verksamhetschef) at Aleris: referral to the weight-program owner.
+hiefa-iskandarani-261a2a311 | WEAK | | referral | 1 | Unit head of Kry Triangeln and Höör care centres with an empty profile: nothing confirms the row.
+linda-murphy-a22497263 | WEAK | | referral | 1 | Unit head at Capio with an empty profile: nothing confirms the row.
+evelina-norin-7a4b6b262 | PASS | 3 | referral | 1 | Unit head of Kry Spiran care centre: referral to the weight-program owner.
 elisabeth-croce-187550267 | FAIL | | | | finance, corporate control
 олена-яковлева-894b1729a | FAIL | | | | Ukraine GM, empty profile
 sascha-hoog-7459452a2 | FAIL | | | | maintenance and facilities
-manuela-serna-cueto-3701662aa | WEAK | | referral | 1 | Directora general at Clínica Dorsia, but her previous role was medical adviser at a single clinic: group or clinic level is unclear.
-sarah-elliott-a357732aa | FAIL | | | | GM, empty profile
+manuela-serna-cueto-3701662aa | PASS | 3 | referral | 1 | Unit head or group DG: Directora general at Clínica Dorsia, formerly a clinic medical adviser; PASS at either level under the 2026-12-15 rule.
+sarah-elliott-a357732aa | WEAK | | referral | 1 | General Manager at McCabes Pharmacy with an empty profile: group or store level unknown, nothing confirms the row.
 walter-hess-7a71882b5 | PASS | 3 | referral | 1 | CEO of DocMorris: C-level at a group over 500 staff, referral lane (PPL-1).
-pernilla-johansson-3176a7289 | FAIL | | | | clinic head, large group
+pernilla-johansson-3176a7289 | WEAK | | referral | 1 | cap 50: unit head at Capio with an earlier Capio role, last of the equal-rank heads in export order.
 kai-ennenbach-606b5028a | FAIL | | | | different company, empty profile
 charisgkegkas | FAIL | | | | psychiatry division
-meymanat-pourfathollah-b6207438a | FAIL | | | | clinic head, empty profile
+meymanat-pourfathollah-b6207438a | WEAK | | referral | 1 | Unit head at Kry with an empty profile: nothing confirms the row.
 salud-sanimar-57110531a | FAIL | | | | not a person, empty profile
-alexandra-pusca-8425b1351 | FAIL | | | | operations, no detail
-laura-jara-502942361 | FAIL | | | | empty profile, CEO duplicate
-anna-persdotter-nyman-997097335 | FAIL | | | | region head, empty profile
-göran-arstad-24ab17450 | FAIL | | | | clinic head, empty profile
+alexandra-pusca-8425b1351 | FAIL | | | | company removed (Vadim 2026-12-15)
+laura-jara-502942361 | FAIL | | | | empty profile, Dorsia CEO is José Antonio Sánchez
+anna-persdotter-nyman-997097335 | WEAK | | referral | 1 | Regional head at Capio with an empty profile: nothing confirms the row.
+göran-arstad-24ab17450 | WEAK | | referral | 1 | Unit head at Capio with an empty profile: nothing confirms the row.
 juliabielik | PASS | 2 | retention | 1 | CMO of Supernormal, a medical doctor with a gastroenterology background: clinical owner of the obesity program.
 tom-coleman-supernormal | PASS | 3 | product | 1 | Listed as CEO of Supernormal (formerly Chief Strategy Officer) alongside Leo Allebeck: second top contact at the account.
 espen-%c3%a5tland-28430553 | FAIL | | | | already contacted from olena
@@ -371,12 +371,12 @@ amalieegeberg | PASS | 2 | product | 1 | Product Manager at Dr.Dropin: below C-l
 nicholas-syhler | FAIL | | | | US-based, US business
 pernille-severinsen | PASS | 1 | retention | 1 | Head of Coaching Program at Embla: owns the follow-up program where check-ins happen (PPL-4, coaching lead).
 henrik-rindel-gudbergsen | PASS | 2 | retention | 1 | CMO of Embla, MD PhD in family medicine: clinical owner of the program.
-azeem-yussouf-19a125160 | WEAK | | retention | 1 | UK Head of Clinical Operations at Embla, London (geo:katerina): the role covers Embla's UK business; the card keeps UK-located people on olena, the coordinator says UK people are out.
+azeem-yussouf-19a125160 | FAIL | | | | located in UK (Vadim 2026-12-15)
 andrea-mingo | FAIL | | | | US-based, US coaching
 stephanlaurs | PASS | 2 | product | 1 | Chief Product and Experience Officer at Wellis: owns the app.
 anett-a-t%c3%b3th-vis-5480b57a | PASS | 2 | product | 1 | Product Manager at Wellis: below C-level route into the app (PPL-1).
 amber-kortekaas-393b42157 | PASS | 2 | retention | 1 | Medical operations at Wellis Health (pharmacy and doctor's assistant): practitioner route-in (PPL-4).
-a-fathallah | PASS | 3 | retention | 1 | Pharmacist at Wellis Health: prescribing-side review inside the program.
+a-fathallah | PASS | 3 | retention | 1 | Pharmacist at Wellis Health: prescribing-side review at a non-large online provider, same rule as the Healthwave pharmacists.
 dr-med-oliver-scheffel-846170123 | PASS | 2 | retention | 1 | Chief of bariatric surgery and endoscopy at Weight Doctors: clinical lead of the obesity center.
 pierreoliviercalande | PASS | 2 | product | 1 | CPO of Qare: owns the telemedicine app.
 s%c3%a9bastien-panchaud-a84a23b4 | FAIL | | | | already contacted from olena
@@ -402,8 +402,8 @@ drahmedaali | PASS | 2 | retention | 1 | Medical Director of Webdoctor.ie: clini
 samantha-macdonald-b0b23b68 | PASS | 2 | retention | 1 | Deputy Head of Operations, Digital Health at Webdoctor.ie, formerly head of practice management: clinical-operations route-in (PPL-1).
 ronaldvantonder | PASS | 2 | retention | 1 | Head of Health Operations at Webdoctor.ie: clinical operations lead.
 shaneosulllivanirl | PASS | 2 | product | 1 | Managing Director of Healthwave: owns the online pharmacy service.
-ciara-rowan-947942218 | FAIL | | | | support pharmacist, no program role
-jessica-sophia-607318293 | FAIL | | | | support pharmacist, empty profile
+ciara-rowan-947942218 | PASS | 3 | retention | 1 | Support pharmacist at Healthwave, a non-large digital pharmacy: prescribing-side review, same rule as the Wellis pharmacist, and the account's route-in below the MD (PPL-1).
+jessica-sophia-607318293 | WEAK | | retention | 1 | Support pharmacist at Healthwave Digital Pharmacy with an empty profile: same rule as Ciara Rowan, but nothing confirms the row.
 magdalena-zawisza-janoska-2ab10a38 | FAIL | | | | store pharmacist, large group
 brian-o-donnell-12b2a2a3 | FAIL | | | | store pharmacist, large group
 efeomo-ebomwonyi-4b068a16a | FAIL | | | | store pharmacist, large group
@@ -439,32 +439,32 @@ gijsbiermans | PASS | 2 | product | 1 | General Manager of The Body Clinic, form
 jacoline-patist-8a2b5445 | WEAK | | product | 1 | General Manager at The Body Clinic, but the profile is empty and nothing confirms it.
 micaelamonteiro | WEAK | | retention | 1 | CMO for Digital Transformation at CUF, a group-level clinical and digital role, but the profile is empty and nothing confirms it.
 rui-diniz-4010b4196 | PASS | 3 | referral | 1 | CEO of CUF (chair of the executive committee): group C-level, referral lane (PPL-1).
-henrique-santana-3158842a | FAIL | | | | clinic clinical director
-paulo-duarte-vieira-de-sousa-50815716a | FAIL | | | | hospital clinical director
-jonathan-dos-santos-md-phd-01b92a94 | WEAK | | retention | 1 | Clinical Director at CUF with a family-medicine lead headline and a cardiometabolic focus: site or group level is not clear.
-tiago-silva-8a24b614 | FAIL | | | | clinical director, location mismatch
-catarina-roquette-dur%c3%a3o-25616638 | WEAK | | retention | 1 | Head of Nutrition at Hospital CUF Tejo: hospital-level, so FAIL under the large-group rule unless she leads CUF's obesity program, which the profile does not show.
+henrique-santana-3158842a | PASS | 3 | referral | 1 | Unit head: Clinical Director at CUF and family-medicine coordinator at a CUF site: referral to the weight-program owner.
+paulo-duarte-vieira-de-sousa-50815716a | PASS | 3 | referral | 1 | Unit head: Clinical Director of Hospital CUF Faro: referral to the weight-program owner.
+jonathan-dos-santos-md-phd-01b92a94 | PASS | 3 | referral | 1 | Unit head: Clinical Director at CUF with a cardiometabolic-care focus, unit not stated: referral to the weight-program owner.
+tiago-silva-8a24b614 | FAIL | | | | Sweden-based, CUF role unverified
+catarina-roquette-dur%c3%a3o-25616638 | PASS | 2 | retention | 1 | Unit head: Head of Nutrition at Hospital CUF Tejo, a weight-adjacent clinical unit (nutrition and dietetics): clinical route-in.
 ines-vigario | PASS | 2 | product | 1 | Head of Digital Clinic at CUF: group-level owner of telemedicine.
 zaidadias | FAIL | | | | digital marketing
-ana-vinagre-marques-da-silva-5503a9297 | FAIL | | | | hospital pharmacist, large group
-mafalda-silva-91ba881b5 | FAIL | | | | hospital pharmacist, large group
-maria-mafalda-campos-65b974205 | FAIL | | | | hospital pharmacist, large group
-daniela-c%c3%a2mara-e-sousa-07292016a | FAIL | | | | hospital pharmacist, large group
-diana-lopes1 | FAIL | | | | hospital pharmacist, large group
-matildesantos7 | FAIL | | | | hospital pharmacist, large group
-mariana-afonso-b5a8a6182 | FAIL | | | | hospital pharmacist, large group
-laura-freire-chegadinho-78b156266 | FAIL | | | | hospital pharmacist, large group
-n%c3%a1dia-varela-230635193 | FAIL | | | | hospital pharmacist, large group
-alexandra-nascimento | FAIL | | | | hospital pharmacist, large group
-carla-faria-pharmacist | FAIL | | | | hospital pharmacist, large group
-isabel-n-sousa | FAIL | | | | hospital pharmacist, large group
-m%c3%a1rcia-silva-5231332b0 | FAIL | | | | hospital pharmacist, large group
-patricia-nogueira-412171123 | FAIL | | | | hospital pharmacist, large group
-sofia-santiago-6886b6234 | FAIL | | | | hospital pharmacist, large group
-beatrizfonseca3 | FAIL | | | | hospital pharmacist, large group
-sara-regina | FAIL | | | | hospital pharmacist, large group
-manuel-r-galvao | FAIL | | | | hospital pharmacist, large group
-lara-marques-b90416116 | FAIL | | | | hospital pharmacist, large group
+ana-vinagre-marques-da-silva-5503a9297 | FAIL | | | | hospital pharmacist, rank-and-file
+mafalda-silva-91ba881b5 | FAIL | | | | hospital pharmacist, rank-and-file
+maria-mafalda-campos-65b974205 | FAIL | | | | hospital pharmacist, rank-and-file
+daniela-c%c3%a2mara-e-sousa-07292016a | FAIL | | | | hospital pharmacist, rank-and-file
+diana-lopes1 | FAIL | | | | hospital pharmacist, rank-and-file
+matildesantos7 | FAIL | | | | hospital pharmacist, rank-and-file
+mariana-afonso-b5a8a6182 | FAIL | | | | hospital pharmacist, rank-and-file
+laura-freire-chegadinho-78b156266 | FAIL | | | | hospital pharmacist, rank-and-file
+n%c3%a1dia-varela-230635193 | FAIL | | | | hospital pharmacist, rank-and-file
+alexandra-nascimento | FAIL | | | | hospital pharmacist, rank-and-file
+carla-faria-pharmacist | FAIL | | | | hospital pharmacist, rank-and-file
+isabel-n-sousa | FAIL | | | | hospital pharmacist, rank-and-file
+m%c3%a1rcia-silva-5231332b0 | FAIL | | | | hospital pharmacist, rank-and-file
+patricia-nogueira-412171123 | FAIL | | | | hospital pharmacist, rank-and-file
+sofia-santiago-6886b6234 | FAIL | | | | hospital pharmacist, rank-and-file
+beatrizfonseca3 | FAIL | | | | hospital pharmacist, rank-and-file
+sara-regina | FAIL | | | | hospital pharmacist, rank-and-file
+manuel-r-galvao | FAIL | | | | hospital pharmacist, rank-and-file
+lara-marques-b90416116 | FAIL | | | | hospital pharmacist, rank-and-file
 paula-correia-da-rosa-92741a4 | PASS | 3 | referral | 1 | Head of Business Development at CUF, formerly BD head for a wellness brand: group partnerships lane.
 marta-ad%c3%a3o-da-fonseca-58a29816 | WEAK | | referral | 1 | Head of BD and Market Intelligence at CUF per title, but the headline still shows a loyalty program at MC: current employer unclear.
 fernando-laime-208900182 | FAIL | | | | Bolivia-based, empty profile
@@ -476,7 +476,7 @@ luz-romero-bb29a6217 | FAIL | | | | US-based, empty profile
 jordi-broncano-a038701b | FAIL | | | | radiologist, no program role
 lpalacios-d%c3%adaz-md | FAIL | | | | orthopaedic surgeon
 maria-e-rodriguez-ruiz-a2a76592 | FAIL | | | | radiation oncologist
-carlos-lacasa-b1778920 | FAIL | | | | pharmacist, empty profile
+carlos-lacasa-b1778920 | FAIL | | | | hospital pharmacist, empty profile
 ond%c5%99ej-%c5%a1imandl-066a4411a | FAIL | | | | store pharmacist, large group
 pavla-fajmonov%c3%a1-a460922a1 | FAIL | | | | store pharmacist, large group
 jaromira-vavrova-a28571151 | FAIL | | | | store pharmacist, large group
@@ -484,7 +484,7 @@ milan-rydrych-712509235 | FAIL | | | | store pharmacist, large group
 michal-sch%c3%b6ngut-bb603418a | FAIL | | | | store pharmacist, large group
 jan-hrub%c3%bd-90834971 | WEAK | | technical-integration | 1 | IT director (CIO) at EUC: group-level technical lane, but he is the only non-store person at the account, which the card forbids.
 glecalvez | PASS | 2 | product | 1 | Co-founder of Annette: owns the program; the CEO was already contacted.
-thibault-henry | PASS | 3 | technical-integration | 1 | Founding Engineer at Annette: technical lane next to the co-founder and head of operations.
+thibault-henry | PASS | 3 | technical-integration | 1 | Founding Engineer at Annette: technical lane next to the co-founder.
 saemundur-oddsson-md-148867115 | FAIL | | | | already contacted from olena
 prof-dr-pia-w%c3%bclfing | FAIL | | | | already contacted from olena
 alex-stern-work | FAIL | | | | product marketing
@@ -508,39 +508,39 @@ cormacdonnelly1 | PASS | 3 | referral | 1 | Head of Health Sales and Partnership
 damianfadden | PASS | 3 | referral | 1 | Director of Strategic Partnerships, Employer Solutions at Irish Life: partnerships lane for employer health.
 christopher-curran-3ab8b12 | FAIL | | | | already contacted from olena
 mark-rodgers-3150852b | FAIL | | | | already contacted from olena
-katariinasilander | PASS | 2 | retention | 1 | Chief Medical Officer at Mehiläinen, formerly a director of digital and innovation services: group clinical lead with a digital track.
-susanna-boman-b277717a | PASS | 3 | retention | 1 | CMO for occupational health care at Mehiläinen: clinical lead of the national occupational-health line, where employer weight programs sit.
-fredrik-forsstr%c3%b6m-875535197 | WEAK | | retention | 1 | CMO title at Mehiläinen, a gastroenterologist, unit not stated (Mehiläinen uses CMO for unit chief physicians); large-group cap 15 (Vadim 2026-12-14) is full.
-timo-m%c3%a4ntt%c3%a4ri-262bb9152 | FAIL | | | | local CMO, empty profile
-iiro-heikkila | FAIL | | | | subsidiary unit medical director
-patrik-w%c3%a4hrn-768ab5101 | FAIL | | | | public healthcare unit
-markku-nareneva | FAIL | | | | public healthcare unit
-gerald-loos | FAIL | | | | country manager, Germany
-krista-tapaninaho-25ab70243 | FAIL | | | | sports medicine unit
-petri-leiponen-a62385130 | FAIL | | | | regional medical administration
+katariinasilander | PASS | 2 | retention | 1 | Chief Medical Officer at Mehiläinen, formerly a director of digital and innovation services, unit not stated: clinical lead with a digital track.
+susanna-boman-b277717a | PASS | 3 | retention | 1 | Chief Medical Officer, occupational health care, at Mehiläinen: clinical lead in occupational health, a line of care the card counts as related.
+fredrik-forsstr%c3%b6m-875535197 | PASS | 3 | retention | 1 | Chief Medical Officer at Mehiläinen, a gastroenterologist, unit not stated: clinical lead, a buyer if group-level and a route-in if unit-level.
+timo-m%c3%a4ntt%c3%a4ri-262bb9152 | WEAK | | retention | 1 | CMO at Mehiläinen (Kouvola) with an empty profile: nothing confirms the row.
+iiro-heikkila | PASS | 3 | referral | 1 | Unit head: Medical Director at Mehiläinen and CEO of OmaPartners, a Mehiläinen unit: referral to the weight-program owner.
+patrik-w%c3%a4hrn-768ab5101 | FAIL | | | | public healthcare contracts division
+markku-nareneva | FAIL | | | | public healthcare contracts division
+gerald-loos | PASS | 3 | referral | 1 | Unit head (country): Managing Director, Mehiläinen Germany, outside the home market: referral to the weight-program owner.
+krista-tapaninaho-25ab70243 | PASS | 3 | retention | 1 | Unit head: CMO for sports and exercise medicine at Mehiläinen, the specialty nearest to lifestyle medicine on the card's weight-adjacent list: clinical route-in.
+petri-leiponen-a62385130 | PASS | 3 | retention | 1 | Medical Director, Administration at Mehiläinen, formerly acting CMO, unit not stated: clinical lead, same call as Fredrik Forsström.
 juhopiirainen | PASS | 2 | product | 1 | Head of Product Teams at Mehiläinen: group-level owner of the digital services.
-tero-yli-kyyny-48a88432 | FAIL | | | | hospitals division, orthopaedics
-sirkku-martti-98323419 | PASS | 2 | retention | 1 | Medical Director, Occupational Health at Mehiläinen: national clinical lead of the line employer programs run in.
-anssihartiala | WEAK | | referral | 1 | large-group cap 15 (Vadim 2026-12-14); Managing Director, Private Healthcare, a division head in the referral lane.
+tero-yli-kyyny-48a88432 | PASS | 3 | retention | 1 | Medical Director for Mehiläinen's hospitals: division clinical lead, same rule as division heads; routes to the program owner.
+sirkku-martti-98323419 | PASS | 2 | retention | 1 | Medical Director, Occupational Health at Mehiläinen: clinical lead of the occupational-health line.
+anssihartiala | PASS | 3 | referral | 1 | Unit head (division): Managing Director, Private Healthcare at Mehiläinen, a division that runs related care: referral.
 kertu-kuusik | PASS | 3 | product | 1 | Head of Digital Excellence, Mehiläinen Group: group-level digital health.
-henri-%c3%a4r%c3%b6l%c3%a4-8068b91a0 | FAIL | | | | public healthcare unit
+henri-%c3%a4r%c3%b6l%c3%a4-8068b91a0 | FAIL | | | | public healthcare contracts division
 antero-vanhala | PASS | 3 | retention | 1 | Medical Director for Quality of Care at Mehiläinen: group clinical-governance lead, the nearest buyer for a new check-in step.
 mikko-rajala | PASS | 2 | product | 1 | Product Director, Consumer Digital Services at Mehiläinen: owns the consumer app.
-atte-pasanen-a4984516b | FAIL | | | | public units medical director
+atte-pasanen-a4984516b | FAIL | | | | public emergency and acute units
 taavikaartinen | PASS | 2 | retention | 1 | Medical Director, Center for Remote Healthcare at Mehiläinen: clinical lead of the remote care where check-ins run.
-jussi-mustonen-3441b5201 | FAIL | | | | clinic CMO, large group
-miika-salo-2933095b | WEAK | | technical-integration | 1 | large-group cap 15 (Vadim 2026-12-14); technical lead and product owner, technical-integration lane.
+jussi-mustonen-3441b5201 | PASS | 3 | referral | 1 | Unit head: CMO of a Mehiläinen medical clinic: referral to the weight-program owner.
+miika-salo-2933095b | PASS | 3 | technical-integration | 1 | Technical Lead and Product Owner at Mehiläinen: technical lane (1 of 2), next to the product leads.
 hannastolt | PASS | 3 | product | 1 | Product Manager and Product Owner at Mehiläinen: group-level digital product.
 susannaheino | PASS | 3 | product | 1 | Product Team Manager and Product Owner at Mehiläinen, digital health: group-level digital product.
 mikkesalminen | PASS | 3 | product | 1 | Product Manager at Mehiläinen, health technology, formerly a wellness coach at Firstbeat: group-level digital product.
-ville-lagerblom-722752a8 | WEAK | | product | 1 | large-group cap 15 (Vadim 2026-12-14); product manager, digital services, sales background.
+ville-lagerblom-722752a8 | PASS | 3 | product | 1 | Product Manager, Digital Services at Mehiläinen: group-level digital product.
 siirir | PASS | 3 | product | 1 | Product Manager, Digital Services at Mehiläinen, formerly an occupational health nurse: group-level digital product.
 juhotoiviainen | PASS | 3 | product | 1 | Product and Business Development Manager at Mehiläinen: group-level product and partnerships.
 helj%c3%a4-pyyhti%c3%a4-1225b3141 | PASS | 3 | product | 1 | Product Manager at Mehiläinen, formerly an occupational physiotherapist: group-level digital product.
 emmi-silver | PASS | 3 | product | 1 | Product Owner and Product Team Manager at Mehiläinen: group-level digital product.
 sonia-herrera-62aaa8234 | FAIL | | | | office and workplace
-mar-tirado-7a0532a3 | FAIL | | | | clinic director, large group
-yanina-cargnelutti-142bb450 | FAIL | | | | clinic director, large group
-maria-jose-ortega-s%c3%a1ez-a56a2a1b0 | FAIL | | | | clinic director, large group
-vanessa-ruperez-43497a94 | FAIL | | | | clinic director, large group
+mar-tirado-7a0532a3 | PASS | 3 | referral | 1 | Unit head: clinic director, Clínica Dorsia Sevilla: referral to the owner of Dorsia's obesity line.
+yanina-cargnelutti-142bb450 | PASS | 3 | referral | 1 | Unit head: clinic director at Clínicas Dorsia (Granada per her earlier role): referral to the owner of Dorsia's obesity line.
+maria-jose-ortega-s%c3%a1ez-a56a2a1b0 | PASS | 2 | retention | 1 | Unit head: clinic director, Clínicas Dorsia Málaga, whose headline lists obesity procedures: weight-adjacent clinical unit, clinical route-in.
+vanessa-ruperez-43497a94 | PASS | 3 | referral | 1 | Unit head: clinic director at Clínicas Dorsia: referral to the owner of Dorsia's obesity line.
 celia-ligero-5943b82aa | FAIL | | | | left, runs own clinic
