@@ -1,0 +1,395 @@
+{
+ "campaign": "2026-12-14-latam-glp1-programs",
+ "checked": 28,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "mixed-2",
+ "generated": "2026-12-15T09:12:57",
+ "hard": [],
+ "soft": [
+  [
+   "call ask in Message 1?",
+   "fiorella-fulgeri-iubini-a78a68284 M1",
+   "referral_call: the call belongs in Message 2"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Alemao Oswaldo Cruz: andreade-souza / denise-gigli-ferreira-766906146",
+   "«with fitxpress, a guided two-photo scan at the ce…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Alemao Oswaldo Cruz: andreade-souza / cristiane-almeida-hanasihiro-261402bb",
+   "«With FitXpress, a guided two-photo scan at the center's sch…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Alemao Oswaldo Cruz: andreade-souza / glaucia-rodrigues-propagandista",
+   "«with fitxpress, a guided two-photo scan at the ce…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Alemao Oswaldo Cruz: andreade-souza / gracacamara",
+   "«or my calendar is here if a call is easier: kater…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Alemao Oswaldo Cruz: denise-gigli-ferreira-766906146 / roberto-betti-89b669209",
+   "«between visits, primary care usually has the weig…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Alemao Oswaldo Cruz: denise-gigli-ferreira-766906146 / cristiane-almeida-hanasihiro-261402bb",
+   "«with fitxpress, a guided two-photo scan at the ce…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Alemao Oswaldo Cruz: denise-gigli-ferreira-766906146 / glaucia-rodrigues-propagandista",
+   "«with fitxpress, a guided two-photo scan at the ce…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Alemao Oswaldo Cruz: gracacamara / adriane-batista-gil-807113278",
+   "«FitXpress adds a guided two-photo scan to the center's sche…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Alemao Oswaldo Cruz: gracacamara / roberto-betti-89b669209",
+   "«Otherwise my calendar is here for a call: Kateryna»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Alemao Oswaldo Cruz: roberto-betti-89b669209 / glaucia-rodrigues-propagandista",
+   "«fitxpress adds a guided two-photo scan to the sch…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Alemao Oswaldo Cruz: cristiane-almeida-hanasihiro-261402bb / glaucia-rodrigues-propagandista",
+   "«with fitxpress, a guided two-photo scan at the ce…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Israelita Albert Einstein: renata-alves-de-souza-paluello-aaa7b287 / priscila-barsanti-a2266824",
+   "«with fitxpress, a guided two-photo scan at the sc…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Israelita Albert Einstein: renata-alves-de-souza-paluello-aaa7b287 / thiago-correa-06a6b368",
+   "«with fitxpress, a guided two-photo scan at the sc…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Israelita Albert Einstein: renata-alves-de-souza-paluello-aaa7b287 / maryana-cartaxo-783921177",
+   "«with fitxpress, a guided two-photo scan at the sc…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Israelita Albert Einstein: carlos-pedrotti / patricia-taschner-goldenstein-1587b050",
+   "«My calendar is here for a call: Kateryna»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Israelita Albert Einstein: carlos-pedrotti / ana-paula-avritscher-beck-46146154",
+   "«My calendar is here for a call: Kateryna»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Israelita Albert Einstein: carlos-pedrotti / thiago-correa-06a6b368",
+   "«my calendar is here for a call: kateryna»"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Israelita Albert Einstein: carlos-pedrotti / artur-code%c3%a7o-40b2a312b",
+   "«My calendar is here for a call: Kateryna»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Israelita Albert Einstein: rafaelherreraornelas / patricia-taschner-goldenstein-1587b050",
+   "«FitXpress adds a guided two-photo scan to the check-ins aro…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Israelita Albert Einstein: rafaelherreraornelas / artur-code%c3%a7o-40b2a312b",
+   "«fitxpress adds a guided two-photo scan to the che…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Israelita Albert Einstein: priscila-barsanti-a2266824 / ana-paula-avritscher-beck-46146154",
+   "«between those consults the nutritionist has a wei…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Israelita Albert Einstein: priscila-barsanti-a2266824 / thiago-correa-06a6b368",
+   "«with fitxpress, a guided two-photo scan at the ch…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Israelita Albert Einstein: priscila-barsanti-a2266824 / maryana-cartaxo-783921177",
+   "«With FitXpress, a guided two-photo scan at the check-ins ar…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Israelita Albert Einstein: patricia-taschner-goldenstein-1587b050 / artur-code%c3%a7o-40b2a312b",
+   "«fitxpress adds a guided two-photo scan to the che…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Israelita Albert Einstein: patricia-taschner-goldenstein-1587b050 / ana-paula-avritscher-beck-46146154",
+   "«Or my calendar is here for a call: Kateryna»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Israelita Albert Einstein: patricia-taschner-goldenstein-1587b050 / thiago-correa-06a6b368",
+   "«Or my calendar is here for a call: Kateryna»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Israelita Albert Einstein: ana-paula-avritscher-beck-46146154 / thiago-correa-06a6b368",
+   "«Or my calendar is here for a call: Kateryna»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Israelita Albert Einstein: ana-paula-avritscher-beck-46146154 / artur-code%c3%a7o-40b2a312b",
+   "«Or my calendar is here for a call: Kateryna»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Israelita Albert Einstein: thiago-correa-06a6b368 / maryana-cartaxo-783921177",
+   "«with fitxpress, a guided two-photo scan at the ch…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Israelita Albert Einstein: thiago-correa-06a6b368 / artur-code%c3%a7o-40b2a312b",
+   "«Otherwise, my calendar is here for a call: Kateryna»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: pamela-aravena-rendic-392675107 / juan-pablo-pascual-beas-8474a81a",
+   "«our page about fitxpress for glp-1 programs is at…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: pamela-aravena-rendic-392675107 / javier-zavala-valdes-56b37a165",
+   "«our page about fitxpress for glp-1 programs is at…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: camilaicarte / juan-pablo-pascual-beas-8474a81a",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: camilaicarte / fiorella-fulgeri-iubini-a78a68284",
+   "«our page about fitxpress for glp-1 programs is at…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: sebasti%c3%a1n-reyes-gloffka-7a20b87 / diego-rueda-riveros-7ba89812b",
+   "«with fitxpress, a guided two-photo scan at the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: sebasti%c3%a1n-reyes-gloffka-7a20b87 / javier-zavala-valdes-56b37a165",
+   "«with fitxpress, a guided two-photo scan at the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: sebasti%c3%a1n-reyes-gloffka-7a20b87 / fiorella-fulgeri-iubini-a78a68284",
+   "«with fitxpress, a guided two-photo scan at the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: sebasti%c3%a1n-reyes-gloffka-7a20b87 / arturo-aguilera-catal%c3%a1n-58542061",
+   "«with fitxpress, a guided two-photo scan at the pr…»"
+  ],
+  [
+   "same sentence at one company",
+   "RedSalud: sebasti%c3%a1n-reyes-gloffka-7a20b87 / sebastian-buzeta-b53b9127",
+   "«Otherwise, my calendar is here for a call: Kateryna»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: diego-rueda-riveros-7ba89812b / javier-zavala-valdes-56b37a165",
+   "«with fitxpress, a guided two-photo scan at the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: diego-rueda-riveros-7ba89812b / fiorella-fulgeri-iubini-a78a68284",
+   "«with fitxpress, a guided two-photo scan at the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: diego-rueda-riveros-7ba89812b / arturo-aguilera-catal%c3%a1n-58542061",
+   "«with fitxpress, a guided two-photo scan at the pr…»"
+  ],
+  [
+   "same sentence at one company",
+   "RedSalud: juan-pablo-pascual-beas-8474a81a / sebastian-buzeta-b53b9127",
+   "«FitXpress adds a guided two-photo scan to the program's sch…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: juan-pablo-pascual-beas-8474a81a / javier-zavala-valdes-56b37a165",
+   "«our page about fitxpress for glp-1 programs is at…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: javier-zavala-valdes-56b37a165 / fiorella-fulgeri-iubini-a78a68284",
+   "«with fitxpress, a guided two-photo scan at the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: javier-zavala-valdes-56b37a165 / arturo-aguilera-catal%c3%a1n-58542061",
+   "«with fitxpress, a guided two-photo scan at the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: fiorella-fulgeri-iubini-a78a68284 / arturo-aguilera-catal%c3%a1n-58542061",
+   "«with fitxpress, a guided two-photo scan at the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: sebastian-buzeta-b53b9127 / arturo-aguilera-catal%c3%a1n-58542061",
+   "«the programa de obesidad follows patients through…»"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Alemao Oswaldo Cruz ×9",
+   "«fitxpress supports remote progress tracking…»: adriane-batista-gil-807113278, ana-claudia-takahashi-930b3110, andreade-souza, cristiane-almeida-hanasihiro-261402bb"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Alemao Oswaldo Cruz ×5",
+   "«our page about fitxpress for…»: adriane-batista-gil-807113278, ana-claudia-takahashi-930b3110, andreade-souza, cristiane-almeida-hanasihiro-261402bb"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Alemao Oswaldo Cruz ×3",
+   "«with fitxpress a guided two…»: andreade-souza, cristiane-almeida-hanasihiro-261402bb, denise-gigli-ferreira-766906146"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Israelita Albert Einstein ×5",
+   "«with fitxpress a guided two…»: carlos-pedrotti, maryana-cartaxo-783921177, priscila-barsanti-a2266824, renata-alves-de-souza-paluello-aaa7b287"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Israelita Albert Einstein ×10",
+   "«fitxpress supports remote progress tracking…»: ana-paula-avritscher-beck-46146154, artur-code%c3%a7o-40b2a312b, carlos-pedrotti, gustavo-amorim-cunha"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Israelita Albert Einstein ×4",
+   "«fitxpress adds a guided two…»: ana-paula-avritscher-beck-46146154, artur-code%c3%a7o-40b2a312b, patricia-taschner-goldenstein-1587b050, rafaelherreraornelas"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Israelita Albert Einstein ×7",
+   "«our page about fitxpress for…»: ana-paula-avritscher-beck-46146154, artur-code%c3%a7o-40b2a312b, gustavo-amorim-cunha, maryana-cartaxo-783921177"
+  ],
+  [
+   "sentence opening repeated",
+   "RedSalud ×5",
+   "«with fitxpress a guided two…»: diego-rueda-riveros-7ba89812b, fiorella-fulgeri-iubini-a78a68284, javier-zavala-valdes-56b37a165, pamela-aravena-rendic-392675107"
+  ],
+  [
+   "sentence opening repeated",
+   "RedSalud ×9",
+   "«fitxpress supports remote progress tracking…»: arturo-aguilera-catal%c3%a1n-58542061, camilaicarte, diego-rueda-riveros-7ba89812b, fiorella-fulgeri-iubini-a78a68284"
+  ],
+  [
+   "sentence opening repeated",
+   "RedSalud ×9",
+   "«our page about fitxpress for…»: arturo-aguilera-catal%c3%a1n-58542061, camilaicarte, diego-rueda-riveros-7ba89812b, fiorella-fulgeri-iubini-a78a68284"
+  ],
+  [
+   "sentence opening repeated",
+   "RedSalud ×4",
+   "«fitxpress adds a guided two…»: arturo-aguilera-catal%c3%a1n-58542061, camilaicarte, juan-pablo-pascual-beas-8474a81a, sebastian-buzeta-b53b9127"
+  ],
+  [
+   "sentence opening repeated",
+   "RedSalud ×3",
+   "«it returns 80+ body measurements…»: camilaicarte, juan-pablo-pascual-beas-8474a81a, sebastian-buzeta-b53b9127"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Alemao Oswaldo Cruz ×4",
+   "«fitxpress adds a guided two…»: adriane-batista-gil-807113278, glaucia-rodrigues-propagandista, gracacamara, roberto-betti-89b669209"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Israelita Albert Einstein ×3",
+   "«or my calendar is here…»: ana-paula-avritscher-beck-46146154, artur-code%c3%a7o-40b2a312b, patricia-taschner-goldenstein-1587b050"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hospital Alemao Oswaldo Cruz ×3",
+   "«with fitxpress a guided two photo…»: andreade-souza, cristiane-almeida-hanasihiro-261402bb, denise-gigli-ferreira-766906146"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hospital Alemao Oswaldo Cruz ×4",
+   "«x adds a guided two photo…»: adriane-batista-gil-807113278, glaucia-rodrigues-propagandista, gracacamara, roberto-betti-89b669209"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hospital Alemao Oswaldo Cruz ×2",
+   "«x returns 80+ body measurements and…»: adriane-batista-gil-807113278, gracacamara"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hospital Israelita Albert Einstein ×5",
+   "«with fitxpress a guided two photo…»: carlos-pedrotti, maryana-cartaxo-783921177, priscila-barsanti-a2266824, renata-alves-de-souza-paluello-aaa7b287"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hospital Israelita Albert Einstein ×4",
+   "«x adds a guided two photo…»: ana-paula-avritscher-beck-46146154, artur-code%c3%a7o-40b2a312b, patricia-taschner-goldenstein-1587b050, rafaelherreraornelas"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hospital Israelita Albert Einstein ×2",
+   "«x returns 80+ body measurements and…»: patricia-taschner-goldenstein-1587b050, rafaelherreraornelas"
+  ],
+  [
+   "M1 product sentence shared",
+   "RedSalud ×5",
+   "«with fitxpress a guided two photo…»: diego-rueda-riveros-7ba89812b, fiorella-fulgeri-iubini-a78a68284, javier-zavala-valdes-56b37a165, pamela-aravena-rendic-392675107"
+  ],
+  [
+   "M1 product sentence shared",
+   "RedSalud ×4",
+   "«x adds a guided two photo…»: arturo-aguilera-catal%c3%a1n-58542061, camilaicarte, juan-pablo-pascual-beas-8474a81a, sebastian-buzeta-b53b9127"
+  ],
+  [
+   "M1 product sentence shared",
+   "RedSalud ×3",
+   "«x returns 80+ body measurements and…»: camilaicarte, juan-pablo-pascual-beas-8474a81a, sebastian-buzeta-b53b9127"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×28",
+   "«fitxpress for glp 1 programs…»: adriane-batista-gil-807113278, ana-claudia-takahashi-930b3110, ana-paula-avritscher-beck-46146154, andreade-souza"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×12",
+   "«shows how much was lost…»: adriane-batista-gil-807113278, ana-claudia-takahashi-930b3110, ana-paula-avritscher-beck-46146154, camilaicarte"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«of the weight loss program…»: arturo-aguilera-catal%c3%a1n-58542061, gracacamara, patricia-taschner-goldenstein-1587b050, sebasti%c3%a1n-reyes-gloffka-7a20b87"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«at intake and at each…»: ana-claudia-takahashi-930b3110, camilaicarte, carlos-pedrotti"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«clinical lead for remote follow…»: ana-paula-avritscher-beck-46146154, artur-code%c3%a7o-40b2a312b, sebastian-buzeta-b53b9127"
+  ]
+ ]
+}

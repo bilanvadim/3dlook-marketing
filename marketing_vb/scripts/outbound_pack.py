@@ -353,9 +353,16 @@ def group_map(cdir: Path) -> dict[str, str]:
     share it: "Activerse (Diet & Training by Ann)" is one company with a product name.
     """
     rows = shortlist(cdir)
+    # A country or city in brackets is a disambiguator, not a holding: "Clinica Alemana
+    # (Chile)", "RedSalud (Chile)" and three more were merged into one group "Chile"
+    # (2026-12-15 latam-glp1-programs), which miscounts the per-group cap.
+    places = {pick(r, k).strip().lower() for r in rows
+              for k in ("hq_country", "hq_city") if pick(r, k).strip()}
     paren = Counter()
     for r in rows:
         for inner in re.findall(r"\(([^)]*)\)", pick(r, "company_name", "company")):
+            if inner.strip().lower() in places:
+                continue
             paren[inner.strip()] += 1
     out: dict[str, str] = {}
     for r in rows:

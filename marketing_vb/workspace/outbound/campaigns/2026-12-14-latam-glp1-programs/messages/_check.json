@@ -1,0 +1,1940 @@
+{
+ "campaign": "2026-12-14-latam-glp1-programs",
+ "checked": 159,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": null,
+ "generated": "2026-12-15T09:22:00",
+ "hard": [],
+ "soft": [
+  [
+   "call ask in Message 1?",
+   "josé-yamashiro-284647b M1",
+   "referral_call: the call belongs in Message 2"
+  ],
+  [
+   "call ask in Message 1?",
+   "isadora-rufino-390040168 M1",
+   "referral_call: the call belongs in Message 2"
+  ],
+  [
+   "call ask in Message 1?",
+   "milagros-casta%c3%b1os-p%c3%a9rez-7a600136 M1",
+   "referral_call: the call belongs in Message 2"
+  ],
+  [
+   "call ask in Message 1?",
+   "fiorella-fulgeri-iubini-a78a68284 M1",
+   "referral_call: the call belongs in Message 2"
+  ],
+  [
+   "label before a number or link",
+   "ximepachecocerda M2",
+   "«The overview is here:»: say it in a sentence or drop it"
+  ],
+  [
+   "greeting",
+   "draescaffi M1",
+   "«Hi Dr. Escaffi,» has no «Dra»"
+  ],
+  [
+   "greeting",
+   "draescaffi M2",
+   "«Hi Dr. Escaffi,» has no «Dra»"
+  ],
+  [
+   "label before a number or link",
+   "dramagdalenafarias M2",
+   "«The page for programs is here:»: say it in a sentence or drop it"
+  ],
+  [
+   "M2 closing ask repeated",
+   "Hapvida NotreDame Intermedica ×2",
+   "«fitxpress for glp-1 programs has a page at open t…»: filipebmesquita, paulo-henrique-souza-de-melo-a21b1b425"
+  ],
+  [
+   "near-duplicate sentence",
+   "Keralty / Colsanitas: paula-garavito-a0b499a3 / vladimir-torres-garcia-a7b6843b8",
+   "«partner programs that follow people remotely ofte…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RD Saude: marcello-de-zagottis-929163 / renato-raduan",
+   "«the page about fitxpress for glp-1 programs is if…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RD Saude: marcello-de-zagottis-929163 / melissa-teixeira-cabral-33176b7a",
+   "«the page about fitxpress for glp-1 programs is if…»"
+  ],
+  [
+   "same sentence at one company",
+   "Amil: thatiane-calixto-3a918717 / tathyana-pinheiro-173a482a8",
+   "«Hi Thatiane, Amil's Programa de Emagrecimento runs in perso…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: thatiane-calixto-3a918717 / marco-antônio-f-santos-md-mba-073a1059",
+   "«a fitxpress guided two-photo scan added to the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: thatiane-calixto-3a918717 / silmaraleitegestaodasaude",
+   "«a fitxpress guided two-photo scan added to the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: thatiane-calixto-3a918717 / marcia-gisele-monteiro-de-queiroz-jurado-716315190",
+   "«a fitxpress guided two-photo scan added to the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: thatiane-calixto-3a918717 / joice-beixiga-2a38a45a",
+   "«a fitxpress guided two-photo scan added to the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: thatiane-calixto-3a918717 / anderson-luis-880272382",
+   "«a selected cohort scans at intake and at each sch…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: dr-fernando-sanz-sogayar-13470023 / marcia-gisele-monteiro-de-queiroz-jurado-716315190",
+   "«a fitxpress guided two-photo scan at each telecon…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: dr-fernando-sanz-sogayar-13470023 / anderson-luis-880272382",
+   "«a fitxpress guided two-photo scan at each telecon…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: dr-fernando-sanz-sogayar-13470023 / joice-beixiga-2a38a45a",
+   "«a fitxpress guided two-photo scan at each telecon…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: dr-fernando-sanz-sogayar-13470023 / ademir-martins",
+   "«the fitxpress page about glp-1 programs is at if…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: marco-antônio-f-santos-md-mba-073a1059 / silmaraleitegestaodasaude",
+   "«fitxpress adds a guided two-photo scan to the pro…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: marco-antônio-f-santos-md-mba-073a1059 / marcia-gisele-monteiro-de-queiroz-jurado-716315190",
+   "«fitxpress adds a guided two-photo scan to the pro…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: marco-antônio-f-santos-md-mba-073a1059 / lucas-pinheiro-de-marchi",
+   "«for context on the product, fitxpress has a glp-1…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: silmaraleitegestaodasaude / marcia-gisele-monteiro-de-queiroz-jurado-716315190",
+   "«that weight shows the total change and nothing ab…»"
+  ],
+  [
+   "same sentence at one company",
+   "Amil: silmaraleitegestaodasaude / joice-beixiga-2a38a45a",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: silmaraleitegestaodasaude / andreia-medina-79b94955",
+   "«that weight shows the total change and nothing ab…»"
+  ],
+  [
+   "same sentence at one company",
+   "Amil: silmaraleitegestaodasaude / lucas-pinheiro-de-marchi",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: silmaraleitegestaodasaude / tathyana-pinheiro-173a482a8",
+   "«a page about fitxpress for glp-1 programs sits at…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: marcia-gisele-monteiro-de-queiroz-jurado-716315190 / joice-beixiga-2a38a45a",
+   "«a fitxpress guided two-photo scan at the program'…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: ademir-martins / anderson-luis-880272382",
+   "«between those visits a remote follow-up often res…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: anderson-luis-880272382 / francileuda-lima-caminha-dias-39185833b",
+   "«a fitxpress guided two-photo scan in the patient…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: anderson-luis-880272382 / lucas-pinheiro-de-marchi",
+   "«a fitxpress guided two-photo scan in the patient…»"
+  ],
+  [
+   "same sentence at one company",
+   "Amil: joice-beixiga-2a38a45a / andreia-medina-79b94955",
+   "«That weight shows the total change and says nothing about f…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: joice-beixiga-2a38a45a / lucas-pinheiro-de-marchi",
+   "«that weight shows the total change and says nothi…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: andreia-medina-79b94955 / lucas-pinheiro-de-marchi",
+   "«it shows the total change and says nothing about…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Italiano de Buenos Aires: waldo-h-belloso-926383108 / esteban-carlos-rochina-2b8459232",
+   "«the page about fitxpress for glp-1 programs is op…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Italiano de Buenos Aires: waldo-h-belloso-926383108 / axel-beskow-82060682",
+   "«the page about fitxpress for glp-1 programs is op…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Italiano de Buenos Aires: waldo-h-belloso-926383108 / felipe-higuera-796a56141",
+   "«the page about fitxpress for glp-1 programs is op…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Italiano de Buenos Aires: esteban-carlos-rochina-2b8459232 / axel-beskow-82060682",
+   "«the page about fitxpress for glp-1 programs is wo…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Italiano de Buenos Aires: esteban-carlos-rochina-2b8459232 / felipe-higuera-796a56141",
+   "«the page about fitxpress for glp-1 programs is wo…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Italiano de Buenos Aires: axel-beskow-82060682 / felipe-higuera-796a56141",
+   "«the page about fitxpress for glp-1 programs is i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / jorge-pinheiro-1667a5392",
+   "«hi felipe, strategy at hapvida notredame intermed…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / lhcarvalho",
+   "«fitxpress is a guided two-photo scan that fits in…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / laylamachado",
+   "«fitxpress is a guided two-photo scan that fits in…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / manuela-dantas-msc-0a4b053b",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / josé-yamashiro-284647b",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / diécson-citadin-raupp-139b5556",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / ccamilapprado",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / filipebmesquita",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / luccas-augusto-adib-925585185",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / vanessa-lacerda-fagundes-0abbb4154",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / paulo-henrique-souza-de-melo-a21b1b425",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / cidéria-barbosa-da-costa-051890171",
+   "«fitxpress for glp-1 programs has a page at open t…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: ana-carolina-camara-de-moura-44777736 / manuela-dantas-msc-0a4b053b",
+   "«the care team reviews 80+ body measurements and f…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: ana-carolina-camara-de-moura-44777736 / cynthia-nunes-276a5789",
+   "«the care team reviews 80+ body measurements and f…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: ana-carolina-camara-de-moura-44777736 / cidéria-barbosa-da-costa-051890171",
+   "«the care team reviews 80+ body measurements and f…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: lhcarvalho / jorge-pinheiro-1667a5392",
+   "«Hapvida NotreDame Intermedica runs preventive-medicine obes…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: lhcarvalho / laylamachado",
+   "«fitxpress adds a guided two-photo scan to the app…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: lhcarvalho / fabianoleoni",
+   "«We would count patient use of progress views and continued…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: fabianoleoni / cidéria-barbosa-da-costa-051890171",
+   "«fitxpress puts a guided two-photo scan inside you…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: fabianoleoni / adria-mara-paiva-candido-a188431a",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: fabianoleoni / italo-medeiros-holanda-0a7a90285",
+   "«fitxpress has its own page for glp-1 programs at…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / diécson-citadin-raupp-139b5556",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / diego-de-souza-carvalho-b16721107",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / cidéria-barbosa-da-costa-051890171",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / paulo-henrique-souza-de-melo-a21b1b425",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / italo-medeiros-holanda-0a7a90285",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / adria-mara-paiva-candido-a188431a",
+   "«fitxpress adds a guided two-photo scan to the tel…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / josé-yamashiro-284647b",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / laylamachado",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / ccamilapprado",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / cynthia-nunes-276a5789",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / filipebmesquita",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / luccas-augusto-adib-925585185",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / vanessa-lacerda-fagundes-0abbb4154",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / jorge-pinheiro-1667a5392",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / mauriciorosalem",
+   "«we would count scan completion and continued prog…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / ccamilapprado",
+   "«follow-up between sessions often rests on weight…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / filipebmesquita",
+   "«follow-up between sessions often rests on weight…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / luccas-augusto-adib-925585185",
+   "«follow-up between sessions often rests on weight…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / vanessa-lacerda-fagundes-0abbb4154",
+   "«follow-up between sessions often rests on weight…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / diécson-citadin-raupp-139b5556",
+   "«FitXpress is a guided two-photo scan added to the obesity g…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / diego-de-souza-carvalho-b16721107",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / jorge-pinheiro-1667a5392",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / paulo-henrique-souza-de-melo-a21b1b425",
+   "«FitXpress is a guided two-photo scan added to the obesity g…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / benitopma",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / adria-mara-paiva-candido-a188431a",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / laylamachado",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / cidéria-barbosa-da-costa-051890171",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / felipe-arantes-ba68292b",
+   "«It does not show the fat and lean mass behind it.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / mauriciorosalem",
+   "«It does not show the fat and lean mass behind it.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / italo-medeiros-holanda-0a7a90285",
+   "«fitxpress adds a guided two-photo scan to the tel…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / laylamachado",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / diécson-citadin-raupp-139b5556",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / ccamilapprado",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / filipebmesquita",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / luccas-augusto-adib-925585185",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / vanessa-lacerda-fagundes-0abbb4154",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / jorge-pinheiro-1667a5392",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / paulo-henrique-souza-de-melo-a21b1b425",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / benitopma",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: laylamachado / italo-medeiros-holanda-0a7a90285",
+   "«fitxpress adds a guided two-photo scan to the obe…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: laylamachado / ccamilapprado",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: laylamachado / luccas-augusto-adib-925585185",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: laylamachado / vanessa-lacerda-fagundes-0abbb4154",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: laylamachado / jorge-pinheiro-1667a5392",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: laylamachado / paulo-henrique-souza-de-melo-a21b1b425",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: laylamachado / mauriciorosalem",
+   "«selected patients scan at intake and the schedule…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: diécson-citadin-raupp-139b5556 / diego-de-souza-carvalho-b16721107",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: diécson-citadin-raupp-139b5556 / cidéria-barbosa-da-costa-051890171",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: diécson-citadin-raupp-139b5556 / paulo-henrique-souza-de-melo-a21b1b425",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: diécson-citadin-raupp-139b5556 / italo-medeiros-holanda-0a7a90285",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: diécson-citadin-raupp-139b5556 / ccamilapprado",
+   "«FitXpress is a guided two-photo scan added to the obesity g…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: diécson-citadin-raupp-139b5556 / filipebmesquita",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: diécson-citadin-raupp-139b5556 / luccas-augusto-adib-925585185",
+   "«FitXpress is a guided two-photo scan added to the obesity g…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: diécson-citadin-raupp-139b5556 / vanessa-lacerda-fagundes-0abbb4154",
+   "«FitXpress is a guided two-photo scan added to the obesity g…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: diécson-citadin-raupp-139b5556 / jorge-pinheiro-1667a5392",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: diécson-citadin-raupp-139b5556 / benitopma",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: felipe-arantes-ba68292b / mauriciorosalem",
+   "«A weight typed at a remote check-in says how much was lost.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: ccamilapprado / filipebmesquita",
+   "«that follow-up often rests on weight alone, which…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: ccamilapprado / luccas-augusto-adib-925585185",
+   "«that follow-up often rests on weight alone, which…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: ccamilapprado / vanessa-lacerda-fagundes-0abbb4154",
+   "«That follow-up often rests on weight alone, which does not…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: ccamilapprado / diego-de-souza-carvalho-b16721107",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: ccamilapprado / jorge-pinheiro-1667a5392",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: ccamilapprado / paulo-henrique-souza-de-melo-a21b1b425",
+   "«FitXpress is a guided two-photo scan added to the obesity g…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: ccamilapprado / benitopma",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: cynthia-nunes-276a5789 / cidéria-barbosa-da-costa-051890171",
+   "«fitxpress adds a guided two-photo scan at each sc…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: cynthia-nunes-276a5789 / benitopma",
+   "«the clinic team gets 80+ body measurements and fa…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: filipebmesquita / luccas-augusto-adib-925585185",
+   "«that follow-up often rests on weight alone, which…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: filipebmesquita / vanessa-lacerda-fagundes-0abbb4154",
+   "«that follow-up often rests on weight alone, which…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: filipebmesquita / diego-de-souza-carvalho-b16721107",
+   "«fitxpress adds a guided two-photo scan to the obe…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: filipebmesquita / jorge-pinheiro-1667a5392",
+   "«FitXpress adds a guided two-photo scan to the obesity group…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: filipebmesquita / paulo-henrique-souza-de-melo-a21b1b425",
+   "«fitxpress adds a guided two-photo scan to the obe…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: filipebmesquita / benitopma",
+   "«fitxpress adds a guided two-photo scan to the obe…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: filipebmesquita / cidéria-barbosa-da-costa-051890171",
+   "«fitxpress for glp-1 programs has a page at open t…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: diego-de-souza-carvalho-b16721107 / cidéria-barbosa-da-costa-051890171",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: diego-de-souza-carvalho-b16721107 / paulo-henrique-souza-de-melo-a21b1b425",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: diego-de-souza-carvalho-b16721107 / italo-medeiros-holanda-0a7a90285",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: diego-de-souza-carvalho-b16721107 / luccas-augusto-adib-925585185",
+   "«fitxpress adds a guided two-photo scan to the obe…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: diego-de-souza-carvalho-b16721107 / vanessa-lacerda-fagundes-0abbb4154",
+   "«fitxpress adds a guided two-photo scan to the obe…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: diego-de-souza-carvalho-b16721107 / jorge-pinheiro-1667a5392",
+   "«fitxpress adds a guided two-photo scan to the obe…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: diego-de-souza-carvalho-b16721107 / benitopma",
+   "«fitxpress adds a guided two-photo scan to the obe…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: isadora-rufino-390040168 / italo-medeiros-holanda-0a7a90285",
+   "«the care team reviews 80+ body measurements and f…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: cidéria-barbosa-da-costa-051890171 / vanessa-lacerda-fagundes-0abbb4154",
+   "«at hapvida notredame intermedica, the obesity gro…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: cidéria-barbosa-da-costa-051890171 / paulo-henrique-souza-de-melo-a21b1b425",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: cidéria-barbosa-da-costa-051890171 / italo-medeiros-holanda-0a7a90285",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: cidéria-barbosa-da-costa-051890171 / luccas-augusto-adib-925585185",
+   "«fitxpress for glp-1 programs has a page at open t…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: luccas-augusto-adib-925585185 / vanessa-lacerda-fagundes-0abbb4154",
+   "«today that follow-up often rests on weight, which…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: luccas-augusto-adib-925585185 / jorge-pinheiro-1667a5392",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: luccas-augusto-adib-925585185 / paulo-henrique-souza-de-melo-a21b1b425",
+   "«FitXpress is a guided two-photo scan added to the obesity g…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: luccas-augusto-adib-925585185 / benitopma",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: vanessa-lacerda-fagundes-0abbb4154 / jorge-pinheiro-1667a5392",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: vanessa-lacerda-fagundes-0abbb4154 / paulo-henrique-souza-de-melo-a21b1b425",
+   "«FitXpress is a guided two-photo scan added to the obesity g…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: vanessa-lacerda-fagundes-0abbb4154 / benitopma",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: jorge-pinheiro-1667a5392 / paulo-henrique-souza-de-melo-a21b1b425",
+   "«fitxpress adds a guided two-photo scan to the obe…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: jorge-pinheiro-1667a5392 / benitopma",
+   "«fitxpress adds a guided two-photo scan to the obe…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: paulo-henrique-souza-de-melo-a21b1b425 / italo-medeiros-holanda-0a7a90285",
+   "«It does not show how much was fat and how much lean mass.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: paulo-henrique-souza-de-melo-a21b1b425 / benitopma",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Telemedicina Morsch: marcoantonioregis / telemedicinamorsch",
+   "«fitxpress has a page for glp-1 programs at would…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Alemao Oswaldo Cruz: andreade-souza / denise-gigli-ferreira-766906146",
+   "«with fitxpress, a guided two-photo scan at the ce…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Alemao Oswaldo Cruz: andreade-souza / cristiane-almeida-hanasihiro-261402bb",
+   "«With FitXpress, a guided two-photo scan at the center's sch…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Alemao Oswaldo Cruz: andreade-souza / glaucia-rodrigues-propagandista",
+   "«with fitxpress, a guided two-photo scan at the ce…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Alemao Oswaldo Cruz: andreade-souza / gracacamara",
+   "«or my calendar is here if a call is easier: kater…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Alemao Oswaldo Cruz: denise-gigli-ferreira-766906146 / roberto-betti-89b669209",
+   "«between visits, primary care usually has the weig…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Alemao Oswaldo Cruz: denise-gigli-ferreira-766906146 / cristiane-almeida-hanasihiro-261402bb",
+   "«with fitxpress, a guided two-photo scan at the ce…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Alemao Oswaldo Cruz: denise-gigli-ferreira-766906146 / glaucia-rodrigues-propagandista",
+   "«with fitxpress, a guided two-photo scan at the ce…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Alemao Oswaldo Cruz: gracacamara / adriane-batista-gil-807113278",
+   "«FitXpress adds a guided two-photo scan to the center's sche…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Alemao Oswaldo Cruz: gracacamara / roberto-betti-89b669209",
+   "«Otherwise my calendar is here for a call: Kateryna»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Alemao Oswaldo Cruz: roberto-betti-89b669209 / glaucia-rodrigues-propagandista",
+   "«fitxpress adds a guided two-photo scan to the sch…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Alemao Oswaldo Cruz: cristiane-almeida-hanasihiro-261402bb / glaucia-rodrigues-propagandista",
+   "«with fitxpress, a guided two-photo scan at the ce…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Clinica Anglo Americana: gonzalo-garrido-lecca / daniela-cuba-a06243a1",
+   "«fitxpress adds a guided two-photo scan to the cli…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Fundacion Valle del Lili: valentina-marin-betancourth-759431172 / martha-ligia-l%c3%b3pez-de-mesa-duque-8a98793b",
+   "«fitxpress adds a guided two-photo scan to the hos…»"
+  ],
+  [
+   "same sentence at one company",
+   "Avena: drumssand / bennsandoval",
+   "«Photos are deleted after processing or kept up to 30 days u…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Israelita Albert Einstein: renata-alves-de-souza-paluello-aaa7b287 / priscila-barsanti-a2266824",
+   "«with fitxpress, a guided two-photo scan at the sc…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Israelita Albert Einstein: renata-alves-de-souza-paluello-aaa7b287 / thiago-correa-06a6b368",
+   "«with fitxpress, a guided two-photo scan at the sc…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Israelita Albert Einstein: renata-alves-de-souza-paluello-aaa7b287 / maryana-cartaxo-783921177",
+   "«with fitxpress, a guided two-photo scan at the sc…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Israelita Albert Einstein: carlos-pedrotti / patricia-taschner-goldenstein-1587b050",
+   "«My calendar is here for a call: Kateryna»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Israelita Albert Einstein: carlos-pedrotti / ana-paula-avritscher-beck-46146154",
+   "«My calendar is here for a call: Kateryna»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Israelita Albert Einstein: carlos-pedrotti / thiago-correa-06a6b368",
+   "«my calendar is here for a call: kateryna»"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Israelita Albert Einstein: carlos-pedrotti / artur-code%c3%a7o-40b2a312b",
+   "«My calendar is here for a call: Kateryna»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Israelita Albert Einstein: rafaelherreraornelas / patricia-taschner-goldenstein-1587b050",
+   "«FitXpress adds a guided two-photo scan to the check-ins aro…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Israelita Albert Einstein: rafaelherreraornelas / artur-code%c3%a7o-40b2a312b",
+   "«fitxpress adds a guided two-photo scan to the che…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Israelita Albert Einstein: priscila-barsanti-a2266824 / ana-paula-avritscher-beck-46146154",
+   "«between those consults the nutritionist has a wei…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Israelita Albert Einstein: priscila-barsanti-a2266824 / thiago-correa-06a6b368",
+   "«with fitxpress, a guided two-photo scan at the ch…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Israelita Albert Einstein: priscila-barsanti-a2266824 / maryana-cartaxo-783921177",
+   "«With FitXpress, a guided two-photo scan at the check-ins ar…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Israelita Albert Einstein: patricia-taschner-goldenstein-1587b050 / artur-code%c3%a7o-40b2a312b",
+   "«fitxpress adds a guided two-photo scan to the che…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Israelita Albert Einstein: patricia-taschner-goldenstein-1587b050 / ana-paula-avritscher-beck-46146154",
+   "«Or my calendar is here for a call: Kateryna»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Israelita Albert Einstein: patricia-taschner-goldenstein-1587b050 / thiago-correa-06a6b368",
+   "«Or my calendar is here for a call: Kateryna»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Israelita Albert Einstein: ana-paula-avritscher-beck-46146154 / thiago-correa-06a6b368",
+   "«Or my calendar is here for a call: Kateryna»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Israelita Albert Einstein: ana-paula-avritscher-beck-46146154 / artur-code%c3%a7o-40b2a312b",
+   "«Or my calendar is here for a call: Kateryna»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Israelita Albert Einstein: thiago-correa-06a6b368 / maryana-cartaxo-783921177",
+   "«with fitxpress, a guided two-photo scan at the ch…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hospital Israelita Albert Einstein: thiago-correa-06a6b368 / artur-code%c3%a7o-40b2a312b",
+   "«Otherwise, my calendar is here for a call: Kateryna»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Rede D'Or Sao Luiz: eduardopingituro / dramonicapugliese",
+   "«fitxpress adds a guided two-photo scan in the gro…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Rede D'Or Sao Luiz: eduardopingituro / ana-beatriz-barra-4a419334",
+   "«fitxpress adds a guided two-photo scan in the gro…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Rede D'Or Sao Luiz: dramonicapugliese / paulo-moll-15194720",
+   "«at a remote check-in, a typed or sent weight does…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Rede D'Or Sao Luiz: dramonicapugliese / ana-beatriz-barra-4a419334",
+   "«fitxpress adds a guided two-photo scan to the gro…»"
+  ],
+  [
+   "same sentence at one company",
+   "Clinica Santa Maria: rafael-luengas-tello-17701433 / carolina-asenjo",
+   "«It does not show how that splits between fat and lean mass.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: carmen-morales-arellano-a9253336 / grecia-alcalde-olivo-a2506796",
+   "«hi carmen, auna's endocrinology and metabolism ce…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: carmen-morales-arellano-a9253336 / daniel-buendia-b920b635",
+   "«if you want to look at the product, the fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: carmen-morales-arellano-a9253336 / milagros-casta%c3%b1os-p%c3%a9rez-7a600136",
+   "«if you want to look at the product, the fitxpress…»"
+  ],
+  [
+   "same sentence at one company",
+   "Auna / Clinica Delgado: myriam-uribe-g-8b1b80112 / rayet-harb-g-9496313b",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Auna / Clinica Delgado: myriam-uribe-g-8b1b80112 / rosanna-moreno-paretto",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Auna / Clinica Delgado: myriam-uribe-g-8b1b80112 / milagros-casta%c3%b1os-p%c3%a9rez-7a600136",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Auna / Clinica Delgado: myriam-uribe-g-8b1b80112 / mariaelena-angulo-mendieta-1b158473",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Auna / Clinica Delgado: myriam-uribe-g-8b1b80112 / pablo-cervera-00bb6233",
+   "«The care team reviews one dated record per check-in.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: myriam-uribe-g-8b1b80112 / grecia-alcalde-olivo-a2506796",
+   "«fitxpress has a page about glp-1 programs, and it…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: daniel-buendia-b920b635 / pablo-cervera-00bb6233",
+   "«a fitxpress guided two-photo scan at the center's…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: daniel-buendia-b920b635 / gisele-remy-b2150a5",
+   "«a fitxpress guided two-photo scan at the center's…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: daniel-buendia-b920b635 / grecia-alcalde-olivo-a2506796",
+   "«a fitxpress guided two-photo scan at the center's…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: daniel-buendia-b920b635 / mariaelena-angulo-mendieta-1b158473",
+   "«a fitxpress guided two-photo scan at the center's…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: daniel-buendia-b920b635 / paola-lengua",
+   "«for a first look at the product, see the fitxpres…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: daniel-buendia-b920b635 / milagros-casta%c3%b1os-p%c3%a9rez-7a600136",
+   "«for a first look at the product, see the fitxpres…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: carlos-leonidas-aguilar / pablo-cervera-00bb6233",
+   "«weight programs often follow patients remotely wi…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: carlos-leonidas-aguilar / rayet-harb-g-9496313b",
+   "«a fitxpress guided two-photo scan in the program'…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: carlos-leonidas-aguilar / gisele-remy-b2150a5",
+   "«here is where fitxpress has its page about glp-1…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: pablo-cervera-00bb6233 / gisele-remy-b2150a5",
+   "«remote weight follow-up often means a typed weigh…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: pablo-cervera-00bb6233 / rayet-harb-g-9496313b",
+   "«a fitxpress guided two-photo scan in the group's…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: pablo-cervera-00bb6233 / grecia-alcalde-olivo-a2506796",
+   "«a fitxpress guided two-photo scan in the group's…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: pablo-cervera-00bb6233 / mariaelena-angulo-mendieta-1b158473",
+   "«the care team reviews one dated record per check-…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: gisele-remy-b2150a5 / grecia-alcalde-olivo-a2506796",
+   "«a fitxpress guided two-photo scan at teleconsult…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: gisele-remy-b2150a5 / mariaelena-angulo-mendieta-1b158473",
+   "«a fitxpress guided two-photo scan at teleconsult…»"
+  ],
+  [
+   "same sentence at one company",
+   "Auna / Clinica Delgado: rayet-harb-g-9496313b / rosanna-moreno-paretto",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Auna / Clinica Delgado: rayet-harb-g-9496313b / milagros-casta%c3%b1os-p%c3%a9rez-7a600136",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Auna / Clinica Delgado: rayet-harb-g-9496313b / mariaelena-angulo-mendieta-1b158473",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: rosanna-moreno-paretto / carolinanishimura",
+   "«hi rosanna, in auna's patient app people can book…»"
+  ],
+  [
+   "same sentence at one company",
+   "Auna / Clinica Delgado: rosanna-moreno-paretto / milagros-casta%c3%b1os-p%c3%a9rez-7a600136",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Auna / Clinica Delgado: rosanna-moreno-paretto / mariaelena-angulo-mendieta-1b158473",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: rosanna-moreno-paretto / paola-lengua",
+   "«a fitxpress guided two-photo scan inside that app…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: rosanna-moreno-paretto / grecia-alcalde-olivo-a2506796",
+   "«the product has its own page about glp-1 programs…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: paola-lengua / grecia-alcalde-olivo-a2506796",
+   "«you can open the fitxpress page about glp-1 progr…»"
+  ],
+  [
+   "same sentence at one company",
+   "Auna / Clinica Delgado: milagros-casta%c3%b1os-p%c3%a9rez-7a600136 / mariaelena-angulo-mendieta-1b158473",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: grecia-alcalde-olivo-a2506796 / mariaelena-angulo-mendieta-1b158473",
+   "«a fitxpress guided two-photo scan at the center's…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: pamela-aravena-rendic-392675107 / juan-pablo-pascual-beas-8474a81a",
+   "«our page about fitxpress for glp-1 programs is at…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: pamela-aravena-rendic-392675107 / javier-zavala-valdes-56b37a165",
+   "«our page about fitxpress for glp-1 programs is at…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: camilaicarte / juan-pablo-pascual-beas-8474a81a",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: camilaicarte / fiorella-fulgeri-iubini-a78a68284",
+   "«our page about fitxpress for glp-1 programs is at…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: sebasti%c3%a1n-reyes-gloffka-7a20b87 / diego-rueda-riveros-7ba89812b",
+   "«with fitxpress, a guided two-photo scan at the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: sebasti%c3%a1n-reyes-gloffka-7a20b87 / javier-zavala-valdes-56b37a165",
+   "«with fitxpress, a guided two-photo scan at the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: sebasti%c3%a1n-reyes-gloffka-7a20b87 / fiorella-fulgeri-iubini-a78a68284",
+   "«with fitxpress, a guided two-photo scan at the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: sebasti%c3%a1n-reyes-gloffka-7a20b87 / arturo-aguilera-catal%c3%a1n-58542061",
+   "«with fitxpress, a guided two-photo scan at the pr…»"
+  ],
+  [
+   "same sentence at one company",
+   "RedSalud: sebasti%c3%a1n-reyes-gloffka-7a20b87 / sebastian-buzeta-b53b9127",
+   "«Otherwise, my calendar is here for a call: Kateryna»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: diego-rueda-riveros-7ba89812b / javier-zavala-valdes-56b37a165",
+   "«with fitxpress, a guided two-photo scan at the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: diego-rueda-riveros-7ba89812b / fiorella-fulgeri-iubini-a78a68284",
+   "«with fitxpress, a guided two-photo scan at the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: diego-rueda-riveros-7ba89812b / arturo-aguilera-catal%c3%a1n-58542061",
+   "«with fitxpress, a guided two-photo scan at the pr…»"
+  ],
+  [
+   "same sentence at one company",
+   "RedSalud: juan-pablo-pascual-beas-8474a81a / sebastian-buzeta-b53b9127",
+   "«FitXpress adds a guided two-photo scan to the program's sch…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: juan-pablo-pascual-beas-8474a81a / javier-zavala-valdes-56b37a165",
+   "«our page about fitxpress for glp-1 programs is at…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: javier-zavala-valdes-56b37a165 / fiorella-fulgeri-iubini-a78a68284",
+   "«with fitxpress, a guided two-photo scan at the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: javier-zavala-valdes-56b37a165 / arturo-aguilera-catal%c3%a1n-58542061",
+   "«with fitxpress, a guided two-photo scan at the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: fiorella-fulgeri-iubini-a78a68284 / arturo-aguilera-catal%c3%a1n-58542061",
+   "«with fitxpress, a guided two-photo scan at the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RedSalud: sebastian-buzeta-b53b9127 / arturo-aguilera-catal%c3%a1n-58542061",
+   "«the programa de obesidad follows patients through…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Clinica Alemana: mathias-anwandter-717840212 / bernd-oberpaur",
+   "«a weight typed in between visits shows the total…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Clinica Alemana: mathias-anwandter-717840212 / vicenteanich",
+   "«a weight typed in between visits shows the total…»"
+  ],
+  [
+   "sentence opening repeated",
+   "Bradesco Saude ×3",
+   "«fitxpress adds a guided two…»: giuliano-borro-b837999, maria-beatriz-p-98329075, silvio-cardoso-2635b122"
+  ],
+  [
+   "sentence opening repeated",
+   "Bradesco Saude ×4",
+   "«fitxpress supports remote progress tracking…»: giuliano-borro-b837999, labruna-vieira-a14a242, maria-beatriz-p-98329075, silvio-cardoso-2635b122"
+  ],
+  [
+   "sentence opening repeated",
+   "Unimed Curitiba ×3",
+   "«fitxpress adds a guided two…»: kenny-regina-85262129, marcos-vinicius-kaminski-filho-03700831, rached-hajar-traya-rachedht-2177aa73"
+  ],
+  [
+   "sentence opening repeated",
+   "Unimed Curitiba ×4",
+   "«fitxpress supports remote progress tracking…»: kenny-regina-85262129, marciobelmonte, marcos-vinicius-kaminski-filho-03700831, rached-hajar-traya-rachedht-2177aa73"
+  ],
+  [
+   "sentence opening repeated",
+   "Keralty / Colsanitas ×8",
+   "«fitxpress supports remote progress tracking…»: adriana-milena-vásquez-3a291051, ingbiankaescobar, ivonneorozco, juan-pablo-rueda-sánchez-"
+  ],
+  [
+   "sentence opening repeated",
+   "Keralty / Colsanitas ×8",
+   "«the page about fitxpress for…»: adriana-milena-vásquez-3a291051, ingbiankaescobar, ivonneorozco, juan-pablo-rueda-sánchez-"
+  ],
+  [
+   "sentence opening repeated",
+   "RD Saude ×8",
+   "«fitxpress supports remote progress tracking…»: alexandrelimasi, bruno-pipponzi-15a692143, danielmacedos, joão-cunha-jr"
+  ],
+  [
+   "sentence opening repeated",
+   "RD Saude ×8",
+   "«the page about fitxpress for…»: alexandrelimasi, bruno-pipponzi-15a692143, danielmacedos, joão-cunha-jr"
+  ],
+  [
+   "sentence opening repeated",
+   "Amil ×7",
+   "«amil's programa de emagrecimento runs…»: carlos-furlan-0b0656, joice-beixiga-2a38a45a, marcia-gisele-monteiro-de-queiroz-jurado-716315190, marco-antônio-f-santos-md-mba-073a1059"
+  ],
+  [
+   "sentence opening repeated",
+   "Amil ×13",
+   "«fitxpress supports remote progress tracking…»: ademir-martins, anderson-luis-880272382, andreia-medina-79b94955, carlos-furlan-0b0656"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Italiano de Buenos Aires ×8",
+   "«fitxpress supports remote progress tracking…»: axel-beskow-82060682, esteban-carlos-rochina-2b8459232, fabiana-russo-picasso, felipe-higuera-796a56141"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Italiano de Buenos Aires ×8",
+   "«the page about fitxpress for…»: axel-beskow-82060682, esteban-carlos-rochina-2b8459232, fabiana-russo-picasso, felipe-higuera-796a56141"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×7",
+   "«fitxpress is a guided two…»: ccamilapprado, diécson-citadin-raupp-139b5556, felipe-nobre-2834206, josé-yamashiro-284647b"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×15",
+   "«it returns 80+ body measurements…»: adria-mara-paiva-candido-a188431a, ccamilapprado, cidéria-barbosa-da-costa-051890171, diécson-citadin-raupp-139b5556"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×23",
+   "«fitxpress supports remote progress tracking…»: adria-mara-paiva-candido-a188431a, ana-carolina-camara-de-moura-44777736, benitopma, ccamilapprado"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×13",
+   "«fitxpress for glp 1 programs…»: adria-mara-paiva-candido-a188431a, cidéria-barbosa-da-costa-051890171, cynthia-nunes-276a5789, felipe-arantes-ba68292b"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×6",
+   "«open to a call or…»: cidéria-barbosa-da-costa-051890171, felipe-nobre-2834206, filipebmesquita, jorge-pinheiro-1667a5392"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×13",
+   "«fitxpress adds a guided two…»: adria-mara-paiva-candido-a188431a, ana-carolina-camara-de-moura-44777736, benitopma, cidéria-barbosa-da-costa-051890171"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×3",
+   "«hapvida notredame intermedica runs preventive…»: felipe-arantes-ba68292b, jorge-pinheiro-1667a5392, lhcarvalho"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×6",
+   "«it does not show how…»: cidéria-barbosa-da-costa-051890171, diego-de-souza-carvalho-b16721107, diécson-citadin-raupp-139b5556, italo-medeiros-holanda-0a7a90285"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×4",
+   "«we would count scan completion…»: adria-mara-paiva-candido-a188431a, laylamachado, manuela-dantas-msc-0a4b053b, mauriciorosalem"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Alemao Oswaldo Cruz ×9",
+   "«fitxpress supports remote progress tracking…»: adriane-batista-gil-807113278, ana-claudia-takahashi-930b3110, andreade-souza, cristiane-almeida-hanasihiro-261402bb"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Alemao Oswaldo Cruz ×5",
+   "«our page about fitxpress for…»: adriane-batista-gil-807113278, ana-claudia-takahashi-930b3110, andreade-souza, cristiane-almeida-hanasihiro-261402bb"
+  ],
+  [
+   "sentence opening repeated",
+   "Amil ×8",
+   "«a fitxpress guided two photo…»: ademir-martins, anderson-luis-880272382, dr-fernando-sanz-sogayar-13470023, francileuda-lima-caminha-dias-39185833b"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Aleman ×5",
+   "«fitxpress supports remote progress tracking…»: dr-rudolf-baron-buxhoeveden, hern%c3%a1n-sandro-1a27138, juan-manuel-rosa, lucianoderosa"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×3",
+   "«it does not show the…»: adria-mara-paiva-candido-a188431a, felipe-arantes-ba68292b, mauriciorosalem"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×3",
+   "«selected patients scan at intake…»: adria-mara-paiva-candido-a188431a, laylamachado, mauriciorosalem"
+  ],
+  [
+   "sentence opening repeated",
+   "Clinica Anglo Americana ×4",
+   "«fitxpress supports remote progress tracking…»: daniela-cuba-a06243a1, drlucianopoggi, gonzalo-garrido-lecca, nandy-rubí-merino-amaral-37731722"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Alemao Oswaldo Cruz ×3",
+   "«with fitxpress a guided two…»: andreade-souza, cristiane-almeida-hanasihiro-261402bb, denise-gigli-ferreira-766906146"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×4",
+   "«fitxpress has a page for…»: ccamilapprado, diego-de-souza-carvalho-b16721107, diécson-citadin-raupp-139b5556, italo-medeiros-holanda-0a7a90285"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×3",
+   "«could we talk or could…»: ccamilapprado, diécson-citadin-raupp-139b5556, vanessa-lacerda-fagundes-0abbb4154"
+  ],
+  [
+   "sentence opening repeated",
+   "Amil ×4",
+   "«fitxpress adds a guided two…»: andreia-medina-79b94955, marco-antônio-f-santos-md-mba-073a1059, silmaraleitegestaodasaude, tathyana-pinheiro-173a482a8"
+  ],
+  [
+   "sentence opening repeated",
+   "Amil ×4",
+   "«80+ body measurements and fat…»: andreia-medina-79b94955, marco-antônio-f-santos-md-mba-073a1059, silmaraleitegestaodasaude, tathyana-pinheiro-173a482a8"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×3",
+   "«that follow up often rests…»: ccamilapprado, filipebmesquita, vanessa-lacerda-fagundes-0abbb4154"
+  ],
+  [
+   "sentence opening repeated",
+   "Fundacion Valle del Lili ×4",
+   "«fitxpress adds a guided two…»: jorge-madri%c3%b1%c3%a1n-t-md-mmgmt-2769242b, marcela-granados-sánchez-481b6083, martha-ligia-l%c3%b3pez-de-mesa-duque-8a98793b, valentina-marin-betancourth-759431172"
+  ],
+  [
+   "sentence opening repeated",
+   "Fundacion Valle del Lili ×4",
+   "«fitxpress supports remote progress tracking…»: jorge-madri%c3%b1%c3%a1n-t-md-mmgmt-2769242b, marcela-granados-sánchez-481b6083, martha-ligia-l%c3%b3pez-de-mesa-duque-8a98793b, valentina-marin-betancourth-759431172"
+  ],
+  [
+   "sentence opening repeated",
+   "Clinica Anglo Americana ×3",
+   "«fitxpress adds a guided two…»: daniela-cuba-a06243a1, drlucianopoggi, gonzalo-garrido-lecca"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Aleman ×4",
+   "«80+ body measurements and fat…»: dr-rudolf-baron-buxhoeveden, hern%c3%a1n-sandro-1a27138, juan-manuel-rosa, mpmenendez"
+  ],
+  [
+   "sentence opening repeated",
+   "Avena ×3",
+   "«fitxpress supports remote progress tracking…»: bennsandoval, drumssand, javierab"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Israelita Albert Einstein ×5",
+   "«with fitxpress a guided two…»: carlos-pedrotti, maryana-cartaxo-783921177, priscila-barsanti-a2266824, renata-alves-de-souza-paluello-aaa7b287"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Israelita Albert Einstein ×10",
+   "«fitxpress supports remote progress tracking…»: ana-paula-avritscher-beck-46146154, artur-code%c3%a7o-40b2a312b, carlos-pedrotti, gustavo-amorim-cunha"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Israelita Albert Einstein ×4",
+   "«fitxpress adds a guided two…»: ana-paula-avritscher-beck-46146154, artur-code%c3%a7o-40b2a312b, patricia-taschner-goldenstein-1587b050, rafaelherreraornelas"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Israelita Albert Einstein ×7",
+   "«our page about fitxpress for…»: ana-paula-avritscher-beck-46146154, artur-code%c3%a7o-40b2a312b, gustavo-amorim-cunha, maryana-cartaxo-783921177"
+  ],
+  [
+   "sentence opening repeated",
+   "Rede D'Or Sao Luiz ×5",
+   "«fitxpress supports remote progress tracking…»: ana-beatriz-barra-4a419334, carina-pascuti-morelo-335a35159, dramonicapugliese, eduardopingituro"
+  ],
+  [
+   "sentence opening repeated",
+   "Rede D'Or Sao Luiz ×3",
+   "«fitxpress adds a guided two…»: ana-beatriz-barra-4a419334, dramonicapugliese, eduardopingituro"
+  ],
+  [
+   "sentence opening repeated",
+   "Rede D'Or Sao Luiz ×3",
+   "«80+ body measurements and fat…»: ana-beatriz-barra-4a419334, dramonicapugliese, eduardopingituro"
+  ],
+  [
+   "sentence opening repeated",
+   "Clinica Santa Maria ×6",
+   "«fitxpress adds a guided two…»: carolina-asenjo, cristiangabella, dr-ismael-court-b87b2625, jos%c3%a9-ignacio-valenzuela-bozinovich-21b43b37"
+  ],
+  [
+   "sentence opening repeated",
+   "Clinica Santa Maria ×4",
+   "«80+ body measurements and fat…»: cristiangabella, dr-ismael-court-b87b2625, jos%c3%a9-ignacio-valenzuela-bozinovich-21b43b37, rafael-luengas-tello-17701433"
+  ],
+  [
+   "sentence opening repeated",
+   "Clinica Santa Maria ×6",
+   "«fitxpress supports remote progress tracking…»: carolina-asenjo, cristiangabella, dr-ismael-court-b87b2625, jos%c3%a9-ignacio-valenzuela-bozinovich-21b43b37"
+  ],
+  [
+   "sentence opening repeated",
+   "Auna / Clinica Delgado ×4",
+   "«auna's endocrinology and metabolism center…»: carmen-morales-arellano-a9253336, grecia-alcalde-olivo-a2506796, mariaelena-angulo-mendieta-1b158473, milagros-casta%c3%b1os-p%c3%a9rez-7a600136"
+  ],
+  [
+   "sentence opening repeated",
+   "Auna / Clinica Delgado ×12",
+   "«a fitxpress guided two photo…»: carlos-leonidas-aguilar, carmen-morales-arellano-a9253336, daniel-buendia-b920b635, gisele-remy-b2150a5"
+  ],
+  [
+   "sentence opening repeated",
+   "Auna / Clinica Delgado ×13",
+   "«fitxpress supports remote progress tracking…»: carlos-leonidas-aguilar, carmen-morales-arellano-a9253336, carolinanishimura, daniel-buendia-b920b635"
+  ],
+  [
+   "sentence opening repeated",
+   "Auna / Clinica Delgado ×5",
+   "«that weight shows the total…»: mariaelena-angulo-mendieta-1b158473, milagros-casta%c3%b1os-p%c3%a9rez-7a600136, myriam-uribe-g-8b1b80112, rayet-harb-g-9496313b"
+  ],
+  [
+   "sentence opening repeated",
+   "Auna / Clinica Delgado ×3",
+   "«the care team reviews one…»: mariaelena-angulo-mendieta-1b158473, myriam-uribe-g-8b1b80112, pablo-cervera-00bb6233"
+  ],
+  [
+   "sentence opening repeated",
+   "Auna / Clinica Delgado ×4",
+   "«if a call is useful…»: grecia-alcalde-olivo-a2506796, myriam-uribe-g-8b1b80112, pablo-cervera-00bb6233, rosanna-moreno-paretto"
+  ],
+  [
+   "sentence opening repeated",
+   "RedSalud ×5",
+   "«with fitxpress a guided two…»: diego-rueda-riveros-7ba89812b, fiorella-fulgeri-iubini-a78a68284, javier-zavala-valdes-56b37a165, pamela-aravena-rendic-392675107"
+  ],
+  [
+   "sentence opening repeated",
+   "RedSalud ×9",
+   "«fitxpress supports remote progress tracking…»: arturo-aguilera-catal%c3%a1n-58542061, camilaicarte, diego-rueda-riveros-7ba89812b, fiorella-fulgeri-iubini-a78a68284"
+  ],
+  [
+   "sentence opening repeated",
+   "RedSalud ×9",
+   "«our page about fitxpress for…»: arturo-aguilera-catal%c3%a1n-58542061, camilaicarte, diego-rueda-riveros-7ba89812b, fiorella-fulgeri-iubini-a78a68284"
+  ],
+  [
+   "sentence opening repeated",
+   "RedSalud ×4",
+   "«fitxpress adds a guided two…»: arturo-aguilera-catal%c3%a1n-58542061, camilaicarte, juan-pablo-pascual-beas-8474a81a, sebastian-buzeta-b53b9127"
+  ],
+  [
+   "sentence opening repeated",
+   "RedSalud ×3",
+   "«it returns 80+ body measurements…»: camilaicarte, juan-pablo-pascual-beas-8474a81a, sebastian-buzeta-b53b9127"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Alemao Oswaldo Cruz ×4",
+   "«fitxpress adds a guided two…»: adriane-batista-gil-807113278, glaucia-rodrigues-propagandista, gracacamara, roberto-betti-89b669209"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Israelita Albert Einstein ×3",
+   "«or my calendar is here…»: ana-paula-avritscher-beck-46146154, artur-code%c3%a7o-40b2a312b, patricia-taschner-goldenstein-1587b050"
+  ],
+  [
+   "sentence opening repeated",
+   "Clinica Alemana ×8",
+   "«fitxpress supports remote progress tracking…»: bernd-oberpaur, daniela-riquelme-herrera-264692205, eveling-eisele-5485a053, josefa-torretti-pierattini"
+  ],
+  [
+   "sentence opening repeated",
+   "Clinica Alemana ×6",
+   "«the page about fitxpress for…»: bernd-oberpaur, daniela-riquelme-herrera-264692205, eveling-eisele-5485a053, josefa-torretti-pierattini"
+  ],
+  [
+   "sentence opening repeated",
+   "Auna / Clinica Delgado ×3",
+   "«if a call helps my…»: carolinanishimura, mariaelena-angulo-mendieta-1b158473, milagros-casta%c3%b1os-p%c3%a9rez-7a600136"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Aleman ×3",
+   "«fitxpress adds a guided two…»: dr-rudolf-baron-buxhoeveden, hern%c3%a1n-sandro-1a27138, mpmenendez"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Amil ×7",
+   "«amil's programa de…»: carlos-furlan-0b0656, joice-beixiga-2a38a45a, marcia-gisele-monteiro-de-queiroz-jurado-716315190, marco-antônio-f-santos-md-mba-073a1059"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Amil ×4",
+   "«amil's total care…»: anderson-luis-880272382, andreia-medina-79b94955, francileuda-lima-caminha-dias-39185833b, lucas-pinheiro-de-marchi"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Amil ×2",
+   "«amil's weight program…»: ademir-martins, dr-fernando-sanz-sogayar-13470023"
+  ],
+  [
+   "M1 product sentence shared",
+   "Amil ×8",
+   "«a fitxpress guided two photo scan…»: ademir-martins, anderson-luis-880272382, dr-fernando-sanz-sogayar-13470023, francileuda-lima-caminha-dias-39185833b"
+  ],
+  [
+   "M1 product sentence shared",
+   "Amil ×4",
+   "«x adds a guided two photo…»: andreia-medina-79b94955, marco-antônio-f-santos-md-mba-073a1059, silmaraleitegestaodasaude, tathyana-pinheiro-173a482a8"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Auna / Clinica Delgado ×4",
+   "«auna's endocrinology and…»: carmen-morales-arellano-a9253336, grecia-alcalde-olivo-a2506796, mariaelena-angulo-mendieta-1b158473, milagros-casta%c3%b1os-p%c3%a9rez-7a600136"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Auna / Clinica Delgado ×2",
+   "«in auna's patient…»: carolinanishimura, rosanna-moreno-paretto"
+  ],
+  [
+   "M1 product sentence shared",
+   "Auna / Clinica Delgado ×12",
+   "«a fitxpress guided two photo scan…»: carlos-leonidas-aguilar, carmen-morales-arellano-a9253336, daniel-buendia-b920b635, gisele-remy-b2150a5"
+  ],
+  [
+   "M1 product sentence shared",
+   "Bradesco Saude ×3",
+   "«x adds a guided two photo…»: giuliano-borro-b837999, maria-beatriz-p-98329075, silvio-cardoso-2635b122"
+  ],
+  [
+   "M1 product sentence shared",
+   "Clinica Alemana ×2",
+   "«x adds a guided two photo…»: eveling-eisele-5485a053, loretobezamat"
+  ],
+  [
+   "M1 product sentence shared",
+   "Clinica Anglo Americana ×3",
+   "«x adds a guided two photo…»: daniela-cuba-a06243a1, drlucianopoggi, gonzalo-garrido-lecca"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Clinica Santa Maria ×2",
+   "«clinica santa maria's…»: cristiangabella, jos%c3%a9-ignacio-valenzuela-bozinovich-21b43b37"
+  ],
+  [
+   "M1 product sentence shared",
+   "Clinica Santa Maria ×6",
+   "«x adds a guided two photo…»: carolina-asenjo, cristiangabella, dr-ismael-court-b87b2625, jos%c3%a9-ignacio-valenzuela-bozinovich-21b43b37"
+  ],
+  [
+   "M1 product sentence shared",
+   "Clinica del Occidente ×2",
+   "«x adds a guided two photo…»: andr%c3%a9s-fernando-g%c3%b3mez-gonzalez-394712300, edgar-ruiz-218b79a6"
+  ],
+  [
+   "M1 product sentence shared",
+   "Fundacion Valle del Lili ×4",
+   "«x adds a guided two photo…»: jorge-madri%c3%b1%c3%a1n-t-md-mmgmt-2769242b, marcela-granados-sánchez-481b6083, martha-ligia-l%c3%b3pez-de-mesa-duque-8a98793b, valentina-marin-betancourth-759431172"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hapvida NotreDame Intermedica ×2",
+   "«the care team reviews 80+ body…»: ana-carolina-camara-de-moura-44777736, isadora-rufino-390040168"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hapvida NotreDame Intermedica ×13",
+   "«x adds a guided two photo…»: adria-mara-paiva-candido-a188431a, ana-carolina-camara-de-moura-44777736, benitopma, cidéria-barbosa-da-costa-051890171"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hapvida NotreDame Intermedica ×7",
+   "«x is a guided two photo…»: ccamilapprado, diécson-citadin-raupp-139b5556, felipe-nobre-2834206, josé-yamashiro-284647b"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hapvida NotreDame Intermedica ×14",
+   "«x returns 80+ body measurements and…»: adria-mara-paiva-candido-a188431a, ccamilapprado, cidéria-barbosa-da-costa-051890171, diécson-citadin-raupp-139b5556"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hospital Aleman ×3",
+   "«x adds a guided two photo…»: dr-rudolf-baron-buxhoeveden, hern%c3%a1n-sandro-1a27138, mpmenendez"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hospital Alemao Oswaldo Cruz ×3",
+   "«with fitxpress a guided two photo…»: andreade-souza, cristiane-almeida-hanasihiro-261402bb, denise-gigli-ferreira-766906146"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hospital Alemao Oswaldo Cruz ×4",
+   "«x adds a guided two photo…»: adriane-batista-gil-807113278, glaucia-rodrigues-propagandista, gracacamara, roberto-betti-89b669209"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hospital Alemao Oswaldo Cruz ×2",
+   "«x returns 80+ body measurements and…»: adriane-batista-gil-807113278, gracacamara"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hospital Israelita Albert Einstein ×5",
+   "«with fitxpress a guided two photo…»: carlos-pedrotti, maryana-cartaxo-783921177, priscila-barsanti-a2266824, renata-alves-de-souza-paluello-aaa7b287"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hospital Israelita Albert Einstein ×4",
+   "«x adds a guided two photo…»: ana-paula-avritscher-beck-46146154, artur-code%c3%a7o-40b2a312b, patricia-taschner-goldenstein-1587b050, rafaelherreraornelas"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hospital Israelita Albert Einstein ×2",
+   "«x returns 80+ body measurements and…»: patricia-taschner-goldenstein-1587b050, rafaelherreraornelas"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hospital Italiano de Buenos Aires ×2",
+   "«x adds 80+ body measurements and…»: fabiana-russo-picasso, felipe-higuera-796a56141"
+  ],
+  [
+   "M1 product sentence shared",
+   "Keralty / Colsanitas ×2",
+   "«x adds a guided two photo…»: ingbiankaescobar, nicolas-arturo-salazar-sánchez-a9742b163"
+  ],
+  [
+   "M1 product sentence shared",
+   "RD Saude ×2",
+   "«x returns 80+ body measurements and…»: bruno-pipponzi-15a692143, melissa-teixeira-cabral-33176b7a"
+  ],
+  [
+   "M1 product sentence shared",
+   "RedSalud ×5",
+   "«with fitxpress a guided two photo…»: diego-rueda-riveros-7ba89812b, fiorella-fulgeri-iubini-a78a68284, javier-zavala-valdes-56b37a165, pamela-aravena-rendic-392675107"
+  ],
+  [
+   "M1 product sentence shared",
+   "RedSalud ×4",
+   "«x adds a guided two photo…»: arturo-aguilera-catal%c3%a1n-58542061, camilaicarte, juan-pablo-pascual-beas-8474a81a, sebastian-buzeta-b53b9127"
+  ],
+  [
+   "M1 product sentence shared",
+   "RedSalud ×3",
+   "«x returns 80+ body measurements and…»: camilaicarte, juan-pablo-pascual-beas-8474a81a, sebastian-buzeta-b53b9127"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Rede D'Or Sao Luiz ×2",
+   "«at rede d'or…»: ana-beatriz-barra-4a419334, paulo-moll-15194720"
+  ],
+  [
+   "M1 product sentence shared",
+   "Rede D'Or Sao Luiz ×3",
+   "«x adds a guided two photo…»: ana-beatriz-barra-4a419334, dramonicapugliese, eduardopingituro"
+  ],
+  [
+   "M1 product sentence shared",
+   "Unimed Curitiba ×3",
+   "«x adds a guided two photo…»: kenny-regina-85262129, marcos-vinicius-kaminski-filho-03700831, rached-hajar-traya-rachedht-2177aa73"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×80",
+   "«fitxpress for glp 1 programs…»: adria-mara-paiva-candido-a188431a, adriana-milena-vásquez-3a291051, adriane-batista-gil-807113278, alexandrelimasi"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×30",
+   "«fat and how much lean…»: ana-carolina-camara-de-moura-44777736, benitopma, ccamilapprado, cidéria-barbosa-da-costa-051890171"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×29",
+   "«shows how much was lost…»: adria-mara-paiva-candido-a188431a, adriane-batista-gil-807113278, ana-claudia-takahashi-930b3110, ana-paula-avritscher-beck-46146154"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×27",
+   "«at each scheduled check in…»: angélica-martínez-miranda-906310167, carlos-leonidas-aguilar, carlos-pedrotti, daniela-cuba-a06243a1"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×24",
+   "«does not show how much…»: benitopma, ccamilapprado, cidéria-barbosa-da-costa-051890171, cristiangabella"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×22",
+   "«dated record per check in…»: ana-beatriz-barra-4a419334, diego-de-souza-carvalho-b16721107, diécson-citadin-raupp-139b5556, dr-ismael-court-b87b2625"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×17",
+   "«clinical lead for remote follow…»: ana-paula-avritscher-beck-46146154, angélica-martínez-miranda-906310167, artur-code%c3%a7o-40b2a312b, carolina-asenjo"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×16",
+   "«lost it does not show…»: adria-mara-paiva-candido-a188431a, carolina-asenjo, cidéria-barbosa-da-costa-051890171, diego-de-souza-carvalho-b16721107"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×15",
+   "«of the weight loss program…»: arturo-aguilera-catal%c3%a1n-58542061, carlos-leonidas-aguilar, cidéria-barbosa-da-costa-051890171, gisele-remy-b2150a5"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×14",
+   "«show how much of the…»: benitopma, cristiangabella, cynthia-nunes-276a5789, dr-ismael-court-b87b2625"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×12",
+   "«in the program s own…»: bernd-oberpaur, carlos-leonidas-aguilar, felipe-higuera-796a56141, mariaelena-angulo-mendieta-1b158473"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×11",
+   "«a scale shows how much…»: adria-mara-paiva-candido-a188431a, diego-de-souza-carvalho-b16721107, dr-fernando-sanz-sogayar-13470023, eduardopingituro"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×11",
+   "«to 30 days under the…»: alexandrelimasi, bennsandoval, carlos-furlan-0b0656, claudeauzer"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×10",
+   "«at intake and at each…»: ana-claudia-takahashi-930b3110, camilaicarte, carlos-pedrotti, fabianoleoni"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×10",
+   "«policy with blurring and face…»: alexandrelimasi, bennsandoval, claudeauzer, drumssand"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×9",
+   "«at a remote check in…»: carina-pascuti-morelo-335a35159, dramonicapugliese, drlucianopoggi, eveling-eisele-5485a053"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×9",
+   "«patient use of progress views…»: daniela-cuba-a06243a1, daniela-riquelme-herrera-264692205, fabianoleoni, grecia-alcalde-olivo-a2506796"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×9",
+   "«supported ios and android integrations…»: carlos-furlan-0b0656, carolinanishimura, drumssand, felipe-arantes-ba68292b"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×7",
+   "«beside weight one timestamped record…»: daniel-buendia-b920b635, dramonicapugliese, gisele-remy-b2150a5, josemozo"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«loss was fat and how…»: benitopma, cynthia-nunes-276a5789, filipebmesquita, jorge-pinheiro-1667a5392"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«reviews new patient app vendors…»: andreade-souza, diécson-citadin-raupp-139b5556, jorge-pinheiro-1667a5392, marcia-gisele-monteiro-de-queiroz-jurado-716315190"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«stay wherever the protocol requires…»: carmen-morales-arellano-a9253336, cristiangabella, daniel-buendia-b920b635, esteban-carlos-rochina-2b8459232"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«a new check in step…»: andreade-souza, felipe-nobre-2834206, laylamachado, marcia-gisele-monteiro-de-queiroz-jurado-716315190"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«and framing validation runs in…»: felipe-arantes-ba68292b, gustavo-amorim-cunha, joão-cunha-jr, labruna-vieira-a14a242"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«at the scheduled check ins…»: daniela-riquelme-herrera-264692205, mauriciorosalem, renata-alves-de-souza-paluello-aaa7b287, rey-j-romero-gonzalez-29835137"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«compare and which views patients…»: bruno-pipponzi-15a692143, mathias-anwandter-717840212, matiasantonini, rafaelherreraornelas"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«intake and at the scheduled…»: daniela-riquelme-herrera-264692205, mauriciorosalem, rey-j-romero-gonzalez-29835137, xiomara-buitrago-pereira-776b81219"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«links to its own patient…»: andr%c3%a9s-fernando-g%c3%b3mez-gonzalez-394712300, claudeauzer, marcoantonioregis, rey-j-romero-gonzalez-29835137"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«uses a randomly generated identifier…»: alexandrelimasi, claudeauzer, felipe-arantes-ba68292b, marcelodeandrea"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«clinic methods stay wherever the…»: carmen-morales-arellano-a9253336, grecia-alcalde-olivo-a2506796, nicolas-arturo-salazar-sánchez-a9742b163"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«intake and the scheduled check…»: fabianoleoni, laylamachado, manuela-dantas-msc-0a4b053b"
+  ]
+ ]
+}

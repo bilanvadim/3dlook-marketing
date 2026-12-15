@@ -1,0 +1,70 @@
+{
+ "campaign": "2026-12-14-latam-glp1-programs",
+ "checked": 15,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "mixed-5",
+ "generated": "2026-12-15T09:12:01",
+ "hard": [],
+ "soft": [
+  [
+   "label before a number or link",
+   "ximepachecocerda M2",
+   "«The overview is here:»: say it in a sentence or drop it"
+  ],
+  [
+   "greeting",
+   "draescaffi M1",
+   "«Hi Dr. Escaffi,» has no «Dra»"
+  ],
+  [
+   "greeting",
+   "draescaffi M2",
+   "«Hi Dr. Escaffi,» has no «Dra»"
+  ],
+  [
+   "label before a number or link",
+   "dramagdalenafarias M2",
+   "«The page for programs is here:»: say it in a sentence or drop it"
+  ],
+  [
+   "near-duplicate sentence",
+   "Telemedicina Morsch: marcoantonioregis / telemedicinamorsch",
+   "«fitxpress has a page for glp-1 programs at would…»"
+  ],
+  [
+   "M1 product sentence shared",
+   "Clinica del Occidente ×2",
+   "«x adds a guided two photo…»: andr%c3%a9s-fernando-g%c3%b3mez-gonzalez-394712300, edgar-ruiz-218b79a6"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«at each scheduled check in…»: angélica-martínez-miranda-906310167, edgar-ruiz-218b79a6, paola-bravo-de-avila-a8178aa5, rey-j-romero-gonzalez-29835137"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«fat and how much lean…»: draescaffi, dramagdalenafarias, l%c3%addia-abdalla-23312021, vander-valente-92077425"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«links to its own patient…»: andr%c3%a9s-fernando-g%c3%b3mez-gonzalez-394712300, claudeauzer, marcoantonioregis, rey-j-romero-gonzalez-29835137"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«clinical lead for remote follow…»: angélica-martínez-miranda-906310167, edgar-ruiz-218b79a6, l%c3%addia-abdalla-23312021"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«dated record per check in…»: l%c3%addia-abdalla-23312021, mar%c3%ada-jos%c3%a9-paredes-almeida-72b662178, paola-bravo-de-avila-a8178aa5"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«does not show how much…»: draescaffi, dramagdalenafarias, ximepachecocerda"
+  ]
+ ]
+}

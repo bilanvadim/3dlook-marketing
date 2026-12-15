@@ -1,0 +1,155 @@
+{
+ "campaign": "2026-12-14-latam-glp1-programs",
+ "checked": 32,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "mixed-3",
+ "generated": "2026-12-15T09:13:08",
+ "hard": [],
+ "soft": [
+  [
+   "near-duplicate sentence",
+   "Keralty / Colsanitas: paula-garavito-a0b499a3 / vladimir-torres-garcia-a7b6843b8",
+   "«partner programs that follow people remotely ofte…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RD Saude: marcello-de-zagottis-929163 / renato-raduan",
+   "«the page about fitxpress for glp-1 programs is if…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "RD Saude: marcello-de-zagottis-929163 / melissa-teixeira-cabral-33176b7a",
+   "«the page about fitxpress for glp-1 programs is if…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Italiano de Buenos Aires: waldo-h-belloso-926383108 / esteban-carlos-rochina-2b8459232",
+   "«the page about fitxpress for glp-1 programs is op…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Italiano de Buenos Aires: waldo-h-belloso-926383108 / axel-beskow-82060682",
+   "«the page about fitxpress for glp-1 programs is op…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Italiano de Buenos Aires: waldo-h-belloso-926383108 / felipe-higuera-796a56141",
+   "«the page about fitxpress for glp-1 programs is op…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Italiano de Buenos Aires: esteban-carlos-rochina-2b8459232 / axel-beskow-82060682",
+   "«the page about fitxpress for glp-1 programs is wo…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Italiano de Buenos Aires: esteban-carlos-rochina-2b8459232 / felipe-higuera-796a56141",
+   "«the page about fitxpress for glp-1 programs is wo…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hospital Italiano de Buenos Aires: axel-beskow-82060682 / felipe-higuera-796a56141",
+   "«the page about fitxpress for glp-1 programs is i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Clinica Alemana: mathias-anwandter-717840212 / bernd-oberpaur",
+   "«a weight typed in between visits shows the total…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Clinica Alemana: mathias-anwandter-717840212 / vicenteanich",
+   "«a weight typed in between visits shows the total…»"
+  ],
+  [
+   "sentence opening repeated",
+   "Keralty / Colsanitas ×8",
+   "«fitxpress supports remote progress tracking…»: adriana-milena-vásquez-3a291051, ingbiankaescobar, ivonneorozco, juan-pablo-rueda-sánchez-"
+  ],
+  [
+   "sentence opening repeated",
+   "Keralty / Colsanitas ×8",
+   "«the page about fitxpress for…»: adriana-milena-vásquez-3a291051, ingbiankaescobar, ivonneorozco, juan-pablo-rueda-sánchez-"
+  ],
+  [
+   "sentence opening repeated",
+   "RD Saude ×8",
+   "«fitxpress supports remote progress tracking…»: alexandrelimasi, bruno-pipponzi-15a692143, danielmacedos, joão-cunha-jr"
+  ],
+  [
+   "sentence opening repeated",
+   "RD Saude ×8",
+   "«the page about fitxpress for…»: alexandrelimasi, bruno-pipponzi-15a692143, danielmacedos, joão-cunha-jr"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Italiano de Buenos Aires ×8",
+   "«fitxpress supports remote progress tracking…»: axel-beskow-82060682, esteban-carlos-rochina-2b8459232, fabiana-russo-picasso, felipe-higuera-796a56141"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Italiano de Buenos Aires ×8",
+   "«the page about fitxpress for…»: axel-beskow-82060682, esteban-carlos-rochina-2b8459232, fabiana-russo-picasso, felipe-higuera-796a56141"
+  ],
+  [
+   "sentence opening repeated",
+   "Clinica Alemana ×8",
+   "«fitxpress supports remote progress tracking…»: bernd-oberpaur, daniela-riquelme-herrera-264692205, eveling-eisele-5485a053, josefa-torretti-pierattini"
+  ],
+  [
+   "sentence opening repeated",
+   "Clinica Alemana ×6",
+   "«the page about fitxpress for…»: bernd-oberpaur, daniela-riquelme-herrera-264692205, eveling-eisele-5485a053, josefa-torretti-pierattini"
+  ],
+  [
+   "M1 product sentence shared",
+   "Clinica Alemana ×2",
+   "«x adds a guided two photo…»: eveling-eisele-5485a053, loretobezamat"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hospital Italiano de Buenos Aires ×2",
+   "«x adds 80+ body measurements and…»: fabiana-russo-picasso, felipe-higuera-796a56141"
+  ],
+  [
+   "M1 product sentence shared",
+   "Keralty / Colsanitas ×2",
+   "«x adds a guided two photo…»: ingbiankaescobar, nicolas-arturo-salazar-sánchez-a9742b163"
+  ],
+  [
+   "M1 product sentence shared",
+   "RD Saude ×2",
+   "«x returns 80+ body measurements and…»: bruno-pipponzi-15a692143, melissa-teixeira-cabral-33176b7a"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×31",
+   "«fitxpress for glp 1 programs…»: adriana-milena-vásquez-3a291051, alexandrelimasi, axel-beskow-82060682, bernd-oberpaur"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«in the program s own…»: bernd-oberpaur, felipe-higuera-796a56141, nicolas-arturo-salazar-sánchez-a9742b163, vicenteanich"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«at each scheduled check in…»: fabiana-russo-picasso, ingbiankaescobar, josefa-torretti-pierattini, loretobezamat"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«at intake and at the…»: daniela-riquelme-herrera-264692205, danielmacedos, ingbiankaescobar, xiomara-buitrago-pereira-776b81219"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«patient use of progress views…»: daniela-riquelme-herrera-264692205, ingbiankaescobar, talithazampieri, xiomara-buitrago-pereira-776b81219"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«compare and which views patients…»: bruno-pipponzi-15a692143, mathias-anwandter-717840212, matiasantonini"
+  ]
+ ]
+}

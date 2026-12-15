@@ -1,0 +1,235 @@
+{
+ "campaign": "2026-12-14-latam-glp1-programs",
+ "checked": 35,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "mixed-4",
+ "generated": "2026-12-15T09:13:21",
+ "hard": [],
+ "soft": [
+  [
+   "near-duplicate sentence",
+   "Clinica Anglo Americana: gonzalo-garrido-lecca / daniela-cuba-a06243a1",
+   "«fitxpress adds a guided two-photo scan to the cli…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Fundacion Valle del Lili: valentina-marin-betancourth-759431172 / martha-ligia-l%c3%b3pez-de-mesa-duque-8a98793b",
+   "«fitxpress adds a guided two-photo scan to the hos…»"
+  ],
+  [
+   "same sentence at one company",
+   "Avena: drumssand / bennsandoval",
+   "«Photos are deleted after processing or kept up to 30 days u…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Rede D'Or Sao Luiz: eduardopingituro / dramonicapugliese",
+   "«fitxpress adds a guided two-photo scan in the gro…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Rede D'Or Sao Luiz: eduardopingituro / ana-beatriz-barra-4a419334",
+   "«fitxpress adds a guided two-photo scan in the gro…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Rede D'Or Sao Luiz: dramonicapugliese / paulo-moll-15194720",
+   "«at a remote check-in, a typed or sent weight does…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Rede D'Or Sao Luiz: dramonicapugliese / ana-beatriz-barra-4a419334",
+   "«fitxpress adds a guided two-photo scan to the gro…»"
+  ],
+  [
+   "same sentence at one company",
+   "Clinica Santa Maria: rafael-luengas-tello-17701433 / carolina-asenjo",
+   "«It does not show how that splits between fat and lean mass.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "sentence opening repeated",
+   "Bradesco Saude ×3",
+   "«fitxpress adds a guided two…»: giuliano-borro-b837999, maria-beatriz-p-98329075, silvio-cardoso-2635b122"
+  ],
+  [
+   "sentence opening repeated",
+   "Bradesco Saude ×4",
+   "«fitxpress supports remote progress tracking…»: giuliano-borro-b837999, labruna-vieira-a14a242, maria-beatriz-p-98329075, silvio-cardoso-2635b122"
+  ],
+  [
+   "sentence opening repeated",
+   "Unimed Curitiba ×3",
+   "«fitxpress adds a guided two…»: kenny-regina-85262129, marcos-vinicius-kaminski-filho-03700831, rached-hajar-traya-rachedht-2177aa73"
+  ],
+  [
+   "sentence opening repeated",
+   "Unimed Curitiba ×4",
+   "«fitxpress supports remote progress tracking…»: kenny-regina-85262129, marciobelmonte, marcos-vinicius-kaminski-filho-03700831, rached-hajar-traya-rachedht-2177aa73"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Aleman ×5",
+   "«fitxpress supports remote progress tracking…»: dr-rudolf-baron-buxhoeveden, hern%c3%a1n-sandro-1a27138, juan-manuel-rosa, lucianoderosa"
+  ],
+  [
+   "sentence opening repeated",
+   "Clinica Anglo Americana ×4",
+   "«fitxpress supports remote progress tracking…»: daniela-cuba-a06243a1, drlucianopoggi, gonzalo-garrido-lecca, nandy-rubí-merino-amaral-37731722"
+  ],
+  [
+   "sentence opening repeated",
+   "Fundacion Valle del Lili ×4",
+   "«fitxpress adds a guided two…»: jorge-madri%c3%b1%c3%a1n-t-md-mmgmt-2769242b, marcela-granados-sánchez-481b6083, martha-ligia-l%c3%b3pez-de-mesa-duque-8a98793b, valentina-marin-betancourth-759431172"
+  ],
+  [
+   "sentence opening repeated",
+   "Fundacion Valle del Lili ×4",
+   "«fitxpress supports remote progress tracking…»: jorge-madri%c3%b1%c3%a1n-t-md-mmgmt-2769242b, marcela-granados-sánchez-481b6083, martha-ligia-l%c3%b3pez-de-mesa-duque-8a98793b, valentina-marin-betancourth-759431172"
+  ],
+  [
+   "sentence opening repeated",
+   "Clinica Anglo Americana ×3",
+   "«fitxpress adds a guided two…»: daniela-cuba-a06243a1, drlucianopoggi, gonzalo-garrido-lecca"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Aleman ×4",
+   "«80+ body measurements and fat…»: dr-rudolf-baron-buxhoeveden, hern%c3%a1n-sandro-1a27138, juan-manuel-rosa, mpmenendez"
+  ],
+  [
+   "sentence opening repeated",
+   "Avena ×3",
+   "«fitxpress supports remote progress tracking…»: bennsandoval, drumssand, javierab"
+  ],
+  [
+   "sentence opening repeated",
+   "Rede D'Or Sao Luiz ×5",
+   "«fitxpress supports remote progress tracking…»: ana-beatriz-barra-4a419334, carina-pascuti-morelo-335a35159, dramonicapugliese, eduardopingituro"
+  ],
+  [
+   "sentence opening repeated",
+   "Rede D'Or Sao Luiz ×3",
+   "«fitxpress adds a guided two…»: ana-beatriz-barra-4a419334, dramonicapugliese, eduardopingituro"
+  ],
+  [
+   "sentence opening repeated",
+   "Rede D'Or Sao Luiz ×3",
+   "«80+ body measurements and fat…»: ana-beatriz-barra-4a419334, dramonicapugliese, eduardopingituro"
+  ],
+  [
+   "sentence opening repeated",
+   "Clinica Santa Maria ×6",
+   "«fitxpress adds a guided two…»: carolina-asenjo, cristiangabella, dr-ismael-court-b87b2625, jos%c3%a9-ignacio-valenzuela-bozinovich-21b43b37"
+  ],
+  [
+   "sentence opening repeated",
+   "Clinica Santa Maria ×4",
+   "«80+ body measurements and fat…»: cristiangabella, dr-ismael-court-b87b2625, jos%c3%a9-ignacio-valenzuela-bozinovich-21b43b37, rafael-luengas-tello-17701433"
+  ],
+  [
+   "sentence opening repeated",
+   "Clinica Santa Maria ×6",
+   "«fitxpress supports remote progress tracking…»: carolina-asenjo, cristiangabella, dr-ismael-court-b87b2625, jos%c3%a9-ignacio-valenzuela-bozinovich-21b43b37"
+  ],
+  [
+   "sentence opening repeated",
+   "Hospital Aleman ×3",
+   "«fitxpress adds a guided two…»: dr-rudolf-baron-buxhoeveden, hern%c3%a1n-sandro-1a27138, mpmenendez"
+  ],
+  [
+   "M1 product sentence shared",
+   "Bradesco Saude ×3",
+   "«x adds a guided two photo…»: giuliano-borro-b837999, maria-beatriz-p-98329075, silvio-cardoso-2635b122"
+  ],
+  [
+   "M1 product sentence shared",
+   "Clinica Anglo Americana ×3",
+   "«x adds a guided two photo…»: daniela-cuba-a06243a1, drlucianopoggi, gonzalo-garrido-lecca"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Clinica Santa Maria ×2",
+   "«clinica santa maria's…»: cristiangabella, jos%c3%a9-ignacio-valenzuela-bozinovich-21b43b37"
+  ],
+  [
+   "M1 product sentence shared",
+   "Clinica Santa Maria ×6",
+   "«x adds a guided two photo…»: carolina-asenjo, cristiangabella, dr-ismael-court-b87b2625, jos%c3%a9-ignacio-valenzuela-bozinovich-21b43b37"
+  ],
+  [
+   "M1 product sentence shared",
+   "Fundacion Valle del Lili ×4",
+   "«x adds a guided two photo…»: jorge-madri%c3%b1%c3%a1n-t-md-mmgmt-2769242b, marcela-granados-sánchez-481b6083, martha-ligia-l%c3%b3pez-de-mesa-duque-8a98793b, valentina-marin-betancourth-759431172"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hospital Aleman ×3",
+   "«x adds a guided two photo…»: dr-rudolf-baron-buxhoeveden, hern%c3%a1n-sandro-1a27138, mpmenendez"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Rede D'Or Sao Luiz ×2",
+   "«at rede d'or…»: ana-beatriz-barra-4a419334, paulo-moll-15194720"
+  ],
+  [
+   "M1 product sentence shared",
+   "Rede D'Or Sao Luiz ×3",
+   "«x adds a guided two photo…»: ana-beatriz-barra-4a419334, dramonicapugliese, eduardopingituro"
+  ],
+  [
+   "M1 product sentence shared",
+   "Unimed Curitiba ×3",
+   "«x adds a guided two photo…»: kenny-regina-85262129, marcos-vinicius-kaminski-filho-03700831, rached-hajar-traya-rachedht-2177aa73"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×7",
+   "«dated record per check in…»: ana-beatriz-barra-4a419334, dr-ismael-court-b87b2625, josemozo, kenny-regina-85262129"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×7",
+   "«does not show how much…»: cristiangabella, dr-ismael-court-b87b2625, giuliano-borro-b837999, hern%c3%a1n-sandro-1a27138"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×7",
+   "«how much was lost it…»: carolina-asenjo, eduardopingituro, giuliano-borro-b837999, gonzalo-garrido-lecca"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«a scale shows how much…»: eduardopingituro, giuliano-borro-b837999, gonzalo-garrido-lecca, kenny-regina-85262129"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«at each scheduled check in…»: daniela-cuba-a06243a1, eduardopingituro, giuliano-borro-b837999, jos%c3%a9-ignacio-valenzuela-bozinovich-21b43b37"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«policy with blurring and face…»: bennsandoval, drumssand, labruna-vieira-a14a242, lucianoderosa"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«show how much of the…»: cristiangabella, dr-ismael-court-b87b2625, hern%c3%a1n-sandro-1a27138, jorge-madri%c3%b1%c3%a1n-t-md-mmgmt-2769242b"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«beside weight one timestamped record…»: dramonicapugliese, josemozo, martha-ligia-l%c3%b3pez-de-mesa-duque-8a98793b, silvio-cardoso-2635b122"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«at a remote check in…»: carina-pascuti-morelo-335a35159, dramonicapugliese, drlucianopoggi"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«supported ios and android integrations…»: drumssand, labruna-vieira-a14a242, marciobelmonte"
+  ]
+ ]
+}

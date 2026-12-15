@@ -1,0 +1,450 @@
+{
+ "campaign": "2026-12-14-latam-glp1-programs",
+ "checked": 26,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "mixed-1",
+ "generated": "2026-12-15T09:14:18",
+ "hard": [],
+ "soft": [
+  [
+   "call ask in Message 1?",
+   "milagros-casta%c3%b1os-p%c3%a9rez-7a600136 M1",
+   "referral_call: the call belongs in Message 2"
+  ],
+  [
+   "same sentence at one company",
+   "Amil: thatiane-calixto-3a918717 / tathyana-pinheiro-173a482a8",
+   "«Hi Thatiane, Amil's Programa de Emagrecimento runs in perso…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: thatiane-calixto-3a918717 / marco-antônio-f-santos-md-mba-073a1059",
+   "«a fitxpress guided two-photo scan added to the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: thatiane-calixto-3a918717 / silmaraleitegestaodasaude",
+   "«a fitxpress guided two-photo scan added to the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: thatiane-calixto-3a918717 / marcia-gisele-monteiro-de-queiroz-jurado-716315190",
+   "«a fitxpress guided two-photo scan added to the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: thatiane-calixto-3a918717 / joice-beixiga-2a38a45a",
+   "«a fitxpress guided two-photo scan added to the pr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: thatiane-calixto-3a918717 / anderson-luis-880272382",
+   "«a selected cohort scans at intake and at each sch…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: dr-fernando-sanz-sogayar-13470023 / marcia-gisele-monteiro-de-queiroz-jurado-716315190",
+   "«a fitxpress guided two-photo scan at each telecon…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: dr-fernando-sanz-sogayar-13470023 / anderson-luis-880272382",
+   "«a fitxpress guided two-photo scan at each telecon…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: dr-fernando-sanz-sogayar-13470023 / joice-beixiga-2a38a45a",
+   "«a fitxpress guided two-photo scan at each telecon…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: dr-fernando-sanz-sogayar-13470023 / ademir-martins",
+   "«the fitxpress page about glp-1 programs is at if…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: marco-antônio-f-santos-md-mba-073a1059 / silmaraleitegestaodasaude",
+   "«fitxpress adds a guided two-photo scan to the pro…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: marco-antônio-f-santos-md-mba-073a1059 / marcia-gisele-monteiro-de-queiroz-jurado-716315190",
+   "«fitxpress adds a guided two-photo scan to the pro…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: marco-antônio-f-santos-md-mba-073a1059 / lucas-pinheiro-de-marchi",
+   "«for context on the product, fitxpress has a glp-1…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: silmaraleitegestaodasaude / marcia-gisele-monteiro-de-queiroz-jurado-716315190",
+   "«that weight shows the total change and nothing ab…»"
+  ],
+  [
+   "same sentence at one company",
+   "Amil: silmaraleitegestaodasaude / joice-beixiga-2a38a45a",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: silmaraleitegestaodasaude / andreia-medina-79b94955",
+   "«that weight shows the total change and nothing ab…»"
+  ],
+  [
+   "same sentence at one company",
+   "Amil: silmaraleitegestaodasaude / lucas-pinheiro-de-marchi",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: silmaraleitegestaodasaude / tathyana-pinheiro-173a482a8",
+   "«a page about fitxpress for glp-1 programs sits at…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: marcia-gisele-monteiro-de-queiroz-jurado-716315190 / joice-beixiga-2a38a45a",
+   "«a fitxpress guided two-photo scan at the program'…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: ademir-martins / anderson-luis-880272382",
+   "«between those visits a remote follow-up often res…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: anderson-luis-880272382 / francileuda-lima-caminha-dias-39185833b",
+   "«a fitxpress guided two-photo scan in the patient…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: anderson-luis-880272382 / lucas-pinheiro-de-marchi",
+   "«a fitxpress guided two-photo scan in the patient…»"
+  ],
+  [
+   "same sentence at one company",
+   "Amil: joice-beixiga-2a38a45a / andreia-medina-79b94955",
+   "«That weight shows the total change and says nothing about f…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: joice-beixiga-2a38a45a / lucas-pinheiro-de-marchi",
+   "«that weight shows the total change and says nothi…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Amil: andreia-medina-79b94955 / lucas-pinheiro-de-marchi",
+   "«it shows the total change and says nothing about…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: carmen-morales-arellano-a9253336 / grecia-alcalde-olivo-a2506796",
+   "«hi carmen, auna's endocrinology and metabolism ce…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: carmen-morales-arellano-a9253336 / daniel-buendia-b920b635",
+   "«if you want to look at the product, the fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: carmen-morales-arellano-a9253336 / milagros-casta%c3%b1os-p%c3%a9rez-7a600136",
+   "«if you want to look at the product, the fitxpress…»"
+  ],
+  [
+   "same sentence at one company",
+   "Auna / Clinica Delgado: myriam-uribe-g-8b1b80112 / rayet-harb-g-9496313b",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Auna / Clinica Delgado: myriam-uribe-g-8b1b80112 / rosanna-moreno-paretto",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Auna / Clinica Delgado: myriam-uribe-g-8b1b80112 / milagros-casta%c3%b1os-p%c3%a9rez-7a600136",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Auna / Clinica Delgado: myriam-uribe-g-8b1b80112 / mariaelena-angulo-mendieta-1b158473",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Auna / Clinica Delgado: myriam-uribe-g-8b1b80112 / pablo-cervera-00bb6233",
+   "«The care team reviews one dated record per check-in.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: myriam-uribe-g-8b1b80112 / grecia-alcalde-olivo-a2506796",
+   "«fitxpress has a page about glp-1 programs, and it…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: daniel-buendia-b920b635 / pablo-cervera-00bb6233",
+   "«a fitxpress guided two-photo scan at the center's…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: daniel-buendia-b920b635 / gisele-remy-b2150a5",
+   "«a fitxpress guided two-photo scan at the center's…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: daniel-buendia-b920b635 / grecia-alcalde-olivo-a2506796",
+   "«a fitxpress guided two-photo scan at the center's…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: daniel-buendia-b920b635 / mariaelena-angulo-mendieta-1b158473",
+   "«a fitxpress guided two-photo scan at the center's…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: daniel-buendia-b920b635 / paola-lengua",
+   "«for a first look at the product, see the fitxpres…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: daniel-buendia-b920b635 / milagros-casta%c3%b1os-p%c3%a9rez-7a600136",
+   "«for a first look at the product, see the fitxpres…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: carlos-leonidas-aguilar / pablo-cervera-00bb6233",
+   "«weight programs often follow patients remotely wi…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: carlos-leonidas-aguilar / rayet-harb-g-9496313b",
+   "«a fitxpress guided two-photo scan in the program'…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: carlos-leonidas-aguilar / gisele-remy-b2150a5",
+   "«here is where fitxpress has its page about glp-1…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: pablo-cervera-00bb6233 / gisele-remy-b2150a5",
+   "«remote weight follow-up often means a typed weigh…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: pablo-cervera-00bb6233 / rayet-harb-g-9496313b",
+   "«a fitxpress guided two-photo scan in the group's…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: pablo-cervera-00bb6233 / grecia-alcalde-olivo-a2506796",
+   "«a fitxpress guided two-photo scan in the group's…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: pablo-cervera-00bb6233 / mariaelena-angulo-mendieta-1b158473",
+   "«the care team reviews one dated record per check-…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: gisele-remy-b2150a5 / grecia-alcalde-olivo-a2506796",
+   "«a fitxpress guided two-photo scan at teleconsult…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: gisele-remy-b2150a5 / mariaelena-angulo-mendieta-1b158473",
+   "«a fitxpress guided two-photo scan at teleconsult…»"
+  ],
+  [
+   "same sentence at one company",
+   "Auna / Clinica Delgado: rayet-harb-g-9496313b / rosanna-moreno-paretto",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Auna / Clinica Delgado: rayet-harb-g-9496313b / milagros-casta%c3%b1os-p%c3%a9rez-7a600136",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Auna / Clinica Delgado: rayet-harb-g-9496313b / mariaelena-angulo-mendieta-1b158473",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: rosanna-moreno-paretto / carolinanishimura",
+   "«hi rosanna, in auna's patient app people can book…»"
+  ],
+  [
+   "same sentence at one company",
+   "Auna / Clinica Delgado: rosanna-moreno-paretto / milagros-casta%c3%b1os-p%c3%a9rez-7a600136",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Auna / Clinica Delgado: rosanna-moreno-paretto / mariaelena-angulo-mendieta-1b158473",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: rosanna-moreno-paretto / paola-lengua",
+   "«a fitxpress guided two-photo scan inside that app…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: rosanna-moreno-paretto / grecia-alcalde-olivo-a2506796",
+   "«the product has its own page about glp-1 programs…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: paola-lengua / grecia-alcalde-olivo-a2506796",
+   "«you can open the fitxpress page about glp-1 progr…»"
+  ],
+  [
+   "same sentence at one company",
+   "Auna / Clinica Delgado: milagros-casta%c3%b1os-p%c3%a9rez-7a600136 / mariaelena-angulo-mendieta-1b158473",
+   "«That weight shows the total change and nothing about fat an…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Auna / Clinica Delgado: grecia-alcalde-olivo-a2506796 / mariaelena-angulo-mendieta-1b158473",
+   "«a fitxpress guided two-photo scan at the center's…»"
+  ],
+  [
+   "sentence opening repeated",
+   "Amil ×7",
+   "«amil's programa de emagrecimento runs…»: carlos-furlan-0b0656, joice-beixiga-2a38a45a, marcia-gisele-monteiro-de-queiroz-jurado-716315190, marco-antônio-f-santos-md-mba-073a1059"
+  ],
+  [
+   "sentence opening repeated",
+   "Amil ×13",
+   "«fitxpress supports remote progress tracking…»: ademir-martins, anderson-luis-880272382, andreia-medina-79b94955, carlos-furlan-0b0656"
+  ],
+  [
+   "sentence opening repeated",
+   "Amil ×8",
+   "«a fitxpress guided two photo…»: ademir-martins, anderson-luis-880272382, dr-fernando-sanz-sogayar-13470023, francileuda-lima-caminha-dias-39185833b"
+  ],
+  [
+   "sentence opening repeated",
+   "Amil ×4",
+   "«fitxpress adds a guided two…»: andreia-medina-79b94955, marco-antônio-f-santos-md-mba-073a1059, silmaraleitegestaodasaude, tathyana-pinheiro-173a482a8"
+  ],
+  [
+   "sentence opening repeated",
+   "Amil ×4",
+   "«80+ body measurements and fat…»: andreia-medina-79b94955, marco-antônio-f-santos-md-mba-073a1059, silmaraleitegestaodasaude, tathyana-pinheiro-173a482a8"
+  ],
+  [
+   "sentence opening repeated",
+   "Auna / Clinica Delgado ×4",
+   "«auna's endocrinology and metabolism center…»: carmen-morales-arellano-a9253336, grecia-alcalde-olivo-a2506796, mariaelena-angulo-mendieta-1b158473, milagros-casta%c3%b1os-p%c3%a9rez-7a600136"
+  ],
+  [
+   "sentence opening repeated",
+   "Auna / Clinica Delgado ×12",
+   "«a fitxpress guided two photo…»: carlos-leonidas-aguilar, carmen-morales-arellano-a9253336, daniel-buendia-b920b635, gisele-remy-b2150a5"
+  ],
+  [
+   "sentence opening repeated",
+   "Auna / Clinica Delgado ×13",
+   "«fitxpress supports remote progress tracking…»: carlos-leonidas-aguilar, carmen-morales-arellano-a9253336, carolinanishimura, daniel-buendia-b920b635"
+  ],
+  [
+   "sentence opening repeated",
+   "Auna / Clinica Delgado ×5",
+   "«that weight shows the total…»: mariaelena-angulo-mendieta-1b158473, milagros-casta%c3%b1os-p%c3%a9rez-7a600136, myriam-uribe-g-8b1b80112, rayet-harb-g-9496313b"
+  ],
+  [
+   "sentence opening repeated",
+   "Auna / Clinica Delgado ×3",
+   "«the care team reviews one…»: mariaelena-angulo-mendieta-1b158473, myriam-uribe-g-8b1b80112, pablo-cervera-00bb6233"
+  ],
+  [
+   "sentence opening repeated",
+   "Auna / Clinica Delgado ×4",
+   "«if a call is useful…»: grecia-alcalde-olivo-a2506796, myriam-uribe-g-8b1b80112, pablo-cervera-00bb6233, rosanna-moreno-paretto"
+  ],
+  [
+   "sentence opening repeated",
+   "Auna / Clinica Delgado ×3",
+   "«if a call helps my…»: carolinanishimura, mariaelena-angulo-mendieta-1b158473, milagros-casta%c3%b1os-p%c3%a9rez-7a600136"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Amil ×7",
+   "«amil's programa de…»: carlos-furlan-0b0656, joice-beixiga-2a38a45a, marcia-gisele-monteiro-de-queiroz-jurado-716315190, marco-antônio-f-santos-md-mba-073a1059"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Amil ×4",
+   "«amil's total care…»: anderson-luis-880272382, andreia-medina-79b94955, francileuda-lima-caminha-dias-39185833b, lucas-pinheiro-de-marchi"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Amil ×2",
+   "«amil's weight program…»: ademir-martins, dr-fernando-sanz-sogayar-13470023"
+  ],
+  [
+   "M1 product sentence shared",
+   "Amil ×8",
+   "«a fitxpress guided two photo scan…»: ademir-martins, anderson-luis-880272382, dr-fernando-sanz-sogayar-13470023, francileuda-lima-caminha-dias-39185833b"
+  ],
+  [
+   "M1 product sentence shared",
+   "Amil ×4",
+   "«x adds a guided two photo…»: andreia-medina-79b94955, marco-antônio-f-santos-md-mba-073a1059, silmaraleitegestaodasaude, tathyana-pinheiro-173a482a8"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Auna / Clinica Delgado ×4",
+   "«auna's endocrinology and…»: carmen-morales-arellano-a9253336, grecia-alcalde-olivo-a2506796, mariaelena-angulo-mendieta-1b158473, milagros-casta%c3%b1os-p%c3%a9rez-7a600136"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Auna / Clinica Delgado ×2",
+   "«in auna's patient…»: carolinanishimura, rosanna-moreno-paretto"
+  ],
+  [
+   "M1 product sentence shared",
+   "Auna / Clinica Delgado ×12",
+   "«a fitxpress guided two photo scan…»: carlos-leonidas-aguilar, carmen-morales-arellano-a9253336, daniel-buendia-b920b635, gisele-remy-b2150a5"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«in the program s own…»: carlos-leonidas-aguilar, mariaelena-angulo-mendieta-1b158473, milagros-casta%c3%b1os-p%c3%a9rez-7a600136, rayet-harb-g-9496313b"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«dated record per check in…»: joice-beixiga-2a38a45a, marcia-gisele-monteiro-de-queiroz-jurado-716315190, myriam-uribe-g-8b1b80112, pablo-cervera-00bb6233"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«at each scheduled check in…»: carlos-leonidas-aguilar, myriam-uribe-g-8b1b80112, pablo-cervera-00bb6233, thatiane-calixto-3a918717"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«clinical lead for remote follow…»: joice-beixiga-2a38a45a, pablo-cervera-00bb6233, silmaraleitegestaodasaude, tathyana-pinheiro-173a482a8"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«of the weight loss program…»: carlos-leonidas-aguilar, gisele-remy-b2150a5, lucas-pinheiro-de-marchi, marco-antônio-f-santos-md-mba-073a1059"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«fitxpress for glp 1 programs…»: carlos-furlan-0b0656, francileuda-lima-caminha-dias-39185833b, silmaraleitegestaodasaude"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«stay wherever the protocol requires…»: carmen-morales-arellano-a9253336, daniel-buendia-b920b635, grecia-alcalde-olivo-a2506796"
+  ]
+ ]
+}

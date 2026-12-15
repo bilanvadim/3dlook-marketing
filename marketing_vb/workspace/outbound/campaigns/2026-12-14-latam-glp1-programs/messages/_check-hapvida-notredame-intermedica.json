@@ -1,0 +1,755 @@
+{
+ "campaign": "2026-12-14-latam-glp1-programs",
+ "checked": 23,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "hapvida-notredame-intermedica",
+ "generated": "2026-12-15T09:12:14",
+ "hard": [],
+ "soft": [
+  [
+   "call ask in Message 1?",
+   "josé-yamashiro-284647b M1",
+   "referral_call: the call belongs in Message 2"
+  ],
+  [
+   "call ask in Message 1?",
+   "isadora-rufino-390040168 M1",
+   "referral_call: the call belongs in Message 2"
+  ],
+  [
+   "M2 closing ask repeated",
+   "Hapvida NotreDame Intermedica ×2",
+   "«fitxpress for glp-1 programs has a page at open t…»: filipebmesquita, paulo-henrique-souza-de-melo-a21b1b425"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / jorge-pinheiro-1667a5392",
+   "«hi felipe, strategy at hapvida notredame intermed…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / lhcarvalho",
+   "«fitxpress is a guided two-photo scan that fits in…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / laylamachado",
+   "«fitxpress is a guided two-photo scan that fits in…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / manuela-dantas-msc-0a4b053b",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / josé-yamashiro-284647b",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / diécson-citadin-raupp-139b5556",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / ccamilapprado",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / filipebmesquita",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / luccas-augusto-adib-925585185",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / vanessa-lacerda-fagundes-0abbb4154",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / paulo-henrique-souza-de-melo-a21b1b425",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: felipe-nobre-2834206 / cidéria-barbosa-da-costa-051890171",
+   "«fitxpress for glp-1 programs has a page at open t…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: ana-carolina-camara-de-moura-44777736 / manuela-dantas-msc-0a4b053b",
+   "«the care team reviews 80+ body measurements and f…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: ana-carolina-camara-de-moura-44777736 / cynthia-nunes-276a5789",
+   "«the care team reviews 80+ body measurements and f…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: ana-carolina-camara-de-moura-44777736 / cidéria-barbosa-da-costa-051890171",
+   "«the care team reviews 80+ body measurements and f…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: lhcarvalho / jorge-pinheiro-1667a5392",
+   "«Hapvida NotreDame Intermedica runs preventive-medicine obes…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: lhcarvalho / laylamachado",
+   "«fitxpress adds a guided two-photo scan to the app…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: lhcarvalho / fabianoleoni",
+   "«We would count patient use of progress views and continued…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: fabianoleoni / cidéria-barbosa-da-costa-051890171",
+   "«fitxpress puts a guided two-photo scan inside you…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: fabianoleoni / adria-mara-paiva-candido-a188431a",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: fabianoleoni / italo-medeiros-holanda-0a7a90285",
+   "«fitxpress has its own page for glp-1 programs at…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / diécson-citadin-raupp-139b5556",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / diego-de-souza-carvalho-b16721107",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / cidéria-barbosa-da-costa-051890171",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / paulo-henrique-souza-de-melo-a21b1b425",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / italo-medeiros-holanda-0a7a90285",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / adria-mara-paiva-candido-a188431a",
+   "«fitxpress adds a guided two-photo scan to the tel…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / josé-yamashiro-284647b",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / laylamachado",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / ccamilapprado",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / cynthia-nunes-276a5789",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / filipebmesquita",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / luccas-augusto-adib-925585185",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / vanessa-lacerda-fagundes-0abbb4154",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / jorge-pinheiro-1667a5392",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: manuela-dantas-msc-0a4b053b / mauriciorosalem",
+   "«we would count scan completion and continued prog…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / ccamilapprado",
+   "«follow-up between sessions often rests on weight…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / filipebmesquita",
+   "«follow-up between sessions often rests on weight…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / luccas-augusto-adib-925585185",
+   "«follow-up between sessions often rests on weight…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / vanessa-lacerda-fagundes-0abbb4154",
+   "«follow-up between sessions often rests on weight…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / diécson-citadin-raupp-139b5556",
+   "«FitXpress is a guided two-photo scan added to the obesity g…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / diego-de-souza-carvalho-b16721107",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / jorge-pinheiro-1667a5392",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / paulo-henrique-souza-de-melo-a21b1b425",
+   "«FitXpress is a guided two-photo scan added to the obesity g…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / benitopma",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / adria-mara-paiva-candido-a188431a",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / laylamachado",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: josé-yamashiro-284647b / cidéria-barbosa-da-costa-051890171",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / felipe-arantes-ba68292b",
+   "«It does not show the fat and lean mass behind it.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / mauriciorosalem",
+   "«It does not show the fat and lean mass behind it.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / italo-medeiros-holanda-0a7a90285",
+   "«fitxpress adds a guided two-photo scan to the tel…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / laylamachado",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / diécson-citadin-raupp-139b5556",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / ccamilapprado",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / filipebmesquita",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / luccas-augusto-adib-925585185",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / vanessa-lacerda-fagundes-0abbb4154",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / jorge-pinheiro-1667a5392",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / paulo-henrique-souza-de-melo-a21b1b425",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: adria-mara-paiva-candido-a188431a / benitopma",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: laylamachado / italo-medeiros-holanda-0a7a90285",
+   "«fitxpress adds a guided two-photo scan to the obe…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: laylamachado / ccamilapprado",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: laylamachado / luccas-augusto-adib-925585185",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: laylamachado / vanessa-lacerda-fagundes-0abbb4154",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: laylamachado / jorge-pinheiro-1667a5392",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: laylamachado / paulo-henrique-souza-de-melo-a21b1b425",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: laylamachado / mauriciorosalem",
+   "«selected patients scan at intake and the schedule…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: diécson-citadin-raupp-139b5556 / diego-de-souza-carvalho-b16721107",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: diécson-citadin-raupp-139b5556 / cidéria-barbosa-da-costa-051890171",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: diécson-citadin-raupp-139b5556 / paulo-henrique-souza-de-melo-a21b1b425",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: diécson-citadin-raupp-139b5556 / italo-medeiros-holanda-0a7a90285",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: diécson-citadin-raupp-139b5556 / ccamilapprado",
+   "«FitXpress is a guided two-photo scan added to the obesity g…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: diécson-citadin-raupp-139b5556 / filipebmesquita",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: diécson-citadin-raupp-139b5556 / luccas-augusto-adib-925585185",
+   "«FitXpress is a guided two-photo scan added to the obesity g…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: diécson-citadin-raupp-139b5556 / vanessa-lacerda-fagundes-0abbb4154",
+   "«FitXpress is a guided two-photo scan added to the obesity g…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: diécson-citadin-raupp-139b5556 / jorge-pinheiro-1667a5392",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: diécson-citadin-raupp-139b5556 / benitopma",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: felipe-arantes-ba68292b / mauriciorosalem",
+   "«A weight typed at a remote check-in says how much was lost.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: ccamilapprado / filipebmesquita",
+   "«that follow-up often rests on weight alone, which…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: ccamilapprado / luccas-augusto-adib-925585185",
+   "«that follow-up often rests on weight alone, which…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: ccamilapprado / vanessa-lacerda-fagundes-0abbb4154",
+   "«That follow-up often rests on weight alone, which does not…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: ccamilapprado / diego-de-souza-carvalho-b16721107",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: ccamilapprado / jorge-pinheiro-1667a5392",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: ccamilapprado / paulo-henrique-souza-de-melo-a21b1b425",
+   "«FitXpress is a guided two-photo scan added to the obesity g…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: ccamilapprado / benitopma",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: cynthia-nunes-276a5789 / cidéria-barbosa-da-costa-051890171",
+   "«fitxpress adds a guided two-photo scan at each sc…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: cynthia-nunes-276a5789 / benitopma",
+   "«the clinic team gets 80+ body measurements and fa…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: filipebmesquita / luccas-augusto-adib-925585185",
+   "«that follow-up often rests on weight alone, which…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: filipebmesquita / vanessa-lacerda-fagundes-0abbb4154",
+   "«that follow-up often rests on weight alone, which…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: filipebmesquita / diego-de-souza-carvalho-b16721107",
+   "«fitxpress adds a guided two-photo scan to the obe…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: filipebmesquita / jorge-pinheiro-1667a5392",
+   "«FitXpress adds a guided two-photo scan to the obesity group…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: filipebmesquita / paulo-henrique-souza-de-melo-a21b1b425",
+   "«fitxpress adds a guided two-photo scan to the obe…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: filipebmesquita / benitopma",
+   "«fitxpress adds a guided two-photo scan to the obe…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: filipebmesquita / cidéria-barbosa-da-costa-051890171",
+   "«fitxpress for glp-1 programs has a page at open t…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: diego-de-souza-carvalho-b16721107 / cidéria-barbosa-da-costa-051890171",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: diego-de-souza-carvalho-b16721107 / paulo-henrique-souza-de-melo-a21b1b425",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: diego-de-souza-carvalho-b16721107 / italo-medeiros-holanda-0a7a90285",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: diego-de-souza-carvalho-b16721107 / luccas-augusto-adib-925585185",
+   "«fitxpress adds a guided two-photo scan to the obe…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: diego-de-souza-carvalho-b16721107 / vanessa-lacerda-fagundes-0abbb4154",
+   "«fitxpress adds a guided two-photo scan to the obe…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: diego-de-souza-carvalho-b16721107 / jorge-pinheiro-1667a5392",
+   "«fitxpress adds a guided two-photo scan to the obe…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: diego-de-souza-carvalho-b16721107 / benitopma",
+   "«fitxpress adds a guided two-photo scan to the obe…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: isadora-rufino-390040168 / italo-medeiros-holanda-0a7a90285",
+   "«the care team reviews 80+ body measurements and f…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: cidéria-barbosa-da-costa-051890171 / vanessa-lacerda-fagundes-0abbb4154",
+   "«at hapvida notredame intermedica, the obesity gro…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: cidéria-barbosa-da-costa-051890171 / paulo-henrique-souza-de-melo-a21b1b425",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: cidéria-barbosa-da-costa-051890171 / italo-medeiros-holanda-0a7a90285",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: cidéria-barbosa-da-costa-051890171 / luccas-augusto-adib-925585185",
+   "«fitxpress for glp-1 programs has a page at open t…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: luccas-augusto-adib-925585185 / vanessa-lacerda-fagundes-0abbb4154",
+   "«today that follow-up often rests on weight, which…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: luccas-augusto-adib-925585185 / jorge-pinheiro-1667a5392",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: luccas-augusto-adib-925585185 / paulo-henrique-souza-de-melo-a21b1b425",
+   "«FitXpress is a guided two-photo scan added to the obesity g…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: luccas-augusto-adib-925585185 / benitopma",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: vanessa-lacerda-fagundes-0abbb4154 / jorge-pinheiro-1667a5392",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: vanessa-lacerda-fagundes-0abbb4154 / paulo-henrique-souza-de-melo-a21b1b425",
+   "«FitXpress is a guided two-photo scan added to the obesity g…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: vanessa-lacerda-fagundes-0abbb4154 / benitopma",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: jorge-pinheiro-1667a5392 / paulo-henrique-souza-de-melo-a21b1b425",
+   "«fitxpress adds a guided two-photo scan to the obe…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: jorge-pinheiro-1667a5392 / benitopma",
+   "«fitxpress adds a guided two-photo scan to the obe…»"
+  ],
+  [
+   "same sentence at one company",
+   "Hapvida NotreDame Intermedica: paulo-henrique-souza-de-melo-a21b1b425 / italo-medeiros-holanda-0a7a90285",
+   "«It does not show how much was fat and how much lean mass.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Hapvida NotreDame Intermedica: paulo-henrique-souza-de-melo-a21b1b425 / benitopma",
+   "«fitxpress is a guided two-photo scan added to the…»"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×7",
+   "«fitxpress is a guided two…»: ccamilapprado, diécson-citadin-raupp-139b5556, felipe-nobre-2834206, josé-yamashiro-284647b"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×15",
+   "«it returns 80+ body measurements…»: adria-mara-paiva-candido-a188431a, ccamilapprado, cidéria-barbosa-da-costa-051890171, diécson-citadin-raupp-139b5556"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×23",
+   "«fitxpress supports remote progress tracking…»: adria-mara-paiva-candido-a188431a, ana-carolina-camara-de-moura-44777736, benitopma, ccamilapprado"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×13",
+   "«fitxpress for glp 1 programs…»: adria-mara-paiva-candido-a188431a, cidéria-barbosa-da-costa-051890171, cynthia-nunes-276a5789, felipe-arantes-ba68292b"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×6",
+   "«open to a call or…»: cidéria-barbosa-da-costa-051890171, felipe-nobre-2834206, filipebmesquita, jorge-pinheiro-1667a5392"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×13",
+   "«fitxpress adds a guided two…»: adria-mara-paiva-candido-a188431a, ana-carolina-camara-de-moura-44777736, benitopma, cidéria-barbosa-da-costa-051890171"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×3",
+   "«hapvida notredame intermedica runs preventive…»: felipe-arantes-ba68292b, jorge-pinheiro-1667a5392, lhcarvalho"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×6",
+   "«it does not show how…»: cidéria-barbosa-da-costa-051890171, diego-de-souza-carvalho-b16721107, diécson-citadin-raupp-139b5556, italo-medeiros-holanda-0a7a90285"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×4",
+   "«we would count scan completion…»: adria-mara-paiva-candido-a188431a, laylamachado, manuela-dantas-msc-0a4b053b, mauriciorosalem"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×3",
+   "«it does not show the…»: adria-mara-paiva-candido-a188431a, felipe-arantes-ba68292b, mauriciorosalem"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×3",
+   "«selected patients scan at intake…»: adria-mara-paiva-candido-a188431a, laylamachado, mauriciorosalem"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×4",
+   "«fitxpress has a page for…»: ccamilapprado, diego-de-souza-carvalho-b16721107, diécson-citadin-raupp-139b5556, italo-medeiros-holanda-0a7a90285"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×3",
+   "«could we talk or could…»: ccamilapprado, diécson-citadin-raupp-139b5556, vanessa-lacerda-fagundes-0abbb4154"
+  ],
+  [
+   "sentence opening repeated",
+   "Hapvida NotreDame Intermedica ×3",
+   "«that follow up often rests…»: ccamilapprado, filipebmesquita, vanessa-lacerda-fagundes-0abbb4154"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hapvida NotreDame Intermedica ×2",
+   "«the care team reviews 80+ body…»: ana-carolina-camara-de-moura-44777736, isadora-rufino-390040168"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hapvida NotreDame Intermedica ×13",
+   "«x adds a guided two photo…»: adria-mara-paiva-candido-a188431a, ana-carolina-camara-de-moura-44777736, benitopma, cidéria-barbosa-da-costa-051890171"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hapvida NotreDame Intermedica ×7",
+   "«x is a guided two photo…»: ccamilapprado, diécson-citadin-raupp-139b5556, felipe-nobre-2834206, josé-yamashiro-284647b"
+  ],
+  [
+   "M1 product sentence shared",
+   "Hapvida NotreDame Intermedica ×14",
+   "«x returns 80+ body measurements and…»: adria-mara-paiva-candido-a188431a, ccamilapprado, cidéria-barbosa-da-costa-051890171, diécson-citadin-raupp-139b5556"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×17",
+   "«fat and how much lean…»: ana-carolina-camara-de-moura-44777736, benitopma, ccamilapprado, cidéria-barbosa-da-costa-051890171"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×15",
+   "«fitxpress for glp 1 programs…»: adria-mara-paiva-candido-a188431a, cidéria-barbosa-da-costa-051890171, cynthia-nunes-276a5789, felipe-arantes-ba68292b"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×13",
+   "«does not show how much…»: benitopma, ccamilapprado, cidéria-barbosa-da-costa-051890171, cynthia-nunes-276a5789"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×9",
+   "«how much was lost it…»: adria-mara-paiva-candido-a188431a, cidéria-barbosa-da-costa-051890171, diego-de-souza-carvalho-b16721107, diécson-citadin-raupp-139b5556"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«at each scheduled check in…»: fabianoleoni, felipe-nobre-2834206, isadora-rufino-390040168, laylamachado"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«how much of the loss…»: benitopma, cynthia-nunes-276a5789, filipebmesquita, jorge-pinheiro-1667a5392"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«dated record per check in…»: diego-de-souza-carvalho-b16721107, diécson-citadin-raupp-139b5556, paulo-henrique-souza-de-melo-a21b1b425, vanessa-lacerda-fagundes-0abbb4154"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«a scale shows how much…»: adria-mara-paiva-candido-a188431a, diego-de-souza-carvalho-b16721107, manuela-dantas-msc-0a4b053b"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«and the scheduled check ins…»: fabianoleoni, laylamachado, manuela-dantas-msc-0a4b053b"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«at a remote check in…»: felipe-arantes-ba68292b, isadora-rufino-390040168, mauriciorosalem"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«clinical lead for remote follow…»: filipebmesquita, josé-yamashiro-284647b, paulo-henrique-souza-de-melo-a21b1b425"
+  ]
+ ]
+}
