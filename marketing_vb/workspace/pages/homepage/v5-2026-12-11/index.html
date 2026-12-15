@@ -4,30 +4,39 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>3DLOOK homepage v5</title>
-<meta name="claude:search" content="Interactive HTML prototype of a company homepage for mobile 3D body scanning. A point-cloud woman stands in a dashed phone frame in the hero, turns on drag, lifts her dots under the cursor, passes over the client logo strip and flows through four product sections on scroll with measurement callouts, tape rings, and a hand with a wrist ring and a finger ring. Dark navy and electric blue website mock-up with logo marquee, how-it-works steps, FAQ and demo form.">
+<meta name="claude:search" content="Interactive HTML prototype of a company homepage for mobile 3D body scanning. A dotted 3D model of a woman stands in a dashed phone frame in the hero, turns all the way round on drag, lifts her dots under the cursor, passes over the client logo strip and flows through four product sections on scroll with measurement callouts and tape rings, then turns and zooms to her hand with a wrist ring and a finger ring. Dark navy and electric blue website mock-up with logo marquee, how-it-works steps, FAQ and demo form.">
 <meta name="description" content="3D body scanning from two smartphone photos. Body measurements, body composition estimates and 3D models for your product, through an API and SDKs.">
 <!--
-  Homepage v5.1 (2026-12-13): Kristina's Figma (nSO7lnnQqCaTRokR841Ew1, frame 5386:13929 «1440_Home Page») built as HTML/CSS,
-  with the motion agreed on the 2026-12-11 call and Vadim's 2026-12-13 notes («дівчина точно як у Крістіни, випирає з рамки,
-  поверх логотипів»):
-  - the hero girl IS Kristina's picture (layer 5837:5853), drawn on a mesh bent by a depth map (2.5D): at rest it is the Figma
-    picture, it turns a little on drag, tilts after the cursor, lifts its dots under the cursor and takes a scan beam;
-    it assembles from its own dots on load; the dashed frame sits behind it, so the arms run out of the frame and the frame's
-    bottom edge cuts the legs, as in the Figma;
+  Homepage v5.6 (2026-12-14): Kristina's Figma (nSO7lnnQqCaTRokR841Ew1, frame 5386:13929 «1440_Home Page») built as HTML/CSS,
+  with the motion agreed on the 2026-12-11 call and Vadim's notes since («дівчина точно як у Крістіни, випирає з рамки,
+  поверх логотипів»; 12-14: the real 3D model on the homepage, the zoom to the hand from the first version back; then
+  Kristina: «рублено місцями, останні кадри вже без точок та low poly», Vadim: «щоб 3д модель реально складалась з точок»):
+  - the hero girl is Kristina's girl made of dots, as in her picture: a black body, white dots in rows that follow it, finer
+    on the face; cut from the full-resolution 3D girl (Tripo3D from her picture + her own head, girl-3d-2026-12-14/), no
+    smooth surface anywhere; her right forearm and hand carry two more nested levels of finer rows that come in as the camera
+    flies in, so the wrist and finger zooms stay dots; at rest she covers the Figma picture; drag turns her all the way round
+    and she comes back to the front; she tilts after the cursor, lifts her dots under it, takes a scan beam; the dashed frame
+    sits behind her, so the arms run out of the frame and its bottom edge cuts the legs;
+  - loading: Kristina's picture stands in her place from the first paint; three.js and the model load only after the page
+    has loaded (text, fonts, images first); then the dots fly in over the picture and it fades; phones get a lighter model
+    (0.9 MB instead of 1.6 MB); no WebGL, a data saver, 2G or a 1 GB phone keep the picture; fonts are woff2 with an Arial
+    fallback sized to Satoshi, so the text does not jump when Satoshi arrives;
   - one sticky stage above the logo strip and under the text: the girl passes over the logos;
-    FitXpress cards · Mobile Tailor tape rings from her silhouette · at AI Wrist she breaks up into dots that fly into
-    Kristina's hand (layer 5889:2146) in the wrist frame, with the ring on the wrist · Finger: zoom to the hand, ring on a finger;
+    FitXpress cards · Mobile Tailor tape rings (the tape around each section of the model) · AI Wrist: the whole body turns
+    and the camera flies in to her right hand, ring on the wrist · Finger: closer, ring on the ring finger; the rest of her dims;
   - logo strip as a moving divider; Finger section after AI Wrist; «Other measurements» note ends the product list → form;
   - Process step shows a code-style API response; step 03 shows the client app screen with BMI, body fat, lean mass, BMR.
-  Data: tools/make-hero-v6-girl.py → hero-girl-v6.json + a/girl-tex.webp + a/hand-tex.webp (sources in src/).
-  Card values are one illustrative example woman (167 cm, 56.5 kg), the same on the cards, the API response and the app screen.
+  Data: tools/girl3d/make-hero-dots.py → hero-girl-dots.glb / hero-girl-dots-m.glb (dots + dark body, meshopt) and
+  hero-girl-dots.json (rings, anchors, measurements from make-hero-3d.py → hero-girl-3d.json).
+  Card values are one example woman measured on that model (167 cm, 55.4 kg from its volume; body fat % illustrative),
+  the same on the cards, the API response and the app screen.
   Navigation, footer columns and link targets follow the architecture approved 2026-10-22.
   URL parameters (local preview): ?nogl=1 image fallback.
 -->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -4 46 46"%3E%3Crect x="-2" y="-4" width="46" height="46" rx="10" fill="%23143DFF"/%3E%3Cpath d="M16.9108 9.58289L23.2652 20.2775C23.6 20.8421 24.0759 21.31 24.6462 21.635C25.2166 21.96 25.8617 22.131 26.5181 22.1312H32.311C32.535 22.1304 32.7547 22.0702 32.9478 21.9567C33.1409 21.8433 33.3004 21.6806 33.41 21.4853C33.5197 21.29 33.5756 21.0691 33.5719 20.8452C33.5683 20.6212 33.5053 20.4023 33.3894 20.2106L21.8036 1.18762C21.6912 1.00224 21.5329 0.848966 21.344 0.742588C21.1551 0.636209 20.942 0.580322 20.7252 0.580322C20.5084 0.580322 20.2953 0.636209 20.1064 0.742588C19.9175 0.848966 19.7592 1.00224 19.6468 1.18762L16.9242 5.68827C16.569 6.27522 16.3802 6.9477 16.3778 7.63373C16.3755 8.31975 16.5597 8.99351 16.9108 9.58289Z" fill="%23fff"/%3E%3Cpath d="M16.0686 19.3906L13.4975 14.9345C13.3853 14.7462 13.2261 14.5902 13.0355 14.4819C12.8449 14.3735 12.6294 14.3166 12.4102 14.3166C12.191 14.3166 11.9755 14.3735 11.7849 14.4819C11.5943 14.5902 11.4351 14.7462 11.3229 14.9345L0.182719 33.2624C0.0665978 33.4544 0.00358897 33.6737 0.000148835 33.898C-0.0032913 34.1224 0.0529597 34.3436 0.16314 34.539C0.27332 34.7344 0.433469 34.897 0.62718 35.0102C0.820891 35.1233 1.0412 35.183 1.26554 35.183H6.66185C7.31278 35.1824 7.95262 35.0144 8.51993 34.6953C9.08724 34.3761 9.56297 33.9165 9.90142 33.3604L16.0285 23.2585C16.3826 22.677 16.5732 22.0108 16.5803 21.3301C16.5873 20.6493 16.4106 19.9793 16.0686 19.3906Z" fill="%23fff"/%3E%3Cpath d="M41.2365 33.2535L38.7902 29.243C38.451 28.6893 37.9755 28.2318 37.4091 27.9143C36.8427 27.5968 36.2044 27.4298 35.555 27.4294H22.2269C21.5758 27.4291 20.9356 27.5967 20.3682 27.916C19.8007 28.2352 19.3251 28.6953 18.9873 29.2519L16.5632 33.2624C16.4471 33.4544 16.3841 33.6737 16.3806 33.8981C16.3772 34.1224 16.4335 34.3436 16.5436 34.539C16.6538 34.7344 16.814 34.897 17.0077 35.0102C17.2014 35.1234 17.4217 35.183 17.646 35.183H40.1582C40.3835 35.1832 40.6048 35.1232 40.7991 35.0093C40.9935 34.8953 41.1539 34.7316 41.2639 34.5349C41.3738 34.3382 41.4292 34.1157 41.4244 33.8905C41.4196 33.6652 41.3547 33.4453 41.2365 33.2535Z" fill="%23fff"/%3E%3C/svg%3E">
-<link rel="preload" href="fonts/Satoshi-Medium.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="fonts/Satoshi-Regular.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/Satoshi-Medium.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <script type="application/ld+json">
 { "@context": "https://schema.org", "@graph": [
   { "@type": "Organization", "@id": "https://3dlook.ai/#organization", "name": "3DLOOK", "legalName": "3DLOOK Inc.", "alternateName": "3D LOOK",
@@ -51,14 +60,18 @@
 ] }
 </script>
 <style>
-@font-face{font-family:Satoshi;src:url(fonts/Satoshi-Regular.otf) format("opentype");font-weight:400;font-display:swap}
-@font-face{font-family:Satoshi;src:url(fonts/Satoshi-Medium.otf) format("opentype");font-weight:500;font-display:swap}
-@font-face{font-family:Satoshi;src:url(fonts/Satoshi-Bold.otf) format("opentype");font-weight:700;font-display:swap}
+@font-face{font-family:Satoshi;src:url(fonts/Satoshi-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Satoshi;src:url(fonts/Satoshi-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Satoshi;src:url(fonts/Satoshi-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+/* Until Satoshi arrives, Arial (Helvetica, Roboto) sized to Satoshi's widths and line metrics, so the text does not jump when it swaps in */
+@font-face{font-family:"Satoshi Fallback";src:local("Arial"),local("ArialMT"),local("Helvetica Neue"),local("Helvetica"),local("Roboto"),local("Liberation Sans");font-weight:400;size-adjust:99.24%;ascent-override:101.77%;descent-override:24.18%;line-gap-override:10.08%}
+@font-face{font-family:"Satoshi Fallback";src:local("Arial"),local("ArialMT"),local("Helvetica Neue"),local("Helvetica"),local("Roboto"),local("Liberation Sans");font-weight:500;size-adjust:101.94%;ascent-override:99.08%;descent-override:23.54%;line-gap-override:9.81%}
+@font-face{font-family:"Satoshi Fallback";src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Neue Bold"),local("Helvetica Bold"),local("Roboto Bold"),local("Liberation Sans Bold");font-weight:700;size-adjust:97.55%;ascent-override:103.53%;descent-override:24.6%;line-gap-override:10.25%}
 :root{color-scheme:dark;--blue:#143DFF;--blue-l:#4F6DFF;--navy:#0F1040;--night:#020204;--muted:#BABFDB;--paper:#F9F9F7;--ink:#000;--grey:#666;--line:#34396D;--w:1110px;--gut:max(20px,env(safe-area-inset-left,0px));--r:30px}
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:90px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.35 Satoshi,"Satoshi",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.35 Satoshi,"Satoshi Fallback",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer}
@@ -252,10 +265,10 @@ h1,h2,h3,p{margin:0}
 .code .ln{display:block;white-space:pre;transition:opacity .25s,transform .25s}
 .js .code.wait .ln{opacity:0;transform:translateY(4px)}
 .code .k{color:#8FA6FF}.code .s{color:#7fe0b0}.code .n{color:#ffcf7a}.code .p{color:#6c72a8}
-.code small{display:block;padding:0 18px 14px;color:#6c72a8;font:12px Satoshi,system-ui,sans-serif}
+.code small{display:block;padding:0 18px 14px;color:#6c72a8;font:12px Satoshi,"Satoshi Fallback",system-ui,sans-serif}
 .phone-wrap{position:relative;width:min(400px,100%)}
 .phone-wrap img{width:100%}
-.screen{position:absolute;left:32%;top:25.7%;width:33.3%;height:50.4%;border-radius:9% / 4.3%;background:#F3F4F8;overflow:hidden;font-family:Jost,Satoshi,sans-serif;color:#0a0a0a;container-type:inline-size}
+.screen{position:absolute;left:32%;top:25.7%;width:33.3%;height:50.4%;border-radius:9% / 4.3%;background:#F3F4F8;overflow:hidden;font-family:Jost,Satoshi,"Satoshi Fallback",sans-serif;color:#0a0a0a;container-type:inline-size}
 .screen .in{position:absolute;inset:0;padding:6cqw 6cqw;display:flex;flex-direction:column;gap:3.4cqw;font-size:5cqw}
 .screen .sb{display:flex;justify-content:space-between;font-weight:600;font-size:5cqw;padding:0 3cqw}
 .screen .ttl{display:flex;justify-content:space-between;font-weight:500;font-size:6cqw;padding:2cqw 1cqw 1cqw}
@@ -357,7 +370,7 @@ h1,h2,h3,p{margin:0}
 .form{background:#0B0D18;border-radius:16px;padding:40px 32px;box-shadow:0 0 140px rgba(20,61,255,.55)}
 .form .r2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .form label{display:block}
-.form input,.form select{width:100%;height:48px;margin-bottom:12px;background:transparent;border:1px solid #353A5A;border-radius:4px;color:#fff;padding:0 16px;font:400 16px Satoshi,system-ui,sans-serif}
+.form input,.form select{width:100%;height:48px;margin-bottom:12px;background:transparent;border:1px solid #353A5A;border-radius:4px;color:#fff;padding:0 16px;font:400 16px Satoshi,"Satoshi Fallback",system-ui,sans-serif}
 .form input::placeholder{color:#59608B}
 .form select{appearance:none;-webkit-appearance:none;color:#59608B;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 8l5 5 5-5' fill='none' stroke='%2359608B' stroke-width='1.5'/%3E%3C/svg%3E") right 14px center/18px no-repeat}
 .form select.set{color:#fff}
@@ -552,12 +565,25 @@ dialog .form .form{padding:0;box-shadow:none;background:none}
 
     <div class="stage" id="stage" aria-hidden="true">
       <svg class="frame" id="frame" width="364" height="776" viewBox="0 0 364 776"><rect x=".75" y=".75" width="362.5" height="774.5" rx="48"/></svg>
-      <div class="fbw" id="fbw"><img src="a/girl.webp" alt="" width="620" height="1102"></div>
+      <div class="fbw" id="fbw"><picture><source media="(max-width: 899px)" srcset="a/girl-m.webp"><img src="a/girl.webp" alt="" width="620" height="1102" fetchpriority="high"></picture></div>
       <canvas id="gl" tabindex="-1"></canvas>
       <div class="beam" id="beam"></div>
       <div class="ov" id="ov"><svg id="wires"></svg></div>
       <div class="hint" id="hint"><svg viewBox="0 0 24 24"><path d="M4 12h16M4 12l4-4M4 12l4 4M20 12l-4-4M20 12l-4 4"/></svg>Drag to turn</div>
     </div>
+    <script>
+    /* Kristina's picture in the girl's place from the very first paint, before any script module runs (the page's module takes
+       over and later turns it into the 3D girl's dots). The same numbers as layout().hero in the module: keep them together. */
+    (function () {
+      var st = document.getElementById('stage'), fb = document.getElementById('fbw'), W = st.clientWidth, H = st.clientHeight, k, x, y, h, op = 1;
+      if (innerWidth >= 900) {
+        var cw = Math.min(1110, W - 40), cl = (W - cw) / 2, fh = Math.min(776, Math.max(420, H * .8)), f = fh / 776;
+        var fcx = Math.max(cl + .661 * cw, cl + 470 + 264 * f), ftop = Math.min(150, Math.max(96, (H - fh) / 2 + 30));
+        k = .6057 * f; x = fcx - 264 * f; y = ftop + 7 * f; h = Math.min(ftop + fh - y, 1672 * k);
+      } else { k = Math.min(H * .86 / 1503, W * .98 / 755); x = W / 2 - 470.5 * k; y = H * .6 - 860 * k; h = 1672 * k; op = .25; }
+      fb.style.cssText = 'left:' + x + 'px;top:' + y + 'px;width:' + 941 * k + 'px;height:' + h + 'px;opacity:' + op + ';transition:none';
+    })();
+    </script>
 
     <div class="story-c">
       <section class="hero" id="hero" aria-labelledby="h1">
@@ -685,17 +711,17 @@ dialog .form .form{padding:0;box-shadow:none;background:none}
           <div class="pic" style="--c:#DCE0FF">
             <div class="phone-wrap">
               <img src="a/hand-phone.webp" alt="" width="1000" height="1326" loading="lazy">
-              <div class="screen" id="screen" role="img" aria-label="Example client app screen: BMI 20.2, body fat 26 percent, lean mass 92 pounds, BMR 1,297 kcal a day">
+              <div class="screen" id="screen" role="img" aria-label="Example client app screen: BMI 19.9, body fat 26 percent, lean mass 90 pounds, BMR 1,286 kcal a day">
                 <div class="in">
                   <div class="sb"><span>9:41</span><span>●●●</span></div>
                   <div class="ttl"><span>←&nbsp; Body Composition</span><span>⋮</span></div>
                   <div class="tile"><div style="display:flex;justify-content:space-between;align-items:center"><span class="l">BMI</span><span class="ver">✓ Verified</span></div>
-                    <div style="display:flex;justify-content:space-between;align-items:baseline"><span class="v" data-n="20.2" data-d="1">20.2</span><span>Normal</span></div>
-                    <div class="trk"><i style="--x:30%"></i></div><div class="sc"><span>Normal</span><span>Overweight</span><span>Obese</span></div></div>
+                    <div style="display:flex;justify-content:space-between;align-items:baseline"><span class="v" data-n="19.9" data-d="1">19.9</span><span>Normal</span></div>
+                    <div class="trk"><i style="--x:29%"></i></div><div class="sc"><span>Normal</span><span>Overweight</span><span>Obese</span></div></div>
                   <div class="two"><div class="tile"><div class="l">Body Fat</div><div class="v"><span data-n="26" data-d="0">26</span><small>%</small></div></div>
-                    <div class="tile"><div class="l">Lean mass</div><div class="v"><span data-n="92" data-d="0">92</span><small>lb</small></div></div></div>
-                  <div class="tile"><div class="l">BMR</div><div class="v"><span data-n="1297" data-d="0">1,297</span><small>kcal/day</small></div></div>
-                  <div class="tile"><div class="l" style="text-align:center">Fat mass index</div><div class="trk" style="background:linear-gradient(90deg,#c9d6ff 0 20%,#9db5ff 20% 40%,#1f49ff 40% 60%,#9db5ff 60% 80%,#c9d6ff 80%)"><i style="--x:44%"></i></div><div class="sc"><span>Low</span><span>5.3 kg/m² · Healthy</span><span>High</span></div></div>
+                    <div class="tile"><div class="l">Lean mass</div><div class="v"><span data-n="90" data-d="0">90</span><small>lb</small></div></div></div>
+                  <div class="tile"><div class="l">BMR</div><div class="v"><span data-n="1286" data-d="0">1,286</span><small>kcal/day</small></div></div>
+                  <div class="tile"><div class="l" style="text-align:center">Fat mass index</div><div class="trk" style="background:linear-gradient(90deg,#c9d6ff 0 20%,#9db5ff 20% 40%,#1f49ff 40% 60%,#9db5ff 60% 80%,#c9d6ff 80%)"><i style="--x:43%"></i></div><div class="sc"><span>Low</span><span>5.2 kg/m² · Healthy</span><span>High</span></div></div>
                 </div>
               </div>
             </div>
@@ -930,17 +956,17 @@ dialog .form .form{padding:0;box-shadow:none;background:none}
     ['{'],
     ['  ', 'k:"status"', ': ', 's:"success"', ','],
     ['  ', 'k:"measurements_in"', ': {', 'p:  // 80+ in total'],
-    ['    ', 'k:"bust_girth"', ': ', 'n:34.4', ','],
-    ['    ', 'k:"waist_girth"', ': ', 'n:27.0', ','],
-    ['    ', 'k:"hip_girth"', ': ', 'n:37.7', ','],
-    ['    ', 'k:"thigh_girth"', ': ', 'n:22.2', ', …'],
+    ['    ', 'k:"bust_girth"', ': ', 'n:34.2', ','],
+    ['    ', 'k:"waist_girth"', ': ', 'n:24.2', ','],
+    ['    ', 'k:"hip_girth"', ': ', 'n:39.4', ','],
+    ['    ', 'k:"thigh_girth"', ': ', 'n:23.3', ', …'],
     ['  },'],
-    ['  ', 'k:"bmi"', ': ', 'n:20.2', ','],
-    ['  ', 'k:"bmr_kcal_day"', ': ', 'n:1297', ','],
+    ['  ', 'k:"bmi"', ': ', 'n:19.9', ','],
+    ['  ', 'k:"bmr_kcal_day"', ': ', 'n:1286', ','],
     ['  ', 'k:"body_composition"', ': {', 'p:  // estimates'],
     ['    ', 'k:"body_fat_pct"', ': ', 'n:26.0', ','],
-    ['    ', 'k:"lean_mass_lb"', ': ', 'n:92.1', ','],
-    ['    ', 'k:"fat_mass_lb"', ': ', 'n:32.4'],
+    ['    ', 'k:"lean_mass_lb"', ': ', 'n:90.3', ','],
+    ['    ', 'k:"fat_mass_lb"', ': ', 'n:31.7'],
     ['  },'],
     ['  ', 'k:"model_3d_url"', ': ', 's:"https://…/model.obj"'],
     ['}']
@@ -970,9 +996,11 @@ dialog .form .form{padding:0;box-shadow:none;background:none}
 }
 </script>
 
-<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }</script>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script>
 <script type="module">
-import * as THREE from 'three';
+// three.js comes in inside start(), after the page has loaded: the text, fonts and images get the connection first, and
+// Kristina's picture stands in the girl's place until the 3D girl is ready (then the picture turns into her dots)
+let THREE;
 {
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
   const root = document.documentElement;
@@ -986,9 +1014,11 @@ import * as THREE from 'three';
   const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
   const smooth = (a, b, x) => { const t = clamp((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
   const lerp = (a, b, t) => a + (b - a) * t;
+  const TAU = Math.PI * 2;
 
-  // ---------- callouts: one illustrative example woman (167 cm, 56.5 kg) ----------
-  const G = { bust: 34.4, underbust: 27.5, waist: 27.0, hips: 37.7, thigh: 22.2, neck: 12.0, upper_arm: 11.3, elbow: 9.0, knee: 13.5, ankle: 7.2 };
+  // ---------- callouts: one example woman, measured on the 3D model itself (tools/girl3d/make-hero-3d.py) ----------
+  // 167 cm; weight from the model's volume (55.4 kg); girths = tape around each section; body fat % illustrative
+  const G = { bust: 34.2, underbust: 28.5, waist: 24.2, hips: 39.4, thigh: 23.3, neck: 11.2, upper_arm: 10.4, elbow: 9.2, knee: 13.2, ankle: 8.1 };
   const ICON = {
     pct: '<svg viewBox="0 0 24 24"><path d="M6 18L18 6"/><circle cx="7.5" cy="7.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/></svg>',
     lean: '<svg viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M4 9l5-5M15 20l5-5M2.5 11.5l2-2M19.5 14.5l2-2M9 4l2 2M13 18l2 2"/></svg>',
@@ -997,13 +1027,13 @@ import * as THREE from 'three';
   const row = (l, v, u, k) => `<div class="row"${k ? ` data-k="${k}"` : ''}><span class="lab">${l}</span><b>${v}<small>${u}</small></b></div>`;
   const pt = (ic, l, v, u, w) => `<div class="pt"><span class="ic">${ICON[ic]}</span><div>${row(l, v, u)}<div class="bar" style="height:9px"><i style="--v:${w}%"></i></div></div></div>`;
   const CARDS = [
-    { s: 1, a: 'sternum', side: 'l', dy: 30, html: `<div class="row"><span class="lab">BMI&nbsp; <span class="big">20.2</span></span><span class="tag">Normal</span></div><div class="bar"><i style="--v:34%"></i></div><div class="scale"><span>Normal</span><span>Overweight</span><span>Obese</span></div><div class="row" style="margin-top:12px"><span class="lab">BMR</span><b>1,297<small>kcal/day</small></b></div><div class="bar"><i style="--v:62%"></i></div>`, w: 190 },
-    { s: 1, a: 'navel', side: 'r', dy: -130, html: pt('pct', 'Body-fat %', '26.0', '%', 52) + pt('lean', 'Lean mass', '92.1', 'lb', 74) + pt('fat', 'Fat mass', '32.4', 'lb', 40), w: 250 },
-    { s: 1, a: 'hips', side: 'r', dy: 96, html: row('Bust', G.bust, 'in') + row('Waist', G.waist.toFixed(1), 'in') + row('Hips', G.hips, 'in'), w: 170 },
-    { s: 2, a: 'bust', side: 'l', dy: 300, dx: -36, cls: 'list', html: row('Bust girth', G.bust, 'in', 'bust') + row('Under-bust girth', G.underbust, 'in', 'underbust') + row('Waist girth', G.waist.toFixed(1), 'in', 'waist') + row('Hip girth', G.hips, 'in', 'hips') + row('Thigh girth', G.thigh, 'in', 'thigh'), w: 230 },
-    { s: 2, a: 'upper_arm', side: 'r', dy: 70, cls: 'list', html: row('Neck girth', G.neck.toFixed(1), 'in', 'neck') + row('Upper-arm girth', G.upper_arm, 'in', 'upper_arm') + row('Elbow girth', G.elbow.toFixed(1), 'in', 'elbow') + row('Knee girth', G.knee, 'in', 'knee') + row('Ankle girth', G.ankle, 'in', 'ankle'), w: 230 },
-    { s: 3, a: 'wrist', side: 'l', dy: -30, html: row('Wrist', '152', 'mm') + '<div class="mini">wrist circumference</div>', w: 170 },
-    { s: 4, a: 'finger', side: 'l', dy: -30, html: row('Finger', '52.0', 'mm') + '<div class="mini">finger circumference</div>', w: 190 }
+    { s: 1, a: 'sternum', side: 'l', dy: 30, html: `<div class="row"><span class="lab">BMI&nbsp; <span class="big">19.9</span></span><span class="tag">Normal</span></div><div class="bar"><i style="--v:33%"></i></div><div class="scale"><span>Normal</span><span>Overweight</span><span>Obese</span></div><div class="row" style="margin-top:12px"><span class="lab">BMR</span><b>1,286<small>kcal/day</small></b></div><div class="bar"><i style="--v:62%"></i></div>`, w: 190 },
+    { s: 1, a: 'navel', side: 'r', dy: -130, html: pt('pct', 'Body-fat %', '26.0', '%', 52) + pt('lean', 'Lean mass', '90.3', 'lb', 73) + pt('fat', 'Fat mass', '31.7', 'lb', 39), w: 250 },
+    { s: 1, a: 'hips', side: 'r', dy: 96, html: row('Bust', G.bust, 'in') + row('Waist', G.waist, 'in') + row('Hips', G.hips, 'in'), w: 170 },
+    { s: 2, a: 'bust', side: 'l', dy: 300, dx: -36, cls: 'list', html: row('Bust girth', G.bust, 'in', 'bust') + row('Under-bust girth', G.underbust, 'in', 'underbust') + row('Waist girth', G.waist, 'in', 'waist') + row('Hip girth', G.hips, 'in', 'hips') + row('Thigh girth', G.thigh, 'in', 'thigh'), w: 230 },
+    { s: 2, a: 'upper_arm', side: 'r', dy: 70, cls: 'list', html: row('Neck girth', G.neck, 'in', 'neck') + row('Upper-arm girth', G.upper_arm, 'in', 'upper_arm') + row('Elbow girth', G.elbow, 'in', 'elbow') + row('Knee girth', G.knee, 'in', 'knee') + row('Ankle girth', G.ankle, 'in', 'ankle'), w: 230 },
+    { s: 3, a: 'wrist', side: 'l', dy: -30, html: row('Wrist', '149', 'mm') + '<div class="mini">wrist circumference</div>', w: 170 },
+    { s: 4, a: 'finger', side: 'l', dy: 150, html: row('Ring finger', '50.0', 'mm') + '<div class="mini">finger circumference</div>', w: 205 }
   ];
   const RING_ORDER = ['bust', 'underbust', 'waist', 'hips', 'thigh', 'neck', 'upper_arm', 'elbow', 'knee', 'ankle'];
 
@@ -1041,36 +1071,36 @@ import * as THREE from 'three';
   // ---------- where the figure sits at each stop, in CSS px of the stage ----------
   // Kristina's Figma, 1440 frame: hero dashed frame 364x776 at (717,150); her girl picture is 570 px wide at (635,157),
   // so the arms run out of the frame on both sides and the frame's bottom edge cuts the legs at the shins.
-  // AI Wrist: frame 364x612; the hand picture 462 px wide at (-23, 8) in it, the arm coming in from the top right.
-  // P = the picture point (px of the source image) that sits at screen point S; k = CSS px per source px.
+  // The model lives in that picture's coordinates: P = a point of the model (picture px + depth) that sits at screen point S,
+  // k = CSS px per picture px, rx/ry/rz = tilt, turn, roll. AI Wrist and Finger turn the whole body and fly in to her right
+  // hand (wrist ring, then the ring finger), in Kristina's wrist frame (364x612), the arm coming in from the top right.
   let J = null;
   const layout = (W, H) => {
     const cw = Math.min(1110, W - 40), cl = (W - cw) / 2;
-    const wr = J ? J.hand.rings.wrist.c : [578, 529], fr = J ? J.hand.rings.finger.c : [322, 1100];
+    const R = J && J.girl.rings, wr = R ? R.wrist.c : [159, 814, 18], fr = R ? R.finger.c : [107, 951, 12];
     if (!mobile()) {
       const fh = clamp(H * .8, 420, 776), f = fh / 776, fw = 364 * f;
       const fcx = Math.max(cl + .661 * cw, cl + 470 + 264 * f), ftop = clamp((H - fh) / 2 + 30, 96, 150);
       const k = .6057 * f, ox = fcx - 264 * f, oy = ftop + 7 * f, km = Math.min(k, (H - ftop - 40) / 1520);
-      const wh = clamp(H * .7, 380, 612), wf = wh / 612, ww = 364 * wf, wtop = (H - wh) / 2 + 16, kh = .444 * wf;
-      const hox = fcx - ww / 2 - 23 * wf, hoy = wtop - 70 * wf;
+      const wh = clamp(H * .7, 380, 612), wf = wh / 612, ww = 364 * wf, wtop = (H - wh) / 2 + 16;
       return {
         cl, heroFrame: [fcx - fw / 2, ftop, fw, fh], mtFrame: [fcx - fw / 2, ftop, fw, fh], wristFrame: [fcx - ww / 2, wtop, ww, wh], heroFrameOp: 1,
-        hero: { P: [470.5, 836], S: [ox + 470.5 * k, oy + 836 * k], k, rx: 0, ry: 0, clip: (ftop + fh - oy) / k },
-        fx: { P: [470.5, 836], S: [ox + 470.5 * k, oy + 836 * k], k, rx: 0, ry: 0, clip: 1800 },
-        mt: { P: [470, 852], S: [fcx, ftop + 12 + 757 * km], k: km, rx: .05, ry: -.2, clip: 1800 },
-        wrist: { P: wr, S: [hox + wr[0] * kh, hoy + wr[1] * kh], k: kh, rx: 0, ry: -.1 },
-        finger: { P: fr, S: [fcx - 10, H * .47], k: kh * 2.7, rx: .03, ry: .05 }
+        hero: { P: [470.5, 836, 0], S: [ox + 470.5 * k, oy + 836 * k], k, rx: 0, ry: 0, clip: (ftop + fh - oy) / k },
+        fx: { P: [470.5, 836, 0], S: [ox + 470.5 * k, oy + 836 * k], k, rx: 0, ry: 0 },
+        mt: { P: [470, 852, 0], S: [fcx, ftop + 12 + 757 * km], k: km, rx: .05, ry: -.2 },
+        wrist: { P: wr, S: [fcx + 92 * wf, wtop + wh * .33], k: 2.05 * wf, rx: .1, ry: -.9, rz: -.4 },
+        finger: { P: fr, S: [fcx - 56 * wf, wtop + wh * .7], k: 3.6 * wf, rx: .14, ry: -1.15, rz: -.5 }
       };
     }
-    const ww = Math.min(W * .66, 290), wf = ww / 364, wh = 612 * wf, wtop = (H - wh) / 2 + 30, kh = .444 * wf;
+    const ww = Math.min(W * .66, 290), wf = ww / 364, wh = 612 * wf, wtop = (H - wh) / 2 + 30;
     const kmM = Math.min(H * .74 / 1503, W * .9 / 755), mfh = 1540 * kmM, mfw = mfh * 364 / 776;
     return {
       cl: 20, heroFrame: [W / 2 - ww / 2, H * .3, ww, wh], mtFrame: [W / 2 - mfw / 2, H * .54 - 780 * kmM, mfw, mfh], wristFrame: [W / 2 - ww / 2, wtop, ww, wh], heroFrameOp: 0,
-      hero: { P: [470.5, 860], S: [W / 2, H * .6], k: Math.min(H * .86 / 1503, W * .98 / 755), rx: 0, ry: 0, clip: 1800 },
-      fx: { P: [470, 760], S: [W / 2, H * .54], k: Math.min(H * .84 / 1503, W * 1.1 / 755), rx: 0, ry: 0, clip: 1800 },
-      mt: { P: [470, 852], S: [W / 2, H * .54], k: kmM, rx: .05, ry: -.18, clip: 1800 },
-      wrist: { P: wr, S: [W / 2 - ww / 2 - 23 * wf + wr[0] * kh, wtop - 70 * wf + wr[1] * kh], k: kh, rx: 0, ry: -.12 },
-      finger: { P: fr, S: [W / 2, H * .48], k: kh * 2.5, rx: .03, ry: .05 }
+      hero: { P: [470.5, 860, 0], S: [W / 2, H * .6], k: Math.min(H * .86 / 1503, W * .98 / 755), rx: 0, ry: 0, clip: 1800 },
+      fx: { P: [470, 760, 0], S: [W / 2, H * .54], k: Math.min(H * .84 / 1503, W * 1.1 / 755), rx: 0, ry: 0 },
+      mt: { P: [470, 852, 0], S: [W / 2, H * .54], k: kmM, rx: .05, ry: -.18 },
+      wrist: { P: wr, S: [W / 2 + 80 * wf, wtop + wh * .33], k: 2.05 * wf, rx: .1, ry: -.9, rz: -.4 },
+      finger: { P: fr, S: [W / 2 - 50 * wf, wtop + wh * .7], k: 3.6 * wf, rx: .14, ry: -1.15, rz: -.5 }
     };
   };
 
@@ -1087,428 +1117,159 @@ import * as THREE from 'three';
     }
   };
 
-  // ---------- without WebGL: Kristina's picture in the same place ----------
-  const fallback = () => {
-    root.classList.add('nogl');
-    const place = () => {
-      const W = stage.clientWidth, H = stage.clientHeight, Lc = layout(W, H), st = Lc.hero, k = st.k;
-      Object.assign(fbw.style, { left: st.S[0] - st.P[0] * k + 'px', top: st.S[1] - st.P[1] * k + 'px', width: 941 * k + 'px', height: Math.min(st.clip, 1672) * k + 'px' });
-      setFrame(...Lc.heroFrame, 0);
-      return Lc;
-    };
-    let Lc = place();
-    const tick = () => { measure(); const s = storyPos(scrollY); fbw.style.opacity = s < 2.6 ? 1 : 0; frame.style.opacity = Lc.heroFrameOp && s < .3 ? 1 : 0; setPills(s); };
-    tick(); addEventListener('resize', () => { Lc = place(); tick(); }); addEventListener('scroll', tick, { passive: true });
+  // ---------- Kristina's picture in the girl's place: while the 3D loads, and for good without WebGL or on a data saver ----------
+  // (on phones the girl sits dimmed behind the hero text, so does the picture)
+  const posterOp = s => (s < 2.6 ? 1 : 0) * (mobile() ? .25 + .75 * smooth(.04, .26, s) : 1);
+  let posterOn = true, posterLc = null;
+  const posterPlace = () => {
+    const W = stage.clientWidth, H = stage.clientHeight, Lc = layout(W, H), st = Lc.hero, k = st.k;
+    Object.assign(fbw.style, { left: st.S[0] - st.P[0] * k + 'px', top: st.S[1] - st.P[1] * k + 'px', width: 941 * k + 'px', height: Math.min(st.clip, 1672) * k + 'px' });
+    posterLc = Lc;
   };
+  const posterTick = () => {
+    if (!posterOn) return;
+    measure(); const s = storyPos(scrollY);
+    fbw.style.opacity = posterOp(s);
+    setFrame(...posterLc.heroFrame, posterLc.heroFrameOp && s < .3 ? .95 : 0);
+    setPills(s);
+  };
+  posterPlace(); posterTick(); fbw.style.transition = '';
+  addEventListener('resize', () => { if (posterOn) { posterPlace(); posterTick(); } });
+  addEventListener('scroll', posterTick, { passive: true });
+  addEventListener('load', posterTick);
+  const fallback = () => { root.classList.add('nogl'); posterOn = true; posterPlace(); posterTick(); };
 
-  const ok = (() => { try { const c = document.createElement('canvas'); return !!c.getContext('webgl2'); } catch (e) { return false; } })();
+  // the hero data and models (the single-file build puts them right here)
+  const DATA = null, MODEL = {};
+  const getJSON = f => DATA ? Promise.resolve(DATA) : fetch(f).then(r => { if (!r.ok) throw new Error(f + ' ' + r.status); return r.json(); });
+  const getBin = f => MODEL[f] ? Promise.resolve(Uint8Array.from(atob(MODEL[f]), c => c.charCodeAt(0)).buffer) : fetch(f).then(r => { if (!r.ok) throw new Error(f + ' ' + r.status); return r.arrayBuffer(); });
+
+  // the 3D only where it pays: WebGL 2, no data saver, not on a 2G connection or a phone with 1 GB of memory
+  const nc = navigator.connection || {};
+  const lite = !!nc.saveData || /2g$/.test(nc.effectiveType || '') || (navigator.deviceMemory || 8) <= 1;
+  const ok = !lite && (() => { try { const c = document.createElement('canvas'); return !!c.getContext('webgl2'); } catch (e) { return false; } })();
   if (!ok || root.classList.contains('nogl')) fallback();
-  else start().catch(err => { console.warn('3D fallback:', err); fallback(); });
+  else start().catch(err => { console.warn('3D fallback:', err); canvas.style.display = 'none'; fallback(); });
 
   async function start() {
+    // first the page (text, fonts, images) and a quiet moment, then the 3D
+    if (document.readyState !== 'complete') await new Promise(r => addEventListener('load', r, { once: true }));
+    await new Promise(r => 'requestIdleCallback' in window ? requestIdleCallback(r, { timeout: 1500 }) : setTimeout(r, 300));
+    // phones get a lighter girl: fewer, larger-spaced dots (4.5 picture px apart instead of 3.5), a simpler dark body
+    const small = mobile(), PITCH = small ? 4.5 : 3.5;
+    const [T3, { GLTFLoader }, { MeshoptDecoder }, data, buf] = await Promise.all([
+      import('three'), import('three/addons/loaders/GLTFLoader.js'), import('three/addons/libs/meshopt_decoder.module.js'),
+      getJSON('hero-girl-dots.json'), getBin(small ? 'hero-girl-dots-m.glb' : 'hero-girl-dots.glb')
+    ]);
+    THREE = T3;
+    const gltf = await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).parseAsync(buf, '');
     const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
     let PR = Math.min(devicePixelRatio || 1, 2);
     renderer.setPixelRatio(PR); renderer.setClearColor(0x000000, 0);
-    const loader = new THREE.TextureLoader();
-    const tex = url => loader.loadAsync(url).then(t => {
-      t.premultiplyAlpha = true; t.generateMipmaps = true; t.minFilter = THREE.LinearMipmapLinearFilter; t.magFilter = THREE.LinearFilter;
-      t.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy()); t.needsUpdate = true; return t;
-    });
-    const [data, texG, texH] = await Promise.all([fetch('hero-girl-v6.json').then(r => { if (!r.ok) throw new Error('hero data ' + r.status); return r.json(); }), tex('a/girl-tex.webp'), tex('a/hand-tex.webp')]);
     J = data;
-    const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+    const M = J.girl;
+    const L = p => new THREE.Vector3((p[0] - M.w / 2) / 1000, -(p[1] - M.h / 2) / 1000, (p[2] || 0) / 1000);
 
     const scene = new THREE.Scene();
     const FOV = 20, D = 6, fovR = FOV * Math.PI / 180;
-    const camera = new THREE.PerspectiveCamera(FOV, 1, .1, 50); camera.position.set(0, 0, D);
+    const camera = new THREE.PerspectiveCamera(FOV, 1, .05, 60); camera.position.set(0, 0, D);
 
-    // ---------- the two pictures as 3D surfaces: each picture on a front and a back surface ----------
-    // The girl's two surfaces come from a real 3D body fitted to her silhouette (a face profile, a bust, a back, feet);
-    // the hand's back is its front pushed back. Kristina's render is a 3D point cloud: a black body, printed dots of the
-    // same brightness and density on any side, and a glow along the silhouette (measured on the picture). So as the model
-    // turns, the picture stays where it is not stretched; where a steep side turns to the viewer (the picture would smear
-    // there) and on the back, the body is drawn the way the render draws it: black, the glow wherever the surface now
-    // meets the silhouette, and the same dots (the shell dots below). At rest nothing changes: the picture pixel for pixel.
-    // the glow lives only on the outline: on surface that faces the viewer at a grazing angle (seen from inside: black body)
-    // the render's rim light, measured on Kristina's picture against the body's facing: fill ~.5 up to nz .15, then falling
-    // off (.34 at .3, .18 at .4, .06 at .5, none from .6); a surface turned away from the viewer gets none
-    const GLOW = `float glow(float c){ float d = max(c - .15, 0.); return c < 0. ? 0. : .5 * exp(-d * d / .06); }
-      float keepTex(float fz, float f0){ return 1. - smoothstep(1.25, 1.9, fz / max(f0, .03)); }
-      // coverage: the picture's own soft edge wherever the picture shows; where the body is drawn as a body (a side turned to
-      // the viewer, the back facing the viewer) the shell's own outline, so the side has no see-through notches
-      float cover(float ta, float w, float back, float fz){ return back > .5 ? mix(ta, 1., smoothstep(0., .2, fz)) : mix(1., ta, w); }`;
-    const VS = `varying vec2 vUv; varying vec3 vL, vM0, vM1, vM2;
-      void main(){
-        vUv = uv; vL = position; vM0 = normalMatrix[0]; vM1 = normalMatrix[1]; vM2 = normalMatrix[2];
-        gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }`;
-    // the surface's facing per pixel, from the model's normal map (front; the back mirrors it): now (fz) and at rest (f0)
-    const NRM = `vec3 nT = texture2D(uNrm, vUv).xyz * 2. - 1.;
-        float f0 = nT.z, fz = normalize(mat3(vM0, vM1, vM2) * nT).z;`;
-    const CUT = `float q = (uCut.x - vL.y) / (uCut.x - uCut.y);
-        float keep = uCutDir > 0. ? smoothstep(uCut.z, uCut.z + .014, q) : 1. - smoothstep(uCut.z - .014, uCut.z, q);`;
-    const FS_COLOR = `uniform sampler2D map, uNrm; uniform float uOp, uClip, uLift, uHover, uR, uScanY, uScanA, uEdge, uCutDir, uCutGlow, uBack; uniform vec2 uMouse; uniform vec3 uCut;
-      varying vec2 vUv; varying vec3 vL, vM0, vM1, vM2;
-      ${GLOW}
-      void main(){
-        vec4 t = texture2D(map, vUv);
-        float e = smoothstep(0., uEdge, vUv.x) * smoothstep(0., uEdge, 1. - vUv.x) * smoothstep(0., uEdge, vUv.y) * smoothstep(0., uEdge, 1. - vUv.y);
-        ${CUT}
-        float a = uOp * e * keep * smoothstep(uClip - .008, uClip + .008, vL.y);
-        ${NRM}
-        float w = uBack > .5 ? 0. : keepTex(fz, f0), cv = cover(t.a, w, uBack, fz);
-        if (cv * a < .003) discard;
-        float hv = uHover * (1. - smoothstep(uR * .3, uR, distance(gl_FragCoord.xy, uMouse)));
-        vec3 pic = mix(t.rgb, min(t.rgb, vec3(.065) * t.a), max(uLift, hv))      // dots lifted off: only the dark body stays
-          + vec3(glow(fz) - glow(f0)) * t.a;                                      // relit: its rim light moves with the turn
-        pic = max(pic, 0.);
-        vec3 c = mix(vec3(glow(fz)) * cv, pic, w);
-        float lum = dot(t.rgb, vec3(.3333));
-        float line = exp(-pow((vL.y - uScanY) / .0032, 2.));
-        float trail = exp(-pow((vL.y - uScanY) / .06, 2.)) * step(uScanY, vL.y);
-        c += uScanA * (vec3(.45, .6, 1.) * line * .9 * t.a + vec3(.25, .42, 1.) * trail * lum * 1.5);
-        c += uCutGlow * t.a * (vec3(.42, .58, 1.) * exp(-pow((q - uCut.z) / .008, 2.)) * 1.4 + vec3(.2, .32, .9) * exp(-pow((q - uCut.z) / .05, 2.)) * lum);
-        gl_FragColor = vec4(c, cv) * a;
-      }`;
-    const FS_DEPTH = `uniform sampler2D map, uNrm; uniform float uOp, uClip, uCutDir, uBack; uniform vec3 uCut; varying vec2 vUv; varying vec3 vL, vM0, vM1, vM2;
-      ${GLOW}
-      void main(){ ${CUT}
-        ${NRM}
-        float w = uBack > .5 ? 0. : keepTex(fz, f0);
-        if (cover(texture2D(map, vUv).a, w, uBack, fz) * uOp * keep * smoothstep(uClip - .008, uClip + .008, vL.y) < .5) discard; gl_FragColor = vec4(0.); }`;
-    const toL = (M, p) => new THREE.Vector3((p[0] - M.w / 2) / 1000, -(p[1] - M.h / 2) / 1000, (p[2] || 0) / 1000);
-    // ---------- shell dots: the render's own dots on the back and on the steep sides ----------
-    // Laid on the true surface at the density measured on the picture (M.rho dots per px^2 of surface): hexagonal rows,
-    // spaced along each row by surface length, so a steep side gets as many dots per area as a front-facing one.
-    // Brightness drawn from the picture's own dots; size from its dot radius (M.dotSigma). Each dot takes the per-pixel
-    // normal the surface shades with: a front dot shows only where the picture is put away (keepTex), a back dot
-    // wherever the back faces the viewer.
-    const SHR = { value: new THREE.Vector2(1, 1) };
-    const SHELL_VS = `attribute vec3 aN; attribute float aF, aB; uniform float uOp, uClip, uCutDir, uK, uPR, uSig, uHover, uR; uniform vec3 uCut; uniform vec2 uMouse, uRes;
-      varying float vA, vS, vP;
-      ${GLOW}
-      void main(){
-        vec3 vL = position, nv = normalize(normalMatrix * aN);
-        ${CUT}
-        gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.);
-        vec2 sp = (gl_Position.xy / gl_Position.w * .5 + .5) * uRes;
-        float hv = uHover * (1. - smoothstep(uR * .3, uR, distance(sp, uMouse)));
-        float w = aF < -.5 ? 0. : keepTex(nv.z, aF);
-        float st = uSig * uK * uPR, sd = max(st, .62);
-        vS = sd; vP = ceil(sd * 5.);
-        vA = aB * st * st / (sd * sd) * (1. - w) * smoothstep(.05, .25, nv.z) * uOp * keep * smoothstep(uClip - .008, uClip + .008, position.y) * (1. - hv);
-        gl_PointSize = vP;
-        if (vA < .004) gl_Position = vec4(2., 2., 2., 1.);
-      }`;
-    const SHELL_FS = `varying float vA, vS, vP;
-      void main(){ vec2 c = (gl_PointCoord - .5) * vP; gl_FragColor = vec4(vec3(vA * exp(-dot(c, c) / (2. * vS * vS))), 1.); }`;
-    const alphaOf = (M, map) => {
-      const cw = Math.ceil(M.w / 2), ch = Math.ceil(M.h / 2), cv = document.createElement('canvas'); cv.width = cw; cv.height = ch;
-      const cx = cv.getContext('2d', { willReadFrequently: true }); cx.drawImage(map.image, 0, 0, cw, ch);
-      const al = cx.getImageData(0, 0, cw, ch).data;
-      return Object.assign((x, y) => { const i = Math.floor(y / 2), j = Math.floor(x / 2); return i >= 0 && j >= 0 && i < ch && j < cw ? al[(i * cw + j) * 4 + 3] : 0; }, { cw, ch, al });
-    };
-    const shellDots = (M, alpha, S, U) => {
-      // a hexagonal lattice of rows across the picture; along each row the dots sit every p px of SURFACE length (the row
-      // is walked in 1 px steps over the shell), and where the surface also slopes up or down, extra dots fill between rows
-      const br = b64(M.bright), p = Math.sqrt(2 / (Math.sqrt(3) * M.rho)), rs = p * Math.sqrt(3) / 2;
-      let sd = 7; const rnd = () => { sd |= 0; sd = sd + 0x6D2B79F5 | 0; let t = Math.imul(sd ^ sd >>> 15, 1 | sd); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
-      const out = [], nrm = [], fac = [], bri = [];
-      const zAt = (P, x, y) => { const L = S.locate(x, y); return L && P[L[0] * 3 + 2] * L[3] + P[L[1] * 3 + 2] * L[4] + P[L[2] * 3 + 2] * L[5]; };
-      const put = (P, N, back, x, y) => {
-        const L = S.locate(x, y); if (!L) return;                        // the whole shell, to its outline: a turned side has no bare band
-        const W3 = (A, o) => A[L[0] * 3 + o] * L[3] + A[L[1] * 3 + o] * L[4] + A[L[2] * 3 + o] * L[5];
-        const [nx, ny, nz] = (back ? S.atB : S.at)(x, y), f0 = nz;          // the same per-pixel normal the surface shades with
-        if (!back && f0 > .86) return;                                    // the picture holds here at any turn
-        out.push((x - M.w / 2) / 1000 + nx * .0009, -(y - M.h / 2) / 1000 + ny * .0009, W3(P, 2) / 1000 + nz * .0009); nrm.push(nx, ny, nz);
-        fac.push(back ? -1 : f0); bri.push(br[Math.floor(rnd() * br.length)] / 255);
-      };
-      const lay = (P, N, back) => {
-        for (let r = 0, y = rs / 2; y < M.h; r++, y += rs) {
-          let next = (r % 2) * p / 2 + rnd() * p * .3, acc = 0, zp = null;
-          for (let x = 0; x < M.w; x++) {
-            const z = zAt(P, x, y);
-            if (z === null || z === undefined || z === false) { zp = null; continue; }
-            if (zp === null) { zp = z; continue; }
-            const dl = Math.hypot(1, z - zp); acc += dl; zp = z;
-            // every dot that falls on this 1 px step (a steep side holds many), each where its arc length lands
-            for (; acc >= next; next += p * (1 + (rnd() - .5) * .12)) {
-              const xd = x - (acc - next) / dl, jy = (rnd() - .5) * p * .1;
-              put(P, N, back, xd, y + jy);
-              const z0 = zAt(P, xd, y - 1.5), z1 = zAt(P, xd, y + 1.5);
-              if (typeof z0 !== 'number' || typeof z1 !== 'number') continue;
-              const extra = Math.min(12, Math.hypot(1, (z1 - z0) / 3) - 1);
-              for (let e = 1, ne = Math.floor(extra + rnd()); e <= ne; e++) put(P, N, back, xd + (e % 2 - .5) * p * .5, y + jy + e * rs / (ne + 1));
-            }
-          }
-        }
-      };
-      lay(S.PF, S.nF, false); lay(S.PB, S.nB, true);
-      const g = new THREE.BufferGeometry();
-      g.setAttribute('position', new THREE.Float32BufferAttribute(out, 3)); g.setAttribute('aN', new THREE.Float32BufferAttribute(nrm, 3));
-      g.setAttribute('aF', new THREE.Float32BufferAttribute(fac, 1)); g.setAttribute('aB', new THREE.Float32BufferAttribute(bri, 1));
-      const pts = new THREE.Points(g, new THREE.ShaderMaterial({ uniforms: U, vertexShader: SHELL_VS, fragmentShader: SHELL_FS,
-        transparent: true, depthWrite: false, depthTest: true, blending: THREE.AdditiveBlending }));
-      pts.renderOrder = 2;
-      return pts;
-    };
-    const buildModel = (M, map, edge) => {
-      const [gx, gy] = M.grid, n = gx * gy, u16 = t => new Uint16Array(b64(t).buffer), dec = v => M.zr[0] + v / 65535 * (M.zr[1] - M.zr[0]);
-      const dF = u16(M.depth), dB = M.depthB ? u16(M.depthB) : null, alpha = alphaOf(M, map);
-      const nodeX = i => i === 0 ? 0 : i === gx - 1 ? M.w : (i + .5) * M.w / gx, nodeY = j => j === 0 ? 0 : j === gy - 1 ? M.h : (j + .5) * M.h / gy;
-      const cellOf = (v, cnt, node, size) => { let i = Math.min(cnt - 2, Math.max(0, Math.floor(v * cnt / size - .5))); if (v < node(i) && i > 0) i--; if (v > node(i + 1) && i < cnt - 2) i++; return i; };
-      // The shell: a front and a back surface over the picture's grid, cut along the picture's outline (marching squares:
-      // each cell keeps only its part inside the outline), the two surfaces sharing their vertices ON the outline at the
-      // body's mid-depth. So the body is closed all round: turned, its side is a surface (with dots), never an opening into
-      // the back. Cells outside the outline are not drawn at all.
-      const AL = 10;                                                 // the outline: alpha 10/255, so the soft edge and the rim glow stay inside
-      const In = new Uint8Array(n); for (let k = 0; k < n; k++) In[k] = alpha(nodeX(k % gx), nodeY(k / gx | 0)) >= AL ? 1 : 0;
-      const zf = k => dec(dF[k]), zb = k => Math.min(dB ? dec(dB[k]) : -.6 * dec(dF[k]), zf(k));
-      const PF = [], PB = [], vtx = new Int32Array(n).fill(-1), cross = new Map(), rim = [];
-      const vNode = k => { if (vtx[k] < 0) { vtx[k] = PF.length / 3; const x = nodeX(k % gx), y = nodeY(k / gx | 0); PF.push(x, y, zf(k)); PB.push(x, y, zb(k)); } return vtx[k]; };
-      const vCross = (a, b) => {                                      // a inside, b outside: where the outline crosses the grid line
-        const key = Math.min(a, b) * n + Math.max(a, b);
-        if (cross.has(key)) return cross.get(key);
-        const ax = nodeX(a % gx), ay = nodeY(a / gx | 0), bx = nodeX(b % gx), by = nodeY(b / gx | 0), len = Math.hypot(bx - ax, by - ay);
-        let t = 1; for (let u = .04; u < 1.0001; u += .04) if (alpha(ax + (bx - ax) * u, ay + (by - ay) * u) < AL) { t = u; break; }
-        t = Math.min(1, t + 1.5 / len);                                // a hair outside, so no bulge of the outline is clipped
-        const v = PF.length / 3, x = ax + (bx - ax) * t, y = ay + (by - ay) * t, z = (zf(a) + zb(a)) / 2;
-        PF.push(x, y, z); PB.push(x, y, z); rim.push(v); cross.set(key, v); return v;
-      };
-      const tF = [], tB = [], cellT = new Array((gx - 1) * (gy - 1));
-      for (let j = 0; j < gy - 1; j++) for (let i = 0; i < gx - 1; i++) {
-        const c = [j * gx + i, j * gx + i + 1, (j + 1) * gx + i + 1, (j + 1) * gx + i];
-        if (!(In[c[0]] | In[c[1]] | In[c[2]] | In[c[3]])) continue;
-        const poly = [];
-        for (let m = 0; m < 4; m++) {
-          const a = c[m], b = c[(m + 1) % 4];
-          if (In[a]) poly.push(vNode(a));
-          if (In[a] !== In[b]) poly.push(In[a] ? vCross(a, b) : vCross(b, a));
-        }
-        const list = [];
-        for (let m = 1; m < poly.length - 1; m++) { list.push(tF.length); tF.push(poly[0], poly[m + 1], poly[m]); tB.push(poly[0], poly[m], poly[m + 1]); }
-        cellT[j * (gx - 1) + i] = list;
-      }
-      const nv = PF.length / 3, loc = P => { const o = new Float32Array(nv * 3); for (let v = 0; v < nv; v++) { o[v * 3] = (P[v * 3] - M.w / 2) / 1000; o[v * 3 + 1] = -(P[v * 3 + 1] - M.h / 2) / 1000; o[v * 3 + 2] = P[v * 3 + 2] / 1000; } return o; };
-      const pos = loc(PF), posB = loc(PB), uv = new Float32Array(nv * 2);
-      for (let v = 0; v < nv; v++) { uv[v * 2] = PF[v * 3] / M.w; uv[v * 2 + 1] = 1 - PF[v * 3 + 1] / M.h; }
-      // smooth outward normals from the faces; on the outline the front's and the back's average: the side faces sideways
-      const vnorm = (P, T) => {
-        const N = new Float32Array(nv * 3);
-        for (let t = 0; t < T.length; t += 3) {
-          const a = T[t] * 3, b = T[t + 1] * 3, c = T[t + 2] * 3;
-          const ux = P[b] - P[a], uy = P[b + 1] - P[a + 1], uz = P[b + 2] - P[a + 2], wx = P[c] - P[a], wy = P[c + 1] - P[a + 1], wz = P[c + 2] - P[a + 2];
-          const x = uy * wz - uz * wy, y = uz * wx - ux * wz, z = ux * wy - uy * wx;
-          for (const q of [a, b, c]) { N[q] += x; N[q + 1] += y; N[q + 2] += z; }
-        }
-        return N;
-      };
-      const unit = N => { for (let v = 0; v < nv; v++) { const l = Math.hypot(N[v * 3], N[v * 3 + 1], N[v * 3 + 2]) || 1; N[v * 3] /= l; N[v * 3 + 1] /= l; N[v * 3 + 2] /= l; } };
-      const nF = vnorm(pos, tF), nB = vnorm(posB, tB); unit(nF); unit(nB);
-      for (const v of rim) for (let o = 0; o < 3; o++) nF[v * 3 + o] = nB[v * 3 + o] = nF[v * 3 + o] + nB[v * 3 + o];
-      unit(nF); unit(nB);
-      const aF = new Float32Array(nv); for (let v = 0; v < nv; v++) aF[v] = nF[v * 3 + 2];
-      // where a picture point lies on the shell: its triangle (vertex ids) and barycentric weights, or null outside
-      const locate = (x, y) => {
-        const i = cellOf(x, gx, nodeX, M.w), j = cellOf(y, gy, nodeY, M.h), list = cellT[j * (gx - 1) + i];
-        if (!list) return null;
-        for (const t of list) {
-          const a = tF[t], b = tF[t + 1], c = tF[t + 2];
-          const x0 = PF[a * 3], y0 = PF[a * 3 + 1], x1 = PF[b * 3], y1 = PF[b * 3 + 1], x2 = PF[c * 3], y2 = PF[c * 3 + 1];
-          const d = (y1 - y2) * (x0 - x2) + (x2 - x1) * (y0 - y2); if (Math.abs(d) < 1e-9) continue;
-          const l0 = ((y1 - y2) * (x - x2) + (x2 - x1) * (y - y2)) / d, l1 = ((y2 - y0) * (x - x2) + (x0 - x2) * (y - y2)) / d, l2 = 1 - l0 - l1;
-          if (l0 >= -1e-4 && l1 >= -1e-4 && l2 >= -1e-4) return [a, b, c, l0, l1, l2];
-        }
-        return null;
-      };
-      // Per-pixel normals of the front (2 px texels), for the handover from the picture to the model and for the rim glow.
-      // Taken from the mesh, they showed its 8 px cells: a turned side ended the picture in teeth. Here the depth is the
-      // grid's, bilinear, and over the last px before the outline it rounds off to the body's mid-depth (a quarter circle as
-      // wide as the body is thick there), so the side turns smoothly until it faces sideways at the outline.
-      const [nm, nmB] = (() => {
-        const { cw, ch, al } = alpha, N = cw * ch, ins = new Uint8Array(N), d = new Float32Array(N), Z = new Float32Array(N);
-        for (let k = 0; k < N; k++) { ins[k] = al[k * 4 + 3] >= AL ? 1 : 0; d[k] = ins[k] ? 1e6 : 0; }
-        const D1 = 2, D2 = 2 * Math.SQRT2;                             // chamfer distance to the outline, in picture px
-        for (let v = 0; v < ch; v++) for (let u = 0; u < cw; u++) { const k = v * cw + u; if (!ins[k]) continue; let m = d[k];
-          if (u > 0) m = Math.min(m, d[k - 1] + D1);
-          if (v > 0) { m = Math.min(m, d[k - cw] + D1); if (u > 0) m = Math.min(m, d[k - cw - 1] + D2); if (u < cw - 1) m = Math.min(m, d[k - cw + 1] + D2); }
-          d[k] = m; }
-        for (let v = ch - 1; v >= 0; v--) for (let u = cw - 1; u >= 0; u--) { const k = v * cw + u; if (!ins[k]) continue; let m = d[k];
-          if (u < cw - 1) m = Math.min(m, d[k + 1] + D1);
-          if (v < ch - 1) { m = Math.min(m, d[k + cw] + D1); if (u < cw - 1) m = Math.min(m, d[k + cw + 1] + D2); if (u > 0) m = Math.min(m, d[k + cw - 1] + D2); }
-          d[k] = m; }
-        // bilinear depth of the grid at each texel: the cell and the weights per column and per row, the node depths decoded once
-        const ci = new Int32Array(cw), cx = new Float32Array(cw), cj = new Int32Array(ch), cy = new Float32Array(ch), NF = new Float32Array(n), NB = new Float32Array(n);
-        for (let u = 0; u < cw; u++) { const x = u * 2 + 1, i = cellOf(x, gx, nodeX, M.w); ci[u] = i; cx[u] = clamp((x - nodeX(i)) / (nodeX(i + 1) - nodeX(i)), 0, 1); }
-        for (let v = 0; v < ch; v++) { const y = v * 2 + 1, j = cellOf(y, gy, nodeY, M.h); cj[v] = j; cy[v] = clamp((y - nodeY(j)) / (nodeY(j + 1) - nodeY(j)), 0, 1); }
-        for (let k = 0; k < n; k++) { NF[k] = zf(k); NB[k] = zb(k); }
-        const bil = (u, v, A) => {
-          const k = cj[v] * gx + ci[u], tx = cx[u], ty = cy[v];
-          return (A[k] * (1 - tx) + A[k + 1] * tx) * (1 - ty) + (A[k + gx] * (1 - tx) + A[k + gx + 1] * tx) * ty;
-        };
-        const ZB = new Float32Array(N);
-        for (let v = 0; v < ch; v++) for (let u = 0; u < cw; u++) {
-          const k = v * cw + u, f = bil(u, v, NF), b = bil(u, v, NB), mid = (f + b) / 2;
-          if (!ins[k]) { Z[k] = ZB[k] = mid; continue; }
-          const t = Math.min(Math.max(d[k] - 1, 0) / clamp((f - b) / 2, 3, 40), 1), g = Math.sqrt(1 - (1 - t) * (1 - t));
-          Z[k] = mid + (f - mid) * g; ZB[k] = mid + (b - mid) * g;
-        }
-        return [build(Z, 1), build(ZB, -1)];
-        function build(Z, sg) {
-        let nx = new Float32Array(N), ny = new Float32Array(N), nz = new Float32Array(N);
-        for (let v = 0; v < ch; v++) for (let u = 0; u < cw; u++) {
-          const k = v * cw + u; if (!ins[k]) continue;
-          const zx = (Z[v * cw + Math.min(u + 1, cw - 1)] - Z[v * cw + Math.max(u - 1, 0)]) / 4, zy = (Z[Math.min(v + 1, ch - 1) * cw + u] - Z[Math.max(v - 1, 0) * cw + u]) / 4;
-          const l = Math.hypot(zx, zy, 1); nx[k] = -sg * zx / l; ny[k] = sg * zy / l; nz[k] = sg / l;
-        }
-        // two 3x3 averages inside the outline smooth the 2 px steps; then the normals spread a few texels outward, so the
-        // texture's filtering at the soft edge never pulls in an empty texel
-        for (let pass = 0; pass < 2; pass++) {
-          const ax = new Float32Array(N), ay = new Float32Array(N), az = new Float32Array(N);
-          for (let v = 0; v < ch; v++) for (let u = 0; u < cw; u++) {
-            const k = v * cw + u; if (!ins[k]) continue; let sx = 0, sy = 0, sz = 0;
-            const v0 = v > 0 ? v - 1 : 0, v1 = v < ch - 1 ? v + 1 : v, u0 = u > 0 ? u - 1 : 0, u1 = u < cw - 1 ? u + 1 : u;
-            for (let vv = v0; vv <= v1; vv++) for (let uu = u0, q = vv * cw + u0; uu <= u1; uu++, q++) if (ins[q]) { sx += nx[q]; sy += ny[q]; sz += nz[q]; }
-            const l = Math.hypot(sx, sy, sz) || 1; ax[k] = sx / l; ay[k] = sy / l; az[k] = sz / l;
-          }
-          nx = ax; ny = ay; nz = az;
-        }
-        const have = ins.slice();
-        for (let it = 0; it < 3; it++) {
-          const add = [];
-          for (let v = 0; v < ch; v++) for (let u = 0; u < cw; u++) {
-            const k = v * cw + u; if (have[k]) continue; let sx = 0, sy = 0, sz = 0, c = 0;
-            const take = q => { if (have[q]) { sx += nx[q]; sy += ny[q]; sz += nz[q]; c++; } };
-            if (u > 0) take(k - 1); if (u < cw - 1) take(k + 1); if (v > 0) take(k - cw); if (v < ch - 1) take(k + cw);
-            if (c) { const l = Math.hypot(sx, sy, sz) || 1; add.push(k, sx / l, sy / l, sz / l); }
-          }
-          for (let a = 0; a < add.length; a += 4) { const k = add[a]; nx[k] = add[a + 1]; ny[k] = add[a + 2]; nz[k] = add[a + 3]; have[k] = 1; }
-        }
-        const px = new Uint8Array(N * 4);                              // rows bottom-up: the texture's v runs up the picture
-        for (let v = 0; v < ch; v++) for (let u = 0; u < cw; u++) {
-          const k = v * cw + u, o = ((ch - 1 - v) * cw + u) * 4;
-          px[o] = (nx[k] * .5 + .5) * 255; px[o + 1] = (ny[k] * .5 + .5) * 255; px[o + 2] = (have[k] ? nz[k] : sg) * 127.5 + 127.5; px[o + 3] = 255;
-        }
-        const tex = new THREE.DataTexture(px, cw, ch, THREE.RGBAFormat);
-        tex.magFilter = tex.minFilter = THREE.LinearFilter; tex.generateMipmaps = false; tex.needsUpdate = true;
-        const at = (x, y) => { const k = clamp(Math.floor(y / 2), 0, ch - 1) * cw + clamp(Math.floor(x / 2), 0, cw - 1); return have[k] ? [nx[k], ny[k], nz[k]] : [0, 0, sg]; };
-        return { tex, at };
-        }
-      })();
-      const geom = (P, N, T) => {
-        const g = new THREE.BufferGeometry();
-        g.setAttribute('position', new THREE.BufferAttribute(P, 3)); g.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
-        g.setAttribute('aN', new THREE.BufferAttribute(N, 3)); g.setAttribute('aF', new THREE.BufferAttribute(aF, 1)); g.setIndex(new THREE.BufferAttribute(new Uint32Array(T), 1));
-        return g;
-      };
-      const geo = geom(pos, nF, tF), geoB = geom(posB, nB, tB);
-      const U = { map: { value: map }, uOp: { value: 0 }, uClip: { value: -9 }, uLift: { value: 0 }, uHover: { value: 0 }, uR: { value: 90 }, uMouse: { value: new THREE.Vector2(-1e4, -1e4) }, uScanY: { value: 9 }, uScanA: { value: 0 }, uEdge: { value: edge },
-        uCut: { value: new THREE.Vector3(1, -1, -1) }, uCutDir: { value: 1 }, uCutGlow: { value: 0 }, uBack: { value: 0 },
-        uK: { value: 1 }, uPR: { value: PR }, uRes: SHR, uSig: { value: M.dotSigma || .7 }, uNrm: { value: nm.tex } };
-      const UB = Object.assign({}, U, { uBack: { value: 1 }, uNrm: { value: nmB.tex } });
-      // the back surface is pushed back a hair in depth, so where the two meet at the silhouette the front always wins (no flicker)
-      const off = back => back ? { polygonOffset: true, polygonOffsetFactor: 2, polygonOffsetUnits: 4 } : {};
-      const color = back => new THREE.ShaderMaterial({ uniforms: back ? UB : U, vertexShader: VS, fragmentShader: FS_COLOR, transparent: true, depthWrite: false, side: THREE.DoubleSide, ...off(back),
-        blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor, blendSrcAlpha: THREE.OneFactor, blendDstAlpha: THREE.OneMinusSrcAlphaFactor });
-      const depth = back => new THREE.ShaderMaterial({ uniforms: back ? UB : U, vertexShader: VS, fragmentShader: FS_DEPTH, colorWrite: false, side: THREE.DoubleSide, ...off(back) });
-      const mD = new THREE.Mesh(geo, depth(false)), mBD = new THREE.Mesh(geoB, depth(true)), mC = new THREE.Mesh(geo, color(false)), mBC = new THREE.Mesh(geoB, color(true));
-      mD.renderOrder = mBD.renderOrder = 0; mC.renderOrder = mBC.renderOrder = 1;
-      const sh = shellDots(M, alpha, { PF, PB, nF, nB, locate, at: nm.at, atB: nmB.at }, U);
-      for (const o of [mD, mBD, mC, mBC, sh]) o.frustumCulled = false;
-      const outer = new THREE.Group(), inner = new THREE.Group(); inner.add(mD, mBD, mC, mBC, sh); outer.add(inner); scene.add(outer);
-      return { M, U, outer, inner, L: p => toL(M, p) };
-    };
-    const girl = buildModel(J.girl, texG, .001), hand = buildModel(J.hand, texH, .09);
-    hand.U.uCutDir.value = -1;
-    const place = (mod, st, H, W, dx = 0, dy = 0, drx = 0, dry = 0) => {
-      const u = 2 * D * Math.tan(fovR / 2) / H;
-      mod.outer.position.set((st.S[0] + dx - W / 2) * u, -(st.S[1] + dy - H / 2) * u, 0);
-      mod.outer.rotation.set(st.rx + drx, st.ry + dry, 0, 'YXZ');
-      mod.outer.scale.setScalar(st.k * 1000 * u);
-      mod.inner.position.copy(mod.L(st.P)).multiplyScalar(-1);
-      mod.outer.updateMatrixWorld(true);
-    };
-    const mixSt = (a, b, f) => ({ P: [lerp(a.P[0], b.P[0], f), lerp(a.P[1], b.P[1], f)], S: [lerp(a.S[0], b.S[0], f), lerp(a.S[1], b.S[1], f)],
-      k: Math.exp(lerp(Math.log(a.k), Math.log(b.k), f)), rx: lerp(a.rx, b.rx, f), ry: lerp(a.ry, b.ry, f) });
-
-    // ---------- dots: the picture's own printed dots, for the assemble, the cursor and the girl → hand flight ----------
-    const dots = M => {
-      const a = new Int16Array(b64(M.dots).buffer), out = new Float32Array(M.count * 3);
-      for (let i = 0; i < M.count; i++) {
-        const x = (a[i * 3] + 32768) / 65535 * M.w, y = (a[i * 3 + 1] + 32768) / 65535 * M.h, z = M.zr[0] + (a[i * 3 + 2] + 32768) / 65535 * (M.zr[1] - M.zr[0]);
-        out[i * 3] = (x - M.w / 2) / 1000; out[i * 3 + 1] = -(y - M.h / 2) / 1000; out[i * 3 + 2] = z / 1000 + .0012;
-      }
-      return out;
-    };
-    const gp = dots(J.girl), hp = dots(J.hand), gb = b64(J.girl.bright), hb = b64(J.hand.bright), N = J.girl.count, nH = J.hand.count;
-    const aH = new Float32Array(N * 3), aB = new Float32Array(N * 2), aR = new Float32Array(N), aD = new Float32Array(N * 2);
-    let seed = 11; const rnd = () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
-    // the girl dissolves from the head down and the hand builds from the forearm to the fingertips: dots pair up by height,
-    // aD = (when a dot leaves the girl, where it lands on the hand) as 0..1 of each figure's height
-    const span = (a, cnt) => { let t = -9, b = 9; for (let i = 0; i < cnt; i++) { t = Math.max(t, a[i * 3 + 1]); b = Math.min(b, a[i * 3 + 1]); } return [t, b]; };
-    const GY = span(gp, N), HY = span(hp, nH);
-    const gO = Array.from({ length: N }, (_, i) => i).sort((a, b) => gp[b * 3 + 1] - gp[a * 3 + 1]);
-    const hO = Array.from({ length: nH }, (_, i) => i).sort((a, b) => hp[b * 3 + 1] - hp[a * 3 + 1]);
-    gO.forEach((i, r) => {
-      const h = hO[Math.min(nH - 1, Math.floor((r + rnd() * 6) * nH / N))];
-      aH[i * 3] = hp[h * 3]; aH[i * 3 + 1] = hp[h * 3 + 1]; aH[i * 3 + 2] = hp[h * 3 + 2];
-      aB[i * 2] = gb[i] / 255; aB[i * 2 + 1] = hb[h] / 255; aR[i] = rnd();
-      aD[i * 2] = (GY[0] - gp[i * 3 + 1]) / (GY[0] - GY[1]); aD[i * 2 + 1] = (HY[0] - hp[h * 3 + 1]) / (HY[0] - HY[1]);
+    // ---------- the girl, made of dots as in Kristina's picture: a black body, white dots in rows that follow it ----------
+    // The dots were cut from the full-resolution 3D girl (Tripo3D body + her own head; tools/girl3d/make-hero-dots.py): rows
+    // across the body, finer on the face. Her right forearm and hand carry two more nested levels of finer rows, shown only as
+    // the camera flies in, so the dots keep about the same size and spacing on screen at every stop (no smooth surface anywhere).
+    // A dark body (the model decimated, a hair inside the dots) is drawn first: it hides the dots on the far side and the
+    // logos behind her. The dots carry her texture's brightness (face and lit side lighter, hair and brows darker), crowd and
+    // brighten toward her outline, lift off under the cursor, catch the scan beam, and dim away from the hand in the zooms.
+    const outer = new THREE.Group(), inner = new THREE.Group(); outer.add(inner); scene.add(outer);
+    const girl = gltf.scene; inner.add(girl); girl.updateMatrixWorld(true);
+    let dotsObj = null, occ = null; girl.traverse(o => { if (o.isPoints) dotsObj = o; else if (o.isMesh) occ = o; });
+    if (!dotsObj || !occ) throw new Error('hero model parts');
+    // positions come quantized (KHR_mesh_quantization): uQ takes them to the model's own space (picture px / 1000)
+    occ.geometry.computeVertexNormals();
+    const OU = { uQ: { value: occ.matrixWorld.clone() }, uOp: { value: 0 }, uClip: { value: -9 }, uRim: { value: .16 } };
+    occ.material = new THREE.ShaderMaterial({
+      uniforms: OU, transparent: true, depthWrite: true, depthTest: true,
+      blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor, blendSrcAlpha: THREE.OneFactor, blendDstAlpha: THREE.OneMinusSrcAlphaFactor,
+      vertexShader: `uniform mat4 uQ; varying vec3 vL, vN, vV;
+        void main(){ vL = (uQ * vec4(position, 1.)).xyz; vec4 mv = modelViewMatrix * vec4(position, 1.); vN = normalize(normalMatrix * normal); vV = normalize(-mv.xyz); gl_Position = projectionMatrix * mv; }`,
+      fragmentShader: `uniform float uOp, uClip, uRim; varying vec3 vL, vN, vV;
+        void main(){ float a = uOp * smoothstep(uClip, uClip + .006, vL.y); if (a < .02) discard;
+          float fr = 1. - abs(dot(normalize(vN), normalize(vV)));
+          gl_FragColor = vec4((vec3(.006, .007, .016) + vec3(.3, .42, 1.) * pow(fr, 5.) * uRim) * a, a); }`
     });
-    const pg = new THREE.BufferGeometry();
-    pg.setAttribute('position', new THREE.BufferAttribute(gp, 3)); pg.setAttribute('aH', new THREE.BufferAttribute(aH, 3));
-    pg.setAttribute('aB', new THREE.BufferAttribute(aB, 2)); pg.setAttribute('aR', new THREE.BufferAttribute(aR, 1)); pg.setAttribute('aD', new THREE.BufferAttribute(aD, 2));
-    const PU = { mG: { value: new THREE.Matrix4() }, mH: { value: new THREE.Matrix4() }, uAsm: { value: RM ? 1 : 0 }, uMorph: { value: 0 }, uVisA: { value: RM ? 0 : 1 }, uVisM: { value: 0 },
-      uHover: { value: 0 }, uR: { value: 90 }, uMouse: { value: new THREE.Vector2(-1e4, -1e4) }, uRes: { value: new THREE.Vector2(1, 1) }, uCam: { value: camera.position },
-      uPt: { value: 1.4 }, uPR: { value: PR }, uOpG: { value: 0 }, uOpH: { value: 0 }, uFade: { value: 1 }, uClipG: { value: -9 } };
-    const points = new THREE.Points(pg, new THREE.ShaderMaterial({
-      uniforms: PU, transparent: true, depthWrite: false, depthTest: true, blending: THREE.AdditiveBlending,
-      vertexShader: `uniform mat4 mG, mH; uniform float uAsm, uMorph, uVisA, uVisM, uHover, uR, uPt, uPR, uOpG, uOpH, uFade, uClipG; uniform vec2 uMouse, uRes; uniform vec3 uCam;
-        attribute vec3 aH; attribute vec2 aB, aD; attribute float aR; varying float vA; varying vec3 vC;
+    occ.renderOrder = 0; occ.frustumCulled = false;
+    const dg = dotsObj.geometry; dg.setAttribute('aC', dg.getAttribute('color'));     // brightness, level, random
+    const DU = { uQ: { value: dotsObj.matrixWorld.clone() }, uAsm: { value: RM ? 1 : 0 }, uOp: { value: 0 }, uHover: { value: 0 }, uR: { value: 90 },
+      uMouse: { value: new THREE.Vector2(-1e4, -1e4) }, uRes: { value: new THREE.Vector2(1, 1) }, uPt: { value: 1.2 }, uPR: { value: PR }, uClip: { value: -9 },
+      uScanY: { value: 9 }, uScanA: { value: 0 }, uFocus: { value: 0 }, uFocusR: { value: .2 }, uFocusP: { value: new THREE.Vector3() }, uLv1: { value: 0 }, uLv2: { value: 0 }, uWS: { value: 1 } };
+    dotsObj.material = new THREE.ShaderMaterial({
+      uniforms: DU, transparent: true, depthWrite: false, depthTest: true, blending: THREE.AdditiveBlending,
+      vertexShader: `uniform mat4 uQ; uniform float uAsm, uOp, uHover, uR, uPt, uPR, uClip, uScanY, uScanA, uFocus, uFocusR, uLv1, uLv2, uWS;
+        uniform vec2 uMouse, uRes; uniform vec3 uFocusP;
+        attribute vec4 aC; varying float vA, vRad, vPx; varying vec3 vC;
         void main(){
-          vec3 j = vec3(fract(aR * 13.17), fract(aR * 7.31), fract(aR * 3.71)) - .5;
-          vec3 wg = (mG * vec4(position, 1.)).xyz, wh = (mH * vec4(aH, 1.)).xyz;
-          float t0 = clamp((uMorph - aD.x * .7) / (.3 + .7 * (aD.y - aD.x)), 0., 1.), tm = t0 * t0 * (3. - 2. * t0);
-          float arc = sin(3.14159 * tm), fly = smoothstep(0., .05, t0) * (1. - smoothstep(.9, 1., t0));
-          vec3 p = mix(wg, wh, tm) + (j * vec3(.1, .08, .12) + vec3(0., .04, .16)) * arc;
-          float ta = clamp(uAsm * 1.55 - aR * .55, 0., 1.); ta = 1. - pow(1. - ta, 3.);
-          p = mix(wg + j * vec3(3.2, 2.2, 2.4) + vec3(.35, .15, 0.), p, ta);
+          float lev = floor(aC.g * 2. + .5), lv = lev < .5 ? 1. : lev < 1.5 ? uLv1 : uLv2;
+          vec3 pl = (uQ * vec4(position, 1.)).xyz;
+          float a = uOp * lv * smoothstep(uClip - .001, uClip + .005, pl.y);
+          a *= mix(1., .07 + .93 * (1. - smoothstep(uFocusR * .55, uFocusR * 1.4, distance(pl, uFocusP))), uFocus);
+          if (a < .004) { gl_Position = vec4(0., 0., 2., 1.); gl_PointSize = 0.; vA = 0.; vC = vec3(0.); return; }
+          float rnd = aC.b;
+          vec3 wp = (modelMatrix * vec4(position, 1.)).xyz, wn = normalize(mat3(modelMatrix) * normal);
+          vec3 j = vec3(fract(rnd * 13.17), fract(rnd * 7.31), fract(rnd * 3.71)) - .5;
+          float ta = clamp(uAsm * 1.55 - rnd * .55, 0., 1.); ta = 1. - pow(1. - ta, 3.);
+          vec3 p = mix(wp + j * vec3(3.2, 2.2, 2.4) + vec3(.35, .15, 0.), wp, ta);
+          p += normalize(cameraPosition - p) * uWS * .0025;          // 2.5 px toward the camera: the dark body never covers its own dots
           vec4 cp = projectionMatrix * viewMatrix * vec4(p, 1.);
           vec2 sp = (cp.xy / cp.w * .5 + .5) * uRes;
           float hv = uHover * (1. - smoothstep(uR * .3, uR, distance(sp, uMouse)));
-          p += (normalize(uCam - p) * (.035 + .06 * fract(aR * 91.7)) + j * .045) * hv;
+          vec3 V = normalize(cameraPosition - p);
+          p += (V * (.035 + .06 * fract(rnd * 91.7)) + j * .045) * hv;
           gl_Position = projectionMatrix * viewMatrix * vec4(p, 1.);
-          gl_Position.z -= .002 * gl_Position.w;
-          float onFig = mix(uOpG, uOpH, tm);
-          float vis = max(max(uVisA, fly), hv * onFig) * uFade * mix(smoothstep(uClipG - .008, uClipG + .008, position.y), 1., tm);
-          vA = vis * mix(aB.x, aB.y, tm) * (1.15 + .5 * arc);
-          vC = mix(vec3(1.), vec3(.62, .74, 1.), clamp(max(arc, max(hv, 1. - ta)), 0., 1.));
-          gl_PointSize = uPt * uPR * (1. + hv * .7 + arc * .6 + (1. - ta) * .8);
+          float fr = 1. - abs(dot(wn, V));
+          vA = a * (.45 + .55 * aC.r) * (.85 + .45 * fr * fr) * (aC.a > .5 ? 1. : .42);   // the head's rows are twice as dense
+          float line = exp(-pow((pl.y - uScanY) / .0032, 2.)), trail = exp(-pow((pl.y - uScanY) / .06, 2.)) * step(uScanY, pl.y);
+          vC = mix(vec3(1.), vec3(.62, .74, 1.), clamp(max(hv, 1. - ta), 0., 1.)) + uScanA * (vec3(.45, .6, 1.) * line * 2.5 + vec3(.25, .42, 1.) * trail * .9);
+          // a round dot of the given size, antialiased: drawn in a sprite one pixel larger, so rows of tiny dots do not stair-step
+          float sz = uPt * uPR * (1. + hv * .7 + (1. - ta) * .8), szR = max(ceil(sz) + 1., 2.);
+          gl_PointSize = szR; vRad = sz / szR * .5; vPx = szR;
         }`,
-      fragmentShader: `varying float vA; varying vec3 vC;
-        void main(){ vec2 c = gl_PointCoord - .5; float d = dot(c, c); if (d > .25) discard; gl_FragColor = vec4(vC * vA * smoothstep(.25, .02, d), 1.); }`
-    }));
-    points.renderOrder = 3; points.frustumCulled = false; scene.add(points);
+      fragmentShader: `varying float vA, vRad, vPx; varying vec3 vC;
+        void main(){ float a = clamp((vRad - length(gl_PointCoord - .5)) * vPx + .5, 0., 1.); if (a <= 0.) discard; gl_FragColor = vec4(vC * vA * a, 1.); }`
+    });
+    dotsObj.renderOrder = 1; dotsObj.frustumCulled = false;
+    const place = (st, dx = 0, dy = 0, drx = 0, dry = 0) => {
+      const u = 2 * D * Math.tan(fovR / 2) / H;
+      outer.position.set((st.S[0] + dx - W / 2) * u, -(st.S[1] + dy - H / 2) * u, 0);
+      outer.rotation.set(st.rx + drx, st.ry + dry, st.rz || 0, 'ZXY');
+      outer.scale.setScalar(st.k * 1000 * u);
+      inner.position.copy(L(st.P)).multiplyScalar(-1);
+      outer.updateMatrixWorld(true);
+    };
+    const mixSt = (a, b, f) => ({ P: [0, 1, 2].map(n => lerp(a.P[n], b.P[n], f)), S: [lerp(a.S[0], b.S[0], f), lerp(a.S[1], b.S[1], f)],
+      k: Math.exp(lerp(Math.log(a.k), Math.log(b.k), f)), rx: lerp(a.rx, b.rx, f), ry: lerp(a.ry, b.ry, f), rz: lerp(a.rz || 0, b.rz || 0, f) });
 
-    // ---------- Mobile Tailor: dashed tape rings around the girl, measured on her silhouette ----------
+    // ---------- Mobile Tailor: dashed tape rings, each the tape around a section of the model (its convex hull) ----------
     const ringMat = new THREE.ShaderMaterial({
       uniforms: { uDraw: { value: 0 }, uOp: { value: 0 }, uPR: { value: PR }, uSz: { value: 2.4 } }, transparent: true, depthWrite: false, depthTest: true, blending: THREE.AdditiveBlending,
       vertexShader: `attribute float aT; uniform float uPR, uSz; varying float vT; void main(){ vT = aT; vec4 mv = modelViewMatrix * vec4(position, 1.); gl_Position = projectionMatrix * mv; gl_Position.z -= .001 * gl_Position.w; gl_PointSize = uSz * uPR; }`,
       fragmentShader: `uniform float uDraw, uOp; varying float vT; void main(){ if (vT > uDraw) discard; vec2 c = gl_PointCoord - .5; float d = dot(c, c); if (d > .25) discard; gl_FragColor = vec4(vec3(1.) * uOp * smoothstep(.25, .03, d), 1.); }`
     });
+    // a ring's points, a little off the body, starting at its front-most point (so it draws on from the front)
+    const loopPts = (R, grow, add) => {
+      const c = L(R.c), p = R.pts.map(q => L(q)), n = p.length;
+      const f = p.reduce((b, q, i) => q.z > p[b].z ? i : b, 0);
+      return Array.from({ length: n }, (_, i) => { const q = p[(f + i) % n], d = q.clone().sub(c); return c.clone().add(d.multiplyScalar(grow + add / Math.max(d.length(), 1e-6))); });
+    };
     const rings = {};
     RING_ORDER.forEach(k => {
-      const R = J.girl.rings[k], c = girl.L(R.c), n = new THREE.Vector3(Math.cos(R.ang), Math.sin(R.ang), 0);
-      c.z = (R.cz || 0) / 1000;
-      const rx = R.r * 1.07 / 1000, rz = (Math.max(R.z, R.r * .55) * 1.12 + 9) / 1000, M = 340, arr = [], at = [];
-      for (let q = 0; q < M; q++) if (q % 9 < 6) {
-        const t = Math.PI / 2 + q / M * Math.PI * 2;
-        arr.push(c.clone().addScaledVector(n, rx * Math.cos(t)).add(new THREE.Vector3(0, 0, rz * Math.sin(t)))); at.push(q / M);
-      }
+      const base = loopPts(M.rings[k], 1.02, .0015), n = base.length, sub = 3, arr = [], at = [];
+      for (let q = 0; q < n * sub; q++) if (q % 12 < 8) { const a = base[Math.floor(q / sub)], b = base[(Math.floor(q / sub) + 1) % n]; arr.push(a.clone().lerp(b, (q % sub) / sub)); at.push(q / (n * sub)); }
       const g = new THREE.BufferGeometry().setFromPoints(arr); g.setAttribute('aT', new THREE.Float32BufferAttribute(at, 1));
-      const l = new THREE.Points(g, ringMat.clone()); l.renderOrder = 2; l.frustumCulled = false; girl.inner.add(l); rings[k] = { l, draw: 0 };
+      const l = new THREE.Points(g, ringMat.clone()); l.renderOrder = 2; l.frustumCulled = false; inner.add(l); rings[k] = { l, draw: 0 };
     });
 
-    // ---------- AI Wrist and Finger: a solid ring (as in Kristina's wrist frame) with a soft halo ----------
+    // ---------- AI Wrist and Finger: a solid ring (as in Kristina's wrist frame) with a soft halo, around her wrist and ring finger ----------
     const bandMat = op => new THREE.ShaderMaterial({
       uniforms: { uOp: { value: 0 }, uHalo: { value: op } }, transparent: true, depthWrite: false, depthTest: true,
       blending: op ? THREE.AdditiveBlending : THREE.NormalBlending,
@@ -1518,39 +1279,38 @@ import * as THREE from 'three';
           vec3 c = uHalo > 0. ? vec3(.38, .5, 1.) * pow(1. - f, 1.5) : mix(vec3(.5, .55, .7), vec3(1.), pow(f, .55));
           gl_FragColor = vec4(c * uOp, uHalo > 0. ? 1. : uOp); }`
     });
-    const band = (R, tube, sc) => {
-      const c = hand.L(R.c), n = new THREE.Vector3(Math.cos(R.ang), Math.sin(R.ang), 0), rz = Math.max(R.z, R.r * .8) + 4, pts = [];
-      for (let q = 0; q < 72; q++) { const t = q / 72 * Math.PI * 2; pts.push(c.clone().addScaledVector(n, R.r * sc / 1000 * Math.cos(t)).add(new THREE.Vector3(0, 0, rz * sc / 1000 * Math.sin(t)))); }
-      const curve = new THREE.CatmullRomCurve3(pts, true);
+    const band = (R, tube, grow) => {
+      const curve = new THREE.CatmullRomCurve3(loopPts(R, grow, tube).filter((_, i) => i % 4 === 0), true);
       const core = new THREE.Mesh(new THREE.TubeGeometry(curve, 180, tube, 14, true), bandMat(0));
       const halo = new THREE.Mesh(new THREE.TubeGeometry(curve, 180, tube * 2.8, 14, true), bandMat(1));
-      core.renderOrder = 4; halo.renderOrder = 5; core.frustumCulled = halo.frustumCulled = false; hand.inner.add(core, halo);
+      core.renderOrder = 4; halo.renderOrder = 5; core.frustumCulled = halo.frustumCulled = false; inner.add(core, halo);
       return { core, halo };
     };
-    const wristBand = band(J.hand.rings.wrist, .0105, 1.1), fingerBand = band(J.hand.rings.finger, .0068, 1.14);
+    const wristBand = band(M.rings.wrist, .0017, 1.05), fingerBand = band(M.rings.finger, .0009, 1.08);
 
     // card anchors (picture px + depth) → the screen
     const AN = {};
-    for (const k in J.girl.anchors) AN[k] = { mod: girl, v: girl.L(J.girl.anchors[k]) };
-    for (const k in J.hand.anchors) AN[k] = { mod: hand, v: hand.L(J.hand.anchors[k]) };
+    for (const k in M.anchors) AN[k] = L(M.anchors[k]);
     const tmp = new THREE.Vector3();
 
     // ---------- interaction ----------
+    posterOn = false; let posterLive = true;
     let W = 1, H = 1, Lc = null, asm = RM ? 1 : 0, user = 0, vel = 0, drag = null, hoverT = 0, used = false, last = performance.now(), t0 = last, slow = 0, visible = true, lastDrag = 0;
     const mouse = new THREE.Vector2(-1e4, -1e4), mN = new THREE.Vector2(), pm = new THREE.Vector2();
     const resize = () => {
       W = stage.clientWidth; H = stage.clientHeight;
       renderer.setSize(W, H, false); camera.aspect = W / H; camera.updateProjectionMatrix();
-      PU.uRes.value.set(W * PR, H * PR); SHR.value.set(W * PR, H * PR); girl.U.uPR.value = hand.U.uPR.value = PR; Lc = layout(W, H); measure();
+      DU.uRes.value.set(W * PR, H * PR); Lc = layout(W, H); measure();
     };
     new ResizeObserver(resize).observe(stage); resize();
     addEventListener('load', measure);
-    const project = a => { tmp.copy(a.v).applyMatrix4(a.mod.inner.matrixWorld).project(camera); return [(tmp.x * .5 + .5) * W, (-tmp.y * .5 + .5) * H]; };
+    const project = v => { tmp.copy(v).applyMatrix4(inner.matrixWorld).project(camera); return [(tmp.x * .5 + .5) * W, (-tmp.y * .5 + .5) * H]; };
     canvas.addEventListener('pointerdown', e => { drag = { x: e.clientX, t: performance.now() }; vel = 0; canvas.setPointerCapture(e.pointerId); canvas.classList.add('grab'); used = true; });
     canvas.addEventListener('pointermove', e => {
       const r = canvas.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
       mouse.set(x * PR, (H - y) * PR); mN.set(x / W * 2 - 1, y / H * 2 - 1); hoverT = e.pointerType === 'mouse' ? 1 : 0;
-      if (drag) { const now = performance.now(), dx = e.clientX - drag.x; user = clamp(user + dx * .005, -.85, .85); vel = dx * .005 / Math.max(8, now - drag.t) * 16; drag.x = e.clientX; drag.t = now; lastDrag = now; }
+      // a real 3D model: she turns all the way round; let go and she comes back to face you
+      if (drag) { const now = performance.now(), dx = e.clientX - drag.x; user += dx * .007; vel = dx * .007 / Math.max(8, now - drag.t) * 16; drag.x = e.clientX; drag.t = now; lastDrag = now; }
     });
     const up = () => { drag = null; canvas.classList.remove('grab'); };
     canvas.addEventListener('pointerup', up); canvas.addEventListener('pointercancel', up);
@@ -1558,7 +1318,6 @@ import * as THREE from 'three';
     new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(storyEl);
 
     let ringIdx = 0, ringT = 0, sS = -9;
-    const qH = y => (HY[0] - y) / (HY[0] - HY[1]), qW = qH(hand.L(J.hand.rings.wrist.c).y), qF = qH(hand.L(J.hand.rings.finger.c).y);
     const frameFn = now => {
       requestAnimationFrame(frameFn);
       const last0 = last, dt = Math.min(.05, (now - last) / 1000); last = now;
@@ -1574,58 +1333,54 @@ import * as THREE from 'three';
       if (!RM) asm = clamp((T - .1) / 2.2, 0, 1);
       const heroW = 1 - smooth(0, .6, s);
 
-      // stop i → i+1
+      // stop i → i+1: hero → FitXpress → Mobile Tailor → (the whole body turns, the camera flies to her hand) AI Wrist → Finger
       const i = clamp(Math.floor(s), 0, 4), j = Math.min(4, i + 1), f = smooth(.18, .82, s - i), ff = smooth(.05, .5, s - i);
-      const gS = [Lc.hero, Lc.fx, Lc.mt, Lc.mt, Lc.mt], hS = [Lc.wrist, Lc.wrist, Lc.wrist, Lc.wrist, Lc.finger];
+      const ST = [Lc.hero, Lc.fx, Lc.mt, Lc.wrist, Lc.finger];
       const FR = [[...Lc.heroFrame, Lc.heroFrameOp], [...Lc.heroFrame, Lc.heroFrameOp], [...Lc.mtFrame, 1], [...Lc.wristFrame, 1], [...Lc.wristFrame, 1]];
-      const g = mixSt(gS[i], gS[j], f), h = mixSt(hS[i], hS[j], f);
+      const g = mixSt(ST[i], ST[j], f);
 
-      // pointer: a slow parallax tilt, drag turns her (limited, springs back), idle sway in the hero
+      // pointer: a slow parallax tilt, drag turns her (any amount; back to the front after you let go), idle sway in the hero
       const hov = hoverT && !drag && !m;
       pm.x += ((hov ? mN.x : 0) - pm.x) * Math.min(1, dt * 2.5); pm.y += ((hov ? mN.y : 0) - pm.y) * Math.min(1, dt * 2.5);
-      if (!drag) { user = clamp(user + vel, -.85, .85); vel *= Math.pow(.02, dt); if (now - lastDrag > 500) user += (0 - user) * Math.min(1, dt * 1.6); }
-      const idle = RM ? 0 : .12 * Math.sin(T * .33) * heroW;
-      const wI = 1 - .55 * smooth(.3, 1.4, s);
-      place(girl, g, H, W, pm.x * 12 * wI, pm.y * 8 * wI, -pm.y * .05 * wI, (user + idle + pm.x * .1) * wI);
-      place(hand, h, H, W, pm.x * 10, pm.y * 6, -pm.y * .05, user * .6 + pm.x * .1 + (RM ? 0 : .06 * Math.sin(T * .4)));
-      PU.mG.value.copy(girl.inner.matrixWorld); PU.mH.value.copy(hand.inner.matrixWorld);
-      girl.U.uK.value = g.k; hand.U.uK.value = h.k;
+      if (!drag) { user += vel; vel *= Math.pow(.02, dt); if (now - lastDrag > 700) { const home = Math.round(user / TAU) * TAU; user += (home - user) * Math.min(1, dt * 1.4); } }
+      const idle = RM ? 0 : .14 * Math.sin(T * .33) * heroW;
+      const wI = 1 - .55 * smooth(.3, 1.4, s), zI = 1 - .8 * smooth(2.2, 2.9, s);
+      place(g, pm.x * 12 * wI * zI, pm.y * 8 * wI * zI, -pm.y * .05 * wI, user * (1 - .5 * smooth(2.2, 2.9, s)) + (idle + pm.x * .1) * wI);
 
       // the dashed frame: Figma hero frame, then Kristina's wrist frame; her arms and legs run out of it
       const fa = FR[i], fb = FR[j];
-      const fop = lerp(fa[4], fb[4], ff) * smooth(.12, .55, asm);
-      setFrame(lerp(fa[0], fb[0], f) + pm.x * 4, lerp(fa[1], fb[1], f) + pm.y * 3, lerp(fa[2], fb[2], f), lerp(fa[3], fb[3], f), fop * .95, .975 + .025 * smooth(.1, .7, asm));
+      const fop = lerp(fa[4], fb[4], ff);
+      setFrame(lerp(fa[0], fb[0], f) + pm.x * 4, lerp(fa[1], fb[1], f) + pm.y * 3, lerp(fa[2], fb[2], f), lerp(fa[3], fb[3], f), fop * .95);
 
-      // girl: assembles from her dots, legs cut by the frame in the hero, dissolves into the hand at AI Wrist
+      // the girl: her dots fly in over the picture and land where its dots are, the picture fades, the dark body fills in under
+      // them; legs cut by the frame in the hero; in the zooms the rest of her dims around the hand
       const fade = m ? (.25 + .75 * smooth(.04, .26, s)) * (1 - smooth(4.25, 4.6, s)) : 1;
-      // relay: the girl dissolves from the head down while her dots fly into the hand, which builds from the forearm to the fingertips
-      const mo = RM ? (s < 2.6 ? 0 : 1) : clamp((s - 2.24) / .68, 0, 1);
-      const edgeG = mo > 0 ? mo / .7 - .014 : -1, edgeH = mo >= 1 ? 2 : (mo - .3) / .7;
-      const opG = smooth(.66, .97, asm) * fade, opH = fade;
-      const clipPx = lerp(Lc.hero.clip, 1800, smooth(.03, .3, s));
-      girl.U.uOp.value = opG; girl.U.uClip.value = -(clipPx - J.girl.h / 2) / 1000; girl.U.uLift.value = 0;
-      girl.U.uCut.value.set(GY[0], GY[1], edgeG); girl.U.uCutGlow.value = smooth(0, .03, mo) * (1 - smooth(.65, .72, mo));
-      hand.U.uOp.value = opH; hand.U.uLift.value = 0;
-      hand.U.uCut.value.set(HY[0], HY[1], edgeH); hand.U.uCutGlow.value = smooth(.3, .34, mo) * (1 - smooth(.95, 1, mo));
-      girl.outer.visible = opG > .002 && edgeG < 1.02; hand.outer.visible = opH > .002 && mo > .3;
-      PU.uAsm.value = asm; PU.uVisA.value = RM ? 0 : 1 - smooth(.8, 1, asm); PU.uMorph.value = mo; PU.uVisM.value = 0;
-      PU.uOpG.value = opG; PU.uOpH.value = mo > .3 ? opH : 0; PU.uFade.value = fade; PU.uClipG.value = girl.U.uClip.value;
-      PU.uPt.value = clamp(2.5 * lerp(g.k, h.k, mo), 1.05, 2.6); PU.uPR.value = PR;
-      points.visible = PU.uVisA.value > .001 || (mo > 0 && mo < 1) || opG > .01 || opH > .01;
+      const opG = smooth(.66, .97, asm) * fade;
+      if (posterLive) { fbw.style.opacity = (posterOp(s) * (1 - smooth(.45, .95, asm))).toFixed(3); if (asm >= 1) { posterLive = false; fbw.style.opacity = 0; } }
+      const clipPx = lerp(Lc.hero.clip, 1800, smooth(.03, .3, s)), clipY = -(clipPx - M.h / 2) / 1000;
+      OU.uOp.value = opG; OU.uClip.value = DU.uClip.value = clipY;
+      DU.uOp.value = fade; DU.uAsm.value = asm;
+      const fw = smooth(3.15, 3.75, s);
+      DU.uFocus.value = smooth(2.3, 2.95, s); DU.uFocusP.value.lerpVectors(L(M.rings.wrist.c), L(M.rings.finger.c), fw); DU.uFocusR.value = lerp(.21, .085, fw);
+      outer.visible = fade > .002;
+      // finer rows on her right forearm (AI Wrist) and hand (Finger) come in with the camera; the dots keep about half their
+      // on-screen spacing in size at every stop
+      const lv1 = smooth(2.3, 2.9, s), lv2 = smooth(3.25, 3.8, s);
+      DU.uLv1.value = lv1; DU.uLv2.value = lv2; DU.uWS.value = outer.scale.x;
+      DU.uPt.value = clamp(g.k * PITCH / ((1 + lv1) * (1 + lv2)) * .5, .9, 2.2); DU.uPR.value = PR;
 
-      // hover: the dots under the cursor lift off the body
-      const hv = hoverT && !drag && !m ? 1 : 0;
-      for (const U of [girl.U, PU]) { U.uHover.value += (hv - U.uHover.value) * Math.min(1, dt * 5); U.uMouse.value.copy(mouse); U.uR.value = 92 * PR; }
-      hand.U.uHover.value = girl.U.uHover.value; hand.U.uMouse.value.copy(mouse); hand.U.uR.value = 80 * PR;
+      // hover: the dots under the cursor lift off the body (not in the zooms)
+      const hv = hoverT && !drag && !m ? 1 - DU.uFocus.value : 0;
+      DU.uHover.value += (hv - DU.uHover.value) * Math.min(1, dt * 5); DU.uMouse.value.copy(mouse); DU.uR.value = 92 * PR;
 
       // scan beam over the hero
       const cyc = (T - 2.3) % 8.5, sweep = clamp(cyc / 2.6, 0, 1);
-      const topY = -(95 - J.girl.h / 2) / 1000, botY = girl.U.uClip.value;
-      const scanY = lerp(topY, Math.max(botY, -(1604 - J.girl.h / 2) / 1000), sweep);
+      const topY = -(95 - M.h / 2) / 1000, botY = clipY;
+      const scanY = lerp(topY, Math.max(botY, -(1604 - M.h / 2) / 1000), sweep);
       const scanA = RM || T < 2.3 ? 0 : heroW * (cyc > 0 && cyc < 2.6 ? smooth(0, .12, sweep) * (1 - smooth(.88, 1, sweep)) : 0);
-      girl.U.uScanY.value = scanY; girl.U.uScanA.value = scanA;
+      DU.uScanY.value = scanY; DU.uScanA.value = scanA;
       if (!m && scanA > .01) {
-        tmp.set(girl.L(g.P).x, scanY, 0).applyMatrix4(girl.inner.matrixWorld).project(camera);
+        tmp.set(L(g.P).x, scanY, 0).applyMatrix4(inner.matrixWorld).project(camera);
         const by = (-tmp.y * .5 + .5) * H, fr0 = Lc.heroFrame;
         Object.assign(beam.style, { transform: `translate(${(fr0[0] - 26).toFixed(1)}px,${by.toFixed(1)}px)`, width: fr0[2] + 52 + 'px', opacity: (scanA * fop).toFixed(3) });
       } else beam.style.opacity = 0;
@@ -1639,9 +1394,10 @@ import * as THREE from 'three';
         R.l.visible = mtW > .01;
       });
       listRows.forEach(r => r.classList.toggle('hi', r.dataset.k === RING_ORDER[ringIdx]));
-      const wmW = (1 - smooth(.3, .45, Math.abs(s - 3))) * smooth(qW, qW + .06, edgeH), fiW = (1 - smooth(.3, .45, Math.abs(s - 4))) * smooth(qF, qF + .04, edgeH), pulse = .75 + .25 * Math.sin(T * 3);
-      wristBand.core.material.uniforms.uOp.value = wmW * opH; wristBand.halo.material.uniforms.uOp.value = wmW * .55 * pulse * opH;
-      fingerBand.core.material.uniforms.uOp.value = fiW * opH; fingerBand.halo.material.uniforms.uOp.value = fiW * .55 * pulse * opH;
+      const wmW = 1 - smooth(.3, .45, Math.abs(s - 3)), fiW = 1 - smooth(.3, .45, Math.abs(s - 4)), pulse = .75 + .25 * Math.sin(T * 3);
+      wristBand.core.material.uniforms.uOp.value = wmW * opG; wristBand.halo.material.uniforms.uOp.value = wmW * .55 * pulse * opG;
+      fingerBand.core.material.uniforms.uOp.value = fiW * opG; fingerBand.halo.material.uniforms.uOp.value = fiW * .55 * pulse * opG;
+      wristBand.core.visible = wristBand.halo.visible = wmW > .005; fingerBand.core.visible = fingerBand.halo.visible = fiW > .005;
 
       renderer.render(scene, camera);
 
@@ -1651,8 +1407,8 @@ import * as THREE from 'three';
       // so a fast scroll back up glides past the stops instead of flashing every card on the way
       const settled = Math.abs(sRaw - sS) < .1;
       CARDS.forEach((c, k) => {
-        const was = c.el.classList.contains('on'), near = Math.abs(s - c.s), handOk = c.s < 3 || edgeH > (c.s === 3 ? qW : qF) + .05;
-        const on = asm > .97 && handOk && (was ? near < .4 : near < .3 && settled);
+        const was = c.el.classList.contains('on'), near = Math.abs(s - c.s);
+        const on = asm > .97 && (was ? near < .4 : near < .3 && settled);
         if (on !== was) { c.el.classList.toggle('on', on); c.el.style.transitionDelay = on ? (k % 3) * 120 + 'ms' : '0ms'; }
         const [ax, ay] = project(AN[c.a]);
         const cw = c.el.offsetWidth * (m ? .82 : 1), ch = c.el.offsetHeight * (m ? .82 : 1);
