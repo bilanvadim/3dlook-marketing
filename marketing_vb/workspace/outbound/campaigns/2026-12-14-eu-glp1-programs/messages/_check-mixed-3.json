@@ -1,0 +1,205 @@
+{
+ "campaign": "2026-12-14-eu-glp1-programs",
+ "checked": 34,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "mixed-3",
+ "generated": "2026-12-15T11:33:40",
+ "hard": [],
+ "soft": [
+  [
+   "terminology",
+   "jonathan-dos-santos-md-phd-01b92a94 M2",
+   "«80+ measurements»: §2.13 prefers «80+ body measurements»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Webdoctor.ie: lawrence-l-4106731b / samantha-macdonald-b0b23b68",
+   "«fitxpress adds a guided two-photo scan at each sc…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Webdoctor.ie: lawrence-l-4106731b / ronaldvantonder",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Clinicas Dorsia: josé-antonio-sánchez-gutiérrez-25849b6 / mar-tirado-7a0532a3",
+   "«dorsia promises personalized medical follow-up of…»"
+  ],
+  [
+   "same sentence at one company",
+   "Clinicas Dorsia: josé-antonio-sánchez-gutiérrez-25849b6 / maria-jose-ortega-s%c3%a1ez-a56a2a1b0",
+   "«Dorsia promises personalized medical follow-up of each pati…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Clinicas Dorsia: manuela-serna-cueto-3701662aa / yanina-cargnelutti-142bb450",
+   "«I can also walk you through it on a call, booked at Olena»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Clinicas Dorsia: mar-tirado-7a0532a3 / maria-jose-ortega-s%c3%a1ez-a56a2a1b0",
+   "«the group promises medical follow-up of each pati…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Clinicas Dorsia: mar-tirado-7a0532a3 / yanina-cargnelutti-142bb450",
+   "«fitxpress adds two guided photos in the clinic's…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Clinicas Dorsia: yanina-cargnelutti-142bb450 / maria-jose-ortega-s%c3%a1ez-a56a2a1b0",
+   "«fitxpress puts a guided two-photo scan in the cli…»"
+  ],
+  [
+   "same sentence at one company",
+   "TeleClinic: adrian-schneider-21643123 / lisa-m-wagner",
+   "«TeleClinic offers video consultations with doctors experien…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "TeleClinic: adrian-schneider-21643123 / matthias-hoyer-709b39149",
+   "«hi adrian, the recommended setup is the sdk with…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "TeleClinic: julian-si / jannik-mahr",
+   "«fitxpress returns 80+ body measurements and fat a…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "CUF: rui-diniz-4010b4196 / ines-vigario",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "CUF: henrique-santana-3158842a / catarina-roquette-dur%c3%a3o-25616638",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "sentence opening repeated",
+   "Supernormal ×3",
+   "«it supports remote progress tracking…»: juliabielik, leoallebeck, tom-coleman-supernormal"
+  ],
+  [
+   "sentence opening repeated",
+   "Embla ×4",
+   "«it supports remote progress tracking…»: emilia-wu-872911b7, henrik-rindel-gudbergsen, laust-wilster-axelsen-2a904731, pernille-severinsen"
+  ],
+  [
+   "sentence opening repeated",
+   "Clinicas Dorsia ×3",
+   "«dorsia promises personalized medical follow…»: josé-antonio-sánchez-gutiérrez-25849b6, maria-jose-ortega-s%c3%a1ez-a56a2a1b0, vanessa-ruperez-43497a94"
+  ],
+  [
+   "sentence opening repeated",
+   "Clinicas Dorsia ×6",
+   "«it supports remote progress tracking…»: josé-antonio-sánchez-gutiérrez-25849b6, manuela-serna-cueto-3701662aa, mar-tirado-7a0532a3, maria-jose-ortega-s%c3%a1ez-a56a2a1b0"
+  ],
+  [
+   "sentence opening repeated",
+   "Clinicas Dorsia ×3",
+   "«or point me to whoever…»: josé-antonio-sánchez-gutiérrez-25849b6, manuela-serna-cueto-3701662aa, yanina-cargnelutti-142bb450"
+  ],
+  [
+   "sentence opening repeated",
+   "TeleClinic ×3",
+   "«it supports remote progress tracking…»: julian-si, lisa-m-wagner, nicola-beringer"
+  ],
+  [
+   "sentence opening repeated",
+   "Webdoctor.ie ×4",
+   "«it supports remote progress tracking…»: drahmedaali, lawrence-l-4106731b, ronaldvantonder, samantha-macdonald-b0b23b68"
+  ],
+  [
+   "sentence opening repeated",
+   "CUF ×4",
+   "«it returns 80+ body measurements…»: catarina-roquette-dur%c3%a3o-25616638, henrique-santana-3158842a, ines-vigario, rui-diniz-4010b4196"
+  ],
+  [
+   "sentence opening repeated",
+   "CUF ×6",
+   "«it supports remote progress tracking…»: catarina-roquette-dur%c3%a3o-25616638, henrique-santana-3158842a, ines-vigario, jonathan-dos-santos-md-phd-01b92a94"
+  ],
+  [
+   "sentence opening repeated",
+   "CUF ×3",
+   "«fitxpress adds a guided two…»: henrique-santana-3158842a, ines-vigario, jonathan-dos-santos-md-phd-01b92a94"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "CUF ×2",
+   "«cuf's weight loss…»: henrique-santana-3158842a, rui-diniz-4010b4196"
+  ],
+  [
+   "M1 product sentence shared",
+   "CUF ×3",
+   "«x adds a guided two photo…»: henrique-santana-3158842a, ines-vigario, jonathan-dos-santos-md-phd-01b92a94"
+  ],
+  [
+   "M1 product sentence shared",
+   "CUF ×4",
+   "«x returns 80+ body measurements and…»: catarina-roquette-dur%c3%a3o-25616638, henrique-santana-3158842a, ines-vigario, rui-diniz-4010b4196"
+  ],
+  [
+   "M1 product sentence shared",
+   "Clinicas Dorsia ×2",
+   "«x returns 80+ body measurements and…»: maria-jose-ortega-s%c3%a1ez-a56a2a1b0, yanina-cargnelutti-142bb450"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Supernormal ×2",
+   "«you moved from…»: leoallebeck, tom-coleman-supernormal"
+  ],
+  [
+   "M1 product sentence shared",
+   "Supernormal ×2",
+   "«x adds a guided two photo…»: leoallebeck, tom-coleman-supernormal"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "TeleClinic ×2",
+   "«you moved from…»: adrian-schneider-21643123, matthias-hoyer-709b39149"
+  ],
+  [
+   "M1 product sentence shared",
+   "TeleClinic ×2",
+   "«x is a guided two photo…»: jannik-mahr, matthias-hoyer-709b39149"
+  ],
+  [
+   "M1 product sentence shared",
+   "TeleClinic ×2",
+   "«x returns 80+ body measurements and…»: jannik-mahr, julian-si"
+  ],
+  [
+   "M1 product sentence shared",
+   "Webdoctor.ie ×2",
+   "«x adds a guided two photo…»: lawrence-l-4106731b, samantha-macdonald-b0b23b68"
+  ],
+  [
+   "M1 product sentence shared",
+   "Webdoctor.ie ×2",
+   "«x returns 80+ body measurements and…»: lawrence-l-4106731b, ronaldvantonder"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«at each scheduled check in…»: henrik-rindel-gudbergsen, ines-vigario, juliabielik, lawrence-l-4106731b"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«whether further assessment is needed…»: catarina-roquette-dur%c3%a3o-25616638, drahmedaali, henrik-rindel-gudbergsen, juliabielik"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«and framing validation runs in…»: adrian-schneider-21643123, eschmann, matthias-hoyer-709b39149"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«to its own patient file…»: maria-jose-ortega-s%c3%a1ez-a56a2a1b0, samantha-macdonald-b0b23b68, vanessa-ruperez-43497a94"
+  ]
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "campaign": "2026-12-14-eu-glp1-programs",
+ "checked": 15,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "capio-2",
+ "generated": "2026-12-15T11:33:24",
+ "hard": [],
+ "soft": [
+  [
+   "near-duplicate sentence",
+   "Capio: camilla-widerberg-9a2479166 / emma-bauer-938652170",
+   "«fitxpress asks the patient for two guided photos…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: ingrid-lindeborg-505645137 / emily-bjuvhag-855a49246",
+   "«otherwise a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: anne-louise-m-55a05216a / emma-bauer-938652170",
+   "«how the capture and the record work is laid out a…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: ditte-ljungman-728222152 / sofi-andré",
+   "«fitxpress has a patient take two guided photos in…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: ditte-ljungman-728222152 / maria-nilsson-hjord-3a03411b9",
+   "«fitxpress has a patient take two guided photos in…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: sofi-andré / maria-nilsson-hjord-3a03411b9",
+   "«fitxpress gives a patient two guided photos to ta…»"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×14",
+   "«it supports remote progress tracking…»: anna-karin-dahl-890299160, anne-louise-m-55a05216a, camilla-widerberg-9a2479166, ditte-ljungman-728222152"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«dated record per check in…»: anne-louise-m-55a05216a, ingrid-lindeborg-505645137, åsa-plath-551105183"
+  ]
+ ]
+}

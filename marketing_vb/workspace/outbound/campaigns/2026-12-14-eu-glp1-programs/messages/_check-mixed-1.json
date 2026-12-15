@@ -1,0 +1,185 @@
+{
+ "campaign": "2026-12-14-eu-glp1-programs",
+ "checked": 32,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "mixed-1",
+ "generated": "2026-12-15T11:34:08",
+ "hard": [],
+ "soft": [
+  [
+   "near-duplicate sentence",
+   "Sanitas: susana-quintanilla / gonzalo-sanz-de-sandoval",
+   "«fitxpress adds a guided two-photo scan with 80+ b…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Sanitas: susana-quintanilla / javifernandezal",
+   "«a short read is available at if drop or digital h…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Sanitas: joseluisruizrevuelta / daniel-tizón-8a676a137",
+   "«how does sanitas review a new sdk before it enter…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Sanitas: gonzalo-sanz-de-sandoval / marta-diez-san",
+   "«hi gonzalo, you have worked on sanitas strategy f…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Sanitas: gonzalo-sanz-de-sandoval / javifernandezal",
+   "«fitxpress adds a guided two-photo scan: 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Kry: malinwennergren / line-lantz-a1801181",
+   "«fitxpress adds a guided two-photo scan in the app…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Kry: malinwennergren / elisabeth-akerlie-berg-833696201",
+   "«the program page is at if the weight program sits…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Kry: line-lantz-a1801181 / elisabeth-akerlie-berg-833696201",
+   "«a fitxpress guided two-photo scan inside the prov…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Kry: annica-lindgren-033157a6 / martina-bäck-b5b354145",
+   "«for a weight-loss program like kry's, a fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Kry: annica-lindgren-033157a6 / jenny-lundqvist-60b86014a",
+   "«for a weight-loss program like kry's, a fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Kry: annica-lindgren-033157a6 / matilda-ardelius-holmberg-3a314130a",
+   "«for a weight-loss program like kry's, a fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Kry: jenny-lundqvist-60b86014a / matilda-ardelius-holmberg-3a314130a",
+   "«for a weight-loss program like kry's, fitxpress a…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Kry: matilda-ardelius-holmberg-3a314130a / evelina-norin-7a4b6b262",
+   "«hi matilda, a weight line says little about what…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Balance: jesusrebollo / albertoaliagaverdugo",
+   "«fitxpress adds a guided two-photo scan inside the…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Balance: fervazquez / carmen-meixide",
+   "«a guided two-photo capture with pose and framing…»"
+  ],
+  [
+   "sentence opening repeated",
+   "Sanitas ×3",
+   "«it supports remote progress tracking…»: gonzalo-sanz-de-sandoval, javifernandezal, susana-quintanilla"
+  ],
+  [
+   "sentence opening repeated",
+   "Sanitas ×3",
+   "«a call can be booked…»: gonzalo-sanz-de-sandoval, javifernandezal, susana-quintanilla"
+  ],
+  [
+   "sentence opening repeated",
+   "Kry ×6",
+   "«80+ body measurements and fat…»: ameli-norling-a295513b, annica-lindgren-033157a6, augustinfrappa, jenny-lundqvist-60b86014a"
+  ],
+  [
+   "sentence opening repeated",
+   "Kry ×13",
+   "«it supports remote progress tracking…»: ameli-norling-a295513b, annica-lindgren-033157a6, elisabeth-akerlie-berg-833696201, evelina-norin-7a4b6b262"
+  ],
+  [
+   "sentence opening repeated",
+   "Kry ×3",
+   "«a call can be booked…»: augustinfrappa, elisabeth-akerlie-berg-833696201, malinwennergren"
+  ],
+  [
+   "sentence opening repeated",
+   "Kry ×4",
+   "«a guided two photo scan…»: evelina-norin-7a4b6b262, magnus-olivesten-194635203, malin-bergmark-84b560181, peter-tenghamn-853a03a0"
+  ],
+  [
+   "sentence opening repeated",
+   "Balance ×3",
+   "«fitxpress adds a guided two…»: albertoaliagaverdugo, jesusrebollo, moisestrusberg"
+  ],
+  [
+   "sentence opening repeated",
+   "Balance ×3",
+   "«it supports remote progress tracking…»: albertoaliagaverdugo, javiergarciapalacios, moisestrusberg"
+  ],
+  [
+   "M1 product sentence shared",
+   "Balance ×3",
+   "«x adds a guided two photo…»: albertoaliagaverdugo, jesusrebollo, moisestrusberg"
+  ],
+  [
+   "M1 product sentence shared",
+   "Balance ×2",
+   "«x returns 80+ body measurements and…»: rezarezaee, vmerino"
+  ],
+  [
+   "M2 value-line opening shared",
+   "Balance ×3",
+   "«a pilot would…»: drozashemmi, fervazquez, jesusrebollo"
+  ],
+  [
+   "M1 product sentence shared",
+   "Kry ×2",
+   "«a fitxpress guided two photo scan…»: elisabeth-akerlie-berg-833696201, line-lantz-a1801181"
+  ],
+  [
+   "M1 product sentence shared",
+   "Kry ×2",
+   "«a guided two photo scan from…»: evelina-norin-7a4b6b262, peter-tenghamn-853a03a0"
+  ],
+  [
+   "M1 product sentence shared",
+   "Kry ×2",
+   "«for a weight loss program like…»: annica-lindgren-033157a6, jenny-lundqvist-60b86014a"
+  ],
+  [
+   "M1 product sentence shared",
+   "Kry ×2",
+   "«in a weight loss program like…»: martina-bäck-b5b354145, matilda-ardelius-holmberg-3a314130a"
+  ],
+  [
+   "M1 product sentence shared",
+   "Kry ×2",
+   "«x adds a guided two photo…»: ameli-norling-a295513b, malinwennergren"
+  ],
+  [
+   "M2 value-line opening shared",
+   "Kry ×3",
+   "«a dated record…»: jenny-lundqvist-60b86014a, katharina-martinsson-8875439a, peter-tenghamn-853a03a0"
+  ],
+  [
+   "M1 product sentence shared",
+   "Sanitas ×2",
+   "«a guided two photo scan from…»: javifernandezal, marta-diez-san"
+  ],
+  [
+   "M1 product sentence shared",
+   "Sanitas ×2",
+   "«x adds a guided two photo…»: gonzalo-sanz-de-sandoval, susana-quintanilla"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«dated record per check in…»: albertoaliagaverdugo, javiergarciapalacios, jenny-lundqvist-60b86014a, malinwennergren"
+  ]
+ ]
+}

@@ -1,0 +1,1900 @@
+{
+ "campaign": "2026-12-14-eu-glp1-programs",
+ "checked": 215,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": null,
+ "generated": "2026-12-15T11:37:35",
+ "hard": [],
+ "soft": [
+  [
+   "call ask in Message 1?",
+   "josep-m-gost-3355ab5 M1",
+   "referral_call: the call belongs in Message 2"
+  ],
+  [
+   "call ask in Message 1?",
+   "pierreoliviercalande M1",
+   "referral_call: the call belongs in Message 2"
+  ],
+  [
+   "terminology",
+   "jonathan-dos-santos-md-phd-01b92a94 M2",
+   "«80+ measurements»: §2.13 prefers «80+ body measurements»"
+  ],
+  [
+   "call ask in Message 1?",
+   "pedrovillarinomarzo M1",
+   "referral_call: the call belongs in Message 2"
+  ],
+  [
+   "M1 closing ask repeated",
+   "Wellis ×2",
+   "«at a check-in, what does the medical team look at…»: remcodejong2, amber-kortekaas-393b42157"
+  ],
+  [
+   "M2 closing ask repeated",
+   "Mehilainen ×2",
+   "«would a call make sense?»: katariinasilander, anssihartiala"
+  ],
+  [
+   "M2 closing ask repeated",
+   "Mehilainen ×4",
+   "«would a call help?»: petri-leiponen-a62385130, antero-vanhala, susannaheino, juhotoiviainen"
+  ],
+  [
+   "M2 closing ask repeated",
+   "Mehilainen ×2",
+   "«worth a call?»: miika-salo-2933095b, helj%c3%a4-pyyhti%c3%a4-1225b3141"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: lina-vigren-6b788961 / cecilia-nilsson-06458b108",
+   "«if another person at capio owns digital follow-up…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: sima-niklund-1743b367 / hogback-tina-31469368",
+   "«fitxpress is a guided two-photo scan that a provi…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: sima-niklund-1743b367 / helena-rohman-91208410",
+   "«fitxpress is a guided two-photo scan that a provi…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: sima-niklund-1743b367 / åsa-plath-551105183",
+   "«fitxpress is a guided two-photo scan that a provi…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: sima-niklund-1743b367 / anne-louise-m-55a05216a",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: sima-niklund-1743b367 / olof-tegsjö-08823440",
+   "«where a patient started weight-loss medication el…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: sima-niklund-1743b367 / azita-mohammadzadeh-04a71711a",
+   "«if someone at capio owns remote follow-up, point…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: sima-niklund-1743b367 / ylva-hagsköld-5122b022a",
+   "«if someone at capio owns remote follow-up, point…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: hogback-tina-31469368 / helena-rohman-91208410",
+   "«fitxpress puts a guided two-photo scan into the p…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: hogback-tina-31469368 / johanwranne",
+   "«fitxpress puts a guided two-photo scan into the p…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: daniel-olsson-got / johanwranne",
+   "«otherwise a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: daniel-olsson-got / petra-ölund-92a06099",
+   "«otherwise a call can be booked at olena»"
+  ],
+  [
+   "same sentence at one company",
+   "Capio: daniel-olsson-got / ingrid-lindeborg-505645137",
+   "«Otherwise a call can be booked at Olena»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: daniel-olsson-got / emily-bjuvhag-855a49246",
+   "«otherwise a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: helena-rohman-91208410 / johanwranne",
+   "«fitxpress is a guided two-photo scan in the provi…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: helena-rohman-91208410 / lena-fahlsten-5b2b79b5",
+   "«details are at and a short call can be set at ole…»"
+  ],
+  [
+   "same sentence at one company",
+   "Capio: gunilla-von-bergen-lodnert-19426b46 / monica-edström-a5939791",
+   "«If a patient at Dragonen works on lifestyle change with a d…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Capio: gunilla-von-bergen-lodnert-19426b46 / petra-ölund-92a06099",
+   "«A pointer to whoever at Capio owns digital care would help…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: lisa-mardon-03593449 / azita-mohammadzadeh-04a71711a",
+   "«if someone at capio owns remote follow-up, i woul…»"
+  ],
+  [
+   "same sentence at one company",
+   "Capio: lisa-mardon-03593449 / ylva-hagsköld-5122b022a",
+   "«If someone at Capio owns remote follow-up, I would take the…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: lisa-mardon-03593449 / anna-hedlund-003b0381",
+   "«the flow is at and you can pick a call time at ol…»"
+  ],
+  [
+   "same sentence at one company",
+   "Capio: ulrica-berggren-4726724a / camilla-lorentzon-44957087",
+   "«A pointer to whoever at Capio reviews new patient-app vendo…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: ulrica-berggren-4726724a / anna-rosenborg-969740134",
+   "«more on the flow is at and a call fits at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: britta-wallgren-3109421b / åke-kihlberg-88642297",
+   "«see for the flow, or pick a time for a call at ol…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: marianne-calling-a163ba50 / johanwranne",
+   "«the page is and a call can go in at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: marianne-calling-a163ba50 / petra-ölund-92a06099",
+   "«the page is and a call can go in at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: marianne-calling-a163ba50 / anna-rosenborg-969740134",
+   "«the page is and a call can go in at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: marita-åvall-28987353 / ditte-ljungman-728222152",
+   "«the flow is shown at and a time for a call can be…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: marita-åvall-28987353 / emily-bjuvhag-855a49246",
+   "«the flow is shown at and a time for a call can be…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: katrin-wannelöf-139a262a / anna-rosenborg-969740134",
+   "«i put the flow at and a call slot is at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: anna-melin-72439412b / martin-jensen-5259a2146",
+   "«if a patient living with obesity is seen at capio…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: johan-ellegård-597053118 / jörgen-malmenskog-8a7857137",
+   "«the page describes the flow, and a call can be se…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: azita-mohammadzadeh-04a71711a / emma-bauer-938652170",
+   "«with fitxpress a patient takes two guided photos…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: azita-mohammadzadeh-04a71711a / ylva-hagsköld-5122b022a",
+   "«if someone at capio owns remote follow-up, i can…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: anna-hedlund-003b0381 / charlotte-klang-olsson-89aa67b4",
+   "«the flow is at and you can book a call at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: lena-fahlsten-5b2b79b5 / johanwranne",
+   "«the scan behind fitxpress takes two guided photos…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: johanwranne / josefine-svantesson-6bb254255",
+   "«fitxpress runs on two guided photos in the provid…»"
+  ],
+  [
+   "same sentence at one company",
+   "Capio: johanwranne / petra-ölund-92a06099",
+   "«The page is and a call can be booked at Olena»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: johanwranne / ingrid-lindeborg-505645137",
+   "«the page is and a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: johanwranne / emily-bjuvhag-855a49246",
+   "«the page is and a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: ali-rezai-5b4366109 / josefine-svantesson-6bb254255",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: ali-rezai-5b4366109 / anna-rosenborg-969740134",
+   "«the measures are scan completion, review time per…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: petra-ölund-92a06099 / ingrid-lindeborg-505645137",
+   "«the page is at and a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: petra-ölund-92a06099 / emily-bjuvhag-855a49246",
+   "«the page is at and a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: anna-rosenborg-969740134 / emily-bjuvhag-855a49246",
+   "«the flow is at and a call can go in at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: camilla-widerberg-9a2479166 / emma-bauer-938652170",
+   "«fitxpress asks the patient for two guided photos…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: ingrid-lindeborg-505645137 / emily-bjuvhag-855a49246",
+   "«otherwise a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: anne-louise-m-55a05216a / emma-bauer-938652170",
+   "«how the capture and the record work is laid out a…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: ditte-ljungman-728222152 / sofi-andré",
+   "«fitxpress has a patient take two guided photos in…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: ditte-ljungman-728222152 / maria-nilsson-hjord-3a03411b9",
+   "«fitxpress has a patient take two guided photos in…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: sofi-andré / maria-nilsson-hjord-3a03411b9",
+   "«fitxpress gives a patient two guided photos to ta…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "MedLife: cristian-c-b9417066 / dorin-preda-42a09a13",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "same sentence at one company",
+   "Medicover: milosz-sokol / bartosz-hoński-3902281",
+   "«The obesity treatment clinic in Poland works with a multi-s…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Medicover: milosz-sokol / wojciechkurdej",
+   "«The obesity treatment clinic in Poland works with a multi-s…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Medicover: milosz-sokol / michal-jaslan",
+   "«The obesity treatment clinic in Poland works with a multi-s…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Medicover: milosz-sokol / p-ufer",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "same sentence at one company",
+   "Medicover: bartosz-hoński-3902281 / wojciechkurdej",
+   "«Medicover's obesity treatment clinic in Poland works with a…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Medicover: bartosz-hoński-3902281 / michal-jaslan",
+   "«Medicover's obesity treatment clinic in Poland works with a…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Medicover: wojciechkurdej / michal-jaslan",
+   "«The obesity treatment clinic in Poland works with a multi-s…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Medicover: wojciechkurdej / florian-dietrich-169423231",
+   "«fitxpress is a guided two-photo scan in the patie…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Medicover: wojciechkurdej / p-ufer",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Medicover: michal-jaslan / p-ufer",
+   "«for a technical call, you can pick a time at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Medicover: michal-jaslan / florian-dietrich-169423231",
+   "«for a technical call, you can pick a time at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Medicover: p-ufer / florian-dietrich-169423231",
+   "«fitxpress is an sdk and api that adds a guided tw…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Webdoctor.ie: lawrence-l-4106731b / samantha-macdonald-b0b23b68",
+   "«fitxpress adds a guided two-photo scan at each sc…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Webdoctor.ie: lawrence-l-4106731b / ronaldvantonder",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Sanitas: susana-quintanilla / gonzalo-sanz-de-sandoval",
+   "«fitxpress adds a guided two-photo scan with 80+ b…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Sanitas: susana-quintanilla / javifernandezal",
+   "«a short read is available at if drop or digital h…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Sanitas: joseluisruizrevuelta / daniel-tizón-8a676a137",
+   "«how does sanitas review a new sdk before it enter…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Sanitas: gonzalo-sanz-de-sandoval / marta-diez-san",
+   "«hi gonzalo, you have worked on sanitas strategy f…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Sanitas: gonzalo-sanz-de-sandoval / javifernandezal",
+   "«fitxpress adds a guided two-photo scan: 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "LUX MED: michal-rybak-luxmed / tomekgarbowski",
+   "«lux med's obesity care includes regular nurse con…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "LUX MED: michal-rybak-luxmed / paulinagarstka",
+   "«lux med's obesity care includes regular nurse con…»"
+  ],
+  [
+   "same sentence at one company",
+   "LUX MED: michal-rybak-luxmed / marcin-kulpa-a8b598b",
+   "«LUX MED's obesity care includes regular nurse consultations…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "LUX MED: michal-rybak-luxmed / simona-wojcik",
+   "«lux med's obesity care includes regular nurse con…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "LUX MED: michal-rybak-luxmed / piotr-opalacz",
+   "«lux med's obesity care includes regular nurse con…»"
+  ],
+  [
+   "same sentence at one company",
+   "LUX MED: tomekgarbowski / paulinagarstka",
+   "«The obesity care program in Warsaw includes regular nurse c…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "LUX MED: tomekgarbowski / marcin-kulpa-a8b598b",
+   "«the obesity care program in warsaw includes regul…»"
+  ],
+  [
+   "same sentence at one company",
+   "LUX MED: tomekgarbowski / simona-wojcik",
+   "«The obesity care program in Warsaw includes regular nurse c…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "LUX MED: tomekgarbowski / piotr-opalacz",
+   "«the obesity care program in warsaw includes regul…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "LUX MED: paulinagarstka / marcin-kulpa-a8b598b",
+   "«the obesity care program in warsaw includes regul…»"
+  ],
+  [
+   "same sentence at one company",
+   "LUX MED: paulinagarstka / simona-wojcik",
+   "«The obesity care program in Warsaw includes regular nurse c…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "LUX MED: paulinagarstka / piotr-opalacz",
+   "«the obesity care program in warsaw includes regul…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "LUX MED: marcin-kulpa-a8b598b / simona-wojcik",
+   "«lux med's obesity care includes regular nurse con…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "LUX MED: marcin-kulpa-a8b598b / piotr-opalacz",
+   "«lux med's obesity care includes regular nurse con…»"
+  ],
+  [
+   "same sentence at one company",
+   "LUX MED: simona-wojcik / piotr-opalacz",
+   "«The obesity care in Warsaw includes regular nurse consultat…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Kry: malinwennergren / line-lantz-a1801181",
+   "«fitxpress adds a guided two-photo scan in the app…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Kry: malinwennergren / elisabeth-akerlie-berg-833696201",
+   "«the program page is at if the weight program sits…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Kry: line-lantz-a1801181 / elisabeth-akerlie-berg-833696201",
+   "«a fitxpress guided two-photo scan inside the prov…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Kry: annica-lindgren-033157a6 / martina-bäck-b5b354145",
+   "«for a weight-loss program like kry's, a fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Kry: annica-lindgren-033157a6 / jenny-lundqvist-60b86014a",
+   "«for a weight-loss program like kry's, a fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Kry: annica-lindgren-033157a6 / matilda-ardelius-holmberg-3a314130a",
+   "«for a weight-loss program like kry's, a fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Kry: jenny-lundqvist-60b86014a / matilda-ardelius-holmberg-3a314130a",
+   "«for a weight-loss program like kry's, fitxpress a…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Kry: matilda-ardelius-holmberg-3a314130a / evelina-norin-7a4b6b262",
+   "«hi matilda, a weight line says little about what…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Confido: anette-l-a2875033 / edvard-garder-05aba2235",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Confido: gretel-aess-85589278 / edvard-garder-05aba2235",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Clinica Universidad de Navarra: alvaroperlado / pedrovillarinomarzo",
+   "«fitxpress adds a guided two-photo scan to a progr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Clinicas Dorsia: josé-antonio-sánchez-gutiérrez-25849b6 / mar-tirado-7a0532a3",
+   "«dorsia promises personalized medical follow-up of…»"
+  ],
+  [
+   "same sentence at one company",
+   "Clinicas Dorsia: josé-antonio-sánchez-gutiérrez-25849b6 / maria-jose-ortega-s%c3%a1ez-a56a2a1b0",
+   "«Dorsia promises personalized medical follow-up of each pati…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Clinicas Dorsia: manuela-serna-cueto-3701662aa / yanina-cargnelutti-142bb450",
+   "«I can also walk you through it on a call, booked at Olena»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Clinicas Dorsia: mar-tirado-7a0532a3 / maria-jose-ortega-s%c3%a1ez-a56a2a1b0",
+   "«the group promises medical follow-up of each pati…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Clinicas Dorsia: mar-tirado-7a0532a3 / yanina-cargnelutti-142bb450",
+   "«fitxpress adds two guided photos in the clinic's…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Clinicas Dorsia: yanina-cargnelutti-142bb450 / maria-jose-ortega-s%c3%a1ez-a56a2a1b0",
+   "«fitxpress puts a guided two-photo scan in the cli…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "DocMorris: kaspar-niklaus / philipp-wierz-6361b9152",
+   "«fitxpress adds a guided two-photo scan in the doc…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "DocMorris: kaspar-niklaus / walter-hess-7a71882b5",
+   "«fitxpress adds a guided two-photo scan in the doc…»"
+  ],
+  [
+   "same sentence at one company",
+   "DocMorris: sarah-millar-7504054b / philipp-wierz-6361b9152",
+   "«The support program for people on weight-loss medication in…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "DocMorris: sarah-millar-7504054b / walter-hess-7a71882b5",
+   "«the support program for people on weight-loss med…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "DocMorris: philipp-wierz-6361b9152 / walter-hess-7a71882b5",
+   "«the support program for people on weight-loss med…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Irish Life Health: gordon-fallon-01baa437 / elaine-mcgovern-8097aaa",
+   "«the specialist weight loss support program launch…»"
+  ],
+  [
+   "same sentence at one company",
+   "Irish Life Health: gordon-fallon-01baa437 / ann-marie-nestor-631b4a12",
+   "«The Specialist Weight Loss Support program launched this ye…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Irish Life Health: gordon-fallon-01baa437 / rossbloomfield",
+   "«The Specialist Weight Loss Support program launched this ye…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Irish Life Health: elaine-mcgovern-8097aaa / ann-marie-nestor-631b4a12",
+   "«the specialist weight loss support program launch…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Irish Life Health: elaine-mcgovern-8097aaa / rossbloomfield",
+   "«the specialist weight loss support program launch…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Irish Life Health: elaine-mcgovern-8097aaa / damianfadden",
+   "«if a call suits you, you can pick a time at olena»"
+  ],
+  [
+   "same sentence at one company",
+   "Irish Life Health: ann-marie-nestor-631b4a12 / rossbloomfield",
+   "«The Specialist Weight Loss Support program launched this ye…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Irish Life Health: ann-marie-nestor-631b4a12 / damianfadden",
+   "«fitxpress takes two photos in the program's own a…»"
+  ],
+  [
+   "same sentence at one company",
+   "Irish Life Health: rossbloomfield / cormacdonnelly1",
+   "«To walk through it, you can pick a call time at Olena»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "De Gezichtskliniek: shawnabeaudet / wouter-tromp-5376b649",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "same sentence at one company",
+   "TeleClinic: adrian-schneider-21643123 / lisa-m-wagner",
+   "«TeleClinic offers video consultations with doctors experien…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "TeleClinic: adrian-schneider-21643123 / matthias-hoyer-709b39149",
+   "«hi adrian, the recommended setup is the sdk with…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "TeleClinic: julian-si / jannik-mahr",
+   "«fitxpress returns 80+ body measurements and fat a…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Wellis: remcodejong2 / amber-kortekaas-393b42157",
+   "«patients there have regular contact with the medi…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Wellis: remcodejong2 / a-fathallah",
+   "«patients there have regular contact with the medi…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Wellis: remcodejong2 / anett-a-t%c3%b3th-vis-5480b57a",
+   "«a weight figure at a remote check-in is a single…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Wellis: remcodejong2 / djamelmohamed",
+   "«fitxpress adds a guided two-photo scan in the wel…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Wellis: djamelmohamed / anett-a-t%c3%b3th-vis-5480b57a",
+   "«fitxpress adds a guided two-photo scan to those c…»"
+  ],
+  [
+   "same sentence at one company",
+   "Wellis: anett-a-t%c3%b3th-vis-5480b57a / amber-kortekaas-393b42157",
+   "«For a demo call, you can pick a time at Olena»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Wellis: anett-a-t%c3%b3th-vis-5480b57a / a-fathallah",
+   "«for a demo call, you can pick a time at olena»"
+  ],
+  [
+   "same sentence at one company",
+   "Wellis: amber-kortekaas-393b42157 / a-fathallah",
+   "«Patients there have regular check-ins with the medical team.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Holifya: marco-brustia / alessandracestaro1993",
+   "«fitxpress adds a guided two-photo scan inside hol…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Medon: roberts-lasovskis / anna-luize-rezevska",
+   "«fitxpress adds a guided two-photo scan to medon's…»"
+  ],
+  [
+   "same sentence at one company",
+   "Weight Doctors Nederland: alexandra-ioakim / dr-med-oliver-scheffel-846170123",
+   "«The in-clinic scan stays where the protocol needs it.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Weight Doctors Nederland: alexandra-ioakim / lahode-brigitta-b04315a4",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Balance: jesusrebollo / albertoaliagaverdugo",
+   "«fitxpress adds a guided two-photo scan inside the…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Balance: fervazquez / carmen-meixide",
+   "«a guided two-photo capture with pose and framing…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "CUF: rui-diniz-4010b4196 / ines-vigario",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "CUF: henrique-santana-3158842a / catarina-roquette-dur%c3%a3o-25616638",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: katariinasilander / susanna-boman-b277717a",
+   "«fitxpress takes two photos in the app and returns…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: katariinasilander / iiro-heikkila",
+   "«fitxpress takes two photos in the app and returns…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: katariinasilander / krista-tapaninaho-25ab70243",
+   "«fitxpress takes two photos in the app and returns…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: katariinasilander / mikkesalminen",
+   "«fitxpress takes two photos in the app and returns…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: katariinasilander / ville-lagerblom-722752a8",
+   "«fitxpress takes two photos in the app and returns…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: katariinasilander / siirir",
+   "«fitxpress takes two photos in the app and returns…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: katariinasilander / helj%c3%a4-pyyhti%c3%a4-1225b3141",
+   "«fitxpress takes two photos in the app and returns…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: katariinasilander / antero-vanhala",
+   "«the page at describes how programs use it.»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: susanna-boman-b277717a / iiro-heikkila",
+   "«fitxpress adds two photos in the app and 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: susanna-boman-b277717a / siirir",
+   "«fitxpress adds two photos in the app and 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: susanna-boman-b277717a / helj%c3%a4-pyyhti%c3%a4-1225b3141",
+   "«fitxpress adds two photos in the app and 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: susanna-boman-b277717a / fredrik-forsstr%c3%b6m-875535197",
+   "«clinic methods stay wherever the protocol asks fo…»"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: susanna-boman-b277717a / krista-tapaninaho-25ab70243",
+   "«If someone else owns the weight-loss program, please point…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: susanna-boman-b277717a / tero-yli-kyyny-48a88432",
+   "«if someone else owns the weight-loss program, ple…»"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: susanna-boman-b277717a / sirkku-martti-98323419",
+   "«If someone else owns the weight-loss program, please point…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: susanna-boman-b277717a / anssihartiala",
+   "«If someone else owns the weight-loss program, please point…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: susanna-boman-b277717a / jussi-mustonen-3441b5201",
+   "«If someone else owns the weight-loss program, please point…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: fredrik-forsstr%c3%b6m-875535197 / tero-yli-kyyny-48a88432",
+   "«fitxpress gives a remote weight program two photo…»"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: fredrik-forsstr%c3%b6m-875535197 / antero-vanhala",
+   "«If the clinical lead for remote follow-up is someone else,…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: iiro-heikkila / tero-yli-kyyny-48a88432",
+   "«fitxpress adds two photos in the app and 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: iiro-heikkila / ville-lagerblom-722752a8",
+   "«fitxpress adds two photos in the app and 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: iiro-heikkila / siirir",
+   "«fitxpress adds two photos in the app and 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: iiro-heikkila / helj%c3%a4-pyyhti%c3%a4-1225b3141",
+   "«fitxpress adds two photos in the app and 80+ body…»"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: iiro-heikkila / sirkku-martti-98323419",
+   "«The program chooses which scans and views anyone sees.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: iiro-heikkila / krista-tapaninaho-25ab70243",
+   "«If someone else owns the weight-loss program, please point…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: iiro-heikkila / anssihartiala",
+   "«If someone else owns the weight-loss program, please point…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: iiro-heikkila / jussi-mustonen-3441b5201",
+   "«If someone else owns the weight-loss program, please point…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: gerald-loos / tero-yli-kyyny-48a88432",
+   "«if someone else owns digital care at the group, p…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: krista-tapaninaho-25ab70243 / tero-yli-kyyny-48a88432",
+   "«fitxpress adds two photos in the program's own ap…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: krista-tapaninaho-25ab70243 / anssihartiala",
+   "«fitxpress adds two photos in the program's own ap…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: krista-tapaninaho-25ab70243 / jussi-mustonen-3441b5201",
+   "«fitxpress adds two photos in the program's own ap…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: krista-tapaninaho-25ab70243 / susannaheino",
+   "«fitxpress adds two photos in the program's own ap…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: krista-tapaninaho-25ab70243 / ville-lagerblom-722752a8",
+   "«fitxpress adds two photos in the program's own ap…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: krista-tapaninaho-25ab70243 / siirir",
+   "«fitxpress adds two photos in the program's own ap…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: krista-tapaninaho-25ab70243 / helj%c3%a4-pyyhti%c3%a4-1225b3141",
+   "«fitxpress adds two photos in the program's own ap…»"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: krista-tapaninaho-25ab70243 / sirkku-martti-98323419",
+   "«If someone else owns the group's weight-loss program, pleas…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: petri-leiponen-a62385130 / hannastolt",
+   "«fitxpress turns two photos from a program's app i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: petri-leiponen-a62385130 / taavikaartinen",
+   "«if someone else reviews new patient-app vendors,…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: juhopiirainen / ville-lagerblom-722752a8",
+   "«a selected cohort scans at those points while a c…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: juhopiirainen / siirir",
+   "«a selected cohort scans at those points while a c…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: juhopiirainen / helj%c3%a4-pyyhti%c3%a4-1225b3141",
+   "«a selected cohort scans at those points while a c…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: juhopiirainen / kertu-kuusik",
+   "«scan completion and continued program participati…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: juhopiirainen / mikko-rajala",
+   "«scan completion and continued program participati…»"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: juhopiirainen / mikkesalminen",
+   "«Scan completion and continued program participation are cou…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: juhopiirainen / emmi-silver",
+   "«Scan completion and continued program participation are cou…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: tero-yli-kyyny-48a88432 / anssihartiala",
+   "«fitxpress adds two photos in a program's own app,…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: tero-yli-kyyny-48a88432 / jussi-mustonen-3441b5201",
+   "«fitxpress adds two photos in a program's own app,…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: tero-yli-kyyny-48a88432 / susannaheino",
+   "«fitxpress adds two photos in a program's own app,…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: tero-yli-kyyny-48a88432 / siirir",
+   "«fitxpress adds two photos in a program's own app,…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: tero-yli-kyyny-48a88432 / sirkku-martti-98323419",
+   "«if someone else owns digital care or the weight-l…»"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: sirkku-martti-98323419 / siirir",
+   "«Employers can include Eat Lighter in occupational health.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: sirkku-martti-98323419 / juhotoiviainen",
+   "«Employers can include Eat Lighter in occupational health.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: sirkku-martti-98323419 / jussi-mustonen-3441b5201",
+   "«fitxpress gives the program two photos from the a…»"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: sirkku-martti-98323419 / anssihartiala",
+   "«If someone else owns the weight-loss program, please point…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: anssihartiala / jussi-mustonen-3441b5201",
+   "«fitxpress adds two photos in a program's own app…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: anssihartiala / susannaheino",
+   "«fitxpress adds two photos in a program's own app…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: kertu-kuusik / siirir",
+   "«hi kertu, the judging would rest on a pilot desig…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: kertu-kuusik / helj%c3%a4-pyyhti%c3%a4-1225b3141",
+   "«hi kertu, the judging would rest on a pilot desig…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: kertu-kuusik / mikkesalminen",
+   "«data completeness and continued program participa…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: kertu-kuusik / ville-lagerblom-722752a8",
+   "«data completeness and continued program participa…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: kertu-kuusik / emmi-silver",
+   "«data completeness and continued program participa…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: mikko-rajala / hannastolt",
+   "«a selected cohort scans at intake and each schedu…»"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: mikko-rajala / mikkesalminen",
+   "«A selected cohort scans at intake and each scheduled check-…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: mikko-rajala / siirir",
+   "«a selected cohort scans at intake and each schedu…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: mikko-rajala / helj%c3%a4-pyyhti%c3%a4-1225b3141",
+   "«a selected cohort scans at intake and each schedu…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: mikko-rajala / ville-lagerblom-722752a8",
+   "«patient use of progress views and continued progr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: mikko-rajala / emmi-silver",
+   "«patient use of progress views and continued progr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: jussi-mustonen-3441b5201 / susannaheino",
+   "«fitxpress adds two photos in a program's own app…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: hannastolt / mikkesalminen",
+   "«a selected cohort scans at each scheduled check-i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: hannastolt / ville-lagerblom-722752a8",
+   "«a selected cohort scans at each scheduled check-i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: hannastolt / siirir",
+   "«a selected cohort scans at each scheduled check-i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: hannastolt / helj%c3%a4-pyyhti%c3%a4-1225b3141",
+   "«a selected cohort scans at each scheduled check-i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: susannaheino / siirir",
+   "«fitxpress adds two photos inside the program's ow…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: mikkesalminen / siirir",
+   "«fitxpress gives the coach two photos' worth of de…»"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: mikkesalminen / helj%c3%a4-pyyhti%c3%a4-1225b3141",
+   "«A selected cohort scans at intake and each check-in, a comp…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: mikkesalminen / ville-lagerblom-722752a8",
+   "«Scan completion and continued program participation are cou…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: mikkesalminen / emmi-silver",
+   "«Scan completion and continued program participation are cou…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: ville-lagerblom-722752a8 / siirir",
+   "«fitxpress adds two photos in the app and returns…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: ville-lagerblom-722752a8 / helj%c3%a4-pyyhti%c3%a4-1225b3141",
+   "«scan completion and continued program participati…»"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: ville-lagerblom-722752a8 / emmi-silver",
+   "«Scan completion and continued program participation are cou…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: siirir / juhotoiviainen",
+   "«Employers can include Eat Lighter in occupational health.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: siirir / helj%c3%a4-pyyhti%c3%a4-1225b3141",
+   "«fitxpress adds two photos in the app and returns…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: siirir / emmi-silver",
+   "«review time per record and continued program part…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: helj%c3%a4-pyyhti%c3%a4-1225b3141 / emmi-silver",
+   "«patient use of progress views and continued progr…»"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×3",
+   "«if another person at capio…»: johanwranne, kristina-envall-45b7763a, lina-vigren-6b788961"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×48",
+   "«it supports remote progress tracking…»: ali-rezai-5b4366109, anna-hedlund-003b0381, anna-karin-dahl-890299160, anna-melin-72439412b"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×4",
+   "«in remote weight follow up…»: ali-rezai-5b4366109, anne-louise-m-55a05216a, karin-hult-steinberg-0bb81563, ylva-hagsköld-5122b022a"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×6",
+   "«if someone at capio owns…»: azita-mohammadzadeh-04a71711a, karin-hult-steinberg-0bb81563, lisa-mardon-03593449, marianne-calling-a163ba50"
+  ],
+  [
+   "sentence opening repeated",
+   "Supernormal ×3",
+   "«it supports remote progress tracking…»: juliabielik, leoallebeck, tom-coleman-supernormal"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×4",
+   "«fitxpress is a guided two…»: daniel-olsson-got, helena-rohman-91208410, sima-niklund-1743b367, åsa-plath-551105183"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×6",
+   "«it returns 80+ body measurements…»: ali-rezai-5b4366109, anna-rosenborg-969740134, anne-louise-m-55a05216a, daniel-olsson-got"
+  ],
+  [
+   "sentence opening repeated",
+   "Medicover ×3",
+   "«the obesity treatment clinic in…»: michal-jaslan, milosz-sokol, wojciechkurdej"
+  ],
+  [
+   "sentence opening repeated",
+   "Medicover ×4",
+   "«it returns 80+ body measurements…»: florian-dietrich-169423231, milosz-sokol, p-ufer, wojciechkurdej"
+  ],
+  [
+   "sentence opening repeated",
+   "Sanitas ×3",
+   "«it supports remote progress tracking…»: gonzalo-sanz-de-sandoval, javifernandezal, susana-quintanilla"
+  ],
+  [
+   "sentence opening repeated",
+   "Sanitas ×3",
+   "«a call can be booked…»: gonzalo-sanz-de-sandoval, javifernandezal, susana-quintanilla"
+  ],
+  [
+   "sentence opening repeated",
+   "Embla ×4",
+   "«it supports remote progress tracking…»: emilia-wu-872911b7, henrik-rindel-gudbergsen, laust-wilster-axelsen-2a904731, pernille-severinsen"
+  ],
+  [
+   "sentence opening repeated",
+   "LUX MED ×4",
+   "«fitxpress adds a guided two…»: marcin-kulpa-a8b598b, michal-rybak-luxmed, paulinagarstka, piotr-opalacz"
+  ],
+  [
+   "sentence opening repeated",
+   "LUX MED ×3",
+   "«it returns 80+ body measurements…»: marcin-kulpa-a8b598b, michal-rybak-luxmed, wojciech-mierzwicki"
+  ],
+  [
+   "sentence opening repeated",
+   "LUX MED ×3",
+   "«our page at has the…»: marcin-kulpa-a8b598b, paulinagarstka, tomekgarbowski"
+  ],
+  [
+   "sentence opening repeated",
+   "Kry ×6",
+   "«80+ body measurements and fat…»: ameli-norling-a295513b, annica-lindgren-033157a6, augustinfrappa, jenny-lundqvist-60b86014a"
+  ],
+  [
+   "sentence opening repeated",
+   "Kry ×13",
+   "«it supports remote progress tracking…»: ameli-norling-a295513b, annica-lindgren-033157a6, elisabeth-akerlie-berg-833696201, evelina-norin-7a4b6b262"
+  ],
+  [
+   "sentence opening repeated",
+   "Kry ×3",
+   "«a call can be booked…»: augustinfrappa, elisabeth-akerlie-berg-833696201, malinwennergren"
+  ],
+  [
+   "sentence opening repeated",
+   "Confido ×3",
+   "«it returns 80+ body measurements…»: anette-l-a2875033, edvard-garder-05aba2235, gretel-aess-85589278"
+  ],
+  [
+   "sentence opening repeated",
+   "Clinicas Dorsia ×3",
+   "«dorsia promises personalized medical follow…»: josé-antonio-sánchez-gutiérrez-25849b6, maria-jose-ortega-s%c3%a1ez-a56a2a1b0, vanessa-ruperez-43497a94"
+  ],
+  [
+   "sentence opening repeated",
+   "Clinicas Dorsia ×6",
+   "«it supports remote progress tracking…»: josé-antonio-sánchez-gutiérrez-25849b6, manuela-serna-cueto-3701662aa, mar-tirado-7a0532a3, maria-jose-ortega-s%c3%a1ez-a56a2a1b0"
+  ],
+  [
+   "sentence opening repeated",
+   "Clinicas Dorsia ×3",
+   "«or point me to whoever…»: josé-antonio-sánchez-gutiérrez-25849b6, manuela-serna-cueto-3701662aa, yanina-cargnelutti-142bb450"
+  ],
+  [
+   "sentence opening repeated",
+   "DocMorris ×3",
+   "«fitxpress adds a guided two…»: kaspar-niklaus, philipp-wierz-6361b9152, walter-hess-7a71882b5"
+  ],
+  [
+   "sentence opening repeated",
+   "DocMorris ×3",
+   "«it returns 80+ body measurements…»: kaspar-niklaus, philipp-wierz-6361b9152, walter-hess-7a71882b5"
+  ],
+  [
+   "sentence opening repeated",
+   "Irish Life Health ×5",
+   "«the specialist weight loss support…»: ann-marie-nestor-631b4a12, elaine-mcgovern-8097aaa, gordon-fallon-01baa437, rossbloomfield"
+  ],
+  [
+   "sentence opening repeated",
+   "Irish Life Health ×3",
+   "«fitxpress adds a guided two…»: damianfadden, elaine-mcgovern-8097aaa, rossbloomfield"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×3",
+   "«if another colleague at capio…»: cecilia-nilsson-06458b108, helena-rohman-91208410, katrin-wannelöf-139a262a"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×4",
+   "«a pointer to whoever at…»: camilla-lorentzon-44957087, gunilla-von-bergen-lodnert-19426b46, petra-ölund-92a06099, ulrica-berggren-4726724a"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×4",
+   "«the flow is at and…»: anna-hedlund-003b0381, anna-rosenborg-969740134, cecilia-nilsson-06458b108, lisa-mardon-03593449"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×3",
+   "«a dated record per scan…»: magnus-klingspor-45407654, ulrica-berggren-4726724a, åke-kihlberg-88642297"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×3",
+   "«a scan taken in capio's…»: anna-hedlund-003b0381, azita-mohammadzadeh-04a71711a, marianne-calling-a163ba50"
+  ],
+  [
+   "sentence opening repeated",
+   "Wellis ×3",
+   "«fitxpress adds a guided two…»: anett-a-t%c3%b3th-vis-5480b57a, djamelmohamed, remcodejong2"
+  ],
+  [
+   "sentence opening repeated",
+   "Wellis ×4",
+   "«it returns 80+ body measurements…»: anett-a-t%c3%b3th-vis-5480b57a, djamelmohamed, rachidtaouilgharbaoui, remcodejong2"
+  ],
+  [
+   "sentence opening repeated",
+   "Wellis ×4",
+   "«our page at has the…»: anett-a-t%c3%b3th-vis-5480b57a, djamelmohamed, remcodejong2, stephanlaurs"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×3",
+   "«a name at capio who…»: anna-melin-72439412b, lena-fahlsten-5b2b79b5, monica-edström-a5939791"
+  ],
+  [
+   "sentence opening repeated",
+   "Medon ×3",
+   "«it returns 80+ body measurements…»: andrejs-mironovs-3781569b, anna-luize-rezevska, roberts-lasovskis"
+  ],
+  [
+   "sentence opening repeated",
+   "Weight Doctors Nederland ×3",
+   "«fitxpress adds a guided two…»: alexandra-ioakim, dr-med-oliver-scheffel-846170123, lahode-brigitta-b04315a4"
+  ],
+  [
+   "sentence opening repeated",
+   "Weight Doctors Nederland ×3",
+   "«it returns 80+ body measurements…»: alexandra-ioakim, dr-med-oliver-scheffel-846170123, lahode-brigitta-b04315a4"
+  ],
+  [
+   "sentence opening repeated",
+   "TeleClinic ×3",
+   "«it supports remote progress tracking…»: julian-si, lisa-m-wagner, nicola-beringer"
+  ],
+  [
+   "sentence opening repeated",
+   "Kry ×4",
+   "«a guided two photo scan…»: evelina-norin-7a4b6b262, magnus-olivesten-194635203, malin-bergmark-84b560181, peter-tenghamn-853a03a0"
+  ],
+  [
+   "sentence opening repeated",
+   "Balance ×3",
+   "«fitxpress adds a guided two…»: albertoaliagaverdugo, jesusrebollo, moisestrusberg"
+  ],
+  [
+   "sentence opening repeated",
+   "Balance ×3",
+   "«it supports remote progress tracking…»: albertoaliagaverdugo, javiergarciapalacios, moisestrusberg"
+  ],
+  [
+   "sentence opening repeated",
+   "Webdoctor.ie ×4",
+   "«it supports remote progress tracking…»: drahmedaali, lawrence-l-4106731b, ronaldvantonder, samantha-macdonald-b0b23b68"
+  ],
+  [
+   "sentence opening repeated",
+   "CUF ×4",
+   "«it returns 80+ body measurements…»: catarina-roquette-dur%c3%a3o-25616638, henrique-santana-3158842a, ines-vigario, rui-diniz-4010b4196"
+  ],
+  [
+   "sentence opening repeated",
+   "CUF ×6",
+   "«it supports remote progress tracking…»: catarina-roquette-dur%c3%a3o-25616638, henrique-santana-3158842a, ines-vigario, jonathan-dos-santos-md-phd-01b92a94"
+  ],
+  [
+   "sentence opening repeated",
+   "CUF ×3",
+   "«fitxpress adds a guided two…»: henrique-santana-3158842a, ines-vigario, jonathan-dos-santos-md-phd-01b92a94"
+  ],
+  [
+   "sentence opening repeated",
+   "Mehilainen ×13",
+   "«it supports remote progress tracking…»: anssihartiala, antero-vanhala, fredrik-forsstr%c3%b6m-875535197, gerald-loos"
+  ],
+  [
+   "sentence opening repeated",
+   "Mehilainen ×4",
+   "«employers can include eat lighter…»: juhotoiviainen, siirir, sirkku-martti-98323419, susanna-boman-b277717a"
+  ],
+  [
+   "sentence opening repeated",
+   "Mehilainen ×10",
+   "«fitxpress adds two photos in…»: anssihartiala, gerald-loos, iiro-heikkila, juhotoiviainen"
+  ],
+  [
+   "sentence opening repeated",
+   "Mehilainen ×6",
+   "«if someone else owns the…»: anssihartiala, iiro-heikkila, jussi-mustonen-3441b5201, krista-tapaninaho-25ab70243"
+  ],
+  [
+   "sentence opening repeated",
+   "Mehilainen ×3",
+   "«the page at has the…»: iiro-heikkila, miika-salo-2933095b, ville-lagerblom-722752a8"
+  ],
+  [
+   "sentence opening repeated",
+   "Mehilainen ×3",
+   "«fitxpress comes as web and…»: emmi-silver, juhopiirainen, miika-salo-2933095b"
+  ],
+  [
+   "sentence opening repeated",
+   "Mehilainen ×8",
+   "«a selected cohort scans at…»: emmi-silver, hannastolt, helj%c3%a4-pyyhti%c3%a4-1225b3141, juhopiirainen"
+  ],
+  [
+   "sentence opening repeated",
+   "Mehilainen ×4",
+   "«scan completion and continued program…»: emmi-silver, juhopiirainen, mikkesalminen, ville-lagerblom-722752a8"
+  ],
+  [
+   "sentence opening repeated",
+   "Mehilainen ×3",
+   "«the page at shows the…»: hannastolt, jussi-mustonen-3441b5201, mikko-rajala"
+  ],
+  [
+   "M1 product sentence shared",
+   "Balance ×3",
+   "«x adds a guided two photo…»: albertoaliagaverdugo, jesusrebollo, moisestrusberg"
+  ],
+  [
+   "M1 product sentence shared",
+   "Balance ×2",
+   "«x returns 80+ body measurements and…»: rezarezaee, vmerino"
+  ],
+  [
+   "M2 value-line opening shared",
+   "Balance ×3",
+   "«a pilot would…»: drozashemmi, fervazquez, jesusrebollo"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "CUF ×2",
+   "«cuf's weight loss…»: henrique-santana-3158842a, rui-diniz-4010b4196"
+  ],
+  [
+   "M1 product sentence shared",
+   "CUF ×3",
+   "«x adds a guided two photo…»: henrique-santana-3158842a, ines-vigario, jonathan-dos-santos-md-phd-01b92a94"
+  ],
+  [
+   "M1 product sentence shared",
+   "CUF ×4",
+   "«x returns 80+ body measurements and…»: catarina-roquette-dur%c3%a3o-25616638, henrique-santana-3158842a, ines-vigario, rui-diniz-4010b4196"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Capio ×2",
+   "«in remote weight…»: ali-rezai-5b4366109, karin-hult-steinberg-0bb81563"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Capio ×2",
+   "«you moved from…»: lena-fahlsten-5b2b79b5, petra-ölund-92a06099"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Capio ×2",
+   "«your bio says…»: anne-louise-m-55a05216a, charlotte-klang-olsson-89aa67b4"
+  ],
+  [
+   "M1 product sentence shared",
+   "Capio ×2",
+   "«x adds a guided scan from…»: lina-vigren-6b788961, ylva-hagsköld-5122b022a"
+  ],
+  [
+   "M1 product sentence shared",
+   "Capio ×2",
+   "«x asks the patient for two…»: anna-melin-72439412b, camilla-widerberg-9a2479166"
+  ],
+  [
+   "M1 product sentence shared",
+   "Capio ×3",
+   "«x is a guided two photo…»: daniel-olsson-got, helena-rohman-91208410, sima-niklund-1743b367"
+  ],
+  [
+   "M1 product sentence shared",
+   "Capio ×2",
+   "«x puts a guided two photo…»: hogback-tina-31469368, kristina-envall-45b7763a"
+  ],
+  [
+   "M1 product sentence shared",
+   "Capio ×6",
+   "«x returns 80+ body measurements and…»: ali-rezai-5b4366109, anna-rosenborg-969740134, anne-louise-m-55a05216a, daniel-olsson-got"
+  ],
+  [
+   "M2 value-line opening shared",
+   "Capio ×8",
+   "«a dated record…»: camilla-widerberg-9a2479166, johan-ellegård-597053118, josefin-rödström-861100101, magnus-klingspor-45407654"
+  ],
+  [
+   "M2 value-line opening shared",
+   "Capio ×3",
+   "«a scan taken…»: anna-hedlund-003b0381, azita-mohammadzadeh-04a71711a, marianne-calling-a163ba50"
+  ],
+  [
+   "M2 value-line opening shared",
+   "Capio ×3",
+   "«one dated record…»: lena-fahlsten-5b2b79b5, lina-vigren-6b788961, åsa-plath-551105183"
+  ],
+  [
+   "M1 product sentence shared",
+   "Clinica Universidad de Navarra ×2",
+   "«x adds a guided two photo…»: alvaroperlado, pedrovillarinomarzo"
+  ],
+  [
+   "M1 product sentence shared",
+   "Clinica Universidad de Navarra ×3",
+   "«x returns 80+ body measurements and…»: alvaroperlado, elena-faedda-sanz-858674226, pedrovillarinomarzo"
+  ],
+  [
+   "M1 product sentence shared",
+   "Clinicas Dorsia ×2",
+   "«x returns 80+ body measurements and…»: maria-jose-ortega-s%c3%a1ez-a56a2a1b0, yanina-cargnelutti-142bb450"
+  ],
+  [
+   "M1 product sentence shared",
+   "Confido ×3",
+   "«x returns 80+ body measurements and…»: anette-l-a2875033, edvard-garder-05aba2235, gretel-aess-85589278"
+  ],
+  [
+   "M1 product sentence shared",
+   "De Gezichtskliniek ×2",
+   "«x returns 80+ body measurements and…»: shawnabeaudet, wouter-tromp-5376b649"
+  ],
+  [
+   "M1 product sentence shared",
+   "DocMorris ×3",
+   "«x adds a guided two photo…»: kaspar-niklaus, philipp-wierz-6361b9152, walter-hess-7a71882b5"
+  ],
+  [
+   "M1 product sentence shared",
+   "DocMorris ×2",
+   "«x is a web and mobile…»: diana-akin-moonen-618188129, pablo-ros"
+  ],
+  [
+   "M1 product sentence shared",
+   "DocMorris ×3",
+   "«x returns 80+ body measurements and…»: kaspar-niklaus, philipp-wierz-6361b9152, walter-hess-7a71882b5"
+  ],
+  [
+   "M1 product sentence shared",
+   "Holifya ×2",
+   "«x adds a guided two photo…»: alessandracestaro1993, marco-brustia"
+  ],
+  [
+   "M1 product sentence shared",
+   "Holifya ×2",
+   "«x returns 80+ body measurements and…»: alessandracestaro1993, marco-brustia"
+  ],
+  [
+   "M1 product sentence shared",
+   "Irish Life Health ×3",
+   "«x adds a guided two photo…»: damianfadden, elaine-mcgovern-8097aaa, rossbloomfield"
+  ],
+  [
+   "M1 product sentence shared",
+   "Irish Life Health ×3",
+   "«x returns 80+ body measurements and…»: elaine-mcgovern-8097aaa, rossbloomfield, shane-tallant-3486ba6b"
+  ],
+  [
+   "M1 product sentence shared",
+   "Kry ×2",
+   "«a fitxpress guided two photo scan…»: elisabeth-akerlie-berg-833696201, line-lantz-a1801181"
+  ],
+  [
+   "M1 product sentence shared",
+   "Kry ×2",
+   "«a guided two photo scan from…»: evelina-norin-7a4b6b262, peter-tenghamn-853a03a0"
+  ],
+  [
+   "M1 product sentence shared",
+   "Kry ×2",
+   "«for a weight loss program like…»: annica-lindgren-033157a6, jenny-lundqvist-60b86014a"
+  ],
+  [
+   "M1 product sentence shared",
+   "Kry ×2",
+   "«in a weight loss program like…»: martina-bäck-b5b354145, matilda-ardelius-holmberg-3a314130a"
+  ],
+  [
+   "M1 product sentence shared",
+   "Kry ×2",
+   "«x adds a guided two photo…»: ameli-norling-a295513b, malinwennergren"
+  ],
+  [
+   "M2 value-line opening shared",
+   "Kry ×3",
+   "«a dated record…»: jenny-lundqvist-60b86014a, katharina-martinsson-8875439a, peter-tenghamn-853a03a0"
+  ],
+  [
+   "M1 product sentence shared",
+   "LUX MED ×4",
+   "«x adds a guided two photo…»: marcin-kulpa-a8b598b, michal-rybak-luxmed, paulinagarstka, piotr-opalacz"
+  ],
+  [
+   "M1 product sentence shared",
+   "LUX MED ×4",
+   "«x returns 80+ body measurements and…»: marcin-kulpa-a8b598b, michal-rybak-luxmed, paulinagarstka, wojciech-mierzwicki"
+  ],
+  [
+   "M1 product sentence shared",
+   "Lumina Salud ×2",
+   "«x adds a guided two photo…»: antonio-mas-endocrino, arnaurequena"
+  ],
+  [
+   "M1 product sentence shared",
+   "Lumina Salud ×2",
+   "«x returns 80+ body measurements and…»: antonio-mas-endocrino, arnaurequena"
+  ],
+  [
+   "M1 product sentence shared",
+   "MedLife ×2",
+   "«x returns 80+ body measurements and…»: cristian-c-b9417066, dorin-preda-42a09a13"
+  ],
+  [
+   "M1 product sentence shared",
+   "Medicover ×2",
+   "«a fitxpress scan from two photos…»: bartosz-hoński-3902281, michal-jaslan"
+  ],
+  [
+   "M1 product sentence shared",
+   "Medicover ×2",
+   "«x adds a guided two photo…»: florian-dietrich-169423231, milosz-sokol"
+  ],
+  [
+   "M1 product sentence shared",
+   "Medicover ×2",
+   "«x is a guided two photo…»: martin-große, wojciechkurdej"
+  ],
+  [
+   "M1 product sentence shared",
+   "Medicover ×4",
+   "«x returns 80+ body measurements and…»: florian-dietrich-169423231, milosz-sokol, p-ufer, wojciechkurdej"
+  ],
+  [
+   "M1 product sentence shared",
+   "Medon ×2",
+   "«x adds a guided two photo…»: anna-luize-rezevska, roberts-lasovskis"
+  ],
+  [
+   "M1 product sentence shared",
+   "Medon ×2",
+   "«x returns 80+ body measurements and…»: anna-luize-rezevska, roberts-lasovskis"
+  ],
+  [
+   "M1 product sentence shared",
+   "Mehilainen ×3",
+   "«x adds two photos in a…»: anssihartiala, jussi-mustonen-3441b5201, tero-yli-kyyny-48a88432"
+  ],
+  [
+   "M1 product sentence shared",
+   "Mehilainen ×7",
+   "«x adds two photos in the…»: gerald-loos, iiro-heikkila, juhotoiviainen, krista-tapaninaho-25ab70243"
+  ],
+  [
+   "M1 product sentence shared",
+   "Mehilainen ×3",
+   "«x comes as web and mobile…»: emmi-silver, juhopiirainen, miika-salo-2933095b"
+  ],
+  [
+   "M1 product sentence shared",
+   "Mehilainen ×2",
+   "«x takes two photos in the…»: helj%c3%a4-pyyhti%c3%a4-1225b3141, katariinasilander"
+  ],
+  [
+   "M1 product sentence shared",
+   "Qare ×2",
+   "«x returns 80+ body measurements and…»: pierreoliviercalande, tristan-lhermitte"
+  ],
+  [
+   "M1 product sentence shared",
+   "Quironsalud ×2",
+   "«x adds a guided two photo…»: monica-del-mar-figuerola-martín-5a78a624, óscar-alonso-garcía-78145526"
+  ],
+  [
+   "M1 product sentence shared",
+   "SaludOnNet ×2",
+   "«x adds a guided two photo…»: carlosfalcato, gprietogarcia"
+  ],
+  [
+   "M1 product sentence shared",
+   "SaludOnNet ×2",
+   "«x returns 80+ body measurements and…»: carlosfalcato, gprietogarcia"
+  ],
+  [
+   "M1 product sentence shared",
+   "Sanitas ×2",
+   "«a guided two photo scan from…»: javifernandezal, marta-diez-san"
+  ],
+  [
+   "M1 product sentence shared",
+   "Sanitas ×2",
+   "«x adds a guided two photo…»: gonzalo-sanz-de-sandoval, susana-quintanilla"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Supernormal ×2",
+   "«you moved from…»: leoallebeck, tom-coleman-supernormal"
+  ],
+  [
+   "M1 product sentence shared",
+   "Supernormal ×2",
+   "«x adds a guided two photo…»: leoallebeck, tom-coleman-supernormal"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "TeleClinic ×2",
+   "«you moved from…»: adrian-schneider-21643123, matthias-hoyer-709b39149"
+  ],
+  [
+   "M1 product sentence shared",
+   "TeleClinic ×2",
+   "«x is a guided two photo…»: jannik-mahr, matthias-hoyer-709b39149"
+  ],
+  [
+   "M1 product sentence shared",
+   "TeleClinic ×2",
+   "«x returns 80+ body measurements and…»: jannik-mahr, julian-si"
+  ],
+  [
+   "M1 product sentence shared",
+   "The Body Clinic ×2",
+   "«x adds a guided two photo…»: bart-biermans-4461b9176, gijsbiermans"
+  ],
+  [
+   "M1 product sentence shared",
+   "The Body Clinic ×2",
+   "«x returns 80+ body measurements and…»: bart-biermans-4461b9176, gijsbiermans"
+  ],
+  [
+   "M1 product sentence shared",
+   "Webdoctor.ie ×2",
+   "«x adds a guided two photo…»: lawrence-l-4106731b, samantha-macdonald-b0b23b68"
+  ],
+  [
+   "M1 product sentence shared",
+   "Webdoctor.ie ×2",
+   "«x returns 80+ body measurements and…»: lawrence-l-4106731b, ronaldvantonder"
+  ],
+  [
+   "M1 product sentence shared",
+   "Weight Doctors Nederland ×3",
+   "«x adds a guided two photo…»: alexandra-ioakim, dr-med-oliver-scheffel-846170123, lahode-brigitta-b04315a4"
+  ],
+  [
+   "M1 product sentence shared",
+   "Weight Doctors Nederland ×3",
+   "«x returns 80+ body measurements and…»: alexandra-ioakim, dr-med-oliver-scheffel-846170123, lahode-brigitta-b04315a4"
+  ],
+  [
+   "M1 product sentence shared",
+   "Wellis ×3",
+   "«x adds a guided two photo…»: anett-a-t%c3%b3th-vis-5480b57a, djamelmohamed, remcodejong2"
+  ],
+  [
+   "M1 product sentence shared",
+   "Wellis ×4",
+   "«x returns 80+ body measurements and…»: anett-a-t%c3%b3th-vis-5480b57a, djamelmohamed, rachidtaouilgharbaoui, remcodejong2"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×23",
+   "«dated record per check in…»: albertoaliagaverdugo, amber-kortekaas-393b42157, anna-melin-72439412b, anne-louise-m-55a05216a"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×20",
+   "«at each scheduled check in…»: ali-rezai-5b4366109, alvaroperlado, anna-rosenborg-969740134, bart-biermans-4461b9176"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×13",
+   "«a new check in step…»: alessandracestaro1993, amalieegeberg, anett-a-t%c3%b3th-vis-5480b57a, anna-luize-rezevska"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×12",
+   "«at a remote check in…»: alexandra-ioakim, anett-a-t%c3%b3th-vis-5480b57a, anna-melin-72439412b, catarina-roquette-dur%c3%a3o-25616638"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×9",
+   "«reviews new patient app vendors…»: camilla-lorentzon-44957087, daniel-olsson-got, hogback-tina-31469368, maria-nilsson-hjord-3a03411b9"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×8",
+   "«and framing validation runs in…»: adrian-schneider-21643123, eschmann, joseluisruizrevuelta, matthias-hoyer-709b39149"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×8",
+   "«to 30 days under the…»: andrejs-mironovs-3781569b, daniel-tizón-8a676a137, gordon-fallon-01baa437, josep-m-gost-3355ab5"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×8",
+   "«to its own patient file…»: bartosz-hoński-3902281, djamelmohamed, elena-faedda-sanz-858674226, katrin-wannelöf-139a262a"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×7",
+   "«days under the customer s…»: andrejs-mironovs-3781569b, daniel-tizón-8a676a137, josep-m-gost-3355ab5, matthias-hoyer-709b39149"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×7",
+   "«the program s own app…»: ann-marie-nestor-631b4a12, gerald-loos, gprietogarcia, helj%c3%a4-pyyhti%c3%a4-1225b3141"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«clinical lead for remote follow…»: annica-lindgren-033157a6, antero-vanhala, fredrik-forsstr%c3%b6m-875535197, mar-tirado-7a0532a3"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«period agreed before the start…»: hannastolt, ines-vigario, paulinagarstka, rossbloomfield"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«a dpa with standard contractual…»: eschmann, josep-m-gost-3355ab5, miika-salo-2933095b, pablo-ros"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«at intake and at each…»: ali-rezai-5b4366109, anna-rosenborg-969740134, ines-vigario, juhopiirainen"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«completion at each check in…»: jorgehernandez, malinwennergren, piotr-opalacz, ronaldvantonder"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«policy with blurring and face…»: daniel-tizón-8a676a137, gordon-fallon-01baa437, josep-m-gost-3355ab5, vmerino"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«supported ios and android integrations…»: alvaro-alexander-soto-cardona-374849108, andrejs-mironovs-3781569b, gordon-fallon-01baa437, shane-tallant-3486ba6b"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«taken with pose and framing…»: a-fathallah, amber-kortekaas-393b42157, sarah-millar-7504054b, taavikaartinen"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«the group s weight program…»: catarina-roquette-dur%c3%a3o-25616638, elisabeth-akerlie-berg-833696201, line-lantz-a1801181, maria-jose-ortega-s%c3%a1ez-a56a2a1b0"
+  ],
+  [
+   "card question target as the question",
+   "campaign ×3",
+   "«how the program would judge a new check-in step»: djamelmohamed, gijsbiermans, laust-wilster-axelsen-2a904731"
+  ],
+  [
+   "card question target as the question",
+   "campaign ×2",
+   "«the progress views the app shows patients today»: jesusrebollo, marco-brustia"
+  ],
+  [
+   "card question target as the question",
+   "campaign ×2",
+   "«where a scan would sit between intake and the scheduled che…»: ali-rezai-5b4366109, rachidtaouilgharbaoui"
+  ],
+  [
+   "card question target as the question",
+   "campaign ×2",
+   "«what the care team has at a remote check-in besides weight»: mikkesalminen, ville-lagerblom-722752a8"
+  ],
+  [
+   "M1 question repeated",
+   "campaign ×2",
+   "«at a check in what does the medical team look at besides we…»: amber-kortekaas-393b42157, remcodejong2"
+  ],
+  [
+   "M1 question repeated",
+   "campaign ×2",
+   "«which progress views does the app show patients today»: jesusrebollo, marco-brustia"
+  ]
+ ]
+}

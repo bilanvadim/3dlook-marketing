@@ -1,0 +1,200 @@
+{
+ "campaign": "2026-12-14-eu-glp1-programs",
+ "checked": 39,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "mixed-4",
+ "generated": "2026-12-15T11:36:17",
+ "hard": [],
+ "soft": [
+  [
+   "call ask in Message 1?",
+   "josep-m-gost-3355ab5 M1",
+   "referral_call: the call belongs in Message 2"
+  ],
+  [
+   "call ask in Message 1?",
+   "pierreoliviercalande M1",
+   "referral_call: the call belongs in Message 2"
+  ],
+  [
+   "call ask in Message 1?",
+   "pedrovillarinomarzo M1",
+   "referral_call: the call belongs in Message 2"
+  ],
+  [
+   "near-duplicate sentence",
+   "MedLife: cristian-c-b9417066 / dorin-preda-42a09a13",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Confido: anette-l-a2875033 / edvard-garder-05aba2235",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Confido: gretel-aess-85589278 / edvard-garder-05aba2235",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Clinica Universidad de Navarra: alvaroperlado / pedrovillarinomarzo",
+   "«fitxpress adds a guided two-photo scan to a progr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "De Gezichtskliniek: shawnabeaudet / wouter-tromp-5376b649",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Holifya: marco-brustia / alessandracestaro1993",
+   "«fitxpress adds a guided two-photo scan inside hol…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Medon: roberts-lasovskis / anna-luize-rezevska",
+   "«fitxpress adds a guided two-photo scan to medon's…»"
+  ],
+  [
+   "same sentence at one company",
+   "Weight Doctors Nederland: alexandra-ioakim / dr-med-oliver-scheffel-846170123",
+   "«The in-clinic scan stays where the protocol needs it.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Weight Doctors Nederland: alexandra-ioakim / lahode-brigitta-b04315a4",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "sentence opening repeated",
+   "Confido ×3",
+   "«it returns 80+ body measurements…»: anette-l-a2875033, edvard-garder-05aba2235, gretel-aess-85589278"
+  ],
+  [
+   "sentence opening repeated",
+   "Medon ×3",
+   "«it returns 80+ body measurements…»: andrejs-mironovs-3781569b, anna-luize-rezevska, roberts-lasovskis"
+  ],
+  [
+   "sentence opening repeated",
+   "Weight Doctors Nederland ×3",
+   "«fitxpress adds a guided two…»: alexandra-ioakim, dr-med-oliver-scheffel-846170123, lahode-brigitta-b04315a4"
+  ],
+  [
+   "sentence opening repeated",
+   "Weight Doctors Nederland ×3",
+   "«it returns 80+ body measurements…»: alexandra-ioakim, dr-med-oliver-scheffel-846170123, lahode-brigitta-b04315a4"
+  ],
+  [
+   "M1 product sentence shared",
+   "Clinica Universidad de Navarra ×2",
+   "«x adds a guided two photo…»: alvaroperlado, pedrovillarinomarzo"
+  ],
+  [
+   "M1 product sentence shared",
+   "Clinica Universidad de Navarra ×3",
+   "«x returns 80+ body measurements and…»: alvaroperlado, elena-faedda-sanz-858674226, pedrovillarinomarzo"
+  ],
+  [
+   "M1 product sentence shared",
+   "Confido ×3",
+   "«x returns 80+ body measurements and…»: anette-l-a2875033, edvard-garder-05aba2235, gretel-aess-85589278"
+  ],
+  [
+   "M1 product sentence shared",
+   "De Gezichtskliniek ×2",
+   "«x returns 80+ body measurements and…»: shawnabeaudet, wouter-tromp-5376b649"
+  ],
+  [
+   "M1 product sentence shared",
+   "Holifya ×2",
+   "«x adds a guided two photo…»: alessandracestaro1993, marco-brustia"
+  ],
+  [
+   "M1 product sentence shared",
+   "Holifya ×2",
+   "«x returns 80+ body measurements and…»: alessandracestaro1993, marco-brustia"
+  ],
+  [
+   "M1 product sentence shared",
+   "Lumina Salud ×2",
+   "«x adds a guided two photo…»: antonio-mas-endocrino, arnaurequena"
+  ],
+  [
+   "M1 product sentence shared",
+   "Lumina Salud ×2",
+   "«x returns 80+ body measurements and…»: antonio-mas-endocrino, arnaurequena"
+  ],
+  [
+   "M1 product sentence shared",
+   "MedLife ×2",
+   "«x returns 80+ body measurements and…»: cristian-c-b9417066, dorin-preda-42a09a13"
+  ],
+  [
+   "M1 product sentence shared",
+   "Medon ×2",
+   "«x adds a guided two photo…»: anna-luize-rezevska, roberts-lasovskis"
+  ],
+  [
+   "M1 product sentence shared",
+   "Medon ×2",
+   "«x returns 80+ body measurements and…»: anna-luize-rezevska, roberts-lasovskis"
+  ],
+  [
+   "M1 product sentence shared",
+   "Qare ×2",
+   "«x returns 80+ body measurements and…»: pierreoliviercalande, tristan-lhermitte"
+  ],
+  [
+   "M1 product sentence shared",
+   "Quironsalud ×2",
+   "«x adds a guided two photo…»: monica-del-mar-figuerola-martín-5a78a624, óscar-alonso-garcía-78145526"
+  ],
+  [
+   "M1 product sentence shared",
+   "SaludOnNet ×2",
+   "«x adds a guided two photo…»: carlosfalcato, gprietogarcia"
+  ],
+  [
+   "M1 product sentence shared",
+   "SaludOnNet ×2",
+   "«x returns 80+ body measurements and…»: carlosfalcato, gprietogarcia"
+  ],
+  [
+   "M1 product sentence shared",
+   "The Body Clinic ×2",
+   "«x adds a guided two photo…»: bart-biermans-4461b9176, gijsbiermans"
+  ],
+  [
+   "M1 product sentence shared",
+   "The Body Clinic ×2",
+   "«x returns 80+ body measurements and…»: bart-biermans-4461b9176, gijsbiermans"
+  ],
+  [
+   "M1 product sentence shared",
+   "Weight Doctors Nederland ×3",
+   "«x adds a guided two photo…»: alexandra-ioakim, dr-med-oliver-scheffel-846170123, lahode-brigitta-b04315a4"
+  ],
+  [
+   "M1 product sentence shared",
+   "Weight Doctors Nederland ×3",
+   "«x returns 80+ body measurements and…»: alexandra-ioakim, dr-med-oliver-scheffel-846170123, lahode-brigitta-b04315a4"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«dated record per check in…»: antonio-mas-endocrino, bart-biermans-4461b9176, dr-med-oliver-scheffel-846170123, jan-kundziołka"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«a new check in step…»: alessandracestaro1993, amalieegeberg, anna-luize-rezevska, gijsbiermans"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«30 days under the customer…»: andrejs-mironovs-3781569b, josep-m-gost-3355ab5, sandre-elland-77b468a0"
+  ]
+ ]
+}

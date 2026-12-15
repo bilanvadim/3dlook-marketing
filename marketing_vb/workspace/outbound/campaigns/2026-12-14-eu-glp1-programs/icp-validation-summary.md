@@ -4,28 +4,40 @@ profile: olena
 campaign: 2026-12-14-eu-glp1-programs
 created: 2026-12-15
 stage: validate
-status: awaiting_review
-round: 2
+status: approved
+approved: Vadim 2026-12-15 (Aleris, Min Doktor and Healthwave held)
+round: 3
 ---
 
-# ICP Validation Summary — 2026-12-14-eu-glp1-programs (round 2)
+# ICP Validation Summary — 2026-12-14-eu-glp1-programs (round 3)
 
-Round 2 applies Vadim's decisions of 2026-12-15 (card regenerated from hypothesis 2fefdfc909bda8b4) and the QC fixes of 2026-12-15 (16/20). Round 1 is kept as `people-validated-v2-2026-12-15.csv`.
+Round 2 applied Vadim's decisions of 2026-12-15 and the QC fixes (16/20). Round 3 holds three groups after the Account facts round (section «Held 2026-12-15»); no other decision changed. Vadim approved the rest of the list on 2026-12-15.
+
+## Held 2026-12-15
+The card's anti-cases put these groups out; their former PASS rows are WEAK, angle kept, so `promote` can bring them back if Vadim decides so.
+
+| Group | Held | Reason |
+|---|---|---|
+| Aleris | 25 | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
+| Min Doktor | 5 | held: deal target, sale to Kry announced 2026-11-12 (Vadim to decide) |
+| Healthwave | 2 | held: dispenses only, programs belong to partners (Vadim 2026-12-14 pharmacy rule) |
+
+If Aleris comes back, its 25 rows fit under the cap of 50; the 19 Aleris unit heads among them are `referral`.
 
 ## Stats
 - People: 545 (Sales Navigator 362 + Apollo 183)
-- PASS 247: P1 7, P2 65, P3 175
-- WEAK 68: 16 "cap 50" overflow at Capio, 33 empty profiles whose title would pass, 19 judgement calls
+- PASS 215: P1 7, P2 60, P3 148
+- WEAK 100: 32 held (above), 16 "cap 50" overflow at Capio, 33 empty profiles whose title would pass, 19 judgement calls
 - FAIL 230, of which already contacted from olena (registry) 30, Boots Ireland removed 5, UK-located 5
-- PASS by angle: referral 120, product 69, retention 33, technical-integration 25
-- Unit heads at large groups among PASS (rule (c), incl. 6 division heads): 93
+- PASS by angle: referral 96, product 66, retention 30, technical-integration 23
+- Unit heads at large groups among PASS (rule (c), incl. division heads): 72
 - `cap_per_group: 50`: Capio is exactly at 50; no group above it
 
 ### Large groups against the cap of 50
 | Group | PASS | of which unit heads | WEAK | FAIL | Rows |
 |---|---|---|---|---|---|
 | Capio | 50 | 43 | 35 | 28 | 113 |
-| Aleris | 25 | 19 | 8 | 11 | 44 |
+| Aleris | 0 | 0 | 33 | 11 | 44 |
 | Mehilainen | 25 | 5 | 1 | 4 | 30 |
 | Kry | 14 | 11 | 3 | 9 | 26 |
 | Sanitas | 8 | 1 | 1 | 18 | 27 |
@@ -33,7 +45,7 @@ Round 2 applies Vadim's decisions of 2026-12-15 (card regenerated from hypothesi
 | Medicover | 7 | 2 | 1 | 14 | 22 |
 | LUX MED | 7 | 0 | 2 | 6 | 15 |
 | Clinicas Dorsia | 6 | 5 | 0 | 3 | 9 |
-| Min Doktor | 5 | 2 | 0 | 3 | 8 |
+| Min Doktor | 0 | 0 | 5 | 3 | 8 |
 | Quironsalud | 2 | 1 | 0 | 4 | 6 |
 | MedLife | 2 | 0 | 1 | 6 | 9 |
 | Dr.Dropin | 2 | 0 | 0 | 6 | 8 |
@@ -46,7 +58,6 @@ Capio ranking at the cap: group and home-market roles (7), division head (1), re
 | Group | PASS | WEAK | FAIL |
 |---|---|---|---|
 | Capio | 50 | 35 | 28 |
-| Aleris | 25 | 8 | 11 |
 | Mehilainen | 25 | 1 | 4 |
 | Kry | 14 | 3 | 9 |
 | Balance | 10 | 0 | 1 |
@@ -60,7 +71,6 @@ Capio ranking at the cap: group and home-market roles (7), division head (1), re
 | Clinicas Dorsia | 6 | 0 | 3 |
 | TeleClinic | 6 | 1 | 0 |
 | Embla | 5 | 0 | 4 |
-| Min Doktor | 5 | 0 | 3 |
 | Supernormal | 5 | 0 | 0 |
 | Webdoctor.ie | 5 | 0 | 0 |
 | Clinica Universidad de Navarra | 4 | 1 | 8 |
@@ -70,7 +80,6 @@ Capio ranking at the cap: group and home-market roles (7), division head (1), re
 | Annette | 2 | 1 | 1 |
 | De Gezichtskliniek | 2 | 0 | 0 |
 | Dr.Dropin | 2 | 0 | 6 |
-| Healthwave | 2 | 1 | 0 |
 | Holifya | 2 | 0 | 1 |
 | Lumina Salud | 2 | 0 | 0 |
 | MedLife | 2 | 1 | 6 |
@@ -82,39 +91,17 @@ Capio ranking at the cap: group and home-market roles (7), division head (1), re
 | Digidoktor | 1 | 0 | 0 |
 | Holi | 1 | 1 | 0 |
 | SmartScripts | 1 | 0 | 0 |
+| Aleris | 0 | 33 | 11 |
 | Boots Ireland | 0 | 0 | 5 |
 | EUC Klinika | 0 | 1 | 5 |
+| Healthwave | 0 | 3 | 0 |
 | McCabes Pharmacy | 0 | 2 | 32 |
+| Min Doktor | 0 | 5 | 3 |
 | Sidekick Health | 0 | 0 | 7 |
 
 ## Proposed to SEND
 | Группа | Человек | Title | P | Angle |
 |---|---|---|---|---|
-| Aleris | Erik Wiklund | CIO & CDO | 2 | product |
-| Aleris | Richard Petersson | Chief Medical Information Officer | 2 | retention |
-| Aleris | Andreas Iwarsson | Verksamhetschef Rehab station Stockholm | 3 | referral |
-| Aleris | Anna Mangare | Verksamhetschef | 3 | referral |
-| Aleris | Anna Maria Hasselgren Häll | Verksamhetschef | 3 | referral |
-| Aleris | Annette Enström | Verksamhetschef | 3 | referral |
-| Aleris | Eva Britt Murman | Verksamhetschef | 3 | referral |
-| Aleris | Hedvig Engström Jakobsson | Verksamhetschef | 3 | referral |
-| Aleris | Irina Ekstrand | Verksamhetschef | 3 | referral |
-| Aleris | Jessica Ekberg Collin | Head of Business Development | 3 | referral |
-| Aleris | Jorunn Ottesen | Interim Head of Business Development | 3 | referral |
-| Aleris | Kristina R. | Verksamhetschef | 3 | referral |
-| Aleris | Lucas Johansson | Verksamhetschef | 3 | referral |
-| Aleris | Marie Flemming | Verksamhetschef | 3 | referral |
-| Aleris | Martina Liebermann | Verksamhetschef | 3 | referral |
-| Aleris | Mohan Pakkurti | Aleris - Chief Technology Officer | 3 | technical-integration |
-| Aleris | Pahl Marie | Verksamhetschef | 3 | referral |
-| Aleris | Per-Olov Persson | Affärsområdeschef Sjukvård och Rehab | 3 | referral |
-| Aleris | Pernilla Norlin | Verksamhetschef | 3 | referral |
-| Aleris | Petra Helleday | Verksamhetschef | 3 | referral |
-| Aleris | Sarah Lindberg | Verksamhetschef | 3 | referral |
-| Aleris | Sofia Palmquist | Chief Executive Officer | 3 | referral |
-| Aleris | Sofia Sjökvist | Verksamhetschef | 3 | referral |
-| Aleris | Susanne Franzon | Affärsområdeschef Aleris Specialistvård Ortopedi & Operation Sverige | 3 | referral |
-| Aleris | Ulrica Strand | Verksamhetschef | 3 | referral |
 | Annette | Gwen Le Calvez | Co-Founder | 2 | product |
 | Annette | Thibault Henry | Founding Engineer | 3 | technical-integration |
 | Balance | Alberto Aliaga Verdugo | Medical Director | 1 | retention |
@@ -136,6 +123,7 @@ Capio ranking at the cap: group and home-market roles (7), division head (1), re
 | CUF | Rui Diniz | Chief Executive Officer | 3 | referral |
 | Capio | Ali Rezai | Deputy CEO  / Exective Vice President Digital Technology & Innovation | 2 | product |
 | Capio | Anne-Louise M. | Verksamhetschef Capio Go | 2 | retention |
+| Capio | Ann-Cathrine Svenbrink | Verksamhetschef | 3 | referral |
 | Capio | Anna Hedlund | Tf. Verksamhetschef | 3 | referral |
 | Capio | Anna Melin | Verksamhetschef | 3 | referral |
 | Capio | Anna Rosenborg | Chief Digital Officer/Digitaliseringschef | 3 | product |
@@ -152,7 +140,6 @@ Capio ranking at the cap: group and home-market roles (7), division head (1), re
 | Capio | Emma Bauer | Verksamhetschef | 3 | referral |
 | Capio | Gunilla von Bergen Lodnert | Verksamhetschef | 3 | referral |
 | Capio | Helena Rohman | Verksamhetschef | 3 | referral |
-| Capio | Hogback Tina | verksamhetschef | 3 | referral |
 | Capio | Ingrid Lindeborg | Verksamhetschef Capio Närsjukvård | 3 | referral |
 | Capio | Johan Ellegård | CEO Capio Lundby Hospital | 3 | referral |
 | Capio | Johan Wranne | Head of Business Development - Capio Specialist Clinics | 3 | referral |
@@ -169,24 +156,24 @@ Capio ranking at the cap: group and home-market roles (7), division head (1), re
 | Capio | Magnus Klingspor | Head of Development - Capio Partner | 3 | referral |
 | Capio | Mahir Ismaiel | Verksamhetschef - Capio Gastro Center Skåne | 3 | referral |
 | Capio | Maria Nilsson Hjord | Verksamhetschef | 3 | referral |
+| Capio | Maria Pierrou | Regionchef Region Mitt, Capio Närsjukvård | 3 | referral |
 | Capio | Marianne Calling | Verksamhetschef Capio Närsjukvård Sjöbo | 3 | referral |
 | Capio | Marita Åvall | Verksamhetschef | 3 | referral |
 | Capio | Martin Jensen | Verksamhetschef | 3 | referral |
 | Capio | Monica Edström | Verksamhetschef | 3 | referral |
 | Capio | Olof Tegsjö | Verksamhetschef, Capio Primärvård AB | 3 | referral |
 | Capio | Petra Ölund | Verksamhetschef | 3 | referral |
-| Capio | Pierrou Maria | Regionchef Region Mitt, Capio Närsjukvård | 3 | referral |
 | Capio | Sima Niklund | Verksamhetschef | 3 | referral |
 | Capio | Sofi André | Verksamhetschef | 3 | referral |
-| Capio | Svenbrink Ann-Cathrine | Verksamhetschef | 3 | referral |
 | Capio | Thomas Gavin | Regionchef Väst Norr | 3 | referral |
+| Capio | Tina Hogback | verksamhetschef | 3 | referral |
 | Capio | Ulrica Berggren | Verksamhetschef | 3 | referral |
 | Capio | Ylva Hagsköld | Verksamhetschef | 3 | referral |
 | Capio | Åke Kihlberg | Regionchef | 3 | referral |
 | Capio | Åsa Plath | Verksamhetschef | 3 | referral |
 | Clinica Universidad de Navarra | Pedro Villarino Marzo | Chief Operations Officer | 2 | retention |
 | Clinica Universidad de Navarra | Elena Faedda Sanz | Co - Chief Information Officer | 3 | technical-integration |
-| Clinica Universidad de Navarra | Josep M Gost | co Chief Information Officer | 3 | technical-integration |
+| Clinica Universidad de Navarra | Josep Gost | co Chief Information Officer | 3 | technical-integration |
 | Clinica Universidad de Navarra | Álvaro Perlado | Business Development Director  /  EMEA Region | 3 | referral |
 | Clinicas Dorsia | Maria Jose Ortega Saez | Directora de Clinica, en Clinicas Dorsia Málaga | 2 | retention |
 | Clinicas Dorsia | José Antonio Sánchez Gutiérrez | CEO | 3 | referral |
@@ -215,8 +202,6 @@ Capio ranking at the cap: group and home-market roles (7), division head (1), re
 | Embla | Henrik Gudbergsen | Chief Medical Officer | 2 | retention |
 | Embla | Laust Wilster Axelsen | Co-CEO & Co-Founder | 2 | product |
 | Embla | Jesper Søndergaard Pedersen | Head of Technology | 3 | technical-integration |
-| Healthwave | Shane O'Sullivan | Managing Director | 2 | product |
-| Healthwave | Ciara Rowan | Support Pharmacist | 3 | retention |
 | Holi | Jan Kundziołka | COO | 2 | product |
 | Holifya | Alessandra Cestaro | Founder & CEO | 2 | product |
 | Holifya | Marco Brustia | Co-founder & CPO | 2 | product |
@@ -273,8 +258,8 @@ Capio ranking at the cap: group and home-market roles (7), division head (1), re
 | Mehilainen | Fredrik Forsstrom | Chief Medical Officer | 3 | retention |
 | Mehilainen | Gerald Loos | Managing Director | 3 | referral |
 | Mehilainen | Hanna Stolt | Product Manager & Product Owner | 3 | product |
-| Mehilainen | Heljae Pyyhtiae | Product Manager | 3 | product |
-| Mehilainen | Iiro Heikkilae | Medical Director | 3 | referral |
+| Mehilainen | Heljä Pyyhtiä | Product Manager | 3 | product |
+| Mehilainen | Iiro Heikkilä | Medical Director | 3 | referral |
 | Mehilainen | Juho Toiviainen | Product & Business Development Manager | 3 | product |
 | Mehilainen | Jussi Mustonen | Medical Clinic CMO | 3 | referral |
 | Mehilainen | Kertu Kuusik | Head of Digital Excellence, Mehiläinen Group | 3 | product |
@@ -287,12 +272,7 @@ Capio ranking at the cap: group and home-market roles (7), division head (1), re
 | Mehilainen | Susanna Heino | Product Owner, Product Manager & Product Team Manager | 3 | product |
 | Mehilainen | Tero Yli-Kyyny | Medical Director, Hospitals | 3 | retention |
 | Mehilainen | Ville Lagerblom | Product Manager | 3 | product |
-| Min Doktor | Carina Nordqvist Falk | Affärsområdeschef & Verksamhetschef för digital vård | 2 | retention |
-| Min Doktor | Jonas Sellergren | Chief Product Officer | 2 | product |
-| Min Doktor | Carola Wallebring | Regionschef | 3 | referral |
-| Min Doktor | Jenny Håkansson | Director of Engineering | 3 | technical-integration |
-| Min Doktor | Nurcan Kavak | Verksamhetschef | 3 | referral |
-| Qare | Pierre-Olivier Cpo | CPO - Chief Product Officer | 2 | product |
+| Qare | Pierre-Olivier Calande | CPO - Chief Product Officer | 2 | product |
 | Qare | Tristan Lhermitte | Senior Product Manager | 2 | product |
 | Quironsalud | Monica del Mar Figuerola Martín | Head of International Business Development | 3 | referral |
 | Quironsalud | Óscar Alonso García | CEO Hospital Quirónsalud Pontevedra | 3 | referral |
@@ -326,8 +306,8 @@ Capio ranking at the cap: group and home-market roles (7), division head (1), re
 | Webdoctor.ie | Samantha Macdonald | Deputy Head of Operations - Digital Health | 2 | retention |
 | Webdoctor.ie | Howard Kim | Co-founder | 3 | technical-integration |
 | Weight Doctors Nederland | Alexandra Gläser | Director & Managing Partner | 2 | product |
-| Weight Doctors Nederland | Lahode Brigitta | CEO | 2 | product |
-| Weight Doctors Nederland | Med Scheffel | Ärztlicher Leiter Bariatrische Chirurgie und Endoskopie der Weight Doctors Nationalklinik Wertheim | 2 | retention |
+| Weight Doctors Nederland | Brigitta Lahode | CEO | 2 | product |
+| Weight Doctors Nederland | Oliver Scheffel | Ärztlicher Leiter Bariatrische Chirurgie und Endoskopie der Weight Doctors Nationalklinik Wertheim | 2 | retention |
 | Wellis | Amber Kortekaas | Apothekers & Doktersassistente | 2 | retention |
 | Wellis | Anett Toth-Vis | Product Manager | 2 | product |
 | Wellis | Rachid Taouil Gharbaoui | Founder | 2 | product |
@@ -335,19 +315,44 @@ Capio ranking at the cap: group and home-market roles (7), division head (1), re
 | Wellis | Stephan Laurs | Chief Product & Experience Officer | 2 | product |
 | Wellis | Djamel Mohamed | Founder | 3 | product |
 | Wellis | Fathallah | Pharmacist | 3 | retention |
-| Wellster Healthtech | Dr. Manuel Nothelfer | Founder | 2 | product |
-| Wellster Healthtech | Alvaro Alexander Soto Cardona | Head of Engineering | 3 | technical-integration |
+| Wellster Healthtech | Manuel Nothelfer | Founder | 2 | product |
+| Wellster Healthtech | Alvaro Soto Cardona | Head of Engineering | 3 | technical-integration |
 
 ## WEAK — нужно решение Вадима
 | Человек | Title | Группа | Почему на грани |
 |---|---|---|---|
+| Andreas Iwarsson | Verksamhetschef Rehab station Stockholm | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
+| Anna Mangare | Verksamhetschef | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
+| Anna Maria Hasselgren Häll | Verksamhetschef | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
+| Annette Enström | Verksamhetschef | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
 | Birgitta Dackell | Verksamhetschef | Aleris | Unit head at Aleris with an empty profile: nothing confirms the row. |
 | Conny Mathiesen | Affärsområdeschef | Aleris | Business-area head at Aleris Sverige: division heads pass when the row shows related care, and this row does not name the area. |
 | Davidsson Kerstin | Verksamhetschef | Aleris | Unit head at Aleris with an empty profile: nothing confirms the row. |
+| Erik Wiklund | CIO & CDO | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
+| Eva Britt Murman | Verksamhetschef | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
+| Hedvig Engström Jakobsson | Verksamhetschef | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
 | Ingrid Norman | Verksamhetschef | Aleris | Unit head at Aleris with an empty profile: nothing confirms the row. |
+| Irina Ekstrand | Verksamhetschef | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
+| Jessica Ekberg Collin | Head of Business Development | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
+| Jorunn Ottesen | Interim Head of Business Development | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
+| Kristina R. | Verksamhetschef | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
+| Lucas Johansson | Verksamhetschef | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
 | Maria Thyberg | Verksamhetschef | Aleris | Unit head at Aleris with an empty profile: nothing confirms the row. |
+| Marie Flemming | Verksamhetschef | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
+| Marie Pahl | Verksamhetschef | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
 | Marita Borg | Verksamhetschef | Aleris | Unit head at Aleris with an empty profile: nothing confirms the row. |
+| Martina Liebermann | Verksamhetschef | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
+| Mohan Pakkurti | Aleris - Chief Technology Officer | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
+| Per-Olov Persson | Affärsområdeschef Sjukvård och Rehab | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
+| Pernilla Norlin | Verksamhetschef | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
+| Petra Helleday | Verksamhetschef | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
+| Richard Petersson | Chief Medical Information Officer | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
+| Sarah Lindberg | Verksamhetschef | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
+| Sofia Palmquist | Chief Executive Officer | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
+| Sofia Sjökvist | Verksamhetschef | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
 | Sorina Lagnefors | Regional verksamhetschef | Aleris | Regional head at Aleris with an empty profile: nothing confirms the row. |
+| Susanne Franzon | Affärsområdeschef Aleris Specialistvård Ortopedi & Operation Sverige | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
+| Ulrica Strand | Verksamhetschef | Aleris | held: deal target, sale to Mehiläinen agreed 2026-05-18 (Vadim to decide) |
 | ingela Kyller | verksamhetschef | Aleris | Unit head at Aleris with an empty profile: nothing confirms the row. |
 | Elsa Bilbault | Head of Operations | Annette | Head of Operations at Annette: clinical or non-clinical operations is not stated (PPL-3 non-clinical ops 0/55), same call as TeleClinic's head of operations. |
 | Marta Fonseca | Head of Business Development & Mktg Intelligence | CUF | Head of BD and Market Intelligence at CUF per title, but the headline still shows a loyalty program at MC: current employer unclear. |
@@ -390,7 +395,9 @@ Capio ranking at the cap: group and home-market roles (7), division head (1), re
 | Jose Moreno Villares | Medical Director | Clinica Universidad de Navarra | Medical Director per title, department director per headline: the department is not named and may not be the obesity unit. |
 | Anne Walter | Head Of Sustainability | DocMorris | Head of Sustainability at DocMorris, formerly Head of Chronic Care Solutions a.i.: not a buyer now, but could route to the weight line owner. |
 | Jan Hruby | IT Ředitel (CIO) | EUC Klinika | IT director (CIO) at EUC: group-level technical lane, but he is the only non-store person at the account, which the card forbids. |
+| Ciara Rowan | Support Pharmacist | Healthwave | held: dispenses only, programs belong to partners (Vadim 2026-12-14 pharmacy rule) |
 | Jessica Sophia | Support Pharmacist | Healthwave | Support pharmacist at Healthwave Digital Pharmacy with an empty profile: same rule as Ciara Rowan, but nothing confirms the row. |
+| Shane O'Sullivan | Managing Director | Healthwave | held: dispenses only, programs belong to partners (Vadim 2026-12-14 pharmacy rule) |
 | Urszula Czerniawska-Kapeluch | Head of Brand & Partnerships | Holi | Head of Brand and Partnerships at Holi with a brand background: brand is not a buyer (PPL-3 marketing 0/52), partnerships is, so it is a call for Vadim. |
 | Declan Bolger | Chief Executive at Irish Life Group | Irish Life Health | Chief Executive of Irish Life Group (life, pensions, health): the health insurer's own MD is already PASS. |
 | Kate Barry | Head of Digital Product | Irish Life Health | Head of Digital Product at Irish Life Health per title, but the headline says independent consultant: may have left (PPL-5). |
@@ -406,18 +413,23 @@ Capio ranking at the cap: group and home-market roles (7), division head (1), re
 | Adrian Voinea | ceo | MedLife | CEO title at MedLife with an empty profile: nothing confirms it, and no other MedLife row holds the title. |
 | Dariusz Rodak | Head of Corporate Development | Medicover | Head of Corporate Development at Medicover: the card keeps M&A-only roles out unless they are group BD, and the row does not say which this is. |
 | Timo Maenttaeri | Chief Medical Officer | Mehilainen | CMO at Mehiläinen (Kouvola) with an empty profile: nothing confirms the row. |
+| Carina Nordqvist Falk | Affärsområdeschef & Verksamhetschef för digital vård | Min Doktor | held: deal target, sale to Kry announced 2026-11-12 (Vadim to decide) |
+| Carola Wallebring | Regionschef | Min Doktor | held: deal target, sale to Kry announced 2026-11-12 (Vadim to decide) |
+| Jenny Håkansson | Director of Engineering | Min Doktor | held: deal target, sale to Kry announced 2026-11-12 (Vadim to decide) |
+| Jonas Sellergren | Chief Product Officer | Min Doktor | held: deal target, sale to Kry announced 2026-11-12 (Vadim to decide) |
+| Nurcan Kavak | Verksamhetschef | Min Doktor | held: deal target, sale to Kry announced 2026-11-12 (Vadim to decide) |
 | Javier Ibáñez Matía | Managing Director - Sanitas Seguros | Sanitas | Managing Director of Sanitas Seguros, the insurance division: not a care division, and insurer roles are in only where they fund an obesity program. |
 | Jens Karrenbauer | Head of Operations | TeleClinic | Head of Operations at TeleClinic: clinical or non-clinical operations is not stated (PPL-3 non-clinical ops 0/55), same call as Annette's head of operations. |
 | Jacoline Patist | General Manager | The Body Clinic | General Manager at The Body Clinic, but the profile is empty and nothing confirms it. |
 
 ## Кого оставили за бортом: пулы
-Full list: `skipped-detail.md` (298 not sent, 154 senior). Former pools A, B, C are now in (Vadim 2026-12-15); E is split (Kaup PASS, Rodak and Wiśniewski WEAK, Pedersen FAIL). What remains with senior roles:
+Full list: `skipped-detail.md`. Former pools A, B, C are in (Vadim 2026-12-15); E is split (Kaup PASS, Rodak and Wiśniewski WEAK, Pedersen FAIL). Senior pools that remain:
 
 | Пул | Людей | Кто (3-5 имён) | Предлагаемый angle | Что нужно поменять в гипотезе, чтобы их взять |
 |---|---|---|---|---|
 | D1. Unrelated units and divisions named by the card (psychiatry, elderly care, eye, labs) | about 14 | Maria Bejhem (Capio Psykiatri), Victor Triantafyllidis (Capio elderly care), Inger Zackrisson (Capio eye), Robert Beke (MedLife labs), Dimitri Malinov (Medicover Diagnostic Services) | referral | Drop the card's unrelated-unit FAIL (Vadim kept it on 2026-12-15) |
-| D2. Units I classed as unrelated by analogy (palliative home care, dermatology, ENT, brain health, child health, urgent care) | 7 | Roger Larsson and Therese Lindberg (Aleris ASIH), Anna Lindblom (Capio SkinDoc), Robert Sjölund (Capio Hjärnhälsan), Maria Carles (Aleris Närakut) | referral | Confirm or reverse my analogy; reversal adds them as unit heads |
-| D3. Public-sector contract divisions | 5 | Gustaf Storm (CEO Capio S:t Göran, contracted emergency hospital), Patrik Wåhrn, Markku Naereneva, Henri Ärölä, Atte Pasanen (Mehiläinen public healthcare) | referral | Drop the card's single-public-contract FAIL |
+| D2. Units classed as unrelated by analogy (palliative home care, dermatology, ENT, brain health, child health, urgent care) | 7 | Roger Larsson and Therese Lindberg (Aleris ASIH), Anna Lindblom (Capio SkinDoc), Robert Sjölund (Capio Hjärnhälsan), Maria Carles (Aleris Närakut) | referral | Confirm or reverse the analogy; reversal adds them as unit heads |
+| D3. Public-sector contract units | 5 | Gustaf Storm (CEO Capio S:t Göran), Patrik Wåhrn, Markku Naereneva, Henri Ärölä, Atte Pasanen (Mehiläinen public healthcare) | referral | Drop the card's single-public-contract FAIL |
 | H. Clinic operations managers, deputy heads and department heads | 9 (3 with empty profiles) | Pernilla Idehed (COO Capio Gastro Center Göteborg), Laura Eszter Vànya (Medicover Eiffel), Janet Ekvall and Christel Westin (Capio deputies), Magdalena-Elizabeta Gorgoteanu (MedLife) | referral | Count a clinic's second-in-command or a department head as a unit head |
 | F. Engineering beyond two per account | 5 | Szymon Brzuchalski and Malgorzata Gunerka (LUX MED), Eder C. and Jorge Navea Llorente (Sanitas), Urszula Kaczmarczyk (LUX MED) | technical-integration | Raise the two-engineering limit (engineering 1/90, not recommended) |
 
@@ -425,14 +437,13 @@ Not proposed: non-clinical operations, finance and IT operations (PPL-3 0/55); s
 
 ## Top concerns
 - **Capio is at exactly 50.** Unit sizes for single health centres are not in the rows, so the last 10 Capio slots use a stated tie-break (row names the unit, then an earlier Capio role, then export order). Promoting a Capio WEAK means demoting a Capio PASS.
-- **Unit heads now dominate the list:** 93 of 247 PASS are unit heads at large groups, all `referral` except four weight-adjacent clinical units (`retention`). Capio, Aleris and Kry alone give 73 of them, so message-sequencer needs the unit-head referral variant, and no message may suggest they own the program.
-- **Four accounts with no PASS:** McCabes Pharmacy, EUC Klinika, Sidekick Health, and Boots Ireland (removed). The export has no group-level owner at McCabes and EUC; a title pull for group pharmacy and digital roles is needed if they should be in.
+- **Unit heads are a large share of the list:** 72 of 215 PASS are unit heads at large groups, nearly all `referral`. Message-sequencer needs the unit-head referral variant, and no message may suggest they own the program.
+- **Accounts with no PASS:** Aleris, Min Doktor and Healthwave (held), McCabes Pharmacy, EUC Klinika, Sidekick Health, and Boots Ireland (removed).
 - **Analogy rulings to confirm:** six unit types failed by analogy with the card's unrelated list (pool D2), and S:t Göran failed as the card's contracted-emergency-hospital example; the row shows an emergency background but not the contract.
-- **Collisions, other organizations and duplicates:** eight Sanitas rows are not Sanitas Spain, one MedLife row is MEDLIFE SAS, one Confido row is a French rental startup; three Capio rows are duplicates of PASS or WEAK people. All FAIL.
-- **Names to fix before message-sequencer:** see the coordinator's report (PASS rows with a title, surname-first or middle name in `first_name`).
+- **Collisions, other organizations and duplicates:** eight Sanitas rows are not Sanitas Spain, one MedLife row is MEDLIFE SAS, one Confido row is a French rental startup; three Capio rows are duplicates. All FAIL.
 
-## Vadim — please confirm
-1. Список SEND (247 человек)?
-2. WEAK (68): кого берём? 16 Capio cap-50 (only by swapping out a Capio PASS), 33 empty profiles, 19 judgement calls.
-3. Пулы D1, D2, D3, H, F: какие берём? (добавляются командой promote, без нового раунда)
-4. Кеп: Capio на 50. Поднимаем?
+## Vadim — decisions
+1. Список SEND (215 человек): approved 2026-12-15.
+2. Held groups (Aleris 25, Min Doktor 5, Healthwave 2): open, Vadim to decide; `promote` brings them back without a new round.
+3. Other WEAK (68): open; Capio cap-50 WEAK only by swapping out a Capio PASS.
+4. Пулы D1, D2, D3, H, F: open.

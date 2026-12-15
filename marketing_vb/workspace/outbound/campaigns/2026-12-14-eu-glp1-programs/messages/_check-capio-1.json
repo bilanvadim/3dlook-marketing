@@ -1,0 +1,245 @@
+{
+ "campaign": "2026-12-14-eu-glp1-programs",
+ "checked": 35,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "capio-1",
+ "generated": "2026-12-15T11:34:18",
+ "hard": [],
+ "soft": [
+  [
+   "near-duplicate sentence",
+   "Capio: lina-vigren-6b788961 / cecilia-nilsson-06458b108",
+   "«if another person at capio owns digital follow-up…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: sima-niklund-1743b367 / hogback-tina-31469368",
+   "«fitxpress is a guided two-photo scan that a provi…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: sima-niklund-1743b367 / helena-rohman-91208410",
+   "«fitxpress is a guided two-photo scan that a provi…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: sima-niklund-1743b367 / olof-tegsjö-08823440",
+   "«where a patient started weight-loss medication el…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: sima-niklund-1743b367 / azita-mohammadzadeh-04a71711a",
+   "«if someone at capio owns remote follow-up, point…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: hogback-tina-31469368 / helena-rohman-91208410",
+   "«fitxpress puts a guided two-photo scan into the p…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: hogback-tina-31469368 / johanwranne",
+   "«fitxpress puts a guided two-photo scan into the p…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: daniel-olsson-got / johanwranne",
+   "«otherwise a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: daniel-olsson-got / petra-ölund-92a06099",
+   "«otherwise a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: helena-rohman-91208410 / johanwranne",
+   "«fitxpress is a guided two-photo scan in the provi…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: helena-rohman-91208410 / lena-fahlsten-5b2b79b5",
+   "«details are at and a short call can be set at ole…»"
+  ],
+  [
+   "same sentence at one company",
+   "Capio: gunilla-von-bergen-lodnert-19426b46 / monica-edström-a5939791",
+   "«If a patient at Dragonen works on lifestyle change with a d…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Capio: gunilla-von-bergen-lodnert-19426b46 / petra-ölund-92a06099",
+   "«A pointer to whoever at Capio owns digital care would help…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: lisa-mardon-03593449 / azita-mohammadzadeh-04a71711a",
+   "«if someone at capio owns remote follow-up, i woul…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: lisa-mardon-03593449 / anna-hedlund-003b0381",
+   "«the flow is at and you can pick a call time at ol…»"
+  ],
+  [
+   "same sentence at one company",
+   "Capio: ulrica-berggren-4726724a / camilla-lorentzon-44957087",
+   "«A pointer to whoever at Capio reviews new patient-app vendo…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: ulrica-berggren-4726724a / anna-rosenborg-969740134",
+   "«more on the flow is at and a call fits at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: britta-wallgren-3109421b / åke-kihlberg-88642297",
+   "«see for the flow, or pick a time for a call at ol…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: marianne-calling-a163ba50 / johanwranne",
+   "«the page is and a call can go in at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: marianne-calling-a163ba50 / petra-ölund-92a06099",
+   "«the page is and a call can go in at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: marianne-calling-a163ba50 / anna-rosenborg-969740134",
+   "«the page is and a call can go in at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: katrin-wannelöf-139a262a / anna-rosenborg-969740134",
+   "«i put the flow at and a call slot is at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: anna-hedlund-003b0381 / charlotte-klang-olsson-89aa67b4",
+   "«the flow is at and you can book a call at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: lena-fahlsten-5b2b79b5 / johanwranne",
+   "«the scan behind fitxpress takes two guided photos…»"
+  ],
+  [
+   "same sentence at one company",
+   "Capio: johanwranne / petra-ölund-92a06099",
+   "«The page is and a call can be booked at Olena»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: ali-rezai-5b4366109 / anna-rosenborg-969740134",
+   "«the measures are scan completion, review time per…»"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×3",
+   "«if another person at capio…»: johanwranne, kristina-envall-45b7763a, lina-vigren-6b788961"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×34",
+   "«it supports remote progress tracking…»: ali-rezai-5b4366109, anna-hedlund-003b0381, anna-melin-72439412b, anna-rosenborg-969740134"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×5",
+   "«if someone at capio owns…»: azita-mohammadzadeh-04a71711a, karin-hult-steinberg-0bb81563, lisa-mardon-03593449, marianne-calling-a163ba50"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×3",
+   "«fitxpress is a guided two…»: daniel-olsson-got, helena-rohman-91208410, sima-niklund-1743b367"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×5",
+   "«it returns 80+ body measurements…»: ali-rezai-5b4366109, anna-rosenborg-969740134, daniel-olsson-got, helena-rohman-91208410"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×3",
+   "«if another colleague at capio…»: cecilia-nilsson-06458b108, helena-rohman-91208410, katrin-wannelöf-139a262a"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×4",
+   "«a pointer to whoever at…»: camilla-lorentzon-44957087, gunilla-von-bergen-lodnert-19426b46, petra-ölund-92a06099, ulrica-berggren-4726724a"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×4",
+   "«the flow is at and…»: anna-hedlund-003b0381, anna-rosenborg-969740134, cecilia-nilsson-06458b108, lisa-mardon-03593449"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×3",
+   "«a dated record per scan…»: magnus-klingspor-45407654, ulrica-berggren-4726724a, åke-kihlberg-88642297"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×3",
+   "«a scan taken in capio's…»: anna-hedlund-003b0381, azita-mohammadzadeh-04a71711a, marianne-calling-a163ba50"
+  ],
+  [
+   "sentence opening repeated",
+   "Capio ×3",
+   "«a name at capio who…»: anna-melin-72439412b, lena-fahlsten-5b2b79b5, monica-edström-a5939791"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Capio ×2",
+   "«in remote weight…»: ali-rezai-5b4366109, karin-hult-steinberg-0bb81563"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Capio ×2",
+   "«you moved from…»: lena-fahlsten-5b2b79b5, petra-ölund-92a06099"
+  ],
+  [
+   "M1 product sentence shared",
+   "Capio ×3",
+   "«x is a guided two photo…»: daniel-olsson-got, helena-rohman-91208410, sima-niklund-1743b367"
+  ],
+  [
+   "M1 product sentence shared",
+   "Capio ×2",
+   "«x puts a guided two photo…»: hogback-tina-31469368, kristina-envall-45b7763a"
+  ],
+  [
+   "M1 product sentence shared",
+   "Capio ×5",
+   "«x returns 80+ body measurements and…»: ali-rezai-5b4366109, anna-rosenborg-969740134, daniel-olsson-got, helena-rohman-91208410"
+  ],
+  [
+   "M2 value-line opening shared",
+   "Capio ×6",
+   "«a dated record…»: johan-ellegård-597053118, josefin-rödström-861100101, magnus-klingspor-45407654, svenbrink-ann-cathrine-755149ab"
+  ],
+  [
+   "M2 value-line opening shared",
+   "Capio ×3",
+   "«a scan taken…»: anna-hedlund-003b0381, azita-mohammadzadeh-04a71711a, marianne-calling-a163ba50"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«at each scheduled check in…»: ali-rezai-5b4366109, anna-rosenborg-969740134, britta-wallgren-3109421b, karin-hult-steinberg-0bb81563"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«reviews new patient app vendors…»: camilla-lorentzon-44957087, daniel-olsson-got, hogback-tina-31469368, ulrica-berggren-4726724a"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«at a remote check in…»: anna-melin-72439412b, magnus-klingspor-45407654, petra-ölund-92a06099"
+  ]
+ ]
+}

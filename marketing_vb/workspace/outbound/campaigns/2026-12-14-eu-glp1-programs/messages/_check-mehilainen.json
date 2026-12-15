@@ -1,0 +1,540 @@
+{
+ "campaign": "2026-12-14-eu-glp1-programs",
+ "checked": 25,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "mehilainen",
+ "generated": "2026-12-15T11:34:29",
+ "hard": [],
+ "soft": [
+  [
+   "M2 closing ask repeated",
+   "Mehilainen ×2",
+   "«would a call make sense?»: katariinasilander, anssihartiala"
+  ],
+  [
+   "M2 closing ask repeated",
+   "Mehilainen ×4",
+   "«would a call help?»: petri-leiponen-a62385130, antero-vanhala, susannaheino, juhotoiviainen"
+  ],
+  [
+   "M2 closing ask repeated",
+   "Mehilainen ×2",
+   "«worth a call?»: miika-salo-2933095b, helj%c3%a4-pyyhti%c3%a4-1225b3141"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: katariinasilander / susanna-boman-b277717a",
+   "«fitxpress takes two photos in the app and returns…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: katariinasilander / iiro-heikkila",
+   "«fitxpress takes two photos in the app and returns…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: katariinasilander / krista-tapaninaho-25ab70243",
+   "«fitxpress takes two photos in the app and returns…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: katariinasilander / mikkesalminen",
+   "«fitxpress takes two photos in the app and returns…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: katariinasilander / ville-lagerblom-722752a8",
+   "«fitxpress takes two photos in the app and returns…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: katariinasilander / siirir",
+   "«fitxpress takes two photos in the app and returns…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: katariinasilander / helj%c3%a4-pyyhti%c3%a4-1225b3141",
+   "«fitxpress takes two photos in the app and returns…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: katariinasilander / antero-vanhala",
+   "«the page at describes how programs use it.»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: susanna-boman-b277717a / iiro-heikkila",
+   "«fitxpress adds two photos in the app and 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: susanna-boman-b277717a / siirir",
+   "«fitxpress adds two photos in the app and 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: susanna-boman-b277717a / helj%c3%a4-pyyhti%c3%a4-1225b3141",
+   "«fitxpress adds two photos in the app and 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: susanna-boman-b277717a / fredrik-forsstr%c3%b6m-875535197",
+   "«clinic methods stay wherever the protocol asks fo…»"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: susanna-boman-b277717a / krista-tapaninaho-25ab70243",
+   "«If someone else owns the weight-loss program, please point…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: susanna-boman-b277717a / tero-yli-kyyny-48a88432",
+   "«if someone else owns the weight-loss program, ple…»"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: susanna-boman-b277717a / sirkku-martti-98323419",
+   "«If someone else owns the weight-loss program, please point…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: susanna-boman-b277717a / anssihartiala",
+   "«If someone else owns the weight-loss program, please point…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: susanna-boman-b277717a / jussi-mustonen-3441b5201",
+   "«If someone else owns the weight-loss program, please point…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: fredrik-forsstr%c3%b6m-875535197 / tero-yli-kyyny-48a88432",
+   "«fitxpress gives a remote weight program two photo…»"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: fredrik-forsstr%c3%b6m-875535197 / antero-vanhala",
+   "«If the clinical lead for remote follow-up is someone else,…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: iiro-heikkila / tero-yli-kyyny-48a88432",
+   "«fitxpress adds two photos in the app and 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: iiro-heikkila / ville-lagerblom-722752a8",
+   "«fitxpress adds two photos in the app and 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: iiro-heikkila / siirir",
+   "«fitxpress adds two photos in the app and 80+ body…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: iiro-heikkila / helj%c3%a4-pyyhti%c3%a4-1225b3141",
+   "«fitxpress adds two photos in the app and 80+ body…»"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: iiro-heikkila / sirkku-martti-98323419",
+   "«The program chooses which scans and views anyone sees.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: iiro-heikkila / krista-tapaninaho-25ab70243",
+   "«If someone else owns the weight-loss program, please point…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: iiro-heikkila / anssihartiala",
+   "«If someone else owns the weight-loss program, please point…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: iiro-heikkila / jussi-mustonen-3441b5201",
+   "«If someone else owns the weight-loss program, please point…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: gerald-loos / tero-yli-kyyny-48a88432",
+   "«if someone else owns digital care at the group, p…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: krista-tapaninaho-25ab70243 / tero-yli-kyyny-48a88432",
+   "«fitxpress adds two photos in the program's own ap…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: krista-tapaninaho-25ab70243 / anssihartiala",
+   "«fitxpress adds two photos in the program's own ap…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: krista-tapaninaho-25ab70243 / jussi-mustonen-3441b5201",
+   "«fitxpress adds two photos in the program's own ap…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: krista-tapaninaho-25ab70243 / susannaheino",
+   "«fitxpress adds two photos in the program's own ap…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: krista-tapaninaho-25ab70243 / ville-lagerblom-722752a8",
+   "«fitxpress adds two photos in the program's own ap…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: krista-tapaninaho-25ab70243 / siirir",
+   "«fitxpress adds two photos in the program's own ap…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: krista-tapaninaho-25ab70243 / helj%c3%a4-pyyhti%c3%a4-1225b3141",
+   "«fitxpress adds two photos in the program's own ap…»"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: krista-tapaninaho-25ab70243 / sirkku-martti-98323419",
+   "«If someone else owns the group's weight-loss program, pleas…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: petri-leiponen-a62385130 / hannastolt",
+   "«fitxpress turns two photos from a program's app i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: petri-leiponen-a62385130 / taavikaartinen",
+   "«if someone else reviews new patient-app vendors,…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: juhopiirainen / ville-lagerblom-722752a8",
+   "«a selected cohort scans at those points while a c…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: juhopiirainen / siirir",
+   "«a selected cohort scans at those points while a c…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: juhopiirainen / helj%c3%a4-pyyhti%c3%a4-1225b3141",
+   "«a selected cohort scans at those points while a c…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: juhopiirainen / kertu-kuusik",
+   "«scan completion and continued program participati…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: juhopiirainen / mikko-rajala",
+   "«scan completion and continued program participati…»"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: juhopiirainen / mikkesalminen",
+   "«Scan completion and continued program participation are cou…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: juhopiirainen / emmi-silver",
+   "«Scan completion and continued program participation are cou…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: tero-yli-kyyny-48a88432 / anssihartiala",
+   "«fitxpress adds two photos in a program's own app,…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: tero-yli-kyyny-48a88432 / jussi-mustonen-3441b5201",
+   "«fitxpress adds two photos in a program's own app,…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: tero-yli-kyyny-48a88432 / susannaheino",
+   "«fitxpress adds two photos in a program's own app,…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: tero-yli-kyyny-48a88432 / siirir",
+   "«fitxpress adds two photos in a program's own app,…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: tero-yli-kyyny-48a88432 / sirkku-martti-98323419",
+   "«if someone else owns digital care or the weight-l…»"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: sirkku-martti-98323419 / siirir",
+   "«Employers can include Eat Lighter in occupational health.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: sirkku-martti-98323419 / juhotoiviainen",
+   "«Employers can include Eat Lighter in occupational health.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: sirkku-martti-98323419 / jussi-mustonen-3441b5201",
+   "«fitxpress gives the program two photos from the a…»"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: sirkku-martti-98323419 / anssihartiala",
+   "«If someone else owns the weight-loss program, please point…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: anssihartiala / jussi-mustonen-3441b5201",
+   "«fitxpress adds two photos in a program's own app…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: anssihartiala / susannaheino",
+   "«fitxpress adds two photos in a program's own app…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: kertu-kuusik / siirir",
+   "«hi kertu, the judging would rest on a pilot desig…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: kertu-kuusik / helj%c3%a4-pyyhti%c3%a4-1225b3141",
+   "«hi kertu, the judging would rest on a pilot desig…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: kertu-kuusik / mikkesalminen",
+   "«data completeness and continued program participa…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: kertu-kuusik / ville-lagerblom-722752a8",
+   "«data completeness and continued program participa…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: kertu-kuusik / emmi-silver",
+   "«data completeness and continued program participa…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: mikko-rajala / hannastolt",
+   "«a selected cohort scans at intake and each schedu…»"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: mikko-rajala / mikkesalminen",
+   "«A selected cohort scans at intake and each scheduled check-…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: mikko-rajala / siirir",
+   "«a selected cohort scans at intake and each schedu…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: mikko-rajala / helj%c3%a4-pyyhti%c3%a4-1225b3141",
+   "«a selected cohort scans at intake and each schedu…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: mikko-rajala / ville-lagerblom-722752a8",
+   "«patient use of progress views and continued progr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: mikko-rajala / emmi-silver",
+   "«patient use of progress views and continued progr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: jussi-mustonen-3441b5201 / susannaheino",
+   "«fitxpress adds two photos in a program's own app…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: hannastolt / mikkesalminen",
+   "«a selected cohort scans at each scheduled check-i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: hannastolt / ville-lagerblom-722752a8",
+   "«a selected cohort scans at each scheduled check-i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: hannastolt / siirir",
+   "«a selected cohort scans at each scheduled check-i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: hannastolt / helj%c3%a4-pyyhti%c3%a4-1225b3141",
+   "«a selected cohort scans at each scheduled check-i…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: susannaheino / siirir",
+   "«fitxpress adds two photos inside the program's ow…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: mikkesalminen / siirir",
+   "«fitxpress gives the coach two photos' worth of de…»"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: mikkesalminen / helj%c3%a4-pyyhti%c3%a4-1225b3141",
+   "«A selected cohort scans at intake and each check-in, a comp…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: mikkesalminen / ville-lagerblom-722752a8",
+   "«Scan completion and continued program participation are cou…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: mikkesalminen / emmi-silver",
+   "«Scan completion and continued program participation are cou…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: ville-lagerblom-722752a8 / siirir",
+   "«fitxpress adds two photos in the app and returns…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: ville-lagerblom-722752a8 / helj%c3%a4-pyyhti%c3%a4-1225b3141",
+   "«scan completion and continued program participati…»"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: ville-lagerblom-722752a8 / emmi-silver",
+   "«Scan completion and continued program participation are cou…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Mehilainen: siirir / juhotoiviainen",
+   "«Employers can include Eat Lighter in occupational health.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: siirir / helj%c3%a4-pyyhti%c3%a4-1225b3141",
+   "«fitxpress adds two photos in the app and returns…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: siirir / emmi-silver",
+   "«review time per record and continued program part…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mehilainen: helj%c3%a4-pyyhti%c3%a4-1225b3141 / emmi-silver",
+   "«patient use of progress views and continued progr…»"
+  ],
+  [
+   "sentence opening repeated",
+   "Mehilainen ×13",
+   "«it supports remote progress tracking…»: anssihartiala, antero-vanhala, fredrik-forsstr%c3%b6m-875535197, gerald-loos"
+  ],
+  [
+   "sentence opening repeated",
+   "Mehilainen ×4",
+   "«employers can include eat lighter…»: juhotoiviainen, siirir, sirkku-martti-98323419, susanna-boman-b277717a"
+  ],
+  [
+   "sentence opening repeated",
+   "Mehilainen ×10",
+   "«fitxpress adds two photos in…»: anssihartiala, gerald-loos, iiro-heikkila, juhotoiviainen"
+  ],
+  [
+   "sentence opening repeated",
+   "Mehilainen ×6",
+   "«if someone else owns the…»: anssihartiala, iiro-heikkila, jussi-mustonen-3441b5201, krista-tapaninaho-25ab70243"
+  ],
+  [
+   "sentence opening repeated",
+   "Mehilainen ×3",
+   "«the page at has the…»: iiro-heikkila, miika-salo-2933095b, ville-lagerblom-722752a8"
+  ],
+  [
+   "sentence opening repeated",
+   "Mehilainen ×3",
+   "«fitxpress comes as web and…»: emmi-silver, juhopiirainen, miika-salo-2933095b"
+  ],
+  [
+   "sentence opening repeated",
+   "Mehilainen ×8",
+   "«a selected cohort scans at…»: emmi-silver, hannastolt, helj%c3%a4-pyyhti%c3%a4-1225b3141, juhopiirainen"
+  ],
+  [
+   "sentence opening repeated",
+   "Mehilainen ×4",
+   "«scan completion and continued program…»: emmi-silver, juhopiirainen, mikkesalminen, ville-lagerblom-722752a8"
+  ],
+  [
+   "sentence opening repeated",
+   "Mehilainen ×3",
+   "«the page at shows the…»: hannastolt, jussi-mustonen-3441b5201, mikko-rajala"
+  ],
+  [
+   "M1 product sentence shared",
+   "Mehilainen ×3",
+   "«x adds two photos in a…»: anssihartiala, jussi-mustonen-3441b5201, tero-yli-kyyny-48a88432"
+  ],
+  [
+   "M1 product sentence shared",
+   "Mehilainen ×7",
+   "«x adds two photos in the…»: gerald-loos, iiro-heikkila, juhotoiviainen, krista-tapaninaho-25ab70243"
+  ],
+  [
+   "M1 product sentence shared",
+   "Mehilainen ×3",
+   "«x comes as web and mobile…»: emmi-silver, juhopiirainen, miika-salo-2933095b"
+  ],
+  [
+   "M1 product sentence shared",
+   "Mehilainen ×2",
+   "«x takes two photos in the…»: helj%c3%a4-pyyhti%c3%a4-1225b3141, katariinasilander"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«dated record per check in…»: anssihartiala, gerald-loos, katariinasilander, mikkesalminen"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«the program s own app…»: gerald-loos, helj%c3%a4-pyyhti%c3%a4-1225b3141, krista-tapaninaho-25ab70243, susannaheino"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«at a remote check in…»: emmi-silver, mikkesalminen, ville-lagerblom-722752a8"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«at each scheduled check in…»: emmi-silver, hannastolt, juhopiirainen"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«period agreed before the start…»: hannastolt, susannaheino, ville-lagerblom-722752a8"
+  ],
+  [
+   "card question target as the question",
+   "campaign ×2",
+   "«what the care team has at a remote check-in besides weight»: mikkesalminen, ville-lagerblom-722752a8"
+  ]
+ ]
+}
