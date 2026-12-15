@@ -13,7 +13,7 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Mikko,
 
-Got me thinking: a Head of Design who became Product Director for consumer digital services at Mehilainen, with a coaching program running in the OmaMehiläinen app.
+Got me thinking: a Head of Design who became Product Director for consumer digital services at Mehiläinen, with a coaching program running in the OmaMehiläinen app.
 
 A person who sees only a number on a scale has no dated picture of change, and FitXpress adds one: two photos taken in the app with pose and framing guidance come back as 80+ body measurements in one timestamped record, shown as dated progress under the app's own brand.
 

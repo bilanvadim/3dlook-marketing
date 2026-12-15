@@ -3,7 +3,7 @@
  "checked": 35,
  "source": "people-validated.csv (send == SEND)",
  "batch": "capio-1",
- "generated": "2026-12-15T11:34:18",
+ "generated": "2026-12-15T11:49:58",
  "hard": [],
  "soft": [
   [
@@ -32,6 +32,31 @@
    "«if someone at capio owns remote follow-up, point…»"
   ],
   [
+   "same sentence at one company",
+   "Capio: sima-niklund-1743b367 / daniel-olsson-got",
+   "«Otherwise a call can be booked at Olena»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: sima-niklund-1743b367 / marianne-calling-a163ba50",
+   "«otherwise a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: sima-niklund-1743b367 / johanwranne",
+   "«otherwise a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: sima-niklund-1743b367 / petra-ölund-92a06099",
+   "«otherwise a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: sima-niklund-1743b367 / anna-rosenborg-969740134",
+   "«otherwise a call can be booked at olena»"
+  ],
+  [
    "near-duplicate sentence",
    "Capio: hogback-tina-31469368 / helena-rohman-91208410",
    "«fitxpress puts a guided two-photo scan into the p…»"
@@ -43,12 +68,22 @@
   ],
   [
    "near-duplicate sentence",
+   "Capio: daniel-olsson-got / marianne-calling-a163ba50",
+   "«otherwise a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
    "Capio: daniel-olsson-got / johanwranne",
    "«otherwise a call can be booked at olena»"
   ],
   [
    "near-duplicate sentence",
    "Capio: daniel-olsson-got / petra-ölund-92a06099",
+   "«otherwise a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: daniel-olsson-got / anna-rosenborg-969740134",
    "«otherwise a call can be booked at olena»"
   ],
   [
@@ -88,33 +123,28 @@
   ],
   [
    "near-duplicate sentence",
-   "Capio: ulrica-berggren-4726724a / anna-rosenborg-969740134",
-   "«more on the flow is at and a call fits at olena»"
-  ],
-  [
-   "near-duplicate sentence",
    "Capio: britta-wallgren-3109421b / åke-kihlberg-88642297",
    "«see for the flow, or pick a time for a call at ol…»"
   ],
   [
-   "near-duplicate sentence",
+   "same sentence at one company",
    "Capio: marianne-calling-a163ba50 / johanwranne",
-   "«the page is and a call can go in at olena»"
+   "«The page is and a call can be booked at Olena»: allowed when it fits both (Vadim 2026-11-20)"
   ],
   [
-   "near-duplicate sentence",
+   "same sentence at one company",
    "Capio: marianne-calling-a163ba50 / petra-ölund-92a06099",
-   "«the page is and a call can go in at olena»"
+   "«The page is and a call can be booked at Olena»: allowed when it fits both (Vadim 2026-11-20)"
   ],
   [
    "near-duplicate sentence",
    "Capio: marianne-calling-a163ba50 / anna-rosenborg-969740134",
-   "«the page is and a call can go in at olena»"
+   "«the page is and a call can be booked at olena»"
   ],
   [
    "near-duplicate sentence",
-   "Capio: katrin-wannelöf-139a262a / anna-rosenborg-969740134",
-   "«i put the flow at and a call slot is at olena»"
+   "Capio: marita-åvall-28987353 / anna-rosenborg-969740134",
+   "«the flow is shown at and a time for a call can be…»"
   ],
   [
    "near-duplicate sentence",
@@ -133,8 +163,18 @@
   ],
   [
    "near-duplicate sentence",
+   "Capio: johanwranne / anna-rosenborg-969740134",
+   "«the page is and a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
    "Capio: ali-rezai-5b4366109 / anna-rosenborg-969740134",
    "«the measures are scan completion, review time per…»"
+  ],
+  [
+   "same sentence at one company",
+   "Capio: petra-ölund-92a06099 / anna-rosenborg-969740134",
+   "«The page is at and a call can be booked at Olena»: allowed when it fits both (Vadim 2026-11-20)"
   ],
   [
    "sentence opening repeated",

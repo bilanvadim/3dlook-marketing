@@ -2,7 +2,7 @@
 
 ## Context used
 - Angle: referral
-- Hook: Managing Director of Mehilainen Germany, earlier clinical development and M&A roles
+- Hook: Managing Director of Mehiläinen Germany, earlier clinical development and M&A roles
 - Proof point: two photos, speed sentence, 80+ body measurements; 100+ clients (proof-points.md)
 
 ---
@@ -13,7 +13,7 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Gerald,
 
-Short note for Mehilainen Germany, given your background in clinical development before the managing director role.
+Short note for Mehiläinen Germany, given your background in clinical development before the managing director role.
 
 Remote weight programs that rest on an entered weight give a care team one number per check-in. FitXpress adds two photos in the program's own app and returns 80+ body measurements. The scan is fast, under 45 seconds from the photos to structured results.
 

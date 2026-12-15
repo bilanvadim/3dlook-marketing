@@ -13,7 +13,7 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Mikke,
 
-Coach to product manager in health technology at Mehilainen: that path is why I am writing.
+Coach to product manager in health technology at Mehiläinen: that path is why I am writing.
 
 Eat Lighter's coach reads progress remotely in the app. A coach who sees only a weight at a check-in has little to talk through. FitXpress gives the coach two photos' worth of detail: 80+ body measurements and fat and lean mass estimates beside weight.
 

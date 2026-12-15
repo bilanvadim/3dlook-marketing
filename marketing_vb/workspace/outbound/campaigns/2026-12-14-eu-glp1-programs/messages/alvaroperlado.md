@@ -13,7 +13,7 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Álvaro,
 
-You began as an operating room manager at Clinica Universidad de Navarra and now work on EMEA business development. In the Obesity Area, nurses and nutritionists also follow patients by phone, where a weight the patient enters is a single data point.
+You began as an operating room manager at Clinica Universidad de Navarra and now work on EMEA business development. In the Obesity Area, nurses and nutritionists also follow patients by phone. Remote follow-up that rests on a self-entered weight carries a single data point per contact.
 
 FitXpress adds a guided two-photo scan to a program's own app or web flow at each scheduled check-in. It returns 80+ body measurements and fat and lean mass estimates beside weight, which the care team reviews as a dated record.
 
@@ -21,7 +21,7 @@ When you meet partners across EMEA, what do they ask about follow-up after a pat
 
 Olena
 
-**Char count:** 604 / 900
+**Char count:** 640 / 900
 
 ## Message 2 — Value + demo call (+5 дней, если нет ответа)
 Hi Álvaro,

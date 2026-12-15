@@ -13,7 +13,7 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Emmi,
 
-Starting as a software specialist and service advisor at Mehilainen, you now lead as Product Owner and Product Team Manager.
+Starting as a software specialist and service advisor at Mehiläinen, you now lead as Product Owner and Product Team Manager.
 
 A capture step that needs extra hardware is hard to add inside an app. FitXpress comes as web and mobile SDKs with no scanning hardware: two photos in, 80+ body measurements and fat and lean mass estimates beside weight at a remote check-in.
 

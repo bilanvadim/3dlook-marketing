@@ -13,7 +13,7 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Fredrik,
 
-A question for a gastroenterologist who has been a HUS medical director and is now CMO at Mehilainen.
+A question for a gastroenterologist who has been a HUS medical director and is now CMO at Mehiläinen.
 
 FitXpress gives a remote weight program two photos from its own app, then 80+ body measurements with fat and lean mass estimates beside weight at each check-in. In-clinic assessment stays wherever the protocol asks for it.
 

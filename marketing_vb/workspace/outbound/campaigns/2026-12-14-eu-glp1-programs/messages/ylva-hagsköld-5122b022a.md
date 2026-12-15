@@ -26,7 +26,7 @@ Olena
 ## Message 2 — Value + demo call (+5 дней, если нет ответа)
 Hi Ylva,
 
-Dated body measurements beside the reported weight would give the team more to look at at such a visit.
+If a scan were taken in Capio's own app flow, the team would have dated body measurements beside the reported weight at such a visit, and nothing would come from the other provider.
 
 FitXpress is not a medical device. It supports remote progress tracking and clinician review; treatment decisions remain with the care team. 112,100 scans in 2025 across all 3DLOOK customers.
 
@@ -36,4 +36,4 @@ A call time can be picked at https://meetings.hubspot.com/olena-kudriavtseva
 
 Olena
 
-**Char count:** 546 / 700
+**Char count:** 624 / 700

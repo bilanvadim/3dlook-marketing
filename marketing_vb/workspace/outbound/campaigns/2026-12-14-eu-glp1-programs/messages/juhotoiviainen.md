@@ -13,7 +13,7 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Juho,
 
-Since you moved from business development to Product & Business Development Manager at Mehilainen, a thought on employer programs.
+Since you moved from business development to Product & Business Development Manager at Mehiläinen, a thought on employer programs.
 
 Employers can include Eat Lighter in occupational health. A check-in that records only an entered weight carries little detail. FitXpress adds two photos in the program's app, returning 80+ body measurements and fat and lean mass estimates beside weight, as one record per scan through the API under the program's brand.
 

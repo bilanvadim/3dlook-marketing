@@ -13,7 +13,7 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Susanna,
 
-Caught my eye: you went from occupational health physician at Mehilainen to Chief Medical Officer for occupational health care.
+Caught my eye: you went from occupational health physician at Mehiläinen to Chief Medical Officer for occupational health care.
 
 Employers can include Eat Lighter in occupational health, and between appointments weight is often the one number a follow-up has. It says little about waist or hip.
 

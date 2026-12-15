@@ -13,7 +13,7 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Tero,
 
-Your move from orthopedic surgeon to Medical Director, Hospitals at Mehilainen is the reason for this note.
+Your move from orthopedic surgeon to Medical Director, Hospitals at Mehiläinen is the reason for this note.
 
 Where care depends on weight and body change between visits, an entered weight leaves a clinician little to go on. FitXpress adds two photos in a program's own app, with 80+ body measurements and fat and lean mass estimates beside weight at each check-in.
 

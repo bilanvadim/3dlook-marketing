@@ -28,8 +28,8 @@ A pilot could follow a selected patient cohort scanning at intake and at each ch
 
 FitXpress is not a medical device. It supports remote progress tracking and clinician review; treatment decisions remain with the care team.
 
-The flow is at https://3dlook.ai/fitxpress/for-glp-1-programs/ and a call can go in at https://meetings.hubspot.com/olena-kudriavtseva
+The flow is at https://3dlook.ai/fitxpress/for-glp-1-programs/ and a call can be booked at https://meetings.hubspot.com/olena-kudriavtseva
 
 Olena
 
-**Char count:** 570 / 700
+**Char count:** 574 / 700

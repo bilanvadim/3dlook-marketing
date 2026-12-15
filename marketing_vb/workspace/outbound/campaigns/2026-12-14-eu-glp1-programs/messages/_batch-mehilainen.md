@@ -4,13 +4,13 @@ proof: two photos, 80+ body measurements (proof-points.md); repeatability senten
 --- M1
 Hi Katariina,
 
-Noticed your background in digital and innovation services before the CMO role at Mehilainen.
+Noticed your background in digital and innovation services before the CMO role at Mehiläinen.
 
 In Eat Lighter, a coach follows each person's progress remotely in the OmaMehiläinen app. A check-in that holds only weight cannot tell the team whether a loss came from fat or from lean mass.
 
 FitXpress takes two photos in the app and returns 80+ body measurements with fat and lean mass estimates beside weight. The care team reviews the dated record at each check-in.
 
-How does Mehilainen follow body composition between visits in remote obesity care today?
+How does Mehiläinen follow body composition between visits in remote obesity care today?
 
 Olena
 --- M2
@@ -30,7 +30,7 @@ proof: web and mobile SDKs, API record, 80+ body measurements, two photos (proof
 --- M1
 Hi Juho,
 
-Came across your work: software architect, then Head of Developers, now Head of Product Teams at Mehilainen.
+Came across your work: software architect, then Head of Developers, now Head of Product Teams at Mehiläinen.
 
 Eat Lighter lives in the OmaMehiläinen app, with a coach following progress remotely. FitXpress comes as web and mobile SDKs with iOS and Android support and no scanning hardware: two photos in the app, 80+ body measurements back, one timestamped record per scan through the API.
 
@@ -58,7 +58,7 @@ proof: two photos, 80+ body measurements; 112,100 scans (proof-points.md)
 --- M1
 Hi Sirkku,
 
-Quick thought, from your years as a key client physician before leading medical work in occupational health at Mehilainen.
+Quick thought, from your years as a key client physician before leading medical work in occupational health at Mehiläinen.
 
 Any follow-up that rests on an entered weight tells a physician little about what changed in the body. Employers can include Eat Lighter in occupational health.
 
@@ -86,7 +86,7 @@ proof: two photos, pose and framing guidance, 80+ body measurements, dated progr
 --- M1
 Hi Mikko,
 
-Got me thinking: a Head of Design who became Product Director for consumer digital services at Mehilainen, with a coaching program running in the OmaMehiläinen app.
+Got me thinking: a Head of Design who became Product Director for consumer digital services at Mehiläinen, with a coaching program running in the OmaMehiläinen app.
 
 A person who sees only a number on a scale has no dated picture of change, and FitXpress adds one: two photos taken in the app with pose and framing guidance come back as 80+ body measurements in one timestamped record, shown as dated progress under the app's own brand.
 
@@ -112,7 +112,7 @@ proof: speed sentence, 80+ body measurements; 100+ clients (proof-points.md)
 --- M1
 Hi Taavi,
 
-Overlap worth noting: your role as Medical Director at the Center for Remote Healthcare at Mehilainen, and your doctoral research.
+Overlap worth noting: your role as Medical Director at the Center for Remote Healthcare at Mehiläinen, and your doctoral research.
 
 A remote weight visit that rests on an entered weight, or on photos without a standard pose, gives the physician little to compare. FitXpress gives the visit a fixed format: two photos taken with pose and framing guidance, returning 80+ body measurements. The scan is fast, under 45 seconds from the photos to structured results.
 
@@ -138,7 +138,7 @@ proof: two photos, 80+ body measurements (proof-points.md)
 --- M1
 Hi Susanna,
 
-Caught my eye: you went from occupational health physician at Mehilainen to Chief Medical Officer for occupational health care.
+Caught my eye: you went from occupational health physician at Mehiläinen to Chief Medical Officer for occupational health care.
 
 Employers can include Eat Lighter in occupational health, and between appointments weight is often the one number a follow-up has. It says little about waist or hip.
 
@@ -166,7 +166,7 @@ proof: two photos, 80+ body measurements (proof-points.md)
 --- M1
 Hi Fredrik,
 
-A question for a gastroenterologist who has been a HUS medical director and is now CMO at Mehilainen.
+A question for a gastroenterologist who has been a HUS medical director and is now CMO at Mehiläinen.
 
 FitXpress gives a remote weight program two photos from its own app, then 80+ body measurements with fat and lean mass estimates beside weight at each check-in. In-clinic assessment stays wherever the protocol asks for it.
 
@@ -189,12 +189,12 @@ If the clinical lead for remote follow-up is someone else, please point me to th
 Olena
 
 @@@ iiro-heikkila
-hook: holds two roles, Medical Director at Mehilainen and CEO of OmaPartners
+hook: holds two roles, Medical Director at Mehiläinen and CEO of OmaPartners
 proof: two photos, 80+ body measurements (proof-points.md)
 --- M1
 Hi Iiro,
 
-Holding two roles, Medical Director at Mehilainen and CEO of OmaPartners, puts you close to both clinical and operating questions in remote care.
+Holding two roles, Medical Director at Mehiläinen and CEO of OmaPartners, puts you close to both clinical and operating questions in remote care.
 
 Eat Lighter has a coach following progress remotely, and a weight entered at a check-in shows how much was lost and nothing about what changed in the body. FitXpress adds two photos in the app and 80+ body measurements with fat and lean mass estimates beside weight.
 
@@ -215,12 +215,12 @@ If someone else owns the weight-loss program, please point me to them. Otherwise
 Olena
 
 @@@ gerald-loos
-hook: Managing Director of Mehilainen Germany, earlier clinical development and M&A roles
+hook: Managing Director of Mehiläinen Germany, earlier clinical development and M&A roles
 proof: two photos, speed sentence, 80+ body measurements; 100+ clients (proof-points.md)
 --- M1
 Hi Gerald,
 
-Short note for Mehilainen Germany, given your background in clinical development before the managing director role.
+Short note for Mehiläinen Germany, given your background in clinical development before the managing director role.
 
 Remote weight programs that rest on an entered weight give a care team one number per check-in. FitXpress adds two photos in the program's own app and returns 80+ body measurements. The scan is fast, under 45 seconds from the photos to structured results.
 
@@ -246,7 +246,7 @@ proof: two photos, 80+ body measurements (proof-points.md)
 --- M1
 Hi Krista,
 
-This stood out: your work as a team physician in gymnastics, and now CMO for sports and exercise medicine at Mehilainen.
+This stood out: your work as a team physician in gymnastics, and now CMO for sports and exercise medicine at Mehiläinen.
 
 Remote weight programs often follow a person by an entered weight, which cannot show change at the waist or hip. FitXpress adds two photos in the program's own app and returns 80+ body measurements and fat and lean mass estimates beside weight for the care team to review.
 
@@ -272,7 +272,7 @@ proof: API timestamped record, two photos, 80+ body measurements (proof-points.m
 --- M1
 Hi Petri,
 
-Thought I'd share something, given your time as acting CMO and your current role as Medical Director, Administration at Mehilainen.
+Thought I'd share something, given your time as acting CMO and your current role as Medical Director, Administration at Mehiläinen.
 
 FitXpress turns two photos from a program's app into 80+ body measurements, one timestamped record per scan through the API, linked by the program to the patient record.
 
@@ -300,7 +300,7 @@ proof: two photos, 80+ body measurements (proof-points.md)
 --- M1
 Hi Tero,
 
-Your move from orthopedic surgeon to Medical Director, Hospitals at Mehilainen is the reason for this note.
+Your move from orthopedic surgeon to Medical Director, Hospitals at Mehiläinen is the reason for this note.
 
 Where care depends on weight and body change between visits, an entered weight leaves a clinician little to go on. FitXpress adds two photos in a program's own app, with 80+ body measurements and fat and lean mass estimates beside weight at each check-in.
 
@@ -326,7 +326,7 @@ proof: two photos, 80+ body measurements (proof-points.md)
 --- M1
 Hi Anssi,
 
-Private Healthcare at Mehilainen, after regional and business unit director roles: that is the unit this note is about.
+Private Healthcare at Mehiläinen, after regional and business unit director roles: that is the unit this note is about.
 
 Remote follow-up of weight often rests on a number the person enters. FitXpress adds two photos in a program's own app and returns 80+ body measurements and fat and lean mass estimates beside weight, which the care team reviews as one dated record per check-in.
 
@@ -352,7 +352,7 @@ proof: 100+ clients (proof-points.md); two photos
 --- M1
 Hi Kertu,
 
-Curious about your take, as Head of Digital Excellence for Mehilainen Group with a service design background.
+Curious about your take, as Head of Digital Excellence for Mehiläinen Group with a service design background.
 
 Eat Lighter gives people a coach and weekly themes in the OmaMehiläinen app. FitXpress adds a guided scan from two photos, returning 80+ body measurements and fat and lean mass estimates beside weight, with dated progress the person sees in the app.
 
@@ -373,12 +373,12 @@ The page at https://3dlook.ai/fitxpress/for-glp-1-programs/ is the product overv
 Olena
 
 @@@ antero-vanhala
-hook: from health center physician work to quality of care at Mehilainen
+hook: from health center physician work to quality of care at Mehiläinen
 proof: API timestamped record, 80+ body measurements (proof-points.md)
 --- M1
 Hi Antero,
 
-Moving from health center physician work to Medical Director for Quality of Care at Mehilainen gives a broad view of how care is followed.
+Moving from health center physician work to Medical Director for Quality of Care at Mehiläinen gives a broad view of how care is followed.
 
 Remote weight follow-up is hard to review when each check-in holds different data. FitXpress returns 80+ body measurements from two photos as one timestamped record through the API, allowing the care team to compare dated check-ins.
 
@@ -404,7 +404,7 @@ proof: two photos, 80+ body measurements (proof-points.md)
 --- M1
 Hi Jussi,
 
-Had a thought after reading your background as a general practitioner and occupational medical advisor, now CMO of a medical clinic at Mehilainen.
+Had a thought after reading your background as a general practitioner and occupational medical advisor, now CMO of a medical clinic at Mehiläinen.
 
 When a doctor follows weight remotely, an entered number is all there is to compare between visits. FitXpress adds two photos in a program's own app and returns 80+ body measurements and fat and lean mass estimates beside weight for the care team to review at each dated check-in.
 
@@ -425,7 +425,7 @@ If someone else owns the weight-loss program, please point me to them. Would a c
 Olena
 
 @@@ miika-salo-2933095b
-hook: developer who became technical product owner at Mehilainen
+hook: developer who became technical product owner at Mehiläinen
 proof: SDKs, API, iOS and Android, 80+ body measurements, two photos (proof-points.md)
 --- M1
 Hi Miika,
@@ -434,7 +434,7 @@ Adding a capture step to a weight program is a technical product owner's questio
 
 A new step is hard to review when photos differ in pose and framing and the record has no fixed shape. FitXpress comes as web and mobile SDKs with iOS and Android support and no scanning hardware: two photos in, 80+ body measurements and fat and lean mass estimates out, as one timestamped record through the API.
 
-How would a new SDK step enter an app flow at Mehilainen, and what does your review need first?
+How would a new SDK step enter an app flow at Mehiläinen, and what does your review need first?
 
 Olena
 --- M2
@@ -456,13 +456,13 @@ proof: API timestamped record, two photos, 80+ body measurements (proof-points.m
 --- M1
 Hi Hanna,
 
-Spotted something in your background: web concept and experience work at VTT before product management at Mehilainen.
+Spotted something in your background: web concept and experience work at VTT before product management at Mehiläinen.
 
 An entered weight is a single value with no structure around it. FitXpress turns two photos taken in the app into 80+ body measurements as one timestamped record through the API, linked by the program to the patient record.
 
 In Eat Lighter, the coach follows progress remotely, which makes that record the thing a product team would work with.
 
-How does a new data record from an app step reach the patient record at Mehilainen?
+How does a new data record from an app step reach the patient record at Mehiläinen?
 
 Olena
 --- M2
@@ -484,7 +484,7 @@ proof: 80+ body measurements, two photos, 112,100 scans (proof-points.md)
 --- M1
 Hi Susanna,
 
-You manage a product team in digital health at Mehilainen, and this note is about one check-in step for it.
+You manage a product team in digital health at Mehiläinen, and this note is about one check-in step for it.
 
 FitXpress adds two photos inside the program's own app, returning 80+ body measurements and fat and lean mass estimates beside weight for the care team to review.
 
@@ -512,7 +512,7 @@ proof: two photos, 80+ body measurements (proof-points.md)
 --- M1
 Hi Mikke,
 
-Coach to product manager in health technology at Mehilainen: that path is why I am writing.
+Coach to product manager in health technology at Mehiläinen: that path is why I am writing.
 
 Eat Lighter's coach reads progress remotely in the app. A coach who sees only a weight at a check-in has little to talk through. FitXpress gives the coach two photos' worth of detail: 80+ body measurements and fat and lean mass estimates beside weight.
 
@@ -533,12 +533,12 @@ Would a call be worth it? https://meetings.hubspot.com/olena-kudriavtseva
 Olena
 
 @@@ ville-lagerblom-722752a8
-hook: Product Manager for digital services at Mehilainen
+hook: Product Manager for digital services at Mehiläinen
 proof: two photos, 80+ body measurements (proof-points.md)
 --- M1
 Hi Ville,
 
-Wanted to reach out about the digital services you manage as Product Manager at Mehilainen.
+Wanted to reach out about the digital services you manage as Product Manager at Mehiläinen.
 
 When a person enters their own weight at a remote check-in, the service holds one number. FitXpress adds two photos in the app and returns 80+ body measurements and fat and lean mass estimates beside weight, with no scanning hardware.
 
@@ -564,7 +564,7 @@ proof: two photos, 80+ body measurements (proof-points.md)
 --- M1
 Hi Siiri,
 
-Having worked as an occupational health nurse at Mehilainen, you now run product work for digital services there.
+Having worked as an occupational health nurse at Mehiläinen, you now run product work for digital services there.
 
 Employers can include Eat Lighter in occupational health. A follow-up that rests on an entered weight gives a nurse little to go on. FitXpress adds two photos in the app and returns 80+ body measurements and fat and lean mass estimates beside weight.
 
@@ -590,7 +590,7 @@ proof: two photos, 80+ body measurements, API; 100+ clients (proof-points.md)
 --- M1
 Hi Juho,
 
-Since you moved from business development to Product & Business Development Manager at Mehilainen, a thought on employer programs.
+Since you moved from business development to Product & Business Development Manager at Mehiläinen, a thought on employer programs.
 
 Employers can include Eat Lighter in occupational health. A check-in that records only an entered weight carries little detail. FitXpress adds two photos in the program's app, returning 80+ body measurements and fat and lean mass estimates beside weight, as one record per scan through the API under the program's brand.
 
@@ -614,7 +614,7 @@ proof: two photos, 80+ body measurements (proof-points.md)
 --- M1
 Hi Heljä,
 
-Made me think: you worked as an occupational physiotherapist at Mehilainen before moving to product management.
+Made me think: you worked as an occupational physiotherapist at Mehiläinen before moving to product management.
 
 Between sessions, a weight on its own says little about waist or hip. FitXpress takes two photos in the program's own app and returns 80+ body measurements, waist and hip among them, with fat and lean mass estimates beside weight. The person sees the dated change, and the coach or clinician can talk it through.
 
@@ -640,7 +640,7 @@ proof: web and mobile SDKs, no scanning hardware, two photos, 80+ body measureme
 --- M1
 Hi Emmi,
 
-Starting as a software specialist and service advisor at Mehilainen, you now lead as Product Owner and Product Team Manager.
+Starting as a software specialist and service advisor at Mehiläinen, you now lead as Product Owner and Product Team Manager.
 
 A capture step that needs extra hardware is hard to add inside an app. FitXpress comes as web and mobile SDKs with no scanning hardware: two photos in, 80+ body measurements and fat and lean mass estimates beside weight at a remote check-in.
 

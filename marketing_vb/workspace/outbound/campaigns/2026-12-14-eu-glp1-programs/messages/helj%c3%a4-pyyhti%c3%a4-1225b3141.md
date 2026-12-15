@@ -13,7 +13,7 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Heljä,
 
-Made me think: you worked as an occupational physiotherapist at Mehilainen before moving to product management.
+Made me think: you worked as an occupational physiotherapist at Mehiläinen before moving to product management.
 
 Between sessions, a weight on its own says little about waist or hip. FitXpress takes two photos in the program's own app and returns 80+ body measurements, waist and hip among them, with fat and lean mass estimates beside weight. The person sees the dated change, and the coach or clinician can talk it through.
 

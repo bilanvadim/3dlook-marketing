@@ -1,0 +1,45 @@
+{
+ "campaign": "2026-12-14-eu-glp1-programs",
+ "checked": 7,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "add-2026-12-15-mixed-1",
+ "generated": "2026-12-15T12:10:48",
+ "hard": [],
+ "soft": [
+  [
+   "near-duplicate sentence",
+   "Min Doktor: jonassellergren / jennyomatic",
+   "«i can walk through the pilot on a call, and my ca…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Min Doktor: jonassellergren / nurcan-kavak-02929057",
+   "«i can walk through the pilot on a call, and my ca…»"
+  ],
+  [
+   "same sentence at one company",
+   "Min Doktor: nurcan-kavak-02929057 / carola-wallebring-a04931236",
+   "«Min Doktor's weight program follows patients between visits…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "sentence opening repeated",
+   "Min Doktor ×4",
+   "«it supports remote progress tracking…»: carina-nordqvist-falk-94650853, carola-wallebring-a04931236, jonassellergren, nurcan-kavak-02929057"
+  ],
+  [
+   "M1 product sentence shared",
+   "Healthwave ×2",
+   "«x adds a guided two photo…»: ciara-rowan-947942218, shaneosulllivanirl"
+  ],
+  [
+   "M1 product sentence shared",
+   "Healthwave ×2",
+   "«x returns 80+ body measurements and…»: ciara-rowan-947942218, shaneosulllivanirl"
+  ],
+  [
+   "M1 product sentence shared",
+   "Min Doktor ×2",
+   "«x adds a guided two photo…»: jonassellergren, nurcan-kavak-02929057"
+  ]
+ ]
+}

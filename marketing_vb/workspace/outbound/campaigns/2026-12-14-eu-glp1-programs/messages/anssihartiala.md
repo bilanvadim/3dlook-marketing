@@ -13,7 +13,7 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Anssi,
 
-Private Healthcare at Mehilainen, after regional and business unit director roles: that is the unit this note is about.
+Private Healthcare at Mehiläinen, after regional and business unit director roles: that is the unit this note is about.
 
 Remote follow-up of weight often rests on a number the person enters. FitXpress adds two photos in a program's own app and returns 80+ body measurements and fat and lean mass estimates beside weight, which the care team reviews as one dated record per check-in.
 

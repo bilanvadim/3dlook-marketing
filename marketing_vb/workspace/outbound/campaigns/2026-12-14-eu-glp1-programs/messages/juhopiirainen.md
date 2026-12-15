@@ -13,7 +13,7 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Juho,
 
-Came across your work: software architect, then Head of Developers, now Head of Product Teams at Mehilainen.
+Came across your work: software architect, then Head of Developers, now Head of Product Teams at Mehiläinen.
 
 Eat Lighter lives in the OmaMehiläinen app, with a coach following progress remotely. FitXpress comes as web and mobile SDKs with iOS and Android support and no scanning hardware: two photos in the app, 80+ body measurements back, one timestamped record per scan through the API.
 

@@ -28,8 +28,8 @@ A scan taken in Capio's own flow would give the nurse a dated starting point at 
 
 FitXpress is not a medical device. It supports remote progress tracking and clinician review; treatment decisions remain with the care team.
 
-112,100 scans in 2025 across all 3DLOOK customers. The page is https://3dlook.ai/fitxpress/for-glp-1-programs/ and a call can go in at https://meetings.hubspot.com/olena-kudriavtseva
+112,100 scans in 2025 across all 3DLOOK customers. The page is https://3dlook.ai/fitxpress/for-glp-1-programs/ and a call can be booked at https://meetings.hubspot.com/olena-kudriavtseva
 
 Olena
 
-**Char count:** 570 / 700
+**Char count:** 574 / 700

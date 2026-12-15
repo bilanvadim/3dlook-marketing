@@ -2,7 +2,7 @@
 
 ## Context used
 - Angle: retention
-- Hook: from health center physician work to quality of care at Mehilainen
+- Hook: from health center physician work to quality of care at Mehiläinen
 - Proof point: API timestamped record, 80+ body measurements (proof-points.md)
 
 ---
@@ -13,7 +13,7 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Antero,
 
-Moving from health center physician work to Medical Director for Quality of Care at Mehilainen gives a broad view of how care is followed.
+Moving from health center physician work to Medical Director for Quality of Care at Mehiläinen gives a broad view of how care is followed.
 
 Remote weight follow-up is hard to review when each check-in holds different data. FitXpress returns 80+ body measurements from two photos as one timestamped record through the API, allowing the care team to compare dated check-ins.
 

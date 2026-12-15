@@ -2,7 +2,7 @@
 
 ## Context used
 - Angle: product
-- Hook: Product Manager for digital services at Mehilainen
+- Hook: Product Manager for digital services at Mehiläinen
 - Proof point: two photos, 80+ body measurements (proof-points.md)
 
 ---
@@ -13,7 +13,7 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Ville,
 
-Wanted to reach out about the digital services you manage as Product Manager at Mehilainen.
+Wanted to reach out about the digital services you manage as Product Manager at Mehiläinen.
 
 When a person enters their own weight at a remote check-in, the service holds one number. FitXpress adds two photos in the app and returns 80+ body measurements and fat and lean mass estimates beside weight, with no scanning hardware.
 

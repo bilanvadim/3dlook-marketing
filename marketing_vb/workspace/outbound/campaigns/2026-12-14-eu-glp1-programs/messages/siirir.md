@@ -13,7 +13,7 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Siiri,
 
-Having worked as an occupational health nurse at Mehilainen, you now run product work for digital services there.
+Having worked as an occupational health nurse at Mehiläinen, you now run product work for digital services there.
 
 Employers can include Eat Lighter in occupational health. A follow-up that rests on an entered weight gives a nurse little to go on. FitXpress adds two photos in the app and returns 80+ body measurements and fat and lean mass estimates beside weight.
 

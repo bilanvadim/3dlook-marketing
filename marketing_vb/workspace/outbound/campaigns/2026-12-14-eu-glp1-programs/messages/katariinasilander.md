@@ -13,13 +13,13 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Katariina,
 
-Noticed your background in digital and innovation services before the CMO role at Mehilainen.
+Noticed your background in digital and innovation services before the CMO role at Mehiläinen.
 
 In Eat Lighter, a coach follows each person's progress remotely in the OmaMehiläinen app. A check-in that holds only weight cannot tell the team whether a loss came from fat or from lean mass.
 
 FitXpress takes two photos in the app and returns 80+ body measurements with fat and lean mass estimates beside weight. The care team reviews the dated record at each check-in.
 
-How does Mehilainen follow body composition between visits in remote obesity care today?
+How does Mehiläinen follow body composition between visits in remote obesity care today?
 
 Olena
 

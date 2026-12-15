@@ -13,7 +13,7 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Taavi,
 
-Overlap worth noting: your role as Medical Director at the Center for Remote Healthcare at Mehilainen, and your doctoral research.
+Overlap worth noting: your role as Medical Director at the Center for Remote Healthcare at Mehiläinen, and your doctoral research.
 
 A remote weight visit that rests on an entered weight, or on photos without a standard pose, gives the physician little to compare. FitXpress gives the visit a fixed format: two photos taken with pose and framing guidance, returning 80+ body measurements. The scan is fast, under 45 seconds from the photos to structured results.
 

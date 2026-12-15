@@ -2,7 +2,7 @@
 
 ## Context used
 - Angle: referral
-- Hook: holds two roles, Medical Director at Mehilainen and CEO of OmaPartners
+- Hook: holds two roles, Medical Director at Mehiläinen and CEO of OmaPartners
 - Proof point: two photos, 80+ body measurements (proof-points.md)
 
 ---
@@ -13,7 +13,7 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Iiro,
 
-Holding two roles, Medical Director at Mehilainen and CEO of OmaPartners, puts you close to both clinical and operating questions in remote care.
+Holding two roles, Medical Director at Mehiläinen and CEO of OmaPartners, puts you close to both clinical and operating questions in remote care.
 
 Eat Lighter has a coach following progress remotely, and a weight entered at a check-in shows how much was lost and nothing about what changed in the body. FitXpress adds two photos in the app and 80+ body measurements with fat and lean mass estimates beside weight.
 

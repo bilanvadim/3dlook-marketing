@@ -13,7 +13,7 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Kertu,
 
-Curious about your take, as Head of Digital Excellence for Mehilainen Group with a service design background.
+Curious about your take, as Head of Digital Excellence for Mehiläinen Group with a service design background.
 
 Eat Lighter gives people a coach and weekly themes in the OmaMehiläinen app. FitXpress adds a guided scan from two photos, returning 80+ body measurements and fat and lean mass estimates beside weight, with dated progress the person sees in the app.
 

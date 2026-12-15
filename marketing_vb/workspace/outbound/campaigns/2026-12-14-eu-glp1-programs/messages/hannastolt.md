@@ -13,13 +13,13 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Hanna,
 
-Spotted something in your background: web concept and experience work at VTT before product management at Mehilainen.
+Spotted something in your background: web concept and experience work at VTT before product management at Mehiläinen.
 
 An entered weight is a single value with no structure around it. FitXpress turns two photos taken in the app into 80+ body measurements as one timestamped record through the API, linked by the program to the patient record.
 
 In Eat Lighter, the coach follows progress remotely, which makes that record the thing a product team would work with.
 
-How does a new data record from an app step reach the patient record at Mehilainen?
+How does a new data record from an app step reach the patient record at Mehiläinen?
 
 Olena
 

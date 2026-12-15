@@ -13,7 +13,7 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Jussi,
 
-Had a thought after reading your background as a general practitioner and occupational medical advisor, now CMO of a medical clinic at Mehilainen.
+Had a thought after reading your background as a general practitioner and occupational medical advisor, now CMO of a medical clinic at Mehiläinen.
 
 When a doctor follows weight remotely, an entered number is all there is to compare between visits. FitXpress adds two photos in a program's own app and returns 80+ body measurements and fat and lean mass estimates beside weight for the care team to review at each dated check-in.
 

@@ -28,8 +28,8 @@ A dated record would give the nurse a point to compare at the next contact. FitX
 
 For the two-photo flow in an app, see https://3dlook.ai/fitxpress/for-glp-1-programs/
 
-Whoever reviews new patient-app vendors at Capio could say whether it fits, and a pointer is welcome. A call can go in at https://meetings.hubspot.com/olena-kudriavtseva
+Whoever reviews new patient-app vendors at Capio could say whether it fits, and a pointer is welcome. A call can be booked at https://meetings.hubspot.com/olena-kudriavtseva
 
 Olena
 
-**Char count:** 492 / 700
+**Char count:** 496 / 700

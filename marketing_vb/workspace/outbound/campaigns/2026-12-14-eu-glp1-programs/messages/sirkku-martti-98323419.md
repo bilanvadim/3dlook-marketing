@@ -13,7 +13,7 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Sirkku,
 
-Quick thought, from your years as a key client physician before leading medical work in occupational health at Mehilainen.
+Quick thought, from your years as a key client physician before leading medical work in occupational health at Mehiläinen.
 
 Any follow-up that rests on an entered weight tells a physician little about what changed in the body. Employers can include Eat Lighter in occupational health.
 

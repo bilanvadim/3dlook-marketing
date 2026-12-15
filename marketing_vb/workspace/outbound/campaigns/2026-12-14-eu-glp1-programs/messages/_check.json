@@ -1,14 +1,24 @@
 {
  "campaign": "2026-12-14-eu-glp1-programs",
- "checked": 215,
+ "checked": 246,
  "source": "people-validated.csv (send == SEND)",
  "batch": null,
- "generated": "2026-12-15T11:37:35",
+ "generated": "2026-12-15T12:15:39",
  "hard": [],
  "soft": [
   [
    "call ask in Message 1?",
+   "pahl-marie-2b7b556a M1",
+   "referral_call: the call belongs in Message 2"
+  ],
+  [
+   "call ask in Message 1?",
    "josep-m-gost-3355ab5 M1",
+   "referral_call: the call belongs in Message 2"
+  ],
+  [
+   "call ask in Message 1?",
+   "marie-flemming-8b0525114 M1",
    "referral_call: the call belongs in Message 2"
   ],
   [
@@ -87,6 +97,41 @@
    "«if someone at capio owns remote follow-up, point…»"
   ],
   [
+   "same sentence at one company",
+   "Capio: sima-niklund-1743b367 / daniel-olsson-got",
+   "«Otherwise a call can be booked at Olena»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: sima-niklund-1743b367 / marianne-calling-a163ba50",
+   "«otherwise a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: sima-niklund-1743b367 / johanwranne",
+   "«otherwise a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: sima-niklund-1743b367 / petra-ölund-92a06099",
+   "«otherwise a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: sima-niklund-1743b367 / anna-rosenborg-969740134",
+   "«otherwise a call can be booked at olena»"
+  ],
+  [
+   "same sentence at one company",
+   "Capio: sima-niklund-1743b367 / ingrid-lindeborg-505645137",
+   "«Otherwise a call can be booked at Olena»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: sima-niklund-1743b367 / emily-bjuvhag-855a49246",
+   "«otherwise a call can be booked at olena»"
+  ],
+  [
    "near-duplicate sentence",
    "Capio: hogback-tina-31469368 / helena-rohman-91208410",
    "«fitxpress puts a guided two-photo scan into the p…»"
@@ -98,12 +143,22 @@
   ],
   [
    "near-duplicate sentence",
+   "Capio: daniel-olsson-got / marianne-calling-a163ba50",
+   "«otherwise a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
    "Capio: daniel-olsson-got / johanwranne",
    "«otherwise a call can be booked at olena»"
   ],
   [
    "near-duplicate sentence",
    "Capio: daniel-olsson-got / petra-ölund-92a06099",
+   "«otherwise a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: daniel-olsson-got / anna-rosenborg-969740134",
    "«otherwise a call can be booked at olena»"
   ],
   [
@@ -158,28 +213,38 @@
   ],
   [
    "near-duplicate sentence",
-   "Capio: ulrica-berggren-4726724a / anna-rosenborg-969740134",
-   "«more on the flow is at and a call fits at olena»"
-  ],
-  [
-   "near-duplicate sentence",
    "Capio: britta-wallgren-3109421b / åke-kihlberg-88642297",
    "«see for the flow, or pick a time for a call at ol…»"
   ],
   [
-   "near-duplicate sentence",
+   "same sentence at one company",
    "Capio: marianne-calling-a163ba50 / johanwranne",
-   "«the page is and a call can go in at olena»"
+   "«The page is and a call can be booked at Olena»: allowed when it fits both (Vadim 2026-11-20)"
   ],
   [
-   "near-duplicate sentence",
+   "same sentence at one company",
    "Capio: marianne-calling-a163ba50 / petra-ölund-92a06099",
-   "«the page is and a call can go in at olena»"
+   "«The page is and a call can be booked at Olena»: allowed when it fits both (Vadim 2026-11-20)"
   ],
   [
    "near-duplicate sentence",
    "Capio: marianne-calling-a163ba50 / anna-rosenborg-969740134",
-   "«the page is and a call can go in at olena»"
+   "«the page is and a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: marianne-calling-a163ba50 / ingrid-lindeborg-505645137",
+   "«the page is and a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: marianne-calling-a163ba50 / emily-bjuvhag-855a49246",
+   "«the page is and a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Capio: marita-åvall-28987353 / anna-rosenborg-969740134",
+   "«the flow is shown at and a time for a call can be…»"
   ],
   [
    "near-duplicate sentence",
@@ -190,11 +255,6 @@
    "near-duplicate sentence",
    "Capio: marita-åvall-28987353 / emily-bjuvhag-855a49246",
    "«the flow is shown at and a time for a call can be…»"
-  ],
-  [
-   "near-duplicate sentence",
-   "Capio: katrin-wannelöf-139a262a / anna-rosenborg-969740134",
-   "«i put the flow at and a call slot is at olena»"
   ],
   [
    "near-duplicate sentence",
@@ -238,6 +298,11 @@
   ],
   [
    "near-duplicate sentence",
+   "Capio: johanwranne / anna-rosenborg-969740134",
+   "«the page is and a call can be booked at olena»"
+  ],
+  [
+   "near-duplicate sentence",
    "Capio: johanwranne / ingrid-lindeborg-505645137",
    "«the page is and a call can be booked at olena»"
   ],
@@ -257,6 +322,11 @@
    "«the measures are scan completion, review time per…»"
   ],
   [
+   "same sentence at one company",
+   "Capio: petra-ölund-92a06099 / anna-rosenborg-969740134",
+   "«The page is at and a call can be booked at Olena»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
    "near-duplicate sentence",
    "Capio: petra-ölund-92a06099 / ingrid-lindeborg-505645137",
    "«the page is at and a call can be booked at olena»"
@@ -268,8 +338,13 @@
   ],
   [
    "near-duplicate sentence",
+   "Capio: anna-rosenborg-969740134 / ingrid-lindeborg-505645137",
+   "«the flow is at and a call can be booked at olena»"
+  ],
+  [
+   "same sentence at one company",
    "Capio: anna-rosenborg-969740134 / emily-bjuvhag-855a49246",
-   "«the flow is at and a call can go in at olena»"
+   "«The flow is at and a call can be booked at Olena»: allowed when it fits both (Vadim 2026-11-20)"
   ],
   [
    "near-duplicate sentence",
@@ -305,6 +380,691 @@
    "near-duplicate sentence",
    "MedLife: cristian-c-b9417066 / dorin-preda-42a09a13",
    "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: pahl-marie-2b7b556a / martina-liebermann-153542171",
+   "«hi marie, aleris describes weight care as a speci…»"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: pahl-marie-2b7b556a / l-richard-petersson",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: pahl-marie-2b7b556a / anna-maria-hasselgren-häll-a65532254",
+   "«It does not show how much of that was fat and how much lean…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: pahl-marie-2b7b556a / jessica-ekberg-collin-30163730",
+   "«fitxpress adds a guided two-photo scan in a provi…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: pahl-marie-2b7b556a / sofiapalmquist",
+   "«fitxpress adds a guided two-photo scan in a provi…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: pahl-marie-2b7b556a / erik-wiklund-3b8b3844",
+   "«fitxpress adds a guided two-photo scan in a provi…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: pahl-marie-2b7b556a / irina-ekstrand-94758386",
+   "«fitxpress adds a guided two-photo scan in a provi…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: pahl-marie-2b7b556a / jorunnottesen",
+   "«fitxpress adds a guided two-photo scan in a provi…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: pahl-marie-2b7b556a / andreasiwarsson",
+   "«at a scheduled check-in it returns 80+ body measu…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: pahl-marie-2b7b556a / sofia-sjökvist-49250b13a",
+   "«at a scheduled check-in it returns 80+ body measu…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: pahl-marie-2b7b556a / hedvig-engström-jakobsson-8419b530b",
+   "«at a scheduled check-in it returns 80+ body measu…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: pahl-marie-2b7b556a / sarah-lindberg-6139b219a",
+   "«if a call would help, my calendar is at olena»"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: jessica-ekberg-collin-30163730 / annette-enström",
+   "«Progress photos with no measurement and no standard pose ar…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: jessica-ekberg-collin-30163730 / petra-helleday",
+   "«progress photos with no measurement and no standa…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: jessica-ekberg-collin-30163730 / sofiapalmquist",
+   "«fitxpress is a guided two-photo scan inside a pro…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: jessica-ekberg-collin-30163730 / erik-wiklund-3b8b3844",
+   "«fitxpress is a guided two-photo scan inside a pro…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: jessica-ekberg-collin-30163730 / l-richard-petersson",
+   "«fitxpress is a guided two-photo scan inside a pro…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: jessica-ekberg-collin-30163730 / irina-ekstrand-94758386",
+   "«fitxpress is a guided two-photo scan inside a pro…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: jessica-ekberg-collin-30163730 / martina-liebermann-153542171",
+   "«fitxpress is a guided two-photo scan inside a pro…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: jessica-ekberg-collin-30163730 / jorunnottesen",
+   "«fitxpress is a guided two-photo scan inside a pro…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: jessica-ekberg-collin-30163730 / pernillanorlin",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: jessica-ekberg-collin-30163730 / sarah-lindberg-6139b219a",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: jessica-ekberg-collin-30163730 / sofia-sjökvist-49250b13a",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: jessica-ekberg-collin-30163730 / eva-britt-murman-2b7219121",
+   "«to talk it over, you can book a time at olena»"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: sofiapalmquist / erik-wiklund-3b8b3844",
+   "«FitXpress adds a guided two-photo scan in the provider's ow…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: sofiapalmquist / l-richard-petersson",
+   "«fitxpress adds a guided two-photo scan in the pro…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: sofiapalmquist / irina-ekstrand-94758386",
+   "«fitxpress adds a guided two-photo scan in the pro…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: sofiapalmquist / martina-liebermann-153542171",
+   "«fitxpress adds a guided two-photo scan in the pro…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: sofiapalmquist / jorunnottesen",
+   "«fitxpress adds a guided two-photo scan in the pro…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: sofiapalmquist / ulrica-strand-413504119",
+   "«if weight care or digital follow-up belongs with…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: sofiapalmquist / kristina-r-b62738112",
+   "«i am happy to talk it through, and you can pick a…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: andreasiwarsson / lucas-johansson-b1b487106",
+   "«a body composition baseline from one visit is har…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: andreasiwarsson / annette-enström",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: andreasiwarsson / pernillanorlin",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: andreasiwarsson / ulrica-strand-413504119",
+   "«In a weight program like Aleris weight care, FitXpress is a…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: andreasiwarsson / petra-helleday",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: andreasiwarsson / marie-flemming-8b0525114",
+   "«In a weight program like Aleris weight care, FitXpress is a…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: andreasiwarsson / sarah-lindberg-6139b219a",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: andreasiwarsson / sofia-sjökvist-49250b13a",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: andreasiwarsson / susanne-franzon-091579150",
+   "«In a weight program like Aleris weight care, FitXpress is a…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: andreasiwarsson / anna-maria-hasselgren-häll-a65532254",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: andreasiwarsson / anna-mangare-494a07222",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: andreasiwarsson / hedvig-engström-jakobsson-8419b530b",
+   "«In a weight program like Aleris weight care, FitXpress is a…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: mohan-pakkurti / erik-wiklund-3b8b3844",
+   "«two photos return 80+ body measurements and fat a…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: erik-wiklund-3b8b3844 / anna-mangare-494a07222",
+   "«a weight typed in at a remote check-in is one num…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: erik-wiklund-3b8b3844 / l-richard-petersson",
+   "«fitxpress adds a guided two-photo scan in the pro…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: erik-wiklund-3b8b3844 / irina-ekstrand-94758386",
+   "«fitxpress adds a guided two-photo scan in the pro…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: erik-wiklund-3b8b3844 / martina-liebermann-153542171",
+   "«fitxpress adds a guided two-photo scan in the pro…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: erik-wiklund-3b8b3844 / jorunnottesen",
+   "«fitxpress adds a guided two-photo scan in the pro…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: annette-enström / petra-helleday",
+   "«progress photos with no measurement and no standa…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: annette-enström / pernillanorlin",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: annette-enström / ulrica-strand-413504119",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: annette-enström / lucas-johansson-b1b487106",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: annette-enström / marie-flemming-8b0525114",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: annette-enström / sarah-lindberg-6139b219a",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: annette-enström / susanne-franzon-091579150",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: annette-enström / anna-maria-hasselgren-häll-a65532254",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: annette-enström / anna-mangare-494a07222",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: annette-enström / hedvig-engström-jakobsson-8419b530b",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: pernillanorlin / anna-mangare-494a07222",
+   "«a weight entered by the patient is one number wit…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: pernillanorlin / ulrica-strand-413504119",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: pernillanorlin / petra-helleday",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: pernillanorlin / lucas-johansson-b1b487106",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: pernillanorlin / marie-flemming-8b0525114",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: pernillanorlin / sarah-lindberg-6139b219a",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: pernillanorlin / sofia-sjökvist-49250b13a",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: pernillanorlin / susanne-franzon-091579150",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: pernillanorlin / anna-maria-hasselgren-häll-a65532254",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: pernillanorlin / hedvig-engström-jakobsson-8419b530b",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: pernillanorlin / kristina-r-b62738112",
+   "«happy to walk through it on a call, pick a time a…»"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: l-richard-petersson / anna-maria-hasselgren-häll-a65532254",
+   "«It does not show how much was fat and how much lean mass.»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: l-richard-petersson / irina-ekstrand-94758386",
+   "«FitXpress is a guided two-photo scan in a provider's own ap…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: l-richard-petersson / martina-liebermann-153542171",
+   "«FitXpress is a guided two-photo scan in a provider's own ap…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: l-richard-petersson / jorunnottesen",
+   "«FitXpress is a guided two-photo scan in a provider's own ap…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: l-richard-petersson / sofia-sjökvist-49250b13a",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: l-richard-petersson / hedvig-engström-jakobsson-8419b530b",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: ulrica-strand-413504119 / petra-helleday",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: ulrica-strand-413504119 / lucas-johansson-b1b487106",
+   "«In a weight program like Aleris weight care, FitXpress is a…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: ulrica-strand-413504119 / marie-flemming-8b0525114",
+   "«In a weight program like Aleris weight care, FitXpress is a…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: ulrica-strand-413504119 / sarah-lindberg-6139b219a",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: ulrica-strand-413504119 / sofia-sjökvist-49250b13a",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: ulrica-strand-413504119 / susanne-franzon-091579150",
+   "«In a weight program like Aleris weight care, FitXpress is a…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: ulrica-strand-413504119 / anna-maria-hasselgren-häll-a65532254",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: ulrica-strand-413504119 / anna-mangare-494a07222",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: ulrica-strand-413504119 / hedvig-engström-jakobsson-8419b530b",
+   "«In a weight program like Aleris weight care, FitXpress is a…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: eva-britt-murman-2b7219121 / susanne-franzon-091579150",
+   "«if you want to talk it over, you can book a time…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: per-olov-persson-4a4739121 / anna-mangare-494a07222",
+   "«a weight entered by the patient at a remote check…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: per-olov-persson-4a4739121 / sofia-sjökvist-49250b13a",
+   "«if the weight care follow-up has another owner at…»"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: irina-ekstrand-94758386 / martina-liebermann-153542171",
+   "«FitXpress is a guided two-photo scan in a provider's own ap…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: irina-ekstrand-94758386 / jorunnottesen",
+   "«FitXpress is a guided two-photo scan in a provider's own ap…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: irina-ekstrand-94758386 / lucas-johansson-b1b487106",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: irina-ekstrand-94758386 / sarah-lindberg-6139b219a",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: irina-ekstrand-94758386 / susanne-franzon-091579150",
+   "«It returns 80+ body measurements and fat and lean mass esti…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: irina-ekstrand-94758386 / anna-maria-hasselgren-häll-a65532254",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: petra-helleday / kristina-r-b62738112",
+   "«progress photos with no measurement and no standa…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: petra-helleday / lucas-johansson-b1b487106",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: petra-helleday / marie-flemming-8b0525114",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: petra-helleday / sarah-lindberg-6139b219a",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: petra-helleday / susanne-franzon-091579150",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: petra-helleday / anna-maria-hasselgren-häll-a65532254",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: petra-helleday / hedvig-engström-jakobsson-8419b530b",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: lucas-johansson-b1b487106 / susanne-franzon-091579150",
+   "«a body composition baseline from a visit is hard…»"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: lucas-johansson-b1b487106 / marie-flemming-8b0525114",
+   "«In a weight program like Aleris weight care, FitXpress is a…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: lucas-johansson-b1b487106 / sarah-lindberg-6139b219a",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: lucas-johansson-b1b487106 / sofia-sjökvist-49250b13a",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: lucas-johansson-b1b487106 / anna-maria-hasselgren-häll-a65532254",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: lucas-johansson-b1b487106 / anna-mangare-494a07222",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: lucas-johansson-b1b487106 / hedvig-engström-jakobsson-8419b530b",
+   "«In a weight program like Aleris weight care, FitXpress is a…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: lucas-johansson-b1b487106 / martina-liebermann-153542171",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: kristina-r-b62738112 / jorunnottesen",
+   "«Progress photos with no measurement and no standard pose gi…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: kristina-r-b62738112 / anna-maria-hasselgren-häll-a65532254",
+   "«the overview at explains it for programs that fol…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: marie-flemming-8b0525114 / sarah-lindberg-6139b219a",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: marie-flemming-8b0525114 / sofia-sjökvist-49250b13a",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: marie-flemming-8b0525114 / susanne-franzon-091579150",
+   "«In a weight program like Aleris weight care, FitXpress is a…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: marie-flemming-8b0525114 / anna-maria-hasselgren-häll-a65532254",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: marie-flemming-8b0525114 / anna-mangare-494a07222",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: marie-flemming-8b0525114 / hedvig-engström-jakobsson-8419b530b",
+   "«In a weight program like Aleris weight care, FitXpress is a…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: sarah-lindberg-6139b219a / sofia-sjökvist-49250b13a",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: sarah-lindberg-6139b219a / susanne-franzon-091579150",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: sarah-lindberg-6139b219a / anna-maria-hasselgren-häll-a65532254",
+   "«In a weight program like Aleris weight care, FitXpress is a…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: sarah-lindberg-6139b219a / anna-mangare-494a07222",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: sarah-lindberg-6139b219a / hedvig-engström-jakobsson-8419b530b",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: sofia-sjökvist-49250b13a / susanne-franzon-091579150",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: sofia-sjökvist-49250b13a / anna-maria-hasselgren-häll-a65532254",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: sofia-sjökvist-49250b13a / anna-mangare-494a07222",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: sofia-sjökvist-49250b13a / hedvig-engström-jakobsson-8419b530b",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: sofia-sjökvist-49250b13a / jorunnottesen",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: martina-liebermann-153542171 / jorunnottesen",
+   "«FitXpress is a guided two-photo scan in a provider's own ap…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: martina-liebermann-153542171 / susanne-franzon-091579150",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: jorunnottesen / anna-maria-hasselgren-häll-a65532254",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: jorunnottesen / hedvig-engström-jakobsson-8419b530b",
+   "«it returns 80+ body measurements and fat and lean…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: susanne-franzon-091579150 / anna-maria-hasselgren-häll-a65532254",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: susanne-franzon-091579150 / anna-mangare-494a07222",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "same sentence at one company",
+   "Aleris: susanne-franzon-091579150 / hedvig-engström-jakobsson-8419b530b",
+   "«In a weight program like Aleris weight care, FitXpress is a…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: anna-maria-hasselgren-häll-a65532254 / anna-mangare-494a07222",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: anna-maria-hasselgren-häll-a65532254 / hedvig-engström-jakobsson-8419b530b",
+   "«in a weight program like aleris weight care, fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Aleris: anna-mangare-494a07222 / hedvig-engström-jakobsson-8419b530b",
+   "«in a weight program like aleris weight care, fitx…»"
   ],
   [
    "same sentence at one company",
@@ -518,6 +1278,21 @@
   ],
   [
    "near-duplicate sentence",
+   "Min Doktor: jonassellergren / jennyomatic",
+   "«i can walk through the pilot on a call, and my ca…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Min Doktor: jonassellergren / nurcan-kavak-02929057",
+   "«i can walk through the pilot on a call, and my ca…»"
+  ],
+  [
+   "same sentence at one company",
+   "Min Doktor: nurcan-kavak-02929057 / carola-wallebring-a04931236",
+   "«Min Doktor's weight program follows patients between visits…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "near-duplicate sentence",
    "Confido: anette-l-a2875033 / edvard-garder-05aba2235",
    "«it returns 80+ body measurements and fat and lean…»"
   ],
@@ -658,11 +1433,6 @@
   ],
   [
    "near-duplicate sentence",
-   "Wellis: remcodejong2 / a-fathallah",
-   "«patients there have regular contact with the medi…»"
-  ],
-  [
-   "near-duplicate sentence",
    "Wellis: remcodejong2 / anett-a-t%c3%b3th-vis-5480b57a",
    "«a weight figure at a remote check-in is a single…»"
   ],
@@ -680,16 +1450,6 @@
    "same sentence at one company",
    "Wellis: anett-a-t%c3%b3th-vis-5480b57a / amber-kortekaas-393b42157",
    "«For a demo call, you can pick a time at Olena»: allowed when it fits both (Vadim 2026-11-20)"
-  ],
-  [
-   "near-duplicate sentence",
-   "Wellis: anett-a-t%c3%b3th-vis-5480b57a / a-fathallah",
-   "«for a demo call, you can pick a time at olena»"
-  ],
-  [
-   "same sentence at one company",
-   "Wellis: amber-kortekaas-393b42157 / a-fathallah",
-   "«Patients there have regular check-ins with the medical team.»: allowed when it fits both (Vadim 2026-11-20)"
   ],
   [
    "near-duplicate sentence",
@@ -1188,6 +1948,26 @@
   ],
   [
    "sentence opening repeated",
+   "Capio ×3",
+   "«otherwise a call can be…»: daniel-olsson-got, ingrid-lindeborg-505645137, sima-niklund-1743b367"
+  ],
+  [
+   "sentence opening repeated",
+   "Aleris ×3",
+   "«it does not show how…»: anna-maria-hasselgren-häll-a65532254, l-richard-petersson, pahl-marie-2b7b556a"
+  ],
+  [
+   "sentence opening repeated",
+   "Aleris ×3",
+   "«fitxpress adds a guided two…»: erik-wiklund-3b8b3844, pahl-marie-2b7b556a, sofiapalmquist"
+  ],
+  [
+   "sentence opening repeated",
+   "Aleris ×3",
+   "«if a call would help…»: hedvig-engström-jakobsson-8419b530b, pahl-marie-2b7b556a, sarah-lindberg-6139b219a"
+  ],
+  [
+   "sentence opening repeated",
    "Medicover ×3",
    "«the obesity treatment clinic in…»: michal-jaslan, milosz-sokol, wojciechkurdej"
   ],
@@ -1195,6 +1975,21 @@
    "sentence opening repeated",
    "Medicover ×4",
    "«it returns 80+ body measurements…»: florian-dietrich-169423231, milosz-sokol, p-ufer, wojciechkurdej"
+  ],
+  [
+   "sentence opening repeated",
+   "Aleris ×4",
+   "«progress photos with no measurement…»: annette-enström, jessica-ekberg-collin-30163730, kristina-r-b62738112, petra-helleday"
+  ],
+  [
+   "sentence opening repeated",
+   "Aleris ×5",
+   "«fitxpress is a guided two…»: irina-ekstrand-94758386, jessica-ekberg-collin-30163730, jorunnottesen, l-richard-petersson"
+  ],
+  [
+   "sentence opening repeated",
+   "Aleris ×15",
+   "«it returns 80+ body measurements…»: anna-maria-hasselgren-häll-a65532254, erik-wiklund-3b8b3844, hedvig-engström-jakobsson-8419b530b, irina-ekstrand-94758386"
   ],
   [
    "sentence opening repeated",
@@ -1243,8 +2038,23 @@
   ],
   [
    "sentence opening repeated",
+   "Min Doktor ×4",
+   "«it supports remote progress tracking…»: carina-nordqvist-falk-94650853, carola-wallebring-a04931236, jonassellergren, nurcan-kavak-02929057"
+  ],
+  [
+   "sentence opening repeated",
    "Confido ×3",
    "«it returns 80+ body measurements…»: anette-l-a2875033, edvard-garder-05aba2235, gretel-aess-85589278"
+  ],
+  [
+   "sentence opening repeated",
+   "Aleris ×3",
+   "«a body composition baseline from…»: andreasiwarsson, eva-britt-murman-2b7219121, lucas-johansson-b1b487106"
+  ],
+  [
+   "sentence opening repeated",
+   "Aleris ×16",
+   "«in a weight program like…»: andreasiwarsson, anna-mangare-494a07222, anna-maria-hasselgren-häll-a65532254, annette-enström"
   ],
   [
    "sentence opening repeated",
@@ -1305,6 +2115,11 @@
    "sentence opening repeated",
    "Capio ×3",
    "«a scan taken in capio's…»: anna-hedlund-003b0381, azita-mohammadzadeh-04a71711a, marianne-calling-a163ba50"
+  ],
+  [
+   "sentence opening repeated",
+   "Aleris ×3",
+   "«a weight entered by the…»: anna-mangare-494a07222, per-olov-persson-4a4739121, pernillanorlin"
   ],
   [
    "sentence opening repeated",
@@ -1425,6 +2240,41 @@
    "sentence opening repeated",
    "Mehilainen ×3",
    "«the page at shows the…»: hannastolt, jussi-mustonen-3441b5201, mikko-rajala"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Aleris ×2",
+   "«you went from…»: erik-wiklund-3b8b3844, susanne-franzon-091579150"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Aleris ×2",
+   "«you write about…»: hedvig-engström-jakobsson-8419b530b, sofiapalmquist"
+  ],
+  [
+   "M1 opener shared (first three words)",
+   "Aleris ×2",
+   "«your earlier roles…»: marie-flemming-8b0525114, sofia-sjökvist-49250b13a"
+  ],
+  [
+   "M1 product sentence shared",
+   "Aleris ×16",
+   "«in a weight program like aleris…»: andreasiwarsson, anna-mangare-494a07222, anna-maria-hasselgren-häll-a65532254, annette-enström"
+  ],
+  [
+   "M1 product sentence shared",
+   "Aleris ×3",
+   "«x adds a guided two photo…»: erik-wiklund-3b8b3844, pahl-marie-2b7b556a, sofiapalmquist"
+  ],
+  [
+   "M1 product sentence shared",
+   "Aleris ×5",
+   "«x is a guided two photo…»: irina-ekstrand-94758386, jessica-ekberg-collin-30163730, jorunnottesen, l-richard-petersson"
+  ],
+  [
+   "M1 product sentence shared",
+   "Aleris ×14",
+   "«x returns 80+ body measurements and…»: anna-maria-hasselgren-häll-a65532254, erik-wiklund-3b8b3844, hedvig-engström-jakobsson-8419b530b, irina-ekstrand-94758386"
   ],
   [
    "M1 product sentence shared",
@@ -1553,6 +2403,16 @@
   ],
   [
    "M1 product sentence shared",
+   "Healthwave ×2",
+   "«x adds a guided two photo…»: ciara-rowan-947942218, shaneosulllivanirl"
+  ],
+  [
+   "M1 product sentence shared",
+   "Healthwave ×2",
+   "«x returns 80+ body measurements and…»: ciara-rowan-947942218, shaneosulllivanirl"
+  ],
+  [
+   "M1 product sentence shared",
    "Holifya ×2",
    "«x adds a guided two photo…»: alessandracestaro1993, marco-brustia"
   ],
@@ -1678,6 +2538,11 @@
   ],
   [
    "M1 product sentence shared",
+   "Min Doktor ×2",
+   "«x adds a guided two photo…»: jonassellergren, nurcan-kavak-02929057"
+  ],
+  [
+   "M1 product sentence shared",
    "Qare ×2",
    "«x returns 80+ body measurements and…»: pierreoliviercalande, tristan-lhermitte"
   ],
@@ -1773,33 +2638,38 @@
   ],
   [
    "card wording as copy",
-   "campaign ×23",
-   "«dated record per check in…»: albertoaliagaverdugo, amber-kortekaas-393b42157, anna-melin-72439412b, anne-louise-m-55a05216a"
+   "campaign ×32",
+   "«dated record per check in…»: albertoaliagaverdugo, amber-kortekaas-393b42157, andreasiwarsson, anna-melin-72439412b"
   ],
   [
    "card wording as copy",
-   "campaign ×20",
-   "«at each scheduled check in…»: ali-rezai-5b4366109, alvaroperlado, anna-rosenborg-969740134, bart-biermans-4461b9176"
+   "campaign ×27",
+   "«at each scheduled check in…»: ali-rezai-5b4366109, alvaroperlado, andreasiwarsson, anna-rosenborg-969740134"
   ],
   [
    "card wording as copy",
-   "campaign ×13",
+   "campaign ×16",
+   "«at a remote check in…»: alexandra-ioakim, anett-a-t%c3%b3th-vis-5480b57a, anna-mangare-494a07222, anna-melin-72439412b"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×16",
+   "«in a weight program like…»: andreasiwarsson, anna-mangare-494a07222, anna-maria-hasselgren-häll-a65532254, annette-enström"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×14",
    "«a new check in step…»: alessandracestaro1993, amalieegeberg, anett-a-t%c3%b3th-vis-5480b57a, anna-luize-rezevska"
   ],
   [
    "card wording as copy",
-   "campaign ×12",
-   "«at a remote check in…»: alexandra-ioakim, anett-a-t%c3%b3th-vis-5480b57a, anna-melin-72439412b, catarina-roquette-dur%c3%a3o-25616638"
+   "campaign ×11",
+   "«reviews new patient app vendors…»: camilla-lorentzon-44957087, daniel-olsson-got, hogback-tina-31469368, jessica-ekberg-collin-30163730"
   ],
   [
    "card wording as copy",
    "campaign ×9",
-   "«reviews new patient app vendors…»: camilla-lorentzon-44957087, daniel-olsson-got, hogback-tina-31469368, maria-nilsson-hjord-3a03411b9"
-  ],
-  [
-   "card wording as copy",
-   "campaign ×8",
-   "«and framing validation runs in…»: adrian-schneider-21643123, eschmann, joseluisruizrevuelta, matthias-hoyer-709b39149"
+   "«and framing validation runs in…»: adrian-schneider-21643123, eschmann, jennyomatic, joseluisruizrevuelta"
   ],
   [
    "card wording as copy",
@@ -1819,7 +2689,17 @@
   [
    "card wording as copy",
    "campaign ×7",
+   "«period agreed before the start…»: erik-wiklund-3b8b3844, hannastolt, ines-vigario, paulinagarstka"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×7",
    "«the program s own app…»: ann-marie-nestor-631b4a12, gerald-loos, gprietogarcia, helj%c3%a4-pyyhti%c3%a4-1225b3141"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×6",
+   "«at intake and at each…»: ali-rezai-5b4366109, anna-rosenborg-969740134, ines-vigario, jonassellergren"
   ],
   [
    "card wording as copy",
@@ -1829,42 +2709,7 @@
   [
    "card wording as copy",
    "campaign ×6",
-   "«period agreed before the start…»: hannastolt, ines-vigario, paulinagarstka, rossbloomfield"
-  ],
-  [
-   "card wording as copy",
-   "campaign ×5",
-   "«a dpa with standard contractual…»: eschmann, josep-m-gost-3355ab5, miika-salo-2933095b, pablo-ros"
-  ],
-  [
-   "card wording as copy",
-   "campaign ×5",
-   "«at intake and at each…»: ali-rezai-5b4366109, anna-rosenborg-969740134, ines-vigario, juhopiirainen"
-  ],
-  [
-   "card wording as copy",
-   "campaign ×5",
-   "«completion at each check in…»: jorgehernandez, malinwennergren, piotr-opalacz, ronaldvantonder"
-  ],
-  [
-   "card wording as copy",
-   "campaign ×5",
-   "«policy with blurring and face…»: daniel-tizón-8a676a137, gordon-fallon-01baa437, josep-m-gost-3355ab5, vmerino"
-  ],
-  [
-   "card wording as copy",
-   "campaign ×5",
-   "«supported ios and android integrations…»: alvaro-alexander-soto-cardona-374849108, andrejs-mironovs-3781569b, gordon-fallon-01baa437, shane-tallant-3486ba6b"
-  ],
-  [
-   "card wording as copy",
-   "campaign ×5",
-   "«taken with pose and framing…»: a-fathallah, amber-kortekaas-393b42157, sarah-millar-7504054b, taavikaartinen"
-  ],
-  [
-   "card wording as copy",
-   "campaign ×5",
-   "«the group s weight program…»: catarina-roquette-dur%c3%a3o-25616638, elisabeth-akerlie-berg-833696201, line-lantz-a1801181, maria-jose-ortega-s%c3%a1ez-a56a2a1b0"
+   "«fat and how much lean…»: anna-maria-hasselgren-häll-a65532254, ciara-rowan-947942218, l-richard-petersson, lina-vigren-6b788961"
   ],
   [
    "card question target as the question",
@@ -1873,18 +2718,18 @@
   ],
   [
    "card question target as the question",
+   "campaign ×3",
+   "«where a scan would sit between intake and the scheduled che…»: ali-rezai-5b4366109, erik-wiklund-3b8b3844, rachidtaouilgharbaoui"
+  ],
+  [
+   "card question target as the question",
+   "campaign ×3",
+   "«what the care team has at a remote check-in besides weight»: l-richard-petersson, mikkesalminen, ville-lagerblom-722752a8"
+  ],
+  [
+   "card question target as the question",
    "campaign ×2",
    "«the progress views the app shows patients today»: jesusrebollo, marco-brustia"
-  ],
-  [
-   "card question target as the question",
-   "campaign ×2",
-   "«where a scan would sit between intake and the scheduled che…»: ali-rezai-5b4366109, rachidtaouilgharbaoui"
-  ],
-  [
-   "card question target as the question",
-   "campaign ×2",
-   "«what the care team has at a remote check-in besides weight»: mikkesalminen, ville-lagerblom-722752a8"
   ],
   [
    "M1 question repeated",

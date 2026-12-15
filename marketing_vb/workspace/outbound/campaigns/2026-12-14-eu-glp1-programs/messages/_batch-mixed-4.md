@@ -94,7 +94,7 @@ proof: two photos, 80+ body measurements (proof-points.md)
 --- M1
 Hi Álvaro,
 
-You began as an operating room manager at Clinica Universidad de Navarra and now work on EMEA business development. In the Obesity Area, nurses and nutritionists also follow patients by phone, where a weight the patient enters is a single data point.
+You began as an operating room manager at Clinica Universidad de Navarra and now work on EMEA business development. In the Obesity Area, nurses and nutritionists also follow patients by phone. Remote follow-up that rests on a self-entered weight carries a single data point per contact.
 
 FitXpress adds a guided two-photo scan to a program's own app or web flow at each scheduled check-in. It returns 80+ body measurements and fat and lean mass estimates beside weight, which the care team reviews as a dated record.
 

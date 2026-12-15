@@ -13,7 +13,7 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Krista,
 
-This stood out: your work as a team physician in gymnastics, and now CMO for sports and exercise medicine at Mehilainen.
+This stood out: your work as a team physician in gymnastics, and now CMO for sports and exercise medicine at Mehiläinen.
 
 Remote weight programs often follow a person by an entered weight, which cannot show change at the waist or hip. FitXpress adds two photos in the program's own app and returns 80+ body measurements and fat and lean mass estimates beside weight for the care team to review.
 

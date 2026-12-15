@@ -28,8 +28,8 @@ For a patient whose treatment started elsewhere, a scan taken in Capio's own flo
 
 FitXpress is not a medical device. It supports remote progress tracking and clinician review; treatment decisions remain with the care team.
 
-The page at https://3dlook.ai/fitxpress/for-glp-1-programs/ explains the flow. If someone at Capio owns remote follow-up, point me to them. Otherwise a call can go in at https://meetings.hubspot.com/olena-kudriavtseva
+The page at https://3dlook.ai/fitxpress/for-glp-1-programs/ explains the flow. If someone at Capio owns remote follow-up, point me to them. Otherwise a call can be booked at https://meetings.hubspot.com/olena-kudriavtseva
 
 Olena
 
-**Char count:** 556 / 700
+**Char count:** 560 / 700

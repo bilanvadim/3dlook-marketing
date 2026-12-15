@@ -1934,6 +1934,12 @@ NAME_GENERIC = {"the", "first", "national", "american", "general", "united", "gl
                 "mutual", "life", "health", "pacific", "standard"}
 
 
+def fold_accents(s: str) -> str:
+    """«mehiläinen» → «mehilainen»: accents off, for name matching only."""
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.combining(c))
+
+
 def company_names(g: str) -> set[str]:
     """Forms of a group name a Message 1 may use: the full name, its slug keys, the name with
     legal or geographic tails cut ("Guardian Life" → "guardian", "Munich Re Life US" → "munich
@@ -2231,7 +2237,10 @@ def run_check(cdir: Path, batch: str | None = None, quiet_ok: bool = False) -> i
             # copy says "9am" for 9amHealth, "Guardian" for Guardian Life, "FORME" for
             # "Interactive Strength (FORME, CLMBR)"
             names = company_names(g) | gforms.get(g, set())
-            if not any(nm and nm in m1_low for nm in names):
+            # 2026-12-15 (eu-glp1-programs): the group is filed as «Mehilainen» and the copy
+            # says «Mehiläinen», the company's own spelling. Compare with accents folded too.
+            m1_fold = fold_accents(m1_low)
+            if not any(nm and (nm in m1_low or fold_accents(nm) in m1_fold) for nm in names):
                 (hard if strict else soft).append(
                     ("no company line", f"{pid} M1",
                      f"«{g}» is not named in any form: name the company and give it a line only it gets"))

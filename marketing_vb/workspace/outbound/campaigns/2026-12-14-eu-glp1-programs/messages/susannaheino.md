@@ -13,7 +13,7 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Susanna,
 
-You manage a product team in digital health at Mehilainen, and this note is about one check-in step for it.
+You manage a product team in digital health at Mehiläinen, and this note is about one check-in step for it.
 
 FitXpress adds two photos inside the program's own app, returning 80+ body measurements and fat and lean mass estimates beside weight for the care team to review.
 

@@ -13,7 +13,7 @@ _Без note — отправляем запрос в друзья без соп
 ## Message 1 — Opener (сразу после принятия запроса)
 Hi Petri,
 
-Thought I'd share something, given your time as acting CMO and your current role as Medical Director, Administration at Mehilainen.
+Thought I'd share something, given your time as acting CMO and your current role as Medical Director, Administration at Mehiläinen.
 
 FitXpress turns two photos from a program's app into 80+ body measurements, one timestamped record per scan through the API, linked by the program to the patient record.
 

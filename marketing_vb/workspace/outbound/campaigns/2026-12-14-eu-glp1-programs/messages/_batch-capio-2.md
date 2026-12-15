@@ -328,7 +328,7 @@ Olena
 --- M2
 Hi Ylva,
 
-Dated body measurements beside the reported weight would give the team more to look at at such a visit.
+If a scan were taken in Capio's own app flow, the team would have dated body measurements beside the reported weight at such a visit, and nothing would come from the other provider.
 
 FitXpress is not a medical device. It supports remote progress tracking and clinician review; treatment decisions remain with the care team. 112,100 scans in 2025 across all 3DLOOK customers.
 
@@ -356,6 +356,6 @@ A dated record would give the nurse a point to compare at the next contact. FitX
 
 For the two-photo flow in an app, see https://3dlook.ai/fitxpress/for-glp-1-programs/
 
-Whoever reviews new patient-app vendors at Capio could say whether it fits, and a pointer is welcome. A call can go in at https://meetings.hubspot.com/olena-kudriavtseva
+Whoever reviews new patient-app vendors at Capio could say whether it fits, and a pointer is welcome. A call can be booked at https://meetings.hubspot.com/olena-kudriavtseva
 
 Olena

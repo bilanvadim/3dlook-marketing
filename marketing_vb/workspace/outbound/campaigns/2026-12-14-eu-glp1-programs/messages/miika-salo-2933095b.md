@@ -2,7 +2,7 @@
 
 ## Context used
 - Angle: technical-integration
-- Hook: developer who became technical product owner at Mehilainen
+- Hook: developer who became technical product owner at Mehiläinen
 - Proof point: SDKs, API, iOS and Android, 80+ body measurements, two photos (proof-points.md)
 
 ---
@@ -17,7 +17,7 @@ Adding a capture step to a weight program is a technical product owner's questio
 
 A new step is hard to review when photos differ in pose and framing and the record has no fixed shape. FitXpress comes as web and mobile SDKs with iOS and Android support and no scanning hardware: two photos in, 80+ body measurements and fat and lean mass estimates out, as one timestamped record through the API.
 
-How would a new SDK step enter an app flow at Mehilainen, and what does your review need first?
+How would a new SDK step enter an app flow at Mehiläinen, and what does your review need first?
 
 Olena
 
