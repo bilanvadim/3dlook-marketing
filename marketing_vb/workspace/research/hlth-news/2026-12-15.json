@@ -1,0 +1,98 @@
+{
+ "generated": "2026-12-15T05:40:18+00:00",
+ "items": [
+  {
+   "id": "ceaec5d4-aa69-484b-8297-4772adf43cbb",
+   "title": "Ascertain Secures $24M to Expand Its Agentic AI Platform",
+   "date": "2026-12-14",
+   "tags": [
+    "Investor & Accelerator",
+    "Investments and Partnerships",
+    "Operational Efficiency",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/ascertain-secures-24m-to-expand-its-agentic-ai-platform"
+  },
+  {
+   "id": "1956ab37-904b-4a61-8d07-789cea2c338c",
+   "title": "Zoomlogi Emerges From Stealth With $28M to Advance AI-Powered Critical Shipment Logistics",
+   "date": "2026-12-14",
+   "tags": [
+    "Cancer Care",
+    "Investments and Partnerships",
+    "Startup",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/zoomlogi-emerges-from-stealth-with-28m-to-advance-ai-powered-critical-shipment-logistics"
+  },
+  {
+   "id": "8b253556-4b65-46fc-8031-f9aeb6d552fe",
+   "title": "Rula Health Launches Mobile App to Extend Mental Health Support Between Therapy Sessions",
+   "date": "2026-12-14",
+   "tags": [
+    "Mental & Behavioral Health",
+    "Patient Engagement / Experience",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/rula-health-launches-mobile-app-to-extend-mental-health-support-between-therapy-sessions"
+  }
+ ],
+ "analyses": {
+  "ceaec5d4-aa69-484b-8297-4772adf43cbb": {
+   "id": "ceaec5d4-aa69-484b-8297-4772adf43cbb",
+   "score": 0,
+   "segment": "—",
+   "what": "Ascertain залучила $24M, щоб розширювати агентну AI-платформу для адміністративної роботи (prior authorization, перевірка страхового покриття, направлення) у спеціалізованих практиках і health systems. Серед клієнтів названо Starling Oncology та Cardiovascular Associates of America.",
+   "why": "Це автоматизація адмінпроцесів в онкології та кардіології. Ні BMI, ні вимірювань тіла в статті немає; «eligibility verification» тут означає перевірку страхового покриття, а не даних тіла.",
+   "play": "none",
+   "companies": [
+    "Ascertain",
+    "Deerfield Management",
+    "Alive VC",
+    "Atlas Health Venture",
+    "Starling Oncology",
+    "Oncology Institute",
+    "Cardiovascular Associates of America",
+    "Northwell Health",
+    "Aegis Ventures",
+    "Optain"
+   ],
+   "_date": "2026-12-14"
+  },
+  "1956ab37-904b-4a61-8d07-789cea2c338c": {
+   "id": "1956ab37-904b-4a61-8d07-789cea2c338c",
+   "score": 0,
+   "segment": "—",
+   "what": "Zoomlogi вийшла зі stealth із $28M (seed + Series A). Компанія робить AI-платформу для логістики термінових вантажів: спеціалізованих ліків, онкотерапій і лабораторних зразків.",
+   "why": "Медична логістика ніяк не стосується даних тіла і не входить у жоден сегмент ICP.",
+   "play": "none",
+   "companies": [
+    "Zoomlogi",
+    "Flare Capital Partners",
+    "General Catalyst",
+    "Cerberus Ventures",
+    "Eclipse",
+    "Cedars-Sinai Health Ventures",
+    "Virtue",
+    "Cedars-Sinai"
+   ],
+   "_date": "2026-12-14"
+  },
+  "8b253556-4b65-46fc-8031-f9aeb6d552fe": {
+   "id": "8b253556-4b65-46fc-8031-f9aeb6d552fe",
+   "score": 1,
+   "segment": "—",
+   "what": "Rula Health запустила мобільний застосунок, щоб пацієнти залишалися залученими між сесіями терапії. У ньому є підсумки сесій від терапевта, освітні матеріали, check-in опитувальники та AI-асистент Thread.",
+   "why": "Це психічне здоров'я, тож потреби в даних тіла немає. Корисне лише як загальний тренд «залученості між візитами», який перегукується з нашими кампаніями про check-in між візитами в клініку. Максимум ідея для контенту.",
+   "play": "content_only",
+   "companies": [
+    "Rula Health"
+   ],
+   "_date": "2026-12-14"
+  }
+ },
+ "posts": []
+}
