@@ -98,14 +98,14 @@ SOUND_PALETTES = {
         "whoosh": ("whoosh_fast/crisp", "peak", -5.5, 0.037, 9.0),    # card change into stat / close
         "tick":   ("pro_hover_tick/ping", "onset", 0.0, 0.0, 3.0),    # the stat ruler starts to draw
         "pop":    ("ui_pop/soft", "onset", -8.0, 0.004, 8.5),         # each keypoint's dot scales in
-        "ding":   ("notify/mid_tine", "onset", -8.5, 0.0, 8.5),       # the CTA button lands
+        "hit":    ("make:logo/bag", "peak", -6.0, 0.0, 9.0),          # the CTA end card lands (earshot 1.0 design)
     },
     "fx-only": {
         "land":   ("pro_pop_in/deep", "onset", -5.0, 0.03, None),
         "whoosh": ("whoosh_fast/heavy", "peak", -7.0, 0.037, None),
         "tick":   ("pro_hover_tick/ping", "onset", -12.0, -0.011, None),
         "pop":    ("pro_pop_in/round", "onset", -7.0, 0.03, None),
-        "ding":   ("pro_notify/ding_1822", "onset", -10.0, -0.011, None),
+        "hit":    ("make:logo/bag", "peak", -6.0, 0.0, None),
     },
 }
 WHOOSH_SHAPE = {"dur": 0.7, "apex": 0.45}   # builds through the outgoing card's fade
@@ -118,7 +118,7 @@ WHOOSH_SHAPE = {"dur": 0.7, "apex": 0.45}   # builds through the outgoing card's
 BEDS_DIR = PRIVATE_ROOT / "audio" / "beds"
 BED_LICENCE_RE = re.compile(r"^(cc0(10)?|pdm|publicdomain(mark)?|ccby([1-4]0)?)$")
 # cue weights for lining the music's beats up with the picture: card changes matter most
-BEAT_WEIGHTS = {"whoosh": 3.0, "ding": 2.0, "land": 1.5, "pop": 1.0, "tick": 0.5}
+BEAT_WEIGHTS = {"whoosh": 3.0, "hit": 2.5, "land": 1.5, "pop": 1.0, "tick": 0.5}
 DEFAULT_CTA = "Read the full article"
 
 FORMATS = {
@@ -784,9 +784,11 @@ def render(slug: str, fmts, quality: str, commit: bool = True):
 def sound_cues(T: dict, palette: str = "music") -> list:
     """Where the template moves (stat-reel.html's GSAP timeline), as sound cues.
 
-    Sparse on purpose: one thump as the hook settles (it is on screen from frame 0), a whoosh into the stat and into
-    the close, a tick as the ruler draws, a pop per keypoint dot, a ding on the CTA.
-    No whoosh into the points card: its first pop comes 0.35 s after the cut."""
+    Sparse on purpose: one thump as the hook settles (it is on screen from frame 0), a whoosh into the stat, a tick as
+    the ruler draws, a pop per keypoint dot, a low end-card hit (earshot logo/bag) on the CTA.
+    No whoosh into the points card: its first pop comes 0.35 s after the cut. No whoosh into the close either when the
+    stat had one, and no tonal ding (Vadim 2026-12-16, after earshot's study of 39 motion videos: music leads, 2-5
+    effects a film, never an instrument note as an effect); without a stat card the close keeps its whoosh."""
     pal = SOUND_PALETTES[palette]
 
     def cue(role, event_s, **shape):
@@ -798,10 +800,11 @@ def sound_cues(T: dict, palette: str = "music") -> list:
         out.append(cue("whoosh", T["stat"]["start"] + 0.15, **WHOOSH_SHAPE))
         out.append(cue("tick", T["stat"]["start"] + 0.55))
     out += [cue("pop", at) for at in T["points"]["items"]]
-    out.append(cue("whoosh", T["close"]["start"] + 0.15, **WHOOSH_SHAPE))
+    if "stat" not in T:
+        out.append(cue("whoosh", T["close"]["start"] + 0.15, **WHOOSH_SHAPE))
     # the CTA's scale-in starts at +0.7 from opacity 0; it reads as "there" ~0.1 s later
-    # (frame check 2026-11-16: at +0.69 the button was still invisible)
-    out.append(cue("ding", T["close"]["start"] + 0.8))
+    # (frame check 2026-11-16: at +0.69 the button was still invisible); the hit's peak lands there
+    out.append(cue("hit", T["close"]["start"] + 0.8))
     return out
 
 
@@ -852,7 +855,7 @@ def beat_fit(grid: dict, cues: list, total: float, step: float = 0.01) -> dict:
     distance to the nearest beat. Score = weighted mean miss as a share of the beat
     period, minus half the mean beat intensity of the window (a loud, busy part beats
     a quiet intro). The card timings come from the copy, not from the music, so the
-    pops (1.0 s apart) cannot all sit on a ~0.55 s grid; the whooshes and the ding
+    pops (1.0 s apart) cannot all sit on a ~0.55 s grid; the whoosh and the end hit
     weigh most (BEAT_WEIGHTS)."""
     import bisect
     beats = [(float(b["time"]), float(b.get("intensity") or 0)) for b in grid.get("beats") or []]

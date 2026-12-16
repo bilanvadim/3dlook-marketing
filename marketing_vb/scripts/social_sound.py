@@ -75,8 +75,32 @@ def _lufs(x):
     return round(v, 1) if np.isfinite(v) else None
 
 
+def render_make(design, i):
+    """One take of an earshot 1.0 catalogue design (`make:<id>`), e.g. logo/bag. make audits its own take and
+    re-renders a failed one; the take's peak_s / onset_s come back in --json."""
+    import subprocess, tempfile, os
+    exe = os.path.join(os.path.dirname(sys.executable), "earshot")
+    seed = 1 + i
+    with tempfile.TemporaryDirectory() as tmp:
+        out = os.path.join(tmp, "take.wav")
+        r = subprocess.run([exe, "make", design, "--sound", design, "--seed", str(seed), "-o", out, "--json"],
+                           capture_output=True, text=True, timeout=300)
+        if r.returncode:
+            raise SystemExit(f"earshot make {design} failed: {(r.stderr or r.stdout)[-400:]}")
+        take = json.loads(r.stdout)["takes"][0]
+        y, sr = sf.read(out, always_2d=True)
+    if sr != SR:
+        import soxr
+        y = soxr.resample(y, sr, SR)
+    meta = {"peak_s": float(take["peak_s"]), "onset_s": float(take["onset_s"]), "id": take["id"],
+            "checks": {"ok": True}}
+    return y, meta, seed
+
+
 def render_cue(c, i):
     """One take of a bank sound; a take the audit flags is re-rolled on the next seed."""
+    if str(c["sound"]).startswith("make:"):
+        return render_make(c["sound"][5:], i)
     from earshot.forge import bank
     entry = bank.get(c["sound"])
     base = int(entry.get("seed") or 0)
