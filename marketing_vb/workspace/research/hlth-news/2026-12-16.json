@@ -1,0 +1,71 @@
+{
+ "generated": "2026-12-16T05:40:18+00:00",
+ "items": [
+  {
+   "id": "354a3fcf-1796-4ee4-a6fa-20ff35a96eaf",
+   "title": "Current Health Raises $17M to Scale Home Delivery of Advanced Therapies",
+   "date": "2026-12-15",
+   "tags": [
+    "Investor & Accelerator",
+    "Cancer Care",
+    "Investments and Partnerships",
+    "Home Health",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/current-health-raises-17m-to-scale-home-delivery-of-advanced-therapies"
+  },
+  {
+   "id": "cfc44508-ce1f-4fbb-a5c1-55743153be45",
+   "title": "Chartis Survey Finds Health Systems Betting on Ambulatory Care and AI",
+   "date": "2026-12-15",
+   "tags": [
+    "Professional Services",
+    "Investments and Partnerships",
+    "Operational Efficiency",
+    "Health System & Health Provider",
+    "Artificial Intelligence / Machine Learning"
+   ],
+   "url": "https://hlth.com/insights/news/chartis-survey-finds-health-systems-betting-on-ambulatory-care-and-ai"
+  }
+ ],
+ "analyses": {
+  "354a3fcf-1796-4ee4-a6fa-20ff35a96eaf": {
+   "id": "354a3fcf-1796-4ee4-a6fa-20ff35a96eaf",
+   "score": 1,
+   "segment": "FitXpress §10 BCRL (RPM)",
+   "what": "Current Health залучила $17M (лідер раунду — LRVHealth) на розвиток домашнього моніторингу після онкологічних advanced therapies (CAR-T, T-cell engagers). Гроші підуть на AI-координацію перед інфузією, автоматичні звіти про довгострокове спостереження та новий wearable.",
+   "why": "Current Health є в ICP §10 як приклад RPM-компанії, але новина про моніторинг після CAR-T через wearables і цілодобову медсестринську команду. Вимірювань тіла чи lymphedema в цьому workflow немає, тож конкретного приводу для outreach немає.",
+   "play": "none",
+   "companies": [
+    "Current Health",
+    "LRVHealth",
+    "FCA Venture Partners",
+    "MMC Ventures",
+    "Best Buy",
+    "Sarah Cannon",
+    "Memorial Sloan Kettering Cancer Center",
+    "UCSF Health",
+    "Mount Sinai",
+    "U.S. Food and Drug Administration"
+   ],
+   "caveat": "Для §10 у proof-points.md досі немає клінічного proof point. Фокус компанії зараз — CAR-T, а не BCRL.",
+   "_date": "2026-12-15"
+  },
+  "cfc44508-ce1f-4fbb-a5c1-55743153be45": {
+   "id": "cfc44508-ce1f-4fbb-a5c1-55743153be45",
+   "score": 0,
+   "segment": "—",
+   "what": "За опитуванням Chartis, health systems планують інвестувати в ambulatory care (M&A), нові моделі догляду та AI. Найчастіше AI зараз застосовують в адмінзадачах (prior authorization, appeals, documentation), а серед клінічних сценаріїв розглядають chronic condition management і triage.",
+   "why": "Це загальний тренд у стратегії лікарень, без конкретної компанії чи workflow, де потрібні дані про тіло.",
+   "play": "none",
+   "companies": [
+    "Chartis",
+    "Healthcare Dive",
+    "Universal Health Services",
+    "Strata Decision Technology"
+   ],
+   "_date": "2026-12-15"
+  }
+ },
+ "posts": []
+}
