@@ -1123,7 +1123,9 @@ def _resolve_thread_files(rows: list[dict], cdir: Path) -> int:
         for f in sorted(d.glob("*.md")):
             try:
                 with f.open(encoding="utf-8", errors="replace") as fh:
-                    head = fh.readline()
+                    # per-person files carry `product:` frontmatter since 2026-12-17: the
+                    # heading is the first line that starts with «#»
+                    head = next((ln for ln in (fh.readline() for _ in range(12)) if ln.startswith("#")), "")
             except OSError:
                 continue
             m = re.match(r"^#\s*([^—|\n]+?)\s*(?:—|\||$)", head)

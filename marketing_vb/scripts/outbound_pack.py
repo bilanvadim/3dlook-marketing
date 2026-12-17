@@ -918,6 +918,35 @@ yourself.
 """
 
 
+SLOTS_FORMAT = """\
+**This campaign writes SLOTS, not whole messages (`messages: slots`, P4).** The script adds the
+greeting («Hi <greet as>,»), the pack's boundary line and, for US health campaigns, the compliance
+line (both after your `link` sentence), the page URL, the calendar link (alone, after `ask`) and the
+signature. Never write any of them yourself. An easy out («or point me to whoever…») goes in
+`question` or `value`, never in `ask` next to the calendar.
+Write ONE file per batch, `messages/_batch-<batch>.md`, in exactly this shape:
+
+    @@@ <person_id>
+    hook: <the specific thing about this person or company the opener stands on>
+    proof: <the fact cited, and its source file>
+    --- M1
+    opener: <1-2 sentences: the post hook or profile detail, and the pain about the method>
+    product: <1-2 sentences: what FitXpress adds here, with one specific from the facts>
+    question: <ONE question, the only «?» in Message 1>
+    --- M2
+    value: <1-2 sentences: one point Message 1 did not use>
+    link: <one sentence of your own with {page} where the page URL goes; nothing right after {page}>
+    ask: <the closing call offer, one sentence. With a calendar profile the script puts the
+          booking link alone on the next line, so the sentence leads into it («…, book a slot
+          here:»); never an easy out right before it. Without a calendar: a soft ask>
+
+Each slot is one paragraph. No URLs, no labels («On scale:»), no greeting, no signature inside a
+slot. Two people at one company never share a slot's first six words. Then run
+`scripts/outbound_pack.py split-messages --campaign <slug> --in <that file>`: it assembles the
+messages, counts characters, runs the detector and every ban, and prints ONLY what failed. Fix
+those slots and run it again.
+"""
+
 def use_case_file(fm: dict, text: str) -> Path | None:
     d = ROOT / "brand-assets" / "product-info" / "use-cases"
     name = fm.get("use_case")
@@ -1427,6 +1456,9 @@ def build_card(cdir: Path, stage: str) -> str:
         lines = [md_section(comp, "1. Status at a glance", "2. GDPR roles"),
                  md_section(comp, "Outbound", level="###")]
         out += ["## Compliance lines (compliance.md, verbatim)", "",
+                "> Wording only. Whether a compliance line goes into cold copy at all is set by the "
+                "shared rules above (`common.md`: US health campaigns one «US / health» line, other "
+                "markets none); in `messages: slots` the script adds it.", "",
                 demote("\n\n".join(x for x in lines if x)), ""]
         msg = pi / "messaging.md"
         out += ["## Positioning (messaging.md, verbatim)", "",
@@ -1442,7 +1474,7 @@ def build_card(cdir: Path, stage: str) -> str:
                 body = re.sub(r"\A---\n.*?\n---\n", "", t.read_text(encoding="utf-8"), flags=re.S)
                 out += [f"## Message {n} template (verbatim)", "",
                         demote(body.strip(), 2), ""]
-        out += ["## Output format", "", BATCH_FORMAT]
+        out += ["## Output format", "", SLOTS_FORMAT if slots_mode(fm) else BATCH_FORMAT]
     return "\n".join(out).rstrip() + "\n"
 
 
@@ -1979,8 +2011,10 @@ def signal_posts(hyp_text: str) -> dict[str, dict]:
     return out
 
 
-def signal_line(url: str, group: str, signals: dict[str, dict]) -> str:
-    """The profile card's `signal:` line (2026-12-17, Vadim: hook = topic and author)."""
+def signal_line(url: str, group: str, signals: dict[str, dict], banned: tuple = ()) -> str:
+    """The profile card's `signal:` line (2026-12-17, Vadim: hook = topic and author).
+    An author or author company on the campaign's banned_terms (Swiss Re, 2026-12-17) is
+    never named: the hook keeps the topic only."""
     url = (url or "").strip().rstrip("/")
     if not url:
         return ""
@@ -1988,6 +2022,8 @@ def signal_line(url: str, group: str, signals: dict[str, dict]) -> str:
     if not s:
         return f"signal: liked a post on our topic ({url}); no topic in `## Signal posts`, so no post hook"
     by = f"{s['author']}'s post" if s["author"] not in ("", "-") else "a post"
+    if any(b and re.search(rf"(?i)\b{re.escape(b)}\b", f"{s['author']} {s['company']}") for b in banned):
+        by = "a post"
     own = s["company"] and norm_company(s["company"]) and (
         norm_company(s["company"]) in norm_company(group) or norm_company(group) in norm_company(s["company"]))
     if own:
@@ -2035,7 +2071,10 @@ def cmd_profiles(args) -> int:
             named[name] = v
         plan = named
 
-    signals = signal_posts(hypothesis_of(cdir)[0])
+    _htext, _hfm = hypothesis_of(cdir)
+    signals = signal_posts(_htext)
+    _banned = _hfm.get("banned_terms") or []
+    _banned = [_banned] if isinstance(_banned, str) else _banned
 
     def hook_of(pid: str) -> str:
         m = re.search(r"^- Hook: (.+)$", (mdir / f"{pid}.md").read_text(encoding="utf-8"), re.M)
@@ -2080,7 +2119,8 @@ def cmd_profiles(args) -> int:
                 out.append(f"earlier: {clip(', '.join(exp[1:4]), 200)}")
             if p.get("flags"):
                 out.append(f"flags: {p['flags']} (write neutral, title-based copy)")
-            sig = signal_line(r.get("source_post", ""), group_of(p, gmap), signals)
+            sig = signal_line(r.get("source_post", ""), group_of(p, gmap), signals,
+                              tuple(str(b) for b in _banned))
             if sig:
                 out.append(sig)
             out.append("")
@@ -2104,6 +2144,10 @@ def cmd_profiles(args) -> int:
 # ================================================================== split + check messages
 
 PERSON_FILE = """\
+---
+product: {product}
+campaign: {campaign}
+---
 # {full_name} — {title} — {company}
 
 ## Context used
@@ -2126,6 +2170,97 @@ _Без note — отправляем запрос в друзья без соп
 
 **Char count:** {n2} / {c2}
 """
+
+
+# P4, «messages as slots» (Vadim 2026-12-17: test on Hlib's second list). With `messages: slots`
+# in the hypothesis frontmatter the writer fills six slots per person and this script assembles
+# the messages: greeting, the pack's boundary line, the US compliance line, the page and calendar
+# links and the signature come from code, so they can't drift, and each slot is gated on its own.
+SLOTS = {1: ("opener", "product", "question"), 2: ("value", "link", "ask")}
+SLOT_KEYS = "|".join(SLOTS[1] + SLOTS[2])
+
+
+def slots_mode(fm: dict) -> bool:
+    return str(fm.get("messages") or "").strip().lower() == "slots"
+
+
+def boundary_line(fm: dict) -> str:
+    for pk in rule_packs(fm):
+        m = re.search(r'Boundary line[^"\n]*verbatim:\*\*\s*"([^"]+)"', pk.read_text(encoding="utf-8"))
+        if m:
+            return m.group(1)
+    return ""
+
+
+def compliance_line(profile: str) -> str:
+    if REG.market_profile(profile) != "nick":          # US health only (rules/common.md)
+        return ""
+    f = ROOT / "brand-assets" / "product-info" / "compliance.md"
+    m = re.search(r'\*\*US / health:\*\*\s*"([^"]+)"', f.read_text(encoding="utf-8")) if f.exists() else None
+    return m.group(1) if m else ""
+
+
+def parse_slots(body: str) -> dict[str, str]:
+    return {k: " ".join(v.split()) for k, v in re.findall(
+        rf"(?ms)^({SLOT_KEYS})[ \t]*:[ \t]*(.+?)(?=^(?:{SLOT_KEYS})[ \t]*:|\Z)", body)}
+
+
+def assemble_slots(pid: str, p: dict, m: dict, fm: dict, profile: str) -> tuple[str, str, list[str]]:
+    errs: list[str] = []
+    s = {1: parse_slots(m["m1"]), 2: parse_slots(m["m2"])}
+    for n, keys in SLOTS.items():
+        errs += [f"{pid}: M{n} slot `{k}` missing" for k in keys if not s[n].get(k)]
+    if errs:
+        return m["m1"], m["m2"], errs
+    q = s[1]["question"]
+    if q.count("?") != 1 or not q.endswith("?"):
+        errs.append(f"{pid}: `question` is one question ending in «?»")
+    errs += [f"{pid}: `{k}` has «?»: the only question is `question`" for k in ("opener", "product", "value", "link")
+             if "?" in s[1 if k in SLOTS[1] else 2][k]]
+    if s[2]["link"].count("{page}") != 1:
+        errs.append(f"{pid}: `link` carries {{page}} exactly once")
+    elif re.search(r"\{page\}[.,;:!]", s[2]["link"]):
+        errs.append(f"{pid}: `link`: no punctuation right after {{page}}")
+    cal = calendar_link(profile, fm)
+    if "{calendar}" in s[2]["ask"]:
+        errs.append(f"{pid}: `ask` has {{calendar}}: drop it, the script puts the booking link on its own line")
+    for n in (1, 2):
+        for k, v in s[n].items():
+            if re.search(r"https?://|\bwww\.", v):
+                errs.append(f"{pid}: `{k}` carries a URL: only {{page}} and {{calendar}}")
+            if re.match(r"[A-Z][^.:?!]{0,40}:\s", v):
+                errs.append(f"{pid}: `{k}` opens with a label")
+    sig = OWNER.get(profile, "")
+    fixed = " ".join(x for x in (boundary_line(fm), compliance_line(profile)) if x)
+    page = str(fm.get("angle_source") or "").strip()
+    hi = f"Hi {greet_name(p)},"
+    m1 = "\n\n".join([hi, s[1]["opener"], s[1]["product"], q, sig])
+    # QC 2026-12-17 (slots): the boundary line between value and link read as a disclaimer;
+    # it now follows the link, and the calendar sits alone on the last line (common.md).
+    ask = s[2]["ask"] + (f"\n{cal}" if cal else "")
+    m2 = "\n\n".join(x for x in [hi, s[2]["value"], s[2]["link"].replace("{page}", page), fixed,
+                                   ask, sig] if x)
+    return m1, m2, errs
+
+
+def slot_repeats(parsed: dict, by_id: dict, gmap: dict) -> list[str]:
+    """Same slot opening (first six words) for two people at one company: hard (QC 2026-12-17)."""
+    seen: dict[tuple, str] = {}
+    errs = []
+    for pid, m in parsed.items():
+        p = by_id.get(pid)
+        if not p or "slots" not in m:
+            continue
+        g = group_of(p, gmap)
+        for k, v in m["slots"].items():
+            if k == "link":
+                continue
+            key = (g, k, " ".join(re.findall(r"[a-z0-9']+", v.lower())[:6]))
+            if key in seen:
+                errs.append(f"{pid}: `{k}` opens like {seen[key]}'s at {g}: write it differently")
+            else:
+                seen[key] = pid
+    return errs
 
 
 def parse_batch(text: str) -> tuple[dict[str, dict], list[str]]:
@@ -2163,7 +2298,16 @@ def cmd_split_messages(args) -> int:
         close = difflib.get_close_matches(u, list(by_id), n=1, cutoff=0.8)
         errs.append(f"{u}: not on the send list" + (f" (did you mean {close[0]}?)" if close else ""))
     gmap = group_map(cdir)
-    caps = caps_of(hypothesis_of(cdir)[1])
+    fm = hypothesis_of(cdir)[1]
+    caps = caps_of(fm)
+    if slots_mode(fm):
+        profile = profile_of(cdir, fm)
+        for pid, m in parsed.items():
+            if pid in by_id:
+                m["slots"] = {**parse_slots(m["m1"]), **parse_slots(m["m2"])}
+                m["m1"], m["m2"], e = assemble_slots(pid, by_id[pid], m, fm, profile)
+                errs += e
+        errs += slot_repeats(parsed, by_id, gmap)
     mdir = cdir / "messages"
     mdir.mkdir(exist_ok=True)
     written = 0
@@ -2172,6 +2316,7 @@ def cmd_split_messages(args) -> int:
         if not p:
             continue
         (mdir / f"{pid}.md").write_text(PERSON_FILE.format(
+            product=fm.get("product", "fitxpress"), campaign=cdir.name,
             full_name=p.get("full_name", ""), title=p.get("title", ""),
             company=p.get("company_name", ""),
             angle=p.get("recommended_message_angle", ""), wave=wave_of(p),

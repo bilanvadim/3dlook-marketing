@@ -1389,7 +1389,7 @@ grep_check "signal: profile card carries the post hook" "liked Pat Author's post
 grep_check "signal: own-company likers get no post hook" "from their own company" \
   cat $CAMP/$G/messages/_profiles-*.md
 
-echo "== message phrase gates (2026-12-17) =="
+echo "== message phrase gates and P4 slots (2026-12-17) =="
 GATES_PY=$(mktemp -t outbound-gates-test.XXXXXX.py)
 cat > "$GATES_PY" <<'PYG'
 import importlib.util, sys
@@ -1412,9 +1412,41 @@ bad = [c for c in cases if hit(c[0], c[1]) != c[2]]
 names = [({"first_name": "Dr. Darren"}, "Darren"), ({"first_name": "Sean K"}, "Sean"),
          ({"first_name": "Jennifer M."}, "Jennifer"), ({"first_name": "Hazel"}, "Hazel")]
 bad += [n for n in names if op.greet_name(n[0]) != n[1]]
+# P4 slots (2026-12-17)
+fm = {"rules": "[common, glp1-programs]", "angle_source": "https://3dlook.ai/fitxpress/for-glp-1-programs/"}
+good = {"m1": "opener: Slim Clinic sees weight only between visits.\nproduct: FitXpress adds a two-photo scan with 80+ body measurements.\nquestion: How do patients see body change today?",
+        "m2": "value: Each scan is one timestamped record.\nlink: The program page is {page} for the team.\nask: Open to a short call?"}
+m1, m2, e = op.assemble_slots("ann", {"first_name": "Dr. Ann"}, dict(good), fm, "hlib")
+if e or not m1.startswith("Hi Ann,") or not m2.rstrip().endswith("Hlib") \
+        or op.boundary_line(fm) not in m2 or "HIPAA-governed" not in m2 or "for-glp-1-programs/ for" not in m2:
+    bad.append(("slots: hlib assembly", e, m1, m2))
+_, m2k, e = op.assemble_slots("ann", {"first_name": "Ann"}, dict(good), fm, "katerina")
+cal = op.calendar_link("katerina", fm)
+if e or "HIPAA" in m2k or f"Open to a short call?\n{cal}\n\nKaterina" not in m2k \
+        or m2k.index("for-glp-1-programs/") > m2k.index(op.boundary_line(fm)):
+    bad.append(("slots: calendar alone after the ask, boundary after the link, no US line outside the US", e, m2k))
+_, _, e = op.assemble_slots("ann", {"first_name": "Ann"}, {"m1": good["m1"], "m2": good["m2"].replace("Open to a short call?", "Book: {calendar}")}, fm, "katerina")
+if not any("drop it" in x for x in e):
+    bad.append(("slots: {calendar} in ask is refused", e))
+broken = {"m1": "opener: Is this a gap?\nproduct: On scale: 112,100 scans.\nquestion: Why? How?",
+          "m2": "value: See https://x.example now.\nlink: The page.\nask: Call?"}
+_, _, e = op.assemble_slots("bob", {"first_name": "Bob"}, broken, fm, "hlib")
+want = ["`question` is one question", "`opener` has «?»", "{page} exactly once", "carries a URL", "opens with a label"]
+bad += [("slots: missing error", w, e) for w in want if not any(w in x for x in e)]
+_, _, e = op.assemble_slots("cy", {"first_name": "Cy"}, {"m1": "opener: x", "m2": "value: y"}, fm, "hlib")
+if not any("slot `question` missing" in x for x in e):
+    bad.append(("slots: missing slot", e))
+rep = op.slot_repeats({"a": {"slots": {"opener": "Between visits a scale shows weight only here"}},
+                       "b": {"slots": {"opener": "Between visits a scale shows weight only, there"}}},
+                      {"a": {"group": "Acme"}, "b": {"group": "Acme"}}, {})
+if len(rep) != 1:
+    bad.append(("slots: same-company repeat", rep))
+sl = op.signal_line("https://lnkd.in/p/x", "Epoch", {"https://lnkd.in/p/x": {"author": "Swiss Re", "company": "Swiss Re", "topic": "GLP-1"}}, ("Swiss Re",))
+if "Swiss Re" in sl or "Hook = the topic;" not in sl:
+    bad.append(("signal: banned author named", sl))
 print("bad:", bad); sys.exit(1 if bad else 0)
 PYG
-check "phrase gates and greet_name behave" 0 python3 "$GATES_PY" $S/outbound_pack.py
+check "phrase gates, greet_name and P4 slots behave" 0 python3 "$GATES_PY" $S/outbound_pack.py
 rm -f "$GATES_PY"
 
 echo "== existing tooling still green =="

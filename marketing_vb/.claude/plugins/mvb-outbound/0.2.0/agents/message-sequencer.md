@@ -131,7 +131,10 @@ whoever runs X»). Без питча. Кампании, созданные до 
 7. **Compliance-строка** обязательна, если ICP — insurance, healthcare, clinical или
    online pharmacy: ровно одна, в одном из двух сообщений, дословно из секции
    «Compliance lines» карточки. Для остальных ICP — только там, где она отвечает на
-   вопрос, который этот человек точно задаст.
+   вопрос, который этот человек точно задаст. **Кампания с `rules:` пакетами: решает пакет
+   `common`** (US health — одна строка «US / health»; другие рынки — ни одной), секция «Compliance
+   lines» даёт только формулировку. В режиме `messages: slots` строку ставит скрипт, не ты
+   (2026-12-17).
 8. **Судейские запреты**, которые детектор не ловит: corrective negation («X, not Y»),
    corrective «rather than», presumed reaction, тройные перечисления, «your organization»
    (получатель известен: пиши название компании или «your team»), `customer` про компанию,
@@ -152,11 +155,12 @@ whoever runs X»). Без питча. Кампании, созданные до 
    из карточки ушёл примерно в 30 писем, правило про 3D-модель — в 24. Дословно в письмо
    идут только compliance-строки и формулировки чисел из «Facts you may cite».
 12. **Две формулировки, которые ломались три раунда подряд (2026-10-07):**
-   - скорость — фраза `under 45 seconds from the photos to structured results` целиком, в
-     предложении, где больше нет «result(s)» и «output», а подлежащее — скан или его
-     результат: «It returns 80+ body measurements, under 45 seconds from the photos to
-     structured results.» Никогда «a client is done in under 45 seconds», «the capture
-     takes…», «processed in…»;
+   - скорость — фраза `under 45 seconds from the photos to structured results` целиком,
+     **отдельным предложением и только там, где скорость — суть** (пакет `common`), подлежащее —
+     скан или его результат; форма, не текст для копирования: «Each scan takes under 45 seconds
+     from the photos to structured results.» Никогда не склеивай её с 80+ или с другим фактом
+     (QC 2026-12-17 нашёл старый пример дословно в 8 письмах), никогда «a client is done in under
+     45 seconds», «the capture takes…», «processed in…»;
    - 100+ — это все клиенты 3DLOOK за всё время, по обоим продуктам: только «3DLOOK has
      worked with 100+ clients». Никогда «100+ clients use FitXpress (today)».
 

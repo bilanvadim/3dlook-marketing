@@ -5036,6 +5036,54 @@
       "product": "fitxpress",
       "date": "2026-12-17",
       "status": "active"
+    },
+    "epoch-metabolic": {
+      "display_name": "Epoch Metabolic",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-17-uk-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "blue-longevity-clinic": {
+      "display_name": "Blue Longevity Clinic",
+      "covered_by_profile": "olena",
+      "campaign_id": "2026-12-17-eu-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "clear-bio": {
+      "display_name": "Clear.bio",
+      "covered_by_profile": "olena",
+      "campaign_id": "2026-12-17-eu-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "clinic-collab": {
+      "display_name": "Clinic Collab",
+      "covered_by_profile": "olena",
+      "campaign_id": "2026-12-17-eu-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "onvy-healthtech": {
+      "display_name": "ONVY HealthTech",
+      "covered_by_profile": "olena",
+      "campaign_id": "2026-12-17-eu-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "clivi": {
+      "display_name": "Clivi",
+      "covered_by_profile": "katya",
+      "campaign_id": "2026-12-17-latam-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
     }
   }
 }

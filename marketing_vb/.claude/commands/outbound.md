@@ -142,6 +142,8 @@ workspace/outbound/campaigns/{slug}/messages/_profiles-{batch}.md. Nothing else.
 Write messages/_batch-{batch}.md, run split-messages until exit 0, then stop.
 ```
 
+**P4, тексты слотами (тест, Вадим 2026-12-17: «тест на 2-му списку»).** `messages: slots` во frontmatter гипотезы: sequencer пишет шесть слотов на человека (M1 `opener` / `product` / `question`, M2 `value` / `link` с `{page}` / `ask` с `{calendar}`, если у профиля есть календарь), а `split-messages` сам собирает сообщения: приветствие по «greet as», boundary line пакета, US compliance line, ссылки и подпись. Слот проверяется отдельно (один «?» только в `question`, без URL и ярлыков, первые шесть слов слота не повторяются внутри компании). Формат печатает карточка (`## Output format`). Пока только на тестовой кампании; итог сравнить с 2026-12-17-us-glp1-post-likers (QC 9 → 11/20, ~935K токенов на QC и тексты).
+
 Правила кампании в промпт не переписывай: они в карточке (пакеты `rules:` + дельта гипотезы). Когда
 все пачки вернулись, сам прогони `check-messages` по всей кампании и верь ему, а не
 отчётам агентов: 2026-09-28 пачка Welltech отчиталась о 34 людях из 35.
