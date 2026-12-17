@@ -54,7 +54,7 @@ python3 /home/vadim_prod/3dlook-marketing/marketing_vb/scripts/outbound_pack.py 
 | Stage | Скрипты ДО агента | Агент | Скрипты ПОСЛЕ |
 |---|---|---|---|
 | `hypothesis` | — | `hypothesis-generator` (opus) | — |
-| `research` | `hypothesis-gate --stamp`, `search-health.py` | `company-researcher` | `web-verify.py`, `validate-companies`, затем люди: `outbound_pack.py sales-nav-query` (Sales Navigator) **или** `apollo-pull.py search` → `enrich` (Apollo) |
+| `research` | `hypothesis-gate --stamp`, `search-health.py` | `company-researcher` | `web-verify.py`, `validate-companies`, затем люди: `outbound_pack.py sales-nav-query` (Sales Navigator) **или** `apollo-pull.py search` → `enrich` (Apollo). **`flow: signal`** (список лайкнувших пост): ни `company-researcher`, ни Sales Nav, ни Apollo; только `outbound_pack.py companies-from-list` |
 | `extract` | `extract-people --dry-run`, прочитай unmatched, потом без `--dry-run` | **нет** | — |
 | `validate` | `outbound-registry.py check`, `outbound_pack.py compact`, `outbound_pack.py prefilter`, `outbound_pack.py card --for validate` | `icp-validator` | (агент сам: `apply-decisions`, `skipped`) |
 | `facts` (перед `messages`) | `outbound_pack.py facts --campaign <slug>` | один `company-researcher` (sonnet), **facts mode**, только если `facts-todo.md` не пуст | — |
@@ -241,8 +241,9 @@ mode пишет кэш-файлы (датированный факт с URL, `Us
 | `hypothesis` | — (апрув Вадима) |
 | `research` | `outbound-pipeline.py hypothesis-gate --campaign X --stamp` (в начале), затем `search-health.py`, `web-verify.py verify`, `outbound-pipeline.py validate-companies --campaign X --write-routed` |
 | `extract` | `outbound-pipeline.py extract-people --campaign X --dry-run`, потом без `--dry-run` |
-| `validate` | `outbound-registry.py check` до агента; `outbound_pack.py apply-decisions` после (каждому человеку ровно одно решение) |
-| `messages` | `outbound_pack.py check-messages --campaign X` (полнота, лимиты, подпись, запреты, детектор, повторы) |
+| `validate` | `outbound-registry.py check`, `outbound_pack.py prefilter` (детерминированные FAIL до агента) до агента; `outbound_pack.py apply-decisions` после (каждому человеку ровно одно решение, prefilter FAIL подмешиваются) |
+| `facts` | `outbound_pack.py facts --campaign X` пуст (нет компаний к исследованию); `--with-review` на чекпоинте валидации, когда WEAK держится на «программа не видна» |
+| `messages` | `outbound_pack.py check-messages --campaign X` (полнота, лимиты, подпись, запреты, детектор, повторы; с кампаний от 2026-12-17 hard: имя в приветствии без титула и инициала, один «?» в M1, `PHRASE_GATES`: авторство страницы от первого лица, «data stays with…», presumed knowledge, ярлык в начале абзаца) |
 | `import` | `outbound_pack.py build-import --campaign X` (внутри: `check-messages`, `check-import` по каждому файлу, `cap_per_group`) |
 | `responses` | `closely-pull.py pull --campaign X` (**пропусти, если `responses-raw.csv` моложе 24 ч**: его тянет ночной cron, а каждый pull выбивает Вадима из app.closelyhq.com), затем `outbound-pipeline.py check-responses --campaign X` |
 | `analyze` | — (нужны `responses-classified.csv` + `metrics-final.json`) |
