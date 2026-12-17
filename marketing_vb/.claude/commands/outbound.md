@@ -46,16 +46,20 @@ python3 /home/vadim_prod/3dlook-marketing/marketing_vb/scripts/outbound_pack.py 
 ## Stages — кто что делает
 
 Ты координатор: ставишь стадию, гонишь скрипты, запускаешь агента там, где нужно
-суждение. Текстов не пишешь и людей не оцениваешь.
+суждение. Текстов не пишешь и людей не оцениваешь. **Файлы сообщений, `_batch-*.md`,
+`_profiles-*.md`, people-CSV и дампы не читаешь и scratch-скрипты сканирования не пишешь** (с
+2026-12-17): работаешь по выводу `check-messages` и `qc-prompt`. Нашёл повторяющийся паттерн,
+который гейт пропускает, предложи Вадиму новую проверку в гейте, а не сканируй руками.
 
 | Stage | Скрипты ДО агента | Агент | Скрипты ПОСЛЕ |
 |---|---|---|---|
 | `hypothesis` | — | `hypothesis-generator` (opus) | — |
 | `research` | `hypothesis-gate --stamp`, `search-health.py` | `company-researcher` | `web-verify.py`, `validate-companies`, затем люди: `outbound_pack.py sales-nav-query` (Sales Navigator) **или** `apollo-pull.py search` → `enrich` (Apollo) |
 | `extract` | `extract-people --dry-run`, прочитай unmatched, потом без `--dry-run` | **нет** | — |
-| `validate` | `outbound-registry.py check`, `outbound_pack.py compact`, `outbound_pack.py card --for validate` | `icp-validator` | (агент сам: `apply-decisions`, `skipped`) |
+| `validate` | `outbound-registry.py check`, `outbound_pack.py compact`, `outbound_pack.py prefilter`, `outbound_pack.py card --for validate` | `icp-validator` | (агент сам: `apply-decisions`, `skipped`) |
+| `facts` (перед `messages`) | `outbound_pack.py facts --campaign <slug>` | один `company-researcher` (sonnet), **facts mode**, только если `facts-todo.md` не пуст | — |
 | расширение списка | — | **нет** | `outbound_pack.py promote --names "…"` |
-| `messages` | `outbound_pack.py card --for messages`, `outbound_pack.py profiles` | `message-sequencer`, **по одному на пачку, параллельно** | `outbound_pack.py check-messages` по всей кампании |
+| `messages` | `outbound_pack.py card --for messages`, `outbound_pack.py profiles` | `message-sequencer`, **по одному на пачку, параллельно** | `outbound_pack.py check-messages` по всей кампании, один opus QC |
 | `import` | — | **нет** | `outbound_pack.py build-import`, `outbound-registry.py record` |
 | `responses` | `closely-pull.py pull` (если файл старше 24 ч), `check-responses` | `response-classifier` | `check-classified` |
 | `analyze` | — | `campaign-analyzer` (opus) | — |
@@ -88,6 +92,15 @@ Skills), дубль по LinkedIn URL отбрасывается.
   фильтр по должностям (как выгрузка по компании) — только по просьбе Вадима: выгрузка по
   компании стоила двух кампаний (см. hypothesis-generator).
 
+**Список-сигнал (`flow: signal` во frontmatter гипотезы, с 2026-12-17):** люди, уже проявившие
+интерес (лайкнули популярные LinkedIn-посты по теме; выгрузка closely с колонкой `source_post`). Шаги
+`research`, web-verify, `validate-companies`, Sales Navigator и Apollo пропускаются:
+`outbound_pack.py companies-from-list --campaign <slug>` строит `companies.csv` из сырой выгрузки
+(люди с рынка профиля), дальше `extract-people` → реестр → `compact` → `prefilter` → один проход
+валидатора → `facts` (только компании с ≥3 людьми к отправке) → `messages` → гейт → один QC →
+`build-import`. Гипотеза ≤10 КБ с таблицей `## Signal posts`; в карточке у человека строка `signal:`.
+Хук: тема и автор поста, никогда «you liked»; сотрудник компании автора поста без хука на пост.
+
 **Ловушка Apollo:** фильтр по домену ловит и бывших сотрудников. Скрипт отсекает их дважды
 (по названию текущей компании до обогащения и по домену после), отсеянные — в
 `apollo-log.md`. Ключ — `APOLLO_API_KEY` в `~/.hermes/.env`, scoped (поиск + bulk_match),
@@ -105,7 +118,12 @@ python3 /home/vadim_prod/3dlook-marketing/marketing_vb/scripts/outbound_pack.py 
 
 Команда печатает промпт для `quality-controller`: что оценивать и что агенту было дано
 (карточка и compact-список, а не гипотеза и сырой экспорт). Передай его дословно. Для
-`messages` — один QC на кампанию, после `check-messages` по всем пачкам.
+`messages` — **один opus QC на кампанию**, после `check-messages` по всем пачкам. Фикс-раунд идёт
+только в те пачки, чьи файлы назвали гейт или QC, и только с их находками; потом снова гейт.
+Второй QC — только если первый поставил ниже 12. Повторы темы и формулировок внутри одной
+компании допустимы (Вадим 2026-11-20); важны только одинаковые Message 2 у разных компаний.
+Правка гипотезы по QC — **новый** `hypothesis-generator` с файлом QC и списком правок, не
+SendMessage прежнему.
 
 После QC допиши в отчёт `coordinator_review` (`agreement` + `top_issue`, CLAUDE.md §14), а
 в пинг Вадиму — одну строку: `QC: 17/20 ✅ good. Top: …`. **QC ниже 12 → дальше не идёшь**,
@@ -124,21 +142,30 @@ workspace/outbound/campaigns/{slug}/messages/_profiles-{batch}.md. Nothing else.
 Write messages/_batch-{batch}.md, run split-messages until exit 0, then stop.
 ```
 
-Правила кампании в промпт не переписывай: они в карточке, дословно из гипотезы. Когда
+Правила кампании в промпт не переписывай: они в карточке (пакеты `rules:` + дельта гипотезы). Когда
 все пачки вернулись, сам прогони `check-messages` по всей кампании и верь ему, а не
 отчётам агентов: 2026-09-28 пачка Welltech отчиталась о 34 людях из 35.
 
-**С 2026-11-05 (us-insurance-underwriting, Вадим «роби все»).** `card --for messages` не
-собирается, пока `### Account facts` в гипотезе остаётся заглушкой: сначала свежий раунд
-`hypothesis-generator` пишет по bullet на группу (для 30+ компаний — параллельно по срезам,
-bullets в scratch, координатор сливает). У гипотез с `created` от 2026-11-05 гейт строже, и
-мягкие заметки, которые писатели оставляли, стали провалами: M1 без названия компании (короткое
-имя вроде «Guardian» засчитывается), одно слово-хук шаблона дважды в одной компании, одно и то же
-предложение у двух людей компании (кроме обязательных фраз, которые гипотеза цитирует, и
-формулировок продукта и обработки данных, которые могут совпадать частично), строка звонка не
-последняя или без предложения звонка рядом с ссылкой. `plus` как связка — провал везде.
-`apply-decisions` больше не теряет людей, добавленных через `promote`, пока их решение в
-`decisions.md` не поменялось.
+**Факты по аккаунтам — исследованием, общий кэш (с 2026-12-17, Вадим «так, роби все»).** Перед
+step 5: `outbound_pack.py facts --campaign <slug>` пишет `facts-todo.md` (компании с людьми к
+отправке без свежего файла в `workspace/outbound/account-facts/<company_slug>.md`, свежесть 90
+дней, плюс люди для проверки роли). Список не пуст → **один** `company-researcher` (sonnet) в facts
+mode пишет кэш-файлы (датированный факт с URL, `Use:` и `Never:` в каждом bullet, проверка роли
+людей: ушёл → `still there: no`). Затем `card --for messages` берёт bullets из кэша; `hypothesis-generator`
+`### Account facts` больше не пишет (легаси-кампании с секцией сохраняют её). Гейт для гипотез с
+`created` от 2026-11-05 строгий: M1 без названия компании (короткое имя вроде «Guardian»
+засчитывается), одно слово-хук шаблона дважды в одной компании, одно и то же предложение у двух
+людей компании (кроме обязательных фраз и формулировок продукта и обработки данных), строка
+звонка не последняя или без предложения звонка рядом со ссылкой. `plus` как связка — провал везде.
+
+### `validate`: prefilter и догоняющий раунд (с 2026-12-17)
+
+После `compact`: `outbound_pack.py prefilter --campaign <slug>` пишет ясные FAIL в
+`decisions-prefilter.md`, полный список — `people-compact-all.csv`, в `people-compact.csv` остаются
+люди для суждения валидатора; `apply-decisions` сливает оба файла (строка валидатора побеждает),
+`skipped` показывает и префильтрованных. Новые люди после Apollo или расширения:
+`compact --only-undecided`, **свежий** валидатор читает `## Rulings` из `decisions.md` и ДОПИСЫВАЕТ
+решения только для них. Полного перепрогона нет.
 
 ### Компания уже отработана, а Вадим снял запрет
 
@@ -177,8 +204,10 @@ bullets в scratch, координатор сливает). У гипотез с
 Контекст сессии его не несёт и не должен.
 
 - **Headless** (`mvb-run.py outbound`): одна job — одна стадия, до чекпоинта Вадима.
-- **Интерактивно**: после чекпоинта предложи Вадиму `/clear` и продолжай с
-  `outbound_pack.py next`.
+- **Интерактивно** (с 2026-12-17): одна стадия = одна свежая сессия: `/clear`, затем
+  `/outbound <stage> <slug>`. Команда идёт на sonnet (`model: sonnet`), а свободный текст в
+  сессии — на её дорогой модели, поэтому стадии всегда входят через команду.
+- Сводки для чекпоинтов Вадима собирай из файлов (`next`, summary валидатора), не пересчитывай.
 
 Замер 2026-09-28: координатор одной длинной сессии на самой большой модели — 18M токенов
 и 57% счёта за кампанию. Он 105 раз перечитал контекст с медианой 171K, потому что в нём
@@ -189,7 +218,7 @@ bullets в scratch, координатор сливает). У гипотез с
 - Скрипты `outbound_pack.py` печатают до ~2 КБ и пишут полный отчёт в файл. Читай
   файл, только если строки в выводе не хватило.
 - Не `cat` и не `Read` целиком: `hypothesis.md`, `people-*.csv`, сырой экспорт,
-  `messages/*.md`. Нужна цифра → её считает скрипт.
+  `messages/*.md`, `_batch-*.md`, `_profiles-*.md`. Нужна цифра → её считает скрипт.
 - Отчёт агента — это его слова. Проверяемое проверяй командой.
 
 ## Алгоритм

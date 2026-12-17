@@ -71,6 +71,33 @@ tools: Read, Write, WebSearch, WebFetch, Grep, Bash
 company_name,website,linkedin_url,hq_country,hq_city,employees,revenue_estimate,fit_score_1_to_5,fit_reason,source_url,notes
 ```
 
+## Facts mode: факты по аккаунтам для сообщений (с 2026-12-17)
+
+Второй режим: перед step 5 `outbound_pack.py facts --campaign {campaign}` пишет `facts-todo.md`
+(компании с людьми к отправке без свежего файла в кэше + люди, чью должность надо проверить).
+Если список не пуст, **один** `company-researcher` в facts mode пишет или обновляет файлы
+`workspace/outbound/account-facts/<company_slug>.md` (общий кэш на все кампании, свежесть 90
+дней). Только по `facts-todo.md`, ни гипотезу, ни список компаний не трогай. Формат:
+
+```
+---
+company: Virta Health
+slug: virta-health
+checked: 2026-12-17
+---
+- **Virta Health:** <датированный факт> (<source URL>, <YYYY-MM>). Use: <как письмо может это использовать>. Never: <что в письме писать нельзя>.
+- **Virta Health:** <второй факт, та же форма>
+
+## People checked
+- <person_id> | <title> | still there: yes / no / unknown | <source URL> | <YYYY-MM-DD>
+```
+
+Каждый факт датирован и с URL, у каждого bullet есть `Use:` и `Never:`. WebSearch по каждой
+компании (сделки, слияния, запуски, смена руководства); факт без источника не пиши. Роль каждого
+человека из списка проверь отдельно: ушёл из компании → `still there: no`. `card --for messages`
+берёт bullets из кэша для каждой группы с людьми к отправке. В обычном режиме (step 2) файл кэша
+можно записать для компании из списка, если факты уже в руках; отдельных поисков ради этого не делай.
+
 ## Гейты этого шага — в этом порядке
 
 Все обязательны. Шаг 2 не закончен, пока `validate-companies` не вернул exit 0 и не
@@ -124,7 +151,7 @@ which hypothesis this list serves», но уже ПОСЛЕ работы. Гей
 
 ### Гео — фильтр, а не примечание
 
-Профиль кампании владеет своим рынком (CLAUDE.md секция 5: `katerina` UK, `nick` USA,
+Профиль кампании владеет своим рынком (CLAUDE.md секция 5: `katerina` UK, `nick` USA (с 2026-12-17 Ник на паузе, рынок и реестр людей ведёт `hlib`),
 `olena` Europe, `katya` South America + Mexico (Israel until 2026-10), `vadim` Australia). Компания не своего рынка — **не
 строка со флажком**, а строка для другого профиля: `validate-companies --write-routed`
 выносит их в `companies-routed-out.csv` с адресатом. Каждой нужна своя кампания у своего

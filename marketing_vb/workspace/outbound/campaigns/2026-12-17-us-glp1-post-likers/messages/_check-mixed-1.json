@@ -1,0 +1,185 @@
+{
+ "campaign": "2026-12-17-us-glp1-post-likers",
+ "checked": 35,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "mixed-1",
+ "generated": "2026-12-17T10:26:16",
+ "hard": [],
+ "soft": [
+  [
+   "M2 opener repeated",
+   "campaign ×4",
+   "«there were 112,100 scans in 2025 across all 3dloo…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Virta Health: kimberly-lozowski-85925866 / jennifer-roney-mhed",
+   "«the care team reviews 80+ body measurements along…»"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: kimberly-lozowski-85925866 / chelseagerman",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: kimberly-lozowski-85925866 / cynthia-brock-8571b96",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: kimberly-lozowski-85925866 / shaminie-athinarayanan-phd-4391468",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: kimberly-lozowski-85925866 / marklindroth",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: kimberly-lozowski-85925866 / brendanoconnor2",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: kimberly-lozowski-85925866 / hazel-levine",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: chelseagerman / cynthia-brock-8571b96",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: chelseagerman / shaminie-athinarayanan-phd-4391468",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: chelseagerman / marklindroth",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: chelseagerman / brendanoconnor2",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: chelseagerman / hazel-levine",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: chelseagerman / jennifer-roney-mhed",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: cynthia-brock-8571b96 / shaminie-athinarayanan-phd-4391468",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: cynthia-brock-8571b96 / marklindroth",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: cynthia-brock-8571b96 / brendanoconnor2",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: cynthia-brock-8571b96 / hazel-levine",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: cynthia-brock-8571b96 / jennifer-roney-mhed",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: shaminie-athinarayanan-phd-4391468 / marklindroth",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: shaminie-athinarayanan-phd-4391468 / brendanoconnor2",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: shaminie-athinarayanan-phd-4391468 / hazel-levine",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: shaminie-athinarayanan-phd-4391468 / jennifer-roney-mhed",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: marklindroth / brendanoconnor2",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: marklindroth / hazel-levine",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: marklindroth / jennifer-roney-mhed",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: brendanoconnor2 / hazel-levine",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: brendanoconnor2 / jennifer-roney-mhed",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Virta Health: hazel-levine / jennifer-roney-mhed",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "Salvo Health: jeffglueck / abbey-stalder-msn-rn-430697102",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OpenLoop: matthewleespaulding / lakshmiramamurthy",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OpenLoop: matthewleespaulding / baileyhawn",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "same sentence at one company",
+   "OpenLoop: lakshmiramamurthy / baileyhawn",
+   "«FitXpress supports remote progress tracking and clinician r…»: allowed when it fits both (Vadim 2026-11-20)"
+  ],
+  [
+   "sentence opening repeated",
+   "Virta Health ×8",
+   "«fitxpress supports remote progress tracking…»: brendanoconnor2, chelseagerman, cynthia-brock-8571b96, hazel-levine"
+  ],
+  [
+   "sentence opening repeated",
+   "OpenLoop ×3",
+   "«fitxpress supports remote progress tracking…»: baileyhawn, lakshmiramamurthy, matthewleespaulding"
+  ]
+ ]
+}

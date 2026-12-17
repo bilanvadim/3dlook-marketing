@@ -49,6 +49,7 @@ The follow-up after silence. **Lead with the value we can bring to them and thei
 | olena | https://meetings.hubspot.com/olena-kudriavtseva |
 | katya | https://meetings.hubspot.com/kateryna-boichuk |
 | vadim | **none — no calendar account. Use a soft ask instead of the CTA (see below).** |
+| hlib | **none — Vadim 2026-12-17: no calendar link in Hlib's messages. Use the soft ask, as for vadim.** |
 
 **`vadim` has no calendar: write his Message 2 WITHOUT the demo-call offer and WITHOUT a calendar link. Instead close with a short soft conversational ask in Message 1 style ("Might be worth a quick chat?"), then the first-name signature (structure step 3).** For every other profile, insert its own link as plain text (no markdown, no shortener); never reuse another person's link, never invent one. If a listed link is ever blank/missing → STOP and ask Vadim.
 

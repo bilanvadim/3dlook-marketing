@@ -17,13 +17,13 @@ tools: Read, Write, Edit, Bash
 | Файл | Что в нём |
 |---|---|
 | `{campaign}/card-validate.md` | персона, anti-cases и все решения Вадима — дословно из гипотезы; плюс сегмент из `icp-detail.md`, на который гипотеза ссылается; плюс `## People` из `workspace/outbound/learnings.md` — кто в прошлых кампаниях отвечал |
-| `{campaign}/people-compact.csv` | по строке на человека: `person_id`, имя, title, группа, локация, headline (если он говорит больше, чем title), прошлые роли, `flags` |
+| `{campaign}/people-compact.csv` | **только люди, которых надо судить** (с 2026-12-17 `prefilter` уже убрал ясные FAIL). По строке на человека: `person_id`, имя, title, группа, локация, headline (если он говорит больше, чем title), прошлые роли, `flags` |
 
 **Не читай** `hypothesis.md`, `CLAUDE.md`, `icp-detail.md`, `STATUS.md`, `people-raw.csv` и
 сырой экспорт Sales Navigator (749 КБ, из них 37% — описание компании, повторённое в
 каждой строке).
 
-Если файлов нет → подготовь их сам, тремя командами, и только потом читай:
+Если файлов нет → подготовь их сам, четырьмя командами, и только потом читай:
 
 ```bash
 P=scripts
@@ -31,6 +31,7 @@ python3 $P/outbound-registry.py check --profile {profile} \
     --input  workspace/outbound/campaigns/{campaign}/people-raw.csv \
     --output workspace/outbound/campaigns/{campaign}/people-checked.csv
 python3 $P/outbound_pack.py compact --campaign {campaign}
+python3 $P/outbound_pack.py prefilter --campaign {campaign}
 python3 $P/outbound_pack.py card    --campaign {campaign} --for validate
 ```
 
@@ -38,6 +39,15 @@ python3 $P/outbound_pack.py card    --campaign {campaign} --for validate
 людям, которым уже писали с этого профиля. `compact` переносит её результат во `flags`
 (`registry:…`), а `apply-decisions` сам ставит таким людям FAIL с причиной из реестра.
 Если `check` сообщает `N rows carry no person LinkedIn URL` → СТОП, скажи Вадиму.
+
+### Prefilter (с 2026-12-17)
+
+`prefilter` пишет ясные FAIL (реестр, чужое гео, инвесторы/VC, студенты, пенсионеры, академики
+без роли в программе, соло-консультанты и коучи, люди из anti-case компаний) в
+`decisions-prefilter.md` в том же формате, полный список оставляет в `people-compact-all.csv`, а
+в `people-compact.csv` только остальных. **Судишь только строки `people-compact.csv`; префильтрованных
+не пересуживай.** `apply-decisions` сам сливает `decisions.md` с `decisions-prefilter.md` (твоя строка
+побеждает). В summary назови, сколько человек отсёк prefilter; `skipped` их показывает.
 
 ### `flags` — механические пометки, не приговор
 
@@ -54,7 +64,10 @@ python3 $P/outbound_pack.py card    --campaign {campaign} --for validate
 ## Цикл — 6-8 вызовов инструментов
 
 1. `Read` карточки, `Read` compact-списка.
-2. `Write` **одного** файла `{campaign}/decisions.md`, по строке на каждого человека:
+2. `Write` **одного** файла `{campaign}/decisions.md`. Начни его блоком `## Rulings` (одна строка на
+   пограничное решение, которое определяет судьбу нескольких людей, например «partnerships director
+   at a pharma → WEAK referral»): по нему догоняющий раунд применит те же решения. Дальше по строке на
+   каждого человека:
 
    ```
    person_id | decision | priority | angle | wave | reason
@@ -101,6 +114,13 @@ python3 $P/outbound_pack.py card    --campaign {campaign} --for validate
   `reason`. Главное из них: P1 за один только title не ставится (C-level ответили на 5/344
   инвайтов против 37/1064 ниже), и у каждой IN-компании есть хотя бы один человек ниже C-level,
   если он есть в выгрузке.
+
+## Догоняющий раунд (top-up)
+
+Новые люди после Apollo или расширения: `outbound_pack.py compact --only-undecided` оставляет только
+людей без решения. Это **новый** агент: читает карточку, `## Rulings` из `decisions.md` и
+compact, **ДОПИСЫВАЕТ** решения только для этих id (прежние строки не трогай), затем
+`apply-decisions`. Полный перепрогон не делается.
 
 ## Первый отчёт показывает, кого оставили за бортом
 

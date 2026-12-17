@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-17",
   "companies": {
     "safariland": {
       "covered_by_profile": null,
@@ -1109,7 +1109,10 @@
       "campaign_id": "2026-09-29-us-obesity-medicine",
       "product": "fitxpress",
       "date": "2026-09-29",
-      "status": "active"
+      "status": "active",
+      "also_covered_by": [
+        "hlib"
+      ]
     },
     "form-health-personalized-medical-weight-loss": {
       "display_name": "Form Health │ Personalized Medical Weight Loss",
@@ -1213,7 +1216,10 @@
       "campaign_id": "2026-10-02-us-virta-health",
       "product": "fitxpress",
       "date": "2026-10-02",
-      "status": "active"
+      "status": "active",
+      "also_covered_by": [
+        "hlib"
+      ]
     },
     "28-by-sam-wood": {
       "display_name": "28 by Sam Wood",
@@ -2337,7 +2343,10 @@
       "campaign_id": "2026-10-16-us-employer-obesity-care",
       "product": "fitxpress",
       "date": "2026-10-16",
-      "status": "active"
+      "status": "active",
+      "also_covered_by": [
+        "hlib"
+      ]
     },
     "goodpath": {
       "display_name": "Goodpath",
@@ -4778,6 +4787,254 @@
       "campaign_id": "2026-12-07-uk-ces-2027-invite-mt",
       "product": "mobile_tailor",
       "date": "2026-12-07",
+      "status": "active"
+    },
+    "aduro": {
+      "display_name": "ADURO, Inc",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "agerite-pharmacy-wellness-center": {
+      "display_name": "AGErite Pharmacy & Wellness Center",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "allia-health": {
+      "display_name": "Allia Health Group",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "beewell-functional-wellness-and-longevity": {
+      "display_name": "BeeWell Functional Wellness and Longevity",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "biomarker-health": {
+      "display_name": "Biomarker Health",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "blue-shield-of-california": {
+      "display_name": "Blue Shield of California",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "brilliant-care": {
+      "display_name": "Brilliant Care",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "cmb-health": {
+      "display_name": "CMB Health, Inc.",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "crowdcure": {
+      "display_name": "Crowdcure",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "ginger-lily-medspa": {
+      "display_name": "Ginger Lily Medspa",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "healthtap": {
+      "display_name": "HealthTap",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "held": {
+      "display_name": "HELD Inc.",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "human-powered-health": {
+      "display_name": "Human Powered Health",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "ideal-protein": {
+      "display_name": "Ideal Protein",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "inclusive-health": {
+      "display_name": "Inclusive Health",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "korb-health": {
+      "display_name": "KORB Health Group",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "lifeforce": {
+      "display_name": "Lifeforce",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "live-forever-health": {
+      "display_name": "Live Forever Health LLC",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "longevitix": {
+      "display_name": "Longevitix",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "miri-ai": {
+      "display_name": "Miri AI",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "molina-healthcare": {
+      "display_name": "Molina Healthcare",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "mynetdiary": {
+      "display_name": "MyNetDiary Inc.",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "openloop": {
+      "display_name": "OpenLoop",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "pinnacle-gi-partners": {
+      "display_name": "Pinnacle GI Partners",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "salvo-health": {
+      "display_name": "Salvo Health",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "silhouette-health-and-wellness": {
+      "display_name": "Silhouette Health and Wellness",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "steelman-medical": {
+      "display_name": "Steelman Medical Group",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "stickyhealth": {
+      "display_name": "StickyHealth",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "vikingman": {
+      "display_name": "VikingMan",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "vitalcore-health": {
+      "display_name": "VitalCore Health",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
+      "status": "active"
+    },
+    "wrapped-health": {
+      "display_name": "Wrapped Health",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-17-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-17",
       "status": "active"
     }
   }

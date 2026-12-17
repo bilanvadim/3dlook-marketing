@@ -91,7 +91,7 @@ pick = REG.pick
 rel = PIPE.rel
 
 OWNER = {"katerina": "Katerina", "nick": "Nick", "olena": "Olena",
-         "katya": "Kateryna", "vadim": "Vadim"}
+         "katya": "Kateryna", "vadim": "Vadim", "hlib": "Hlib"}
 CAPS = {1: 600, 2: 550}
 
 
@@ -112,6 +112,7 @@ PROFILE_ALIASES = {
     "katya": ("katya", "катя", "кати", "kateryna"),
     "nick": ("nick", "нік", "ник", "ніка", "ника"),
     "vadim": ("vadim", "вадим", "вадима"),
+    "hlib": ("hlib", "гліб", "гліба", "глеб", "глеба", "gleb"),
 }
 
 _TRANSLIT = str.maketrans({
@@ -492,17 +493,21 @@ def resolve_campaign(find: str) -> list[str]:
 
 NEXT_STEPS = {
     0: ["/outbound hypothesis"],
-    1: ["Vadim approves the hypothesis (status: approved)", "/outbound research {slug}"],
+    1: ["Vadim approves the hypothesis (status: approved)", "/outbound research {slug}",
+        "signal list (flow: signal): scripts/outbound_pack.py companies-from-list --campaign {slug}"],
     2: ["scripts/outbound_pack.py sales-nav-query --campaign {slug}",
         "VADIM: run that filter in Sales Navigator, export into sales-nav-raw/",
         "or Apollo: scripts/apollo-pull.py search --campaign {slug}   (free, prints credits)",
         "     then: scripts/apollo-pull.py enrich --campaign {slug} --max-credits N"],
     3: ["scripts/outbound-pipeline.py extract-people --campaign {slug} --dry-run   (then without)",
+        "scripts/outbound-registry.py check --profile {profile} --input <campaign>/people-raw.csv --output <campaign>/people-checked.csv",
         "scripts/outbound_pack.py compact --campaign {slug}",
+        "scripts/outbound_pack.py prefilter --campaign {slug}",
         "scripts/outbound_pack.py card --campaign {slug} --for validate",
         "/outbound validate {slug}"],
     4: ["CHECKPOINT: Vadim approves the list (icp-validation-summary.md + skipped pools)",
         "scripts/outbound_pack.py promote --campaign {slug} --names \"...\"   (if he adds people)",
+        "scripts/outbound_pack.py facts --campaign {slug}   (then one company-researcher in facts mode if it lists any)",
         "scripts/outbound_pack.py card --campaign {slug} --for messages",
         "scripts/outbound_pack.py profiles --campaign {slug}",
         "/outbound messages {slug}"],
@@ -647,7 +652,7 @@ def cmd_sales_nav_query(args) -> int:
     rows = []
     for r in shortlist(cdir):
         owner = PIPE.geo_profile(pick(r, "hq_country", "country", "hq"))
-        if profile and owner and owner != profile and not PIPE.geo_waived(cdir):
+        if profile and owner and owner != REG.market_profile(profile) and not PIPE.geo_waived(cdir):
             continue
         f = PIPE.fit_of(r)
         if f and f not in PIPE.FIT_OK:
@@ -772,7 +777,7 @@ def person_flags(p: dict, raw: dict, profile: str, grp: str,
         if not raw.get("bio", "").strip() and not raw.get("skills", "").strip() and len(roles) <= 1:
             flags.append("empty-profile")
         owner = PIPE.geo_profile(raw.get("location", ""))
-        if profile and owner and owner != profile:
+        if profile and owner and owner != REG.market_profile(profile):
             flags.append(f"geo:{owner}")
     else:
         flags.append("not-in-raw-export")
@@ -854,6 +859,14 @@ def cmd_compact(args) -> int:
             "earlier_roles": clip(", ".join(exp[1:3]), 90),
             "flags": " ".join(flags),
         })
+    write_csv(cdir / "people-compact-all.csv", rows, COMPACT_COLS)
+    if getattr(args, "only_undecided", False):
+        # 2026-12-17 (P5): a top-up. Only people with no decision yet go to the validator,
+        # which appends theirs and keeps the `## Rulings` of the first round.
+        done = decided_ids(cdir)
+        before = len(rows)
+        rows = [r for r in rows if r["person_id"] not in done]
+        print(f"  --only-undecided: {before - len(rows)} already decided, {len(rows)} to judge")
     dst = cdir / "people-compact.csv"
     write_csv(dst, rows, COMPACT_COLS)
     size = dst.stat().st_size
@@ -953,6 +966,316 @@ def integration_time_rule(text: str) -> str | None:
     return "m1" if all(re.search(r"(?i)message 1|\bM1\b", h) for h in hits) else "ban"
 
 
+# ================================================================== shared rules + facts cache
+# 2026-12-17, Vadim «так, роби все» after the pipeline-cost study: hypothesis.md had grown to
+# 100-171 KB, its "Rules for steps 3-5" ~85% identical between campaigns on the same page, and
+# Account facts were written by the opus hypothesis-generator (18% of a campaign's tokens).
+# Now: shared rules packs + a per-company facts cache that research writes and every later
+# campaign reuses.
+RULES_DIR = ROOT / "workspace" / "outbound" / "rules"
+FACTS_DIR = ROOT / "workspace" / "outbound" / "account-facts"
+FACTS_FRESH_DAYS = 90
+PREFILTER_FILE = "decisions-prefilter.md"
+
+
+def rule_packs(fm: dict) -> list[Path]:
+    v = (fm or {}).get("rules") or []
+    if isinstance(v, str):
+        v = [x.strip() for x in v.strip("[]").split(",")]
+    return [RULES_DIR / f"{str(n).strip()}.md" for n in v if str(n).strip()]
+
+
+def pack_body(pk: Path, stage: str) -> str | None:
+    """A pack's text for one card. The validate card takes only its people/persona sections;
+    the messages card takes everything but those. None when the pack does not exist."""
+    if not pk.exists():
+        return None
+    body = re.sub(r"\A---\n.*?\n---\n", "", pk.read_text(encoding="utf-8"), flags=re.S)
+    secs = h2_sections(body)
+    if not secs:
+        return body.strip() if stage == "messages" else ""
+    people = [s for title, s in secs if re.search(r"validat|people|persona", title, re.I)]
+    rest = [s for title, s in secs if not re.search(r"validat|people|persona", title, re.I)]
+    return "\n".join(people if stage == "validate" else rest).strip()
+
+
+def packs_hash(fm: dict) -> str:
+    import hashlib
+    data = b"".join(p.read_bytes() for p in rule_packs(fm) if p.exists())
+    return hashlib.sha1(data).hexdigest()[:8] if data else ""
+
+
+def facts_file(group: str) -> Path:
+    return FACTS_DIR / f"{norm_company(group) or 'unknown'}.md"
+
+
+def facts_state(group: str) -> tuple[str, str]:
+    """('fresh'|'stale'|'missing', checked date) for one company's cache file."""
+    f = facts_file(group)
+    if not f.exists():
+        return "missing", ""
+    checked = frontmatter(f.read_text(encoding="utf-8")).get("checked", "")
+    try:
+        age = (dt.date.today() - dt.date.fromisoformat(checked)).days
+    except ValueError:
+        return "stale", checked
+    return ("fresh" if age <= FACTS_FRESH_DAYS else "stale"), checked
+
+
+def send_groups(cdir: Path, review: bool = False, except_angles: tuple[str, ...] = ()) -> dict[str, list[dict]]:
+    """group -> people to send; with review=True also the REVIEW (WEAK) people, so one research
+    round can settle «company fit unclear» before the checkpoint (2026-12-17)."""
+    people, _ = expected_people(cdir)
+    if review:
+        people = people + [r for r in validated_rows(cdir)
+                           if (r.get("send") or "").strip().upper() == "REVIEW"
+                           and (r.get("recommended_message_angle") or "").strip() not in except_angles]
+    gmap = group_map(cdir)
+    out: dict[str, list[dict]] = defaultdict(list)
+    for p in people:
+        out[group_of(p, gmap)].append(p)
+    return dict(out)
+
+
+def cached_facts(cdir: Path) -> tuple[dict[str, tuple[Path, str, str]], list[str]]:
+    """group -> (file, fact bullets, checked) for groups with people to send; and the groups
+    with no cache file at all."""
+    found, missing = {}, []
+    for grp in sorted(send_groups(cdir)):
+        f = facts_file(grp)
+        if not f.exists():
+            missing.append(grp)
+            continue
+        text = f.read_text(encoding="utf-8")
+        bullets = "\n".join(l for l in text.splitlines() if l.startswith("- **"))
+        if bullets:
+            found[grp] = (f, bullets, frontmatter(text).get("checked", ""))
+        else:
+            missing.append(grp)
+    return found, missing
+
+
+def decided_ids(cdir: Path) -> set[str]:
+    out: set[str] = set()
+    for n in ("decisions.md", "decisions.txt", "decisions.csv", PREFILTER_FILE):
+        f = cdir / n
+        if f.exists():
+            out |= {(r.get("person_id") or "").strip().lower() for r in read_decisions(f)}
+    return out - {""}
+
+
+FACTS_FORMAT = """\
+```
+---
+company: <company as the list names it>
+slug: <file name without .md>
+checked: <YYYY-MM-DD>
+---
+- **<Company>:** <one dated fact> (<source URL>, <YYYY-MM>). Use: <how a message may use it>. Never: <what copy must not say>.
+- **<Company>:** <another fact, same shape>
+
+## People checked
+- <person_id> | <title> | still there: yes / no / unknown | <source URL> | <YYYY-MM-DD>
+```"""
+
+
+def cmd_facts(args) -> int:
+    """Step 5 prerequisite: which companies with people to send need account facts researched,
+    and whose roles to check. Writes facts-todo.md for one company-researcher in facts mode."""
+    cdir = cdir_of(args.campaign)
+    groups = send_groups(cdir, args.with_review, tuple(a.strip() for a in (args.except_angle or "").split(",") if a.strip()))
+    if not groups:
+        print("✗ nobody to send yet: run apply-decisions first", file=sys.stderr)
+        return 2
+    _, fm = hypothesis_of(cdir)
+    floor = args.min if args.min is not None else (3 if fm.get("flow") == "signal" else 1)
+    rows = {r.get("company_name", ""): r for r in shortlist(cdir)}
+    todo, roles, fresh, small = [], [], 0, 0
+    for grp, ppl in sorted(groups.items(), key=lambda kv: (-len(kv[1]), kv[0])):
+        state, checked = facts_state(grp)
+        f = facts_file(grp)
+        if state == "fresh":
+            fresh += 1
+            seen = set(re.findall(r"(?m)^- ([^|\s]+) \|", f.read_text(encoding="utf-8")))
+            left = [p for p in ppl if p["person_id"] not in seen]
+            if left:
+                roles.append((grp, f, left))
+            continue
+        if len(ppl) < floor:
+            small += 1
+            continue
+        todo.append((grp, f, state, checked, ppl))
+    out = [f"# Account facts to research — {cdir.name} — {today()}", "",
+           "One company-researcher in facts mode. For each company below: 2-4 dated facts a "
+           "message can stand on (what the company runs, who it serves, a recent launch or "
+           "program), each with a source URL, a `Use:` and a `Never:`; then check every listed "
+           "person still holds the role (LinkedIn, company site, news). Write or refresh the "
+           "file named in the heading, in this format:", "", FACTS_FORMAT, ""]
+    if args.with_review:
+        out += ["**This round also settles company fit for people the validator left WEAK.** The "
+                "FIRST bullet of every file says whether the company runs, sells or builds a "
+                "weight-management, GLP-1, obesity or metabolic program today: `program: yes` / "
+                "`program: no` / `program: unclear`, with the source, e.g. `- **Acme:** program: yes, "
+                "a physician-led GLP-1 program (https://…, 2026-12). Use: … Never: …`.", ""]
+    for grp, f, state, checked, ppl in todo:
+        r = next((v for k, v in rows.items() if norm_company(PIPE.clean_company(k)) == norm_company(grp)), {})
+        site = pick(r, "website", "website_url", "domain")
+        out += [f"## {grp} → `{rel(f)}` ({state}{' since ' + checked if checked else ''})",
+                f"- website: {site or '?'} · people to send: {len(ppl)}"]
+        out += [f"- role check: {p['person_id']} | {clip(p.get('title', ''), 80)} | "
+                f"{pick(p, 'person_linkedin_url', 'linkedin_url')}" for p in ppl]
+        out.append("")
+    if roles:
+        out += ["## Role check only (facts are fresh; add these people under `## People checked`)", ""]
+        for grp, f, ppl in roles:
+            out += [f"- {grp} → `{rel(f)}`: " + "; ".join(
+                f"{p['person_id']} ({clip(p.get('title', ''), 50)})" for p in ppl)]
+        out.append("")
+    dst = cdir / "facts-todo.md"
+    dst.write_text("\n".join(out), encoding="utf-8")
+    print(f"✓ {rel(dst)}: {len(todo)} compan(ies) to research, {len(roles)} with fresh facts "
+          f"and role checks only, {fresh} fresh in cache, {small} below the {floor}-person floor")
+    if not todo and not roles:
+        print("  nothing to research: `card --for messages` can run")
+    return 0
+
+
+# Deterministic validator prefilter (P5). Only cuts nobody would argue with; everyone else
+# goes to the validator. Industry and staff come from the raw export (closely columns).
+PRE_INVESTOR_IND = re.compile(r"venture capital|private equity|investment (management|banking)", re.I)
+PRE_INVESTOR_TITLE = re.compile(r"\b(investor|venture partner|angel|investment banking)\b", re.I)
+PRE_STUDENT = re.compile(r"\b(student|intern|internship|trainee|ph\.?d\.? candidate)\b", re.I)
+PRE_RETIRED = re.compile(r"\bretired\b", re.I)
+PRE_ACADEMIC_TITLE = re.compile(r"\b(professor|lecturer|postdoc|research (assistant|associate|fellow))\b", re.I)
+# Industries with no FitXpress buyer, as LinkedIn names them. Health, insurance, software and
+# consulting stay with the validator: fit there depends on the company. Not "Government
+# Administration": eMed (a GLP-1 telehealth program) is filed there on LinkedIn.
+PRE_OFF_INDUSTRY = re.compile(r"defense and space|motor vehicle|civil engineering|wireless services|"
+                              r"banking|financial services|personal care product|real estate|"
+                              r"oil and gas|construction|legal services|"
+                              r"international affairs", re.I)
+PRE_SOLO_TITLE = re.compile(r"\b(consultant|advisor|adviser|coach|writer|mentor|freelance|expert in)\b", re.I)
+
+
+def prefilter_rule(c: dict, r: dict) -> str:
+    flags = c.get("flags", "")
+    title = f"{c.get('title', '')} {c.get('headline', '')}"
+    ind = r.get("industry", "")
+    try:
+        staff = int(re.sub(r"\D", "", r.get("company staff_in_li", "") or "") or -1)
+    except ValueError:
+        staff = -1
+    if "registry:" in flags:
+        return "registry exclusion"
+    m = re.search(r"\bgeo:(\S+)", flags)
+    if m:
+        return f"another market ({m.group(1)})"
+    if PRE_RETIRED.search(title):
+        return "retired"
+    if PRE_STUDENT.search(c.get("title", "")):
+        return "student or intern"
+    if PRE_INVESTOR_IND.search(ind) or PRE_INVESTOR_TITLE.search(c.get("title", "")):
+        return "investor"
+    if PRE_ACADEMIC_TITLE.search(c.get("title", "")) and re.search(r"higher education|research", ind, re.I):
+        return "academic"
+    if PRE_OFF_INDUSTRY.search(ind):
+        return f"industry outside FitXpress ICP ({clip(ind, 40)})"
+    if PRE_SOLO_TITLE.search(c.get("title", "")) and 0 <= staff <= 1:
+        return "solo consultant, coach or writer"
+    return ""
+
+
+def cmd_prefilter(args) -> int:
+    cdir = cdir_of(args.campaign)
+    src = cdir / "people-compact.csv"
+    if not src.exists():
+        print("✗ no people-compact.csv: run compact first", file=sys.stderr)
+        return 2
+    rows = read_csv(src)
+    raw = raw_index(cdir)
+    fails, keep, why = [], [], Counter()
+    for c in rows:
+        rule = prefilter_rule(c, raw.get(c["person_id"], {}))
+        if rule:
+            fails.append(f"{c['person_id']} | FAIL | - | - | | prefilter: {rule} "
+                         f"({clip(c.get('title', ''), 60)}, {c.get('group', '')})")
+            why[rule] += 1
+        else:
+            keep.append(c)
+    pre = cdir / PREFILTER_FILE
+    old = {(r.get("person_id") or "").lower() for r in read_decisions(pre)} if pre.exists() else set()
+    new = [l for l in fails if l.split(" | ", 1)[0].lower() not in old]
+    head = ([] if pre.exists() else
+            ["# Prefilter FAILs (outbound_pack.py prefilter; apply-decisions merges them, a "
+             "validator row wins)", ""])
+    if not args.dry_run:
+        with pre.open("a", encoding="utf-8") as fh:
+            fh.write("\n".join(head + new) + ("\n" if new or head else ""))
+        write_csv(src, keep, COMPACT_COLS)
+    print(f"{'(dry run) ' if args.dry_run else '✓ '}prefilter: {len(rows)} people → "
+          f"{len(fails)} FAIL ({len(new)} new in {PREFILTER_FILE}), {len(keep)} left for the validator"
+          + ("" if args.dry_run else f" in {rel(src)}"))
+    for k, n in why.most_common():
+        print(f"  {k:34} {n}")
+    return 0
+
+
+def cmd_companies_from_list(args) -> int:
+    """Signal flow (`flow: signal`): companies.csv straight from the raw export, one row per
+    company of the people located in the sending profile's market. No research round: the
+    list was built from a signal (people who liked posts on our topic), and the validator
+    judges company fit per person from the export's industry and description."""
+    cdir = cdir_of(args.campaign)
+    _, fm = hypothesis_of(cdir)
+    profile = profile_of(cdir, fm)
+    market = REG.market_profile(profile)
+    raw = raw_index(cdir)
+    if not raw:
+        print("✗ nothing in sales-nav-raw/", file=sys.stderr)
+        return 2
+    seen: dict[str, dict] = {}
+    out_market = blank = 0
+    for r in raw.values():
+        name = (r.get("company_name") or "").strip()
+        if not name:
+            blank += 1
+            continue
+        if not PIPE.geo_waived(cdir) and PIPE.geo_profile(r.get("location", "")) != market:
+            out_market += 1
+            continue
+        key = norm_company(PIPE.clean_company(name))
+        if key in seen:
+            seen[key]["people_on_list"] = str(int(seen[key]["people_on_list"]) + 1)
+            continue
+        seen[key] = {
+            "company_name": name,
+            "hq_country": r.get("company headquarter_country") or r.get("location", "").split(",")[-1].strip(),
+            "website": r.get("company website_url", ""),
+            "linkedin_url": r.get("company linkedin_url", ""),
+            "industry": r.get("industry", ""),
+            "staff_on_linkedin": r.get("company staff_in_li", ""),
+            "icp_fit": "medium",
+            "verdict": "signal-list",
+            "notes": clip(r.get("company description", ""), 200),
+            "people_on_list": "1",
+        }
+    cols = ["company_name", "hq_country", "website", "linkedin_url", "industry",
+            "staff_on_linkedin", "icp_fit", "verdict", "notes", "people_on_list"]
+    dst = cdir / "companies.csv"
+    if dst.exists() and not args.overwrite:
+        print(f"✗ {rel(dst)} exists: --overwrite to rebuild", file=sys.stderr)
+        return 1
+    # The HQ column decides geo in extract-people; the person was in the market, so a
+    # foreign HQ must not drop them (a US director at a Swiss company is still a US contact).
+    for v in seen.values():
+        v["hq_country"] = v["hq_country"] if PIPE.geo_profile(v["hq_country"]) == market else \
+            {"nick": "United States"}.get(market, v["hq_country"])
+    write_csv(dst, list(seen.values()), cols)
+    print(f"✓ {rel(dst)}: {len(seen)} companies from {len(raw)} people "
+          f"({out_market} outside the {profile} market, {blank} with no company)")
+    return 0
+
+
 def build_card(cdir: Path, stage: str) -> str:
     text, fm = hypothesis_of(cdir)
     profile = profile_of(cdir, fm)
@@ -964,8 +1287,10 @@ def build_card(cdir: Path, stage: str) -> str:
     if isinstance(banned, str):
         banned = [banned]
 
+    rh = packs_hash(fm)
     out = [f"# {stage.capitalize()} card — {cdir.name}", "",
-           f"<!-- generated by outbound_pack.py card; hypothesis {h}; {today()} -->", "",
+           f"<!-- generated by outbound_pack.py card; hypothesis {h}; "
+           + (f"rules {rh}; " if rh else "") + f"{today()} -->", "",
            "This card replaces reading `hypothesis.md`, `STATUS.md`, `CLAUDE.md` and the",
            "product files. Everything below is cut verbatim from its source. If something you",
            "need is not here, say so in your report; do not go and read the sources.", "",
@@ -995,14 +1320,33 @@ def build_card(cdir: Path, stage: str) -> str:
             out += ["## Never name (this campaign)", "",
                     ", ".join(f"`{b}`" for b in banned), ""]
 
-    out += ["## Campaign rules (hypothesis.md, verbatim)", ""]
     if stage == "messages":
         # 2026-10-07: a sample easy out from these rules went into ~30 messages and a
         # display rule ("The 3D model is a view the club chooses to show") into 24.
         out += ["> Sample sentences, lane notes and rule sentences below are instructions to you,"
                 " never copy: write your own wording. Only the compliance lines and the wording"
                 " of the facts under «Facts you may cite» go into a message verbatim.", ""]
+    # 2026-12-17 (P3): shared rules packs, picked by `rules: [common, glp1-programs]`. The
+    # hypothesis carries only this campaign's deltas, and they win.
+    packs = rule_packs(fm)
+    for pk in packs:
+        body = pack_body(pk, stage)
+        if body is None:
+            out += [f"_(rules pack `{pk.name}` named in the hypothesis does not exist)_", ""]
+        elif body:
+            out += [f"## Shared rules: {pk.stem} (workspace/outbound/rules/{pk.name}, verbatim)", "",
+                    demote(body), ""]
+    out += ["## Campaign rules (hypothesis.md, verbatim" +
+            ("; they override the shared rules above)" if packs else ")"), ""]
     out += [demote(s) for s in secs] or ["_(the hypothesis has none of the expected sections)_\n"]
+    if stage == "messages":
+        facts, _missing = cached_facts(cdir)
+        if facts:
+            out += ["## Account facts (workspace/outbound/account-facts, verbatim)", "",
+                    "One block per company with people to send. `Use:` and `Never:` are "
+                    "instructions to you, not copy.", ""]
+            for grp, (path, bullets, checked) in facts.items():
+                out += [f"### {grp} (checked {checked or '?'})", "", bullets, ""]
     if stage == "messages":
         # The hypothesis keeps its message gate inside "Validation criteria", between the
         # company schema and the reply targets. The first new-flow batch went out without
@@ -1122,6 +1466,9 @@ def card_is_fresh(cdir: Path, stage: str) -> tuple[bool, str]:
         return False, "hypothesis.md is newer than the card"
     if LEARNINGS.exists() and p.stat().st_mtime < LEARNINGS.stat().st_mtime:
         return False, "learnings.md is newer than the card"
+    for pk in rule_packs(hypothesis_of(cdir)[1]):
+        if pk.exists() and p.stat().st_mtime < pk.stat().st_mtime:
+            return False, f"rules/{pk.name} is newer than the card"
     return True, "fresh"
 
 
@@ -1135,13 +1482,20 @@ def cmd_card(args) -> int:
     if stage == "messages":
         state, n = account_facts_state((cdir / "hypothesis.md").read_text(encoding="utf-8")
                                        if (cdir / "hypothesis.md").exists() else "")
+        facts, missing = cached_facts(cdir)
+        if state in ("placeholder", "missing") and facts:
+            state = "cache"
+            if missing:
+                print(f"  ⚠ account-facts cache misses {len(missing)} compan(ies) with people to "
+                      f"send: {', '.join(missing[:6])}{' …' if len(missing) > 6 else ''}. "
+                      f"`outbound_pack.py facts --campaign {cdir.name}` lists them.")
         if state == "placeholder":
             print("✗ hypothesis.md: `### Account facts` has no company bullets yet (the template's "
                   "placeholder). Before step 5 a fresh hypothesis-generator round writes one bullet "
                   "per group with SEND people: dated facts with URLs, then Use: and Never:.",
                   file=sys.stderr)
             return 1
-        if state == "missing":
+        if state == "missing" and not facts:
             print("  ⚠ hypothesis.md has no `### Account facts`: writers will get no company facts "
                   "beyond the job title (2026-10-21 lesson). Add it before step 5 unless this "
                   "campaign is a re-run.")
@@ -1175,8 +1529,11 @@ def read_decisions(path: Path) -> list[dict]:
     """
     text = path.read_text(encoding="utf-8-sig")
     lines = [l for l in text.splitlines() if l.strip() and not l.lstrip().startswith("#")]
-    if not lines or "|" not in lines[0]:
+    if not lines or not any("|" in l for l in lines):
         return read_csv(path)
+    # 2026-12-17: decisions.md opens with a `## Rulings` block (bullets, no pipes) that a
+    # top-up round re-reads; only pipe lines are decisions.
+    lines = [l for l in lines if "|" in l and not l.lstrip().startswith(("- ", "* "))]
     out = []
     for l in lines:
         cells = [c.strip() for c in l.strip().strip("|").split("|", 5)]
@@ -1200,8 +1557,9 @@ def cmd_apply_decisions(args) -> int:
         print(f"✗ no decisions file ({rel(src)})", file=sys.stderr)
         return 2
     people = read_csv(cdir / "people-raw.csv")
-    compact = {r["person_id"]: r for r in read_csv(cdir / "people-compact.csv")} \
-        if (cdir / "people-compact.csv").exists() else {}
+    cfile = next((cdir / n for n in ("people-compact-all.csv", "people-compact.csv")
+                  if (cdir / n).exists()), None)
+    compact = {r["person_id"]: r for r in read_csv(cfile)} if cfile else {}
     checked = {r.get("person_id"): r for r in read_csv(cdir / "people-checked.csv")} \
         if (cdir / "people-checked.csv").exists() else {}
     dec = {}
@@ -1215,6 +1573,18 @@ def cmd_apply_decisions(args) -> int:
         if d != "FAIL" and not (r.get("reason") or "").strip():
             bad.append(f"line {i}: {pid} is {d} with no reason")
         dec[pid] = r | {"decision": d}
+    # 2026-12-17 (P5): the deterministic prefilter's FAILs; a validator row for the same
+    # person wins.
+    pre = cdir / PREFILTER_FILE
+    n_pre = 0
+    if pre.exists():
+        for r in read_decisions(pre):
+            pid = (r.get("person_id") or "").strip().lower()
+            if pid and pid not in dec:
+                dec[pid] = r | {"decision": "FAIL"}
+                n_pre += 1
+        if n_pre:
+            print(f"  + {n_pre} prefilter FAIL(s) from {PREFILTER_FILE}")
 
     ids = [p.get("person_id") for p in people]
     missing = [i for i in ids if i not in dec]
@@ -1598,6 +1968,35 @@ def batch_plan(people: list[dict], gmap: dict[str, str], max_size: int) -> dict[
     return plan
 
 
+def signal_posts(hyp_text: str) -> dict[str, dict]:
+    """`## Signal posts` table of a signal-flow hypothesis: post URL -> author, company, topic."""
+    m = re.search(r"(?ms)^## Signal posts[^\n]*\n(.*?)(?=^## |\Z)", hyp_text or "")
+    out: dict[str, dict] = {}
+    for line in (m.group(1) if m else "").splitlines():
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) >= 4 and cells[0].startswith("http"):
+            out[cells[0].rstrip("/")] = {"author": cells[1], "company": cells[2], "topic": cells[3]}
+    return out
+
+
+def signal_line(url: str, group: str, signals: dict[str, dict]) -> str:
+    """The profile card's `signal:` line (2026-12-17, Vadim: hook = topic and author)."""
+    url = (url or "").strip().rstrip("/")
+    if not url:
+        return ""
+    s = signals.get(url)
+    if not s:
+        return f"signal: liked a post on our topic ({url}); no topic in `## Signal posts`, so no post hook"
+    by = f"{s['author']}'s post" if s["author"] not in ("", "-") else "a post"
+    own = s["company"] and norm_company(s["company"]) and (
+        norm_company(s["company"]) in norm_company(group) or norm_company(group) in norm_company(s["company"]))
+    if own:
+        return (f"signal: liked a post from their own company ({s['topic']}); "
+                "no post hook, write as an ordinary cold message")
+    return (f"signal: liked {by} on {s['topic']}. Hook = the topic"
+            + (" and the author" if by != "a post" else "") + "; never say they liked it")
+
+
 def cmd_profiles(args) -> int:
     cdir = cdir_of(args.campaign)
     people, src = expected_people(cdir)
@@ -1636,6 +2035,8 @@ def cmd_profiles(args) -> int:
             named[name] = v
         plan = named
 
+    signals = signal_posts(hypothesis_of(cdir)[0])
+
     def hook_of(pid: str) -> str:
         m = re.search(r"^- Hook: (.+)$", (mdir / f"{pid}.md").read_text(encoding="utf-8"), re.M)
         return clip(m.group(1), 160) if m else "?"
@@ -1665,7 +2066,7 @@ def cmd_profiles(args) -> int:
             exp = split_roles(r.get("experience", ""))
             head = clip(r.get("headline", ""), 140)
             out += [f"### {pid}",
-                    f"{p.get('full_name','')} · first name: {p.get('first_name','')} · "
+                    f"{p.get('full_name','')} · greet as: {greet_name(p)} · "
                     f"{clip(p.get('title',''), 90)} · {p.get('company_name','')}"
                     f" ({group_of(p, gmap)}) · {clip(r.get('location') or p.get('person_location',''), 30)}",
                     f"angle: **{p.get('recommended_message_angle','?')}**"
@@ -1679,6 +2080,9 @@ def cmd_profiles(args) -> int:
                 out.append(f"earlier: {clip(', '.join(exp[1:4]), 200)}")
             if p.get("flags"):
                 out.append(f"flags: {p['flags']} (write neutral, title-based copy)")
+            sig = signal_line(r.get("source_post", ""), group_of(p, gmap), signals)
+            if sig:
+                out.append(sig)
             out.append("")
         f = mdir / f"_profiles-{name}.md"
         f.write_text("\n".join(out), encoding="utf-8")
@@ -1912,6 +2316,37 @@ LABEL_OK = re.compile(r"(?i)calendar|book|slot|schedule|talk|call|chat|\btime\b"
 US_SPELLING_FROM = "2026-11-30"
 
 
+GREETING_STRICT_FROM = "2026-12-17"
+
+
+PHRASE_GATES = [
+    ("sender claims authorship", re.compile(
+        r"(?i)\bI(?:'ve| have)? (?:wrote|written|built|created|drafted|described|outlined|summed up|laid out|set out|pulled together)\b"
+        r"|\bI(?:'ve| have)? put\b[^.?!]{0,60}(?:page|https?://|www\.|\bat\b)"
+        r"|\bmy (?:own )?(?:page|write-?up|description|overview|summary|notes?|guide)\b"),
+     "the page is 3DLOOK's: no first-person authorship"),
+    ("data claim off the approved forms", re.compile(
+        r"(?i)\b(?:data|record|records|results|scans?)\b[^.?!]{0,40}\bstays? (?:with|inside|in)\b"),
+     "delete it or use the pack's data-handling wording"),
+    ("label before a fact", re.compile(
+        r"(?m)^(?:On (?:the )?[a-z][a-z -]{1,20}|The [a-z]+ side of [^:\n]{1,40}|A number for scale|Quick context(?: on [a-z]+)?|One more number[^:\n]{0,30}|Short note[^:\n]{0,30}|Worth knowing[^:\n]{0,30}):\s"),
+     "no label opening a paragraph: say it in a sentence"),
+    ("presumed knowledge", re.compile(
+        r"(?i)(?<!do )(?<!did )\byou(?:'ve| have| will| would| probably| likely| already)* (?:know|seen|heard|noticed)\b"
+        r"|\bas you know\b|\byou probably (?:care|want|need)\b"
+        r"|(?m:^|[.!?]\s+)for an? (?:ceo|founder|co-founder|cpo|cmo|coo|president|clinician|product lead)\b"),
+     "state the point; never tell the reader what they know or have seen"),
+]
+
+
+def greet_name(p: dict) -> str:
+    """The name for «Hi X,»: first token of first_name, no title, no initial (QC 2026-12-17:
+    «Hi Sean K,», «Hi Dr. Darren,», «Hi Jennifer M.,» came straight from the export)."""
+    first = re.sub(r"^(dr|prof|mr|mrs|ms)\.?\s+", "", (p.get("first_name") or "").strip(), flags=re.I)
+    toks = [x for x in first.split() if not re.fullmatch(r"[A-Za-z]\.?", x)]
+    return toks[0].strip(",.") if toks else first
+
+
 def us_spelling_binds(campaign: str) -> bool:
     """True when British spelling fails this campaign, False when it is only a note."""
     return campaign[:10] >= US_SPELLING_FROM
@@ -2004,6 +2439,12 @@ def card_rule_grams(text: str) -> set[str]:
     """Five-word runs of the rule text the messages card carries, minus quoted sentences
     (verbatim copy is licensed there) and minus the fact files' own wording."""
     rules = [b for t, b in h2_sections(text) if "rules for steps" in t.lower()]
+    # 2026-12-17: the shared packs are card rule text too, except the sections whose
+    # content the writer is meant to use (the idea, the pain topics, what the scan is).
+    for pk in rule_packs(frontmatter(text)):
+        if pk.exists():
+            rules += [b for t, b in h2_sections(pk.read_text(encoding="utf-8"))
+                      if not re.search(r"idea|pain|what the scan is", t, re.I)]
     lanes = [m.group(0) for t, b in h2_sections(text) if "message angle" in t.lower()
              for m in LANE_NOTE.finditer(b)]
     grams = {g for g in five_grams(CARD_QUOTED.sub(" ", "\n".join(rules + lanes)))
@@ -2121,10 +2562,13 @@ def run_check(cdir: Path, batch: str | None = None, quiet_ok: bool = False) -> i
             lines = [x.strip() for x in b.splitlines() if x.strip()]
             if owner and lines[-1] != owner:
                 hard.append(("signature", tag, f"last line is «{clip(lines[-1], 40)}», not «{owner}»"))
-            first = re.sub(r"^(dr|prof|mr|mrs|ms)\.?\s+", "",
-                           (p.get("first_name") or "").strip(), flags=re.I)
-            if first and first.split()[0].lower() not in lines[0].lower():
+            first = greet_name(p)
+            if first and first.lower() not in lines[0].lower():
                 soft.append(("greeting", tag, f"«{clip(lines[0], 40)}» has no «{first}»"))
+            elif first and cdir.name[:10] >= GREETING_STRICT_FROM and re.search(
+                    rf"(?i)\b(?:dr|prof)\.?\s+{re.escape(first)}|\b{re.escape(first)}\s+[A-Z]\.?(?=[\s,!])",
+                    lines[0]):
+                hard.append(("greeting", tag, f"«{clip(lines[0], 40)}»: first name only, «Hi {first},»"))
             if not det and re.search(r"[—–]", b):          # the detector reports it itself
                 hard.append(("dash", tag, "em or en dash"))
             for name in clients:
@@ -2204,10 +2648,21 @@ def run_check(cdir: Path, batch: str | None = None, quiet_ok: bool = False) -> i
                              "neither message cites a number from the card's facts"))
         m2 = msgs.get(2, "")
         m1 = msgs.get(1, "")
+        if cdir.name[:10] >= GREETING_STRICT_FROM:
+            # QC 2026-12-17 round 2 (hlib): three phrase classes the writer kept producing.
+            for n_, body_ in ((1, m1), (2, m2)):
+                for label_, rx_, fix_ in PHRASE_GATES:
+                    hit_ = rx_.search(body_ or "")
+                    if hit_:
+                        hard.append((label_, f"{pid} M{n_}", f"«{clip(hit_.group(0), 50)}»: {fix_}"))
         if ref_call and m1:
             # «в первом сообщении вопрос а во втором звонок» (Vadim, 2026-10-07)
             if "?" not in m1:
                 hard.append(("no question in Message 1", f"{pid} M1", "referral_call: M1 asks"))
+            elif m1.count("?") > 1 and cdir.name[:10] >= GREETING_STRICT_FROM:
+                # QC 2026-12-17: a rhetorical «…: what do visits see?» before the real question.
+                hard.append(("two questions in Message 1", f"{pid} M1",
+                             f"{m1.count('?')} question marks: one question, the rest as statements"))
             # Any link, not only the calendar: 2026-10-07 a privacy-FAQ link sat in a
             # Message 1 and passed, because only the calendar URL was looked for.
             url = re.search(r"https?://\S+|\bwww\.\S+", m1)
@@ -2853,8 +3308,25 @@ def main(argv=None) -> int:
     camp(sub.add_parser("sales-nav-query",
                         help="the title filter for Sales Navigator")).set_defaults(
         func=cmd_sales_nav_query)
-    camp(sub.add_parser("compact", help="step 4 input: one short row per person")).set_defaults(
-        func=cmd_compact)
+    cp = camp(sub.add_parser("compact", help="step 4 input: one short row per person"))
+    cp.add_argument("--only-undecided", action="store_true",
+                    help="top-up: only people without a decision yet")
+    cp.set_defaults(func=cmd_compact)
+
+    pf = camp(sub.add_parser("prefilter", help="step 4: clear FAILs before the validator"))
+    pf.add_argument("--dry-run", action="store_true")
+    pf.set_defaults(func=cmd_prefilter)
+
+    fc = camp(sub.add_parser("facts", help="step 5 prerequisite: account facts to research"))
+    fc.add_argument("--min", type=int, help="people to send per company (default 1; 3 for flow: signal)")
+    fc.add_argument("--with-review", action="store_true", help="also WEAK (REVIEW) people: settle company fit before the checkpoint")
+    fc.add_argument("--except-angle", help="skip REVIEW people on these angles, e.g. pharma-trials")
+    fc.set_defaults(func=cmd_facts)
+
+    cl = camp(sub.add_parser("companies-from-list",
+                             help="signal flow: companies.csv from the raw export"))
+    cl.add_argument("--overwrite", action="store_true")
+    cl.set_defaults(func=cmd_companies_from_list)
 
     c = camp(sub.add_parser("card", help="the campaign's rules for one stage"))
     c.add_argument("--for", dest="stage", choices=("validate", "messages"), required=True)

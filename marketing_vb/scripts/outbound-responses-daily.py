@@ -100,7 +100,7 @@ TG_LIMIT = 3800                                       # Telegram caps a message 
 
 PROFILE_NAMES = {"katerina": "Katerina Galich", "nick": "Nick Omelchak",
                  "olena": "Olena Kudryavtseva", "katya": "Kateryna Boichuk",
-                 "vadim": "Vadim Bilan"}
+                 "vadim": "Vadim Bilan", "hlib": "Hlib Hlazovyi"}
 CATEGORY_UA = {
     "interested": "🔥 зацікавлений", "maybe-later": "⏳ пізніше", "referral": "↪️ переадресував",
     "decline": "✖️ відмова", "negative": "⛔ негатив", "question": "❓ питання",
@@ -670,7 +670,7 @@ def chunk(blocks: list[str]) -> list[str]:
 STATS_DIR = Path(os.environ.get("OUTBOUND_STATS_DIR")
                  or os.path.expanduser("~/.hermes/outbound-stats"))
 POSITIVE = ("interested", "question", "referral")    # the morning report's "needs a reaction"
-PROFILE_ORDER = ("katerina", "nick", "olena", "katya", "vadim")
+PROFILE_ORDER = ("katerina", "nick", "olena", "katya", "vadim", "hlib")
 
 
 def _sum(rows: list[dict], part: str, key: str):

@@ -1305,6 +1305,118 @@ grep_check "registry: --waive-companies lifts another profile's coverage" "compa
   python3 $S/outbound-registry.py check --profile olena --waive-companies "Circle Health" \
   --input "$RC_OUT/ch.csv" --output $RC_OUT/h.csv
 
+# hlib shares nick's market (2026-12-17): nick's five Options people stay excluded for hlib,
+# while nick's company is history, not a burn (the never-recorded person is cleared).
+grep_check "registry: hlib excludes people nick messaged" "person_already_contacted +5" \
+  python3 $S/outbound-registry.py check --profile hlib --input "$RC_OUT/in.csv" --output $RC_OUT/i.csv
+grep_check "registry: nick's company is not a burn for hlib" "clear +1" \
+  python3 $S/outbound-registry.py check --profile hlib --input "$RC_OUT/in.csv" --output $RC_OUT/j.csv
+
+echo "== signal flow (companies-from-list, prefilter, packs, facts cache) =="
+G=_test-signal; TMP_CAMPAIGNS+=("$G"); mkdir -p "$CAMP/$G/sales-nav-raw"
+cat > "$CAMP/$G/hypothesis.md" <<'EOF'
+---
+product: fitxpress
+profile: hlib
+market: USA
+created: 2026-12-17
+status: approved
+flow: signal
+rules: [common, glp1-programs]
+learnings: 2026-10-30
+cap_per_group: 6
+---
+
+## Signal posts
+
+| post | author | author company | topic |
+|---|---|---|---|
+| https://lnkd.in/p/aaa | Pat Author | Acme Weight | GLP-1 check-ins |
+
+## Target buyer persona
+Program owners.
+
+## Learnings applied
+- PPL-3.
+
+## Rules for steps 3-5
+- Delta only.
+EOF
+cat > "$CAMP/$G/sales-nav-raw/hlib-test.csv" <<'EOF'
+Linkedin_url,First_name,Last_name,Job_title,Company_name,Location,Industry,Company staff_in_li,Company headquarter_country,Company website_url,source_post
+https://www.linkedin.com/in/ceo-clinic,Ann,Clinic,CEO,Slim Clinic,"Austin, Texas, United States",Hospitals and Health Care,40,United States,https://slim.example,https://lnkd.in/p/aaa
+https://www.linkedin.com/in/vc-person,Vic,Capital,Managing Partner,Big VC,"Boston, Massachusetts, United States",Venture Capital and Private Equity Principals,20,United States,,https://lnkd.in/p/aaa
+https://www.linkedin.com/in/bank-pm,Bea,Bank,Senior Product Manager,Big Bank,"New York, New York, United States",Financial Services,9000,United States,,https://lnkd.in/p/aaa
+https://www.linkedin.com/in/uk-person,Ula,King,Director,Slim Clinic,"London, England, United Kingdom",Hospitals and Health Care,40,United States,,https://lnkd.in/p/aaa
+https://www.linkedin.com/in/acme-own,Otto,Own,VP Programs,Acme Weight,"Denver, Colorado, United States",Wellness and Fitness Services,80,United States,,https://lnkd.in/p/aaa
+https://www.linkedin.com/in/ch-only,Carl,Swiss,Director Partnerships,Helvetic Health,"Chicago, Illinois, United States",Hospitals and Health Care,300,Switzerland,,https://lnkd.in/p/aaa
+EOF
+grep_check "signal: hypothesis-gate accepts existing rules packs" "stamped" \
+  python3 $S/outbound-pipeline.py hypothesis-gate --campaign $G --stamp
+grep_check "signal: companies-from-list keeps market people, a foreign HQ included" "5 companies from 6 people \(1 outside" \
+  $OP companies-from-list --campaign $G
+grep_check "signal: extract-people joins the list" "people kept +6" \
+  python3 $S/outbound-pipeline.py extract-people --campaign $G --profile hlib
+python3 $S/outbound-registry.py check --profile hlib --input $CAMP/$G/people-raw.csv --output $CAMP/$G/people-checked.csv >/dev/null
+grep_check "signal: compact writes the full list too" "6 people" $OP compact --campaign $G
+grep_check "signal: prefilter cuts the investor and the bank" "6 people → 3 FAIL" \
+  $OP prefilter --campaign $G
+check "signal: compact-all keeps everyone" 0 test "$(tail -n +2 $CAMP/$G/people-compact-all.csv | wc -l)" = 6
+grep_check "signal: prefilter is idempotent" "0 new in" $OP prefilter --campaign $G
+cat > "$CAMP/$G/decisions.md" <<'EOF'
+## Rulings
+- program owners at clinics → PASS program
+ceo-clinic | PASS | 1 | program | 1 | CEO of a weight clinic
+acme-own | PASS | 2 | program | 1 | VP Programs at a weight program
+ch-only | WEAK | | partnership | | partnerships at a Swiss-HQ health company
+EOF
+grep_check "signal: apply-decisions merges prefilter FAILs and skips the Rulings block" "6 people · PASS 2 · WEAK 1 · FAIL 3" \
+  $OP apply-decisions --campaign $G
+grep_check "signal: compact --only-undecided leaves nobody" "0 to judge" $OP compact --campaign $G --only-undecided
+grep_check "signal: card pastes both packs" "Shared rules: common.*Shared rules: glp1-programs" \
+  $OP card --campaign $G --for messages
+grep_check "signal: facts lists companies without cache" "2 compan" $OP facts --campaign $G --min 1
+OLD_FACTS=workspace/outbound/account-facts/slim-clinic.md
+mkdir -p workspace/outbound/account-facts
+printf -- "---\ncompany: Slim Clinic\nslug: slim-clinic\nchecked: %s\n---\n- **Slim Clinic:** runs a test program (https://slim.example, 2026-12). Use: test. Never: test.\n\n## People checked\n- ceo-clinic | CEO | still there: yes | https://slim.example | %s\n" "$(date +%F)" "$(date +%F)" > $OLD_FACTS
+grep_check "signal: card pulls cached account facts" "Account facts \(workspace/outbound/account-facts" \
+  $OP card --campaign $G --for messages
+grep_check "signal: facts skips the fresh cache" "1 compan.ies. to research, 0 with fresh facts" $OP facts --campaign $G --min 1
+rm -f $OLD_FACTS
+$OP profiles --campaign $G >/dev/null
+grep_check "signal: profile card carries the post hook" "liked Pat Author's post on GLP-1 check-ins" \
+  cat $CAMP/$G/messages/_profiles-*.md
+grep_check "signal: own-company likers get no post hook" "from their own company" \
+  cat $CAMP/$G/messages/_profiles-*.md
+
+echo "== message phrase gates (2026-12-17) =="
+GATES_PY=$(mktemp -t outbound-gates-test.XXXXXX.py)
+cat > "$GATES_PY" <<'PYG'
+import importlib.util, sys
+spec = importlib.util.spec_from_file_location("op", sys.argv[1]); op = importlib.util.module_from_spec(spec); spec.loader.exec_module(op)
+g = {lab: rx for lab, rx, _ in op.PHRASE_GATES}
+def hit(lab, s): return bool(g[lab].search(s))
+cases = [
+    ("sender claims authorship", "I wrote the page https://3dlook.ai/x/ for teams.", True),
+    ("sender claims authorship", "My write-up for programs sits at https://3dlook.ai/x/.", True),
+    ("sender claims authorship", "The page https://3dlook.ai/x/ shows the flow.", False),
+    ("data claim off the approved forms", "and the data stays with the program's care team.", True),
+    ("data claim off the approved forms", "Each scan returns a timestamped record through the API.", False),
+    ("presumed knowledge", "After years at Castlight, you know how offers land.", True),
+    ("presumed knowledge", "Hi Sean,\n\nFor a CEO weighing a build, here is one point.", True),
+    ("presumed knowledge", "Do you know who owns the program app?", False),
+    ("label before a fact", "Hi Sean,\n\nOn scale: there were 112,100 scans in 2025.", True),
+    ("label before a fact", "Hi Sean,\n\nOn a weight program, the scan adds a dated record.", False),
+]
+bad = [c for c in cases if hit(c[0], c[1]) != c[2]]
+names = [({"first_name": "Dr. Darren"}, "Darren"), ({"first_name": "Sean K"}, "Sean"),
+         ({"first_name": "Jennifer M."}, "Jennifer"), ({"first_name": "Hazel"}, "Hazel")]
+bad += [n for n in names if op.greet_name(n[0]) != n[1]]
+print("bad:", bad); sys.exit(1 if bad else 0)
+PYG
+check "phrase gates and greet_name behave" 0 python3 "$GATES_PY" $S/outbound_pack.py
+rm -f "$GATES_PY"
+
 echo "== existing tooling still green =="
 check "outbound-registry status" 0 python3 $S/outbound-registry.py status
 check "agent copies identical" 0 python3 $S/check-agent-copies.py

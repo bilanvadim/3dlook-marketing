@@ -403,7 +403,7 @@ def cmd_validate_companies(args) -> int:
         owner = geo_profile(country)
         r["_slug"] = slug
         r["_fit"] = fit_of(r)
-        if profile and owner and owner != profile and not geo_any:
+        if profile and owner and owner != REG.market_profile(profile) and not geo_any:
             r["routed_to_profile"] = owner
             r["routed_reason"] = f"HQ {country!r} belongs to `{owner}`, campaign runs `{profile}`"
             routed.append(r)
@@ -541,6 +541,21 @@ def cmd_hypothesis_gate(args) -> int:
             return 1
         print("  learnings     " + re.search(r"(?m)^learnings:\s*(\S+)", text).group(1))
 
+    # 2026-12-17 (P3): rules live in workspace/outbound/rules/ packs; the hypothesis is the
+    # campaign's delta. A warning, not a failure: older campaigns are far above it.
+    size = len(text.encode("utf-8"))
+    limit = 10_000 if re.search(r"(?m)^flow:\s*signal\s*$", text) else 30_000
+    if m and m.group(1) >= "2026-12-17" and size > limit:
+        print(f"  ⚠ hypothesis.md is {size:,} bytes (target ≤ {limit:,}): move shared rules into "
+              "a rules pack (`rules:` in the frontmatter) instead of restating them")
+    if m and m.group(1) >= "2026-12-17":
+        rm = re.search(r"(?m)^rules:\s*\[?([^\]\n]*)", text)
+        for name in re.findall(r"[\w-]+", rm.group(1) if rm else ""):
+            if not (repo_root() / "workspace" / "outbound" / "rules" / f"{name}.md").exists():
+                print(f"\n✗ rules pack `{name}` (frontmatter `rules:`) does not exist in "
+                      "workspace/outbound/rules/", file=sys.stderr)
+                return 1
+
     if args.stamp:
         lock.write_text(json.dumps({
             "scope_hash": digest,
@@ -659,7 +674,7 @@ def cmd_extract_people(args) -> int:
         if not name:
             continue
         owner = geo_profile(pick(r, "hq_country", "country", "hq"))
-        if profile and owner and owner != profile and not geo_any:
+        if profile and owner and owner != REG.market_profile(profile) and not geo_any:
             dropped_geo += 1
             continue
         f = fit_of(r)

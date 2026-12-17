@@ -262,7 +262,7 @@ def targets(cdir: Path, profile: str) -> tuple[list[dict], list[str]]:
         if not name:
             continue
         owner = PIPE.geo_profile(PIPE.pick(r, "hq_country", "country", "hq"))
-        if profile and owner and owner != profile and not PIPE.geo_waived(cdir):
+        if profile and owner and owner != PIPE.REG.market_profile(profile) and not PIPE.geo_waived(cdir):
             continue
         f = PIPE.fit_of(r)
         if f and f not in PIPE.FIT_OK:

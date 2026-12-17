@@ -57,7 +57,18 @@ def campaigns_dir() -> Path:
     return outbound_dir() / "campaigns"
 
 
-PROFILES = ["katerina", "nick", "olena", "katya", "vadim"]
+PROFILES = ["katerina", "nick", "olena", "katya", "vadim", "hlib"]
+
+# A profile that sends into another profile's market. Vadim 2026-12-17: Hlib's own account
+# takes the US while Nick is paused («давай все на тебя если это штаты»). It shares Nick's
+# geography, and nobody Nick already messaged gets a second 3DLOOK cold message from Hlib;
+# a company Nick worked is not burned for Hlib (only customers are, 2026-11-17 rule).
+SHARED_MARKET = {"hlib": "nick"}
+
+
+def market_profile(profile: str | None) -> str | None:
+    """The profile whose geography this sender uses (itself for the five market owners)."""
+    return SHARED_MARKET.get(profile, profile) if profile else profile
 
 # Market wording that appears in campaign slugs -> sending profile.
 # From CLAUDE.md section 5 and runners/outbound-runner.md.
@@ -217,7 +228,8 @@ def blank_profile_registry(profile: str) -> dict:
     return {
         "profile": profile,
         "market": {"katerina": "UK", "nick": "USA", "olena": "Europe / EU",
-                   "katya": "South America + Mexico (Israel until 2026-10)", "vadim": "Australia"}.get(profile, ""),
+                   "katya": "South America + Mexico (Israel until 2026-10)", "vadim": "Australia",
+                   "hlib": "USA (shares nick's market, from 2026-12-17)"}.get(profile, ""),
         "last_updated": today(),
         "campaigns": [],
         "excluded_companies": [],
@@ -555,6 +567,13 @@ def cmd_check(args) -> int:
     # very profile" was the one case the check could not see. That is how the 15 companies
     # from 2026-07-31 stayed invisible to every later katerina run.
     mine_companies = {norm_company(c) for c in reg.get("excluded_companies", []) if c}
+    # A sender in another profile's market (SHARED_MARKET): people the market owner already
+    # messaged are excluded too; the owner's companies are history, not a burn.
+    owner = market_profile(profile)
+    sibling_people: set[str] = set()
+    if owner != profile:
+        oreg = load_json(profile_registry_path(owner), blank_profile_registry(owner))
+        sibling_people = {unquote(u) for u in oreg.get("excluded_people_urls", [])}
     # --campaign: widening a campaign that is already recorded. Its own record would
     # otherwise exclude its own people and its own companies, so everyone at Options was
     # "company already worked from nick" the moment the 2026-10-01 list was widened. Only
@@ -603,6 +622,9 @@ def cmd_check(args) -> int:
         if url and unquote(url) in mine:
             flag, why = "EXCLUDE", f"already contacted from {profile}"
             hits["person_already_contacted"] += 1
+        elif url and unquote(url) in sibling_people:
+            flag, why = "EXCLUDE", f"already contacted from {owner}"
+            hits["person_already_contacted"] += 1
         elif comp and gc.get(comp, {}).get("status") == "existing_customer_excluded":
             flag, why = "EXCLUDE", "existing customer"
             hits["existing_customer"] += 1
@@ -617,7 +639,7 @@ def cmd_check(args) -> int:
                            and comp not in own_companies)):
             flag, why = "EXCLUDE", f"company already worked from {profile}"
             hits["company_same_profile"] += 1
-        elif comp and gc.get(comp, {}).get("covered_by_profile") not in (None, profile) \
+        elif comp and gc.get(comp, {}).get("covered_by_profile") not in (None, profile, owner) \
                 and gc.get(comp, {}).get("status") == "active":
             flag, why = "EXCLUDE", f"company covered by {gc[comp]['covered_by_profile']}"
             hits["company_other_profile"] += 1
