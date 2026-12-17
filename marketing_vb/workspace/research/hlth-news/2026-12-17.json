@@ -1,0 +1,96 @@
+{
+ "generated": "2026-12-17T05:40:19+00:00",
+ "items": [
+  {
+   "id": "b0d58ab4-ca83-483c-9908-08145f9af5dc",
+   "title": "Elephas Raises $40M to Advance Live-Tissue Cancer Treatment Response Testing",
+   "date": "2026-12-16",
+   "tags": [
+    "Cancer Care",
+    "Life Sciences (Pharma & Biotech)",
+    "Precision Medicine / Genomics",
+    "Investments and Partnerships",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/elephas-raises-40m-to-advance-live-tissue-cancer-treatment-response-testing"
+  },
+  {
+   "id": "3fe7d958-df78-4a5a-874d-42cfc0b5efb6",
+   "title": "CMS Reports Early Results From WISeR AI-Assisted Prior Authorization Pilot",
+   "date": "2026-12-16",
+   "tags": [
+    "Government",
+    "Medicare and Medicaid",
+    "Artificial Intelligence / Machine Learning",
+    "Policy and Regulation"
+   ],
+   "url": "https://hlth.com/insights/news/cms-reports-early-results-from-wiser-ai-assisted-prior-authorization-pilot"
+  },
+  {
+   "id": "c0a2380e-8f7f-4732-9e93-8958fd463f0a",
+   "title": "Abridge Adds Desktop Dictation to Its Ambient AI Platform",
+   "date": "2026-12-16",
+   "tags": [
+    "Interoperability / Data Management",
+    "Operational Efficiency",
+    "Health System & Health Provider",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/abridge-adds-desktop-dictation-to-its-ambient-ai-platform"
+  }
+ ],
+ "analyses": {
+  "b0d58ab4-ca83-483c-9908-08145f9af5dc": {
+   "id": "b0d58ab4-ca83-483c-9908-08145f9af5dc",
+   "score": 0,
+   "segment": "—",
+   "what": "Elephas Biosciences залучила $40M на платформу elive, яка тестує реакцію живої тканини пухлини на терапію. Гроші підуть на дослідження на 100 пацієнтах у 2027 році (імунотерапія при раку грудей HR+/HER2-) і на партнерства з фармою.",
+   "why": "Онкологія та розробка ліків, з даними про тіло не пов'язано; сегмент BCRL (лімфедема) сюди не підходить.",
+   "play": "none",
+   "companies": [
+    "Elephas Biosciences",
+    "Elephas",
+    "ARCH Venture Partners",
+    "Northpond Ventures",
+    "Advantage Capital",
+    "Exact Sciences"
+   ],
+   "_date": "2026-12-16"
+  },
+  "3fe7d958-df78-4a5a-874d-42cfc0b5efb6": {
+   "id": "3fe7d958-df78-4a5a-874d-42cfc0b5efb6",
+   "score": 1,
+   "segment": "—",
+   "what": "CMS оприлюднила перші результати за 6 місяців пілоту WISeR. Це попереднє погодження за допомогою ШІ для 13 категорій планових амбулаторних послуг у Medicare у шести штатах; модель критикують AHA, AMA та інші.",
+   "why": "Лише загальний тренд на перевірку даних і боротьбу з шахрайством. Конкретних послуг або BMI у статті немає, тож хіба що тема для контенту.",
+   "play": "content_only",
+   "companies": [
+    "Centers for Medicare and Medicaid Services",
+    "CMS",
+    "CMS Innovation Center",
+    "American Hospital Association",
+    "American Medical Association",
+    "Electronic Frontier Foundation",
+    "Government Accountability Office"
+   ],
+   "_date": "2026-12-16"
+  },
+  "c0a2380e-8f7f-4732-9e93-8958fd463f0a": {
+   "id": "c0a2380e-8f7f-4732-9e93-8958fd463f0a",
+   "score": 0,
+   "segment": "—",
+   "what": "Abridge запустила десктопний застосунок: диктовка прямо в EHR разом з ШІ-нотатками та Abridge Assistant. Розробляли разом з WVU Medicine; Assistant використовують понад 300 систем охорони здоров'я США.",
+   "why": "Ця новина про ШІ для клінічної документації в лікарнях, з даними про тіло не пов'язана.",
+   "play": "none",
+   "companies": [
+    "Abridge",
+    "West Virginia University Health System",
+    "WVU Medicine",
+    "Nuance Healthcare"
+   ],
+   "_date": "2026-12-16"
+  }
+ },
+ "posts": []
+}
