@@ -11,10 +11,10 @@
   Gate not taken: blind rounds 73, 71, 75 (2026-11-23), 70, 71 (2026-12-03), 67 (2026-12-08, round 6, eight blocks), 70 (2026-12-08, round 7, nine blocks, judge-round-7.json). Publishing requires Vadim's explicit decision. Copy source: page.md in the same folder; if the two differ, page.md wins.
 
   Template: CSS and components copied from workspace/pages/for-connected-and-digital-fitness/page-final-2026-10-07.html,
-  namespaced .fx-op-*. Nine blocks (Vadim 2026-12-08, middle option on Asel's item 3): hero + logos, problem (one job:
+  namespaced .fx-op-*. Ten blocks: the nine of Vadim 2026-12-08 (middle option on Asel's item 3) plus the business-case block after the comparison (Asel 2026-12-17; kept as an example by Vadim 2026-12-17): hero + logos, problem (one job:
   why declared weight is a risk, GPhC context), what the prescriber receives (six tiles, before how it works per Vadim
   2026-11-23), how it works with the patient points as a short row (Asel), comparison as its own block with Asel's
-  closing line, accuracy + data, integration options box + pilot + pricing, FAQ, form. Five in-page buttons plus the form.
+  closing line, business case (prescriber time, formula, worked example), accuracy + data, integration options box + pilot + pricing, FAQ, form. Five in-page buttons plus the form.
 
   Handoff notes for WordPress:
   - Delete the two blocks marked data-prototype-chrome (header, footer): the theme supplies both.
@@ -277,6 +277,19 @@ h3{font-size:clamp(20px,1.8vw,24px);font-weight:700;line-height:1.2}
 @media (max-width:640px){.fx-op-hero .fx-op-crumbs{padding-top:14px}.fx-op-hero .fx-op-hero-grid{padding-top:14px}.fx-op-hero .fx-op-eyebrow{margin-bottom:10px}.fx-op-hero h1{font-size:29px}.fx-op-hero .fx-op-lead{font-size:16px;margin-top:14px}.fx-op-hero .fx-op-actions{margin-top:18px}}
 @media (max-width:640px){.fx-op-trusted img{height:44px}}
 @media (max-width:420px){.fx-op-timeline li{grid-template-columns:60px minmax(0,1fr)}.fx-op-timeline{font-size:14px}}
+/* business case block (2026-12-17) */
+.fx-op-sub{font-size:20px;margin:40px 0 0}
+.fx-op-formula{margin:16px 0 0;padding:20px 24px;border:1px solid var(--g200);border-left:3px solid var(--blue);border-radius:0 var(--r-15) var(--r-15) 0;background:var(--white);max-width:760px;font-size:18px}
+.fx-op-formula p{margin:6px 0}
+.fx-op-formula i{font-family:Georgia,'Times New Roman',serif}
+.fx-op-f{font-weight:700}
+.fx-op-f-key{font-size:14px;color:var(--g700);margin-top:12px!important}
+.fx-op-case td{font-variant-numeric:tabular-nums}
+.fx-op-case td:nth-child(3){background:var(--blue-50);font-weight:700}
+.fx-op-case thead th:nth-child(3){color:var(--blue)}
+.fx-op-assumed{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:var(--r-pill);background:var(--g100);color:var(--g700);font-size:12px;font-weight:500;letter-spacing:.02em;vertical-align:1px}
+@media (max-width:640px){.fx-op-table.fx-op-case{min-width:0;font-size:14px}.fx-op-case th,.fx-op-case td{padding:12px 10px}.fx-op-case tbody th{width:44%}.fx-op-case thead th{font-size:11px;letter-spacing:.04em}}
+.fx-op-case tbody tr:nth-child(n+4) th,.fx-op-case tbody tr:nth-child(n+4) td{border-top:1px solid var(--g300)}
 </style>
 </head>
 <body>
@@ -427,6 +440,54 @@ h3{font-size:clamp(20px,1.8vw,24px);font-weight:700;line-height:1.2}
   </div>
 </section>
 
+<!-- 5b · BUSINESS CASE · prescriber time (Asel 2026-12-17). Prescriber cost per hour: Unit Costs of Health and Social Care 2025
+     (University of Kent and University of York), 2024/25 prices, Tables 9.4.2 and 8.2.1. Photo-quality evidence: GPhC inspection
+     action plan 9012397 (2025) and JAMA Dermatology 2022. Both hourly costs exclude qualification and direct care staff costs.
+     Action plan 9012878 is NOT cited: its finding is about "real time photographs of people", the live-capture route itself.
+     The review minutes and retake shares (marked "assumed") are illustrative, with no source in canon. Vadim 2026-12-17:
+     keep them on the page as an example, and close with the pilot showing the exact figures. -->
+<section class="fx-op-section fx-op-light" id="business-case">
+  <div class="fx-op-wrap">
+    <p class="fx-op-eyebrow">The business case</p>
+    <h2>What standardized photos can save in prescriber time</h2>
+    <p class="fx-op-intro">The GPhC asks the prescriber to verify weight in a different way from what the patient declares. Where that check rests on photos or videos the patient sends, a prescriber reviews each set before deciding. Prescriber time is the most expensive input in that step.</p>
+    <div class="fx-op-stats">
+      <div class="fx-op-stat"><b>£128</b><p>cost of one working hour of a general practitioner (GP) in the UK</p><small>Unit Costs of Health and Social Care 2025, Table 9.4.2, per hour of General Medical Services activity, 2024/25 prices. Qualification and direct care staff costs excluded</small></div>
+      <div class="fx-op-stat"><b>£82</b><p>cost of one working hour of a senior National Health Service (NHS) professional at Agenda for Change band 8a, the comparison for a pharmacist prescriber</p><small>Unit Costs of Health and Social Care 2025, Table 8.2.1, 2024/25 prices. Qualification costs excluded</small></div>
+    </div>
+    <p class="fx-op-intro">Photos patients take themselves vary in angle, distance, lighting and clothing. In a 2025 inspection, the GPhC found that verifying weight with &quot;a pre-recorded uploaded video is not sufficient&quot;. In dermatology, where patients also send their own photos, specialists judged 62.2% of the skin images to be of sufficient quality. Each unclear set costs the prescriber a closer look or a request for new photos.</p>
+
+    <h3 class="fx-op-sub">The formula</h3>
+    <div class="fx-op-formula" role="group" aria-label="Formula for prescriber minutes and cost per order">
+      <p><span class="fx-op-f">Minutes per order</span> = <i>t</i> + <i>r</i> &times; <i>t</i><sub>r</sub></p>
+      <p><span class="fx-op-f">Orders reviewed per hour</span> = 60 &divide; minutes per order</p>
+      <p><span class="fx-op-f">Prescriber cost per order</span> = <i>C</i> &divide; 60 &times; minutes per order</p>
+      <p class="fx-op-f-key"><i>t</i> = minutes to assess one set of photos · <i>r</i> = share of orders that need new photos · <i>t</i><sub>r</sub> = extra minutes when they do · <i>C</i> = prescriber cost per hour</p>
+    </div>
+
+    <h3 class="fx-op-sub">An example calculation</h3>
+    <p class="fx-op-source">This is an example, not a FitXpress result. Rows marked &quot;assumed&quot; are illustrative inputs, and the other rows follow from them through the formula and the published hourly costs.</p>
+    <div class="fx-op-scroll">
+      <table class="fx-op-table fx-op-case">
+        <thead><tr><th scope="col"><span class="fx-op-sr">Measure</span></th><th scope="col">Photos the patient uploads</th><th scope="col">Standardized live capture</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Minutes to assess one set (<i>t</i>) <span class="fx-op-assumed">assumed</span></th><td>4</td><td>2</td></tr>
+          <tr><th scope="row">Orders that need new photos (<i>r</i>) <span class="fx-op-assumed">assumed</span></th><td>30%</td><td>5%</td></tr>
+          <tr><th scope="row">Extra minutes when they do (<i>t</i><sub>r</sub>) <span class="fx-op-assumed">assumed</span></th><td>4</td><td>4</td></tr>
+          <tr><th scope="row">Prescriber minutes per order</th><td>5.2</td><td>2.2</td></tr>
+          <tr><th scope="row">Orders reviewed per 7.5-hour day</th><td>86</td><td>204</td></tr>
+          <tr><th scope="row">Prescriber cost per order, GP at £128 an hour</th><td>£11.09</td><td>£4.69</td></tr>
+          <tr><th scope="row">Prescriber cost per order, band 8a at £82 an hour</th><td>£7.11</td><td>£3.01</td></tr>
+          <tr><th scope="row">Prescriber hours per 1,000 orders</th><td>86.7</td><td>36.7</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fx-op-intro">In this example, every 1,000 orders would free about 50 prescriber hours: £6,400 of GP time or £4,100 at band 8a.</p>
+    <p class="fx-op-intro"><b>The pilot shows the exact figures.</b> 3DLOOK and the pharmacy measure prescriber minutes per review and the share of orders that need new photos, and the pharmacy&#39;s own numbers replace the assumed ones.</p>
+    <p class="fx-op-source">Sources: <a target="_blank" rel="noopener" href="https://kar.kent.ac.uk/115569/">Jones K. et al., Unit Costs of Health and Social Care 2025, University of Kent and University of York</a> · <a target="_blank" rel="noopener" href="https://inspections.pharmacyregulation.org/pharmacy/action-plan/9012397-2025-03-26-23549">GPhC inspection action plan, 2025</a> · <a target="_blank" rel="noopener" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9330374/">Jiang S.W. et al., &quot;Quality and Perceived Usefulness of Patient-Submitted Store-and-Forward Teledermatology Images&quot;, JAMA Dermatology, 2022</a></p>
+  </div>
+</section>
+
 <!-- 6 · PROOF + TRUST -->
 <section class="fx-op-section fx-op-navy">
   <div class="fx-op-wrap">
@@ -493,6 +554,7 @@ h3{font-size:clamp(20px,1.8vw,24px);font-weight:700;line-height:1.2}
         <li>checkout completion against the comparison group</li>
         <li>orders flagged for prescriber review</li>
         <li>time from order to prescriber decision</li>
+        <li>prescriber minutes per review and the share of orders that need new photos</li>
       </ul>
       <div class="fx-op-actions"><a class="fx-op-btn fx-op-btn-blue" href="#demo" data-cta="pilot">Book a demo</a></div>
     </div>

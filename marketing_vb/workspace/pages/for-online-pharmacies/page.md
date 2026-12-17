@@ -173,6 +173,52 @@ Photos taken to one standard can be quicker to review, which the pilot measures,
 
 ---
 
+<!-- 5b · BUSINESS CASE · Asel 2026-12-17, kept as an example by Vadim 2026-12-17; the pilot shows the exact figures -->
+
+**Eyebrow:** The business case
+
+## What standardized photos can save in prescriber time
+
+The GPhC asks the prescriber to verify weight in a different way from what the patient declares. Where that check rests on photos or videos the patient sends, a prescriber reviews each set before deciding. Prescriber time is the most expensive input in that step.
+
+- **£128** cost of one working hour of a general practitioner (GP) in the UK (Unit Costs of Health and Social Care 2025, Table 9.4.2, per hour of General Medical Services activity, 2024/25 prices. Qualification and direct care staff costs excluded)
+- **£82** cost of one working hour of a senior National Health Service (NHS) professional at Agenda for Change band 8a, the comparison for a pharmacist prescriber (Unit Costs of Health and Social Care 2025, Table 8.2.1, 2024/25 prices. Qualification costs excluded)
+
+Photos patients take themselves vary in angle, distance, lighting and clothing. In a 2025 inspection, the GPhC found that verifying weight with "a pre-recorded uploaded video is not sufficient". In dermatology, where patients also send their own photos, specialists judged 62.2% of the skin images to be of sufficient quality. Each unclear set costs the prescriber a closer look or a request for new photos.
+
+### The formula
+
+Minutes per order = t + r × tr
+
+Orders reviewed per hour = 60 ÷ minutes per order
+
+Prescriber cost per order = C ÷ 60 × minutes per order
+
+t = minutes to assess one set of photos · r = share of orders that need new photos · tr = extra minutes when they do · C = prescriber cost per hour
+
+### An example calculation
+
+This is an example, not a FitXpress result. Rows marked "assumed" are illustrative inputs, and the other rows follow from them through the formula and the published hourly costs.
+
+| Measure | Photos the patient uploads | Standardized live capture |
+|---|---|---|
+| Minutes to assess one set (t) [assumed] | 4 | 2 |
+| Orders that need new photos (r) [assumed] | 30% | 5% |
+| Extra minutes when they do (tr) [assumed] | 4 | 4 |
+| Prescriber minutes per order | 5.2 | 2.2 |
+| Orders reviewed per 7.5-hour day | 86 | 204 |
+| Prescriber cost per order, GP at £128 an hour | £11.09 | £4.69 |
+| Prescriber cost per order, band 8a at £82 an hour | £7.11 | £3.01 |
+| Prescriber hours per 1,000 orders | 86.7 | 36.7 |
+
+In this example, every 1,000 orders would free about 50 prescriber hours: £6,400 of GP time or £4,100 at band 8a.
+
+**The pilot shows the exact figures.** 3DLOOK and the pharmacy measure prescriber minutes per review and the share of orders that need new photos, and the pharmacy's own numbers replace the assumed ones.
+
+Sources: [Jones K. et al., Unit Costs of Health and Social Care 2025, University of Kent and University of York](https://kar.kent.ac.uk/115569/) · [GPhC inspection action plan, 2025](https://inspections.pharmacyregulation.org/pharmacy/action-plan/9012397-2025-03-26-23549) · [Jiang S.W. et al., "Quality and Perceived Usefulness of Patient-Submitted Store-and-Forward Teledermatology Images", JAMA Dermatology, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9330374/)
+
+---
+
 <!-- 6 · PROOF + TRUST · [ACCURACY] [COMPLIANCE] -->
 **Eyebrow:** Proof and data handling
 
@@ -259,6 +305,7 @@ implementation support, with no integration fee. Custom plans cover higher volum
 - checkout completion against the comparison group
 - orders flagged for prescriber review
 - time from order to prescriber decision
+- prescriber minutes per review and the share of orders that need new photos
 
 **Button:** [Book a demo](#demo)
 

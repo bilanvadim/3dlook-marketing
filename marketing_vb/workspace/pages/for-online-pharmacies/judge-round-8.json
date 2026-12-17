@@ -1,0 +1,41 @@
+{
+  "scores": {
+    "Proof of belonging to the vertical": 12,
+    "Claims discipline": 7,
+    "Sales argument": 6,
+    "Uniqueness against the parent": 7,
+    "Conversion": 7,
+    "Copy in the buyer's language": 8,
+    "Human copy": 7,
+    "Search and AI visibility": 7,
+    "Place in the site and technical layer": 3
+  },
+  "total": 64,
+  "hard_fails": [
+    "Figures with no traceable source. The business case's 'assumed' inputs and every result derived from them have no source in proof-points.md, a case-study file or /pricing/; fact-sheet.md says 'No measured source'. The inputs are 4 vs 2 minutes per set, 30% vs 5% retakes and 4 extra minutes. The results are 5.2/2.2 minutes, 86/204 orders a day, £14.82/£6.27/£7.11/£3.01 per order, 86.7/36.7 hours, about 50 hours, £8,550 and £4,100. The use-case file says 'No time-saving number exists: say it qualitatively.' The '2 minutes' and '5%' columns are FitXpress performance claims presented as illustration, and they contradict the page's own hedge 'can cut the time spent on each review'."
+  ],
+  "lowest": "Sales argument",
+  "one_fix": "Delete the whole 'The business case' block: the £171/£82 tiles, the photo-quality paragraph, the formula, the worked-example table, the assumptions paragraph and its sources line, about 470 words. Keep the qualitative line already in the record intro ('...which can cut the time spent on each review. The pilot measures time from order to prescriber decision.'). Move the orphaned 'Proof and data handling' eyebrow onto the accuracy H2. This one edit removes the untraceable figures, the misreported GPhC action-plan citation and the article-length detour, and brings visible copy to about 1,800 words.",
+  "points_lost": {
+    "Proof of belonging to the vertical": "There is no number from this vertical in the hero, only '100+ clients ... including an online pharmacy' and one logo. The CQC, which regulates online prescribing services in England, and the MHRA are absent, although the stated audience includes digital prescribers. 'Production infrastructure already deployed in remote BMI-verification and weight-management workflows' is generic, not an anonymised proof-points figure from pharmacy. The GPhC context, the superintendent pharmacist, the PMR and the third-party-prescriber point are strong.",
+    "Claims discipline": "The business-case hard fail sits on this axis. GPhC action plan 9012878 is misreported. The inspector wrote that 'real time photographs' do not give robust ways to assess weight. The page renders this as 'patient photos give no reliable way', which hides that the finding concerns the live-capture route FitXpress sells, and it generalises two action plans into 'GPhC inspectors have found'. The JAMA Dermatology 62.2% figure (and the derived 37.8%) on skin images is stretched into an anchor for body-photo retake rates ('a comparable field'). The £171 and £82 labels are not linked; their sources are pooled at the bottom of the block. The cost bases are mixed: the GP figure includes qualification costs, the band 8a figure excludes them. 'Band 8a, the comparison for a pharmacist prescriber' is unsourced. GBP savings sit beside USD prices. The Starter cell says the weight estimate is included but the Pro cell is silent.",
+    "Sales argument": "Visible copy is about 2,270 words against the 1,700 ceiling. The H1 outcome is an output list ('standardized photos and a weight check'), not what the pharmacy pays for, such as a defensible prescribing decision or an inspection-ready record. The business case, with a formula, a worked example and four citations, fails the blog test and the 'one paragraph, then a link' rule. End-user value does not open the page; it is three fragments placed after How it works. The record block is six feature bullets, not the five-row 'output / what it changes' table, and 'Standardized photos' and 'Calculated BMI' carry no benefit. The integration, pilot and pricing block does three jobs. The options table closes on billing mechanics rather than which option suits which pharmacy. The comparison has three rows and no line on where uploaded photos still fit. The problem block opens with a four-sentence regulation paragraph instead of one cost sentence.",
+    "Uniqueness against the parent": "The problem block, the camera-roll vs SDK comparison and FAQ 2 ('How can online pharmacies check weight before prescribing GLP-1 treatments?') restate the GPhC guidance and the contrast the compliance-guide hub article already owns, so the two pages chase the same query. The record content overlaps /for-bmi-verification/.",
+    "Conversion": "Analytics events are unverified. The comparison and business case run several screens with no call to action: the next button after How it works only comes after data handling. One action carries four labels ('Book a demo', 'See a sample record in the demo', 'Ask for the methodology on a demo call') plus the ambiguous 'A phone walkthrough'. The SDK-only option has no price signal.",
+    "Copy in the buyer's language": "The patient row and the strip use fragments with no subject ('Their own phone.', 'No appointment to book.'). The cost model uses NHS GP and Agenda for Change unit costs, which are not the private online pharmacy's prescriber cost base. 'Weight-loss' and the regulator's 'weight management' alternate without reason. 'Re-order' is the UK form; US house style is 'reorder'.",
+    "Human copy": "'Standardized' appears about a dozen times, and 'order flow' and 'the pharmacy's own' recur. Hedges are stacked in the same cadence block after block ('which the pilot measures', 'can be quicker', 'Whether that meets...'). The three-fragment patient row reads as a filled template. There is only one opinion ('Prescriber time is the most expensive input'). No 'what still reads as machine-written?' answer is visible, which caps this axis at 8.",
+    "Search and AI visibility": "The focus keyphrase 'weight checks for online pharmacies' is absent from the H1 and the first 100 words. FAQ 2 repeats the problem block and the comparison intro, and FAQ 3 repeats step 3. The business-case H3s ('The formula', 'A worked example') are not query-shaped. No match to the keyword map's GEO phrases is evidenced. The schema has not been run through a validator. areaServed says United Kingdom while the copy scopes to Great Britain.",
+    "Place in the site and technical layer": "There is no link up and no sibling vertical cards, only a 'Related pages' text line to a feature page and the telehealth page. Performance is not measured, 1440 is not checked, keyboard tab-through is not done, and the page is not yet in the sitemap. The 'Proof and data handling' eyebrow sits over the business case, not the accuracy block, so one block has two eyebrows and the other none."
+  },
+  "_meta": {
+    "round": 8,
+    "date": "2026-12-17",
+    "judge": "fresh `claude -p` session (Opus, no tools, empty working directory)",
+    "subject": "Asel's prototype of 2026-12-17 (Slack file F0CTFH8E24V), not the repo's page.html",
+    "inputs": "round 7 prompt + the new business-case block (text extracted from her HTML), the pilot bullet, four fact-sheet rows on its sources",
+    "caveat": "the 'two eyebrows' remark (site/technical) comes from our text extraction, not from her page",
+    "vs_previous": {
+      "round_7": 70
+    }
+  }
+}

@@ -8,6 +8,10 @@ date: 2026-11-23 (edited 2026-12-08)
 
 # FitXpress for online pharmacies: handoff
 
+> **2026-12-17: ten blocks.** Business case block added after the comparison (Asel's prototype, kept as an example by Vadim, closes
+> with the pilot). Round 8 scored her version 64/85 with a hard fail on the assumed inputs; the edits after it are unscored, and the
+> screenshots here still show round 7. Version 2 sent to Asel 2026-12-17. Publishing requires Vadim's explicit decision.
+
 > **2026-12-08, round 7: 70/85, no hard fails, weakest Sales argument (round 6: 67, round 5: 71). Publishing requires
 > Vadim's explicit decision.** Asel's 2026-12-04 review: items 1, 2, 4-7 in ed902559; item 3 as Vadim's middle option,
 > nine blocks (For patients as a row in How it works, the comparison its own block, the problem block with one job),

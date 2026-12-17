@@ -85,6 +85,10 @@ An illustrative order timeline, captioned "Illustrative example" on the artifact
 | Guided implementation support, no integration fee, custom plans for higher volumes | Same page: "Every plan includes ... guided implementation support. No integration fee."; "Personalized: Custom · Volume pricing · More than 1,000 API requests a month" |
 | "production infrastructure already deployed in remote BMI-verification and weight-management workflows" | Approved fitness landing wording (2026-10-07); FitXpress clients in both use cases per `proof-points.md` (no client named) |
 | FitXpress API documentation link | https://docs.fitxpress.3dlook.me/ (as on the approved fitness landing) |
+| Business case: GP £128 and band 8a £82 an hour | Unit Costs of Health and Social Care 2025 (Kent/York), PDF read 2026-12-17. Table 9.4.2, per hour of GMS activity, excluding direct care staff and qualification costs; Table 8.2.1, per working hour, total "excluding qualifications" |
+| Business case: "a pre-recorded uploaded video is not sufficient" | GPhC action plan 9012397 (2025), inspector's reason, verbatim. Action plan 9012878 (2026) not cited: its finding is about "real time photographs of people" |
+| Business case: 62.2% | Jiang et al., JAMA Dermatology 2022, abstract: 2239 of 3,600 image evaluations (62.2%) "of sufficient quality"; Duke University, North Carolina |
+| Business case: rows marked "assumed" and their results | No source. Illustrative example kept by Vadim's decision 2026-12-17; arithmetic recomputed |
 
 ## Links on the page
 

@@ -313,3 +313,9 @@ Built on top of d1a49be8 as a new commit (20f81f68 is not reverted, it is replac
   html, FAQ text-identical; renders at 375 / 768 / 1280 with no horizontal scroll, hero button above the fold.
   Visible copy about 1,780 words.
 
+
+## 2026-12-17, business case block
+
+Asel's prototype (Slack F0CTFH8E24V) judged: round 8, 64/85, hard fail on the assumed inputs (`judge-round-8.json`). Vadim: keep
+it as an example, end with the pilot. Applied on top of her file, unscored: GPhC action plan 9012878 citation removed (it is about
+"real time photographs"), GP cost £171 → £128 (same basis as band 8a), results recalculated, two assumption notes cut to one.

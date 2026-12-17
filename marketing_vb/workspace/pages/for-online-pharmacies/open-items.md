@@ -298,3 +298,9 @@ Items 1, 2, 4, 5, 6, 7 applied (see `log.md`). Item 3, the eight-block order, is
     pharmacy card linked down here; the compliance guide's down link (today `/for-bmi-verification/`) relinked here.
 27. Run validator.schema.org on the final graph; measure performance; tab through the page; verify `generate_lead`
     and `demo_click` firing after publish.
+
+## 0d. Business case block, 2026-12-17
+
+- **Vadim's decision:** the worked example (Asel's prototype) stays on the page as an example; the block closes with the pilot
+  showing the exact figures. This is an exception to `use-cases/fx-online-pharmacy-bmi.md` ("No time-saving number exists: say
+  it qualitatively"). Judge round 8 (64/85, Asel's version before these edits) gave a hard fail for the assumed inputs.
