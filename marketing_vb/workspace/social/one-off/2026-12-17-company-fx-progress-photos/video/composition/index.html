@@ -1,0 +1,291 @@
+<!doctype html>
+<!--
+  One-off video for Nika's FitXpress progress-photos post on the 3DLOOK company page (linkedin-company, 2026-12-17).
+  1080×1350 (4:5, LinkedIn feed), 25 s, silent. Built by ../build.sh into
+  ~/.cache/mvb-social-video/oneoff-2026-12-17-company-fx-progress-photos/feed/ and rendered with hyperframes@0.9.1.
+
+  Every line on screen comes from post/post.md. Numbers: 80+ body measurements and under 45 seconds
+  (proof-points.md, how-it-works.md). Numbers inside the product screenshots are illustrative screen content.
+  Product imagery is real UI from brand-assets/product-imagery/fitxpress/. House stat-reel art direction
+  (navy glow, measurement grid, Satoshi, one electric-blue accent, DESIGN.md §9).
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1350" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Satoshi"; font-weight: 400; src: local("Satoshi Regular"), local("Satoshi-Regular"); }
+      @font-face { font-family: "Satoshi"; font-weight: 500; src: local("Satoshi Medium"), local("Satoshi-Medium"); }
+      @font-face { font-family: "Satoshi"; font-weight: 700; src: local("Satoshi Bold"), local("Satoshi-Bold"); }
+      @font-face { font-family: "Satoshi"; font-weight: 900; src: local("Satoshi Black"), local("Satoshi-Black"); }
+
+      :root {
+        --navy: #050F40;
+        --blue-400: #4F6DFF;
+        --blue-300: #8A9CFF;
+        --blue-200: #B1BDFF;
+        --blue-100: #D8DEFF;
+        --white: #FFFFFF;
+        --pad-x: 88px;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1350px; overflow: hidden; background: var(--navy); }
+      #root { width: 100%; height: 100%; position: relative; font-family: "Satoshi", sans-serif; color: var(--white); }
+
+      /* ground */
+      #ground { position: absolute; inset: 0; background: var(--navy); overflow: hidden; }
+      #glow {
+        position: absolute; left: 50%; top: 32%; width: 1500px; height: 1500px;
+        margin-left: -750px; margin-top: -750px; border-radius: 50%;
+        background: radial-gradient(circle at center, rgba(79,109,255,0.50) 0%, rgba(11,34,153,0.50) 28%, rgba(8,24,107,0.40) 48%, rgba(5,15,64,0) 70%);
+      }
+      #grid {
+        position: absolute; inset: 0;
+        background-image:
+          repeating-linear-gradient(0deg, rgba(177,189,255,0.07) 0 1px, transparent 1px 72px),
+          repeating-linear-gradient(90deg, rgba(177,189,255,0.07) 0 1px, transparent 1px 72px);
+        -webkit-mask-image: radial-gradient(ellipse at 50% 40%, #000 0%, rgba(0,0,0,0.6) 45%, transparent 80%);
+                mask-image: radial-gradient(ellipse at 50% 40%, #000 0%, rgba(0,0,0,0.6) 45%, transparent 80%);
+      }
+
+      /* furniture */
+      #logo { position: absolute; left: var(--pad-x); top: 96px; width: 300px; height: 44px; }
+      #logo img { width: 300px; height: 44px; display: block; }
+      #ruler { position: absolute; left: var(--pad-x); right: var(--pad-x); bottom: 96px; height: 22px; }
+      #ruler-ticks {
+        position: absolute; inset: 0;
+        background-image:
+          linear-gradient(rgba(177,189,255,0.35), rgba(177,189,255,0.35)),
+          repeating-linear-gradient(90deg, rgba(177,189,255,0.35) 0 2px, transparent 2px 36px);
+        background-size: 100% 2px, 100% 10px; background-position: 0 100%, 0 100%; background-repeat: no-repeat;
+      }
+      #ruler-fill { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: var(--blue-400); transform-origin: left center; }
+
+      /* scenes */
+      .scene { position: absolute; inset: 0; }
+      .abs { position: absolute; }
+      .eyebrow { font-size: 30px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--blue-300); }
+      .glass { background: rgba(216,222,255,0.06); border: 1.5px solid rgba(177,189,255,0.28); border-radius: 28px; box-shadow: 0 30px 80px rgba(2,6,30,0.45); }
+      .caption { font-size: 48px; font-weight: 500; line-height: 1.2; color: var(--blue-100); max-width: 904px; }
+      .frame { border-radius: 32px; overflow: hidden; box-shadow: 0 34px 90px rgba(2,6,30,0.55); }
+      .frame > img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+      /* 1 · hook */
+      #s1 { display: flex; flex-direction: column; justify-content: center; padding: 216px var(--pad-x) 210px; }
+      #s1 .eyebrow { margin-bottom: 36px; }
+      .hook { font-size: 108px; font-weight: 700; line-height: 1.04; letter-spacing: -0.025em; max-width: 904px; }
+      .disc-word { position: relative; display: inline-block; color: var(--blue-200); }
+      #disc-line { position: absolute; left: -4px; right: -4px; bottom: -18px; height: 14px; overflow: visible; }
+
+      /* 2 · what the guides ask for */
+      #s2-eyebrow { left: var(--pad-x); top: 236px; }
+      #list { left: var(--pad-x); top: 300px; width: 904px; padding: 22px 44px; }
+      .item { display: flex; align-items: center; gap: 28px; height: 104px; font-size: 46px; font-weight: 700; border-bottom: 1.5px solid rgba(177,189,255,0.16); }
+      .item:last-child { border-bottom: 0; }
+      .box { flex: none; width: 46px; height: 46px; border-radius: 12px; border: 3px solid rgba(177,189,255,0.55); position: relative; }
+      .box i { position: absolute; inset: -3px; border-radius: 12px; background: var(--blue-400); }
+      .box svg { position: absolute; left: 7px; top: 8px; width: 26px; height: 24px; overflow: visible; }
+      .item small { font-size: 46px; font-weight: 500; color: var(--blue-200); }
+      #s2-caption { left: var(--pad-x); top: 1000px; }
+
+      /* 3 · the product: guided capture */
+      #s3-eyebrow, #s4-eyebrow, #s5-eyebrow { left: var(--pad-x); top: 236px; }
+      .head { left: var(--pad-x); top: 282px; max-width: 904px; font-size: 64px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.06; }
+      #shot { left: 260px; top: 448px; width: 560px; height: 528px; background: #fff; }
+      #shot img { width: 560px; height: 528px; display: block; }
+      #scan-window { position: absolute; left: 247px; top: 58px; width: 252px; height: 470px; overflow: hidden; }
+      #scan-line { position: absolute; left: 0; right: 0; top: 0; height: 4px; background: var(--blue-400); box-shadow: 0 0 22px 6px rgba(79,109,255,0.75); }
+      #scan-tint { position: absolute; left: 0; right: 0; top: 0; height: 0; background: linear-gradient(180deg, rgba(79,109,255,0.0), rgba(79,109,255,0.18)); }
+      .chips { left: var(--pad-x); right: var(--pad-x); display: flex; flex-direction: column; align-items: center; gap: 12px; }
+      #chips3 { top: 1006px; }
+      #chips4 { top: 968px; }
+      .chip { display: inline-flex; align-items: center; gap: 14px; padding: 16px 28px; border-radius: 9999px; font-size: 31px; font-weight: 700; line-height: 1; background: rgba(216,222,255,0.08); border: 1.5px solid rgba(177,189,255,0.35); }
+      .chip .dot { width: 14px; height: 14px; border-radius: 9999px; background: var(--blue-400); box-shadow: 0 0 0 5px rgba(79,109,255,0.25); }
+      .chip.solid { background: var(--white); color: var(--navy); border-color: var(--white); }
+
+      /* 4 · results */
+      #results { left: 240px; top: 446px; width: 600px; height: 494px; background: #1D1C4B; }
+      #results img { object-position: 50% 22%; }
+
+      /* 5 · the member journey */
+      #steps { left: var(--pad-x); top: 320px; width: 904px; }
+      #rail { position: absolute; left: 15px; top: 30px; width: 4px; height: 510px; background: rgba(177,189,255,0.22); border-radius: 4px; }
+      #rail-fill { position: absolute; left: 15px; top: 30px; width: 4px; height: 510px; background: var(--blue-400); border-radius: 4px; transform-origin: center top; }
+      .step { position: relative; height: 170px; padding-left: 74px; }
+      .step .node { position: absolute; left: 0; top: 16px; width: 34px; height: 34px; border-radius: 50%; background: var(--navy); border: 4px solid var(--blue-400); }
+      .step .node i { position: absolute; inset: 6px; border-radius: 50%; background: var(--blue-400); }
+      .step b { display: block; font-size: 48px; font-weight: 700; line-height: 1.1; }
+      .step span { display: block; margin-top: 10px; font-size: 34px; font-weight: 500; line-height: 1.2; color: var(--blue-200); }
+      #s5-caption { left: var(--pad-x); top: 1046px; font-size: 44px; }
+
+      /* 6 · close */
+      #s6 { display: flex; flex-direction: column; justify-content: center; padding: 216px var(--pad-x) 230px; }
+      #s6 .eyebrow { margin-bottom: 34px; }
+      .close { font-size: 92px; font-weight: 700; line-height: 1.06; letter-spacing: -0.025em; max-width: 904px; }
+      .cta-row { margin-top: 58px; display: flex; }
+      .cta { display: inline-flex; align-items: center; gap: 16px; padding: 26px 44px; border-radius: 9999px; background: var(--white); color: var(--navy); font-size: 36px; font-weight: 700; line-height: 1; }
+      .cta svg { width: 28px; height: 28px; display: block; }
+      .url { margin-top: 30px; font-size: 30px; font-weight: 500; color: var(--blue-200); }
+      .foot { margin-top: 64px; font-size: 26px; font-weight: 500; color: var(--blue-300); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="25" data-width="1080" data-height="1350">
+
+      <div id="ground" class="clip" data-start="0" data-duration="25" data-track-index="0">
+        <div id="glow"></div>
+        <div id="grid"></div>
+      </div>
+
+      <!-- 1 · hook (0 – 3.4) -->
+      <div id="s1" class="scene clip" data-start="0" data-duration="3.4" data-track-index="1">
+        <div id="s1-eyebrow" class="eyebrow">Fitness app check-ins</div>
+        <h1 id="s1-hook" class="hook">Progress photos ask for a lot of <span class="disc-word">discipline.<svg id="disc-line" viewBox="0 0 400 14" preserveAspectRatio="none"><path id="disc-path" d="M2 7 L398 7" fill="none" stroke="#4F6DFF" stroke-width="6" stroke-linecap="round"/></svg></span></h1>
+      </div>
+
+      <!-- 2 · what the photo guides ask for (3.4 – 8.6) -->
+      <div id="s2" class="scene clip" data-start="3.4" data-duration="5.2" data-track-index="2">
+        <div id="s2-eyebrow" class="abs eyebrow">What the photo guides ask for</div>
+        <div id="list" class="abs glass">
+          <div class="item" id="i1"><div class="box"><i></i><svg viewBox="0 0 26 24"><path d="M2 13 L10 21 L24 3" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Same lighting</div>
+          <div class="item" id="i2"><div class="box"><i></i><svg viewBox="0 0 26 24"><path d="M2 13 L10 21 L24 3" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Same clothes</div>
+          <div class="item" id="i3"><div class="box"><i></i><svg viewBox="0 0 26 24"><path d="M2 13 L10 21 L24 3" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Same pose</div>
+          <div class="item" id="i4"><div class="box"><i></i><svg viewBox="0 0 26 24"><path d="M2 13 L10 21 L24 3" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Same time of day</div>
+          <div class="item" id="i5"><div class="box"><i></i><svg viewBox="0 0 26 24"><path d="M2 13 L10 21 L24 3" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span>A tripod, <small>or marks on the floor</small></span></div>
+        </div>
+        <div id="s2-caption" class="abs caption">The check-in then depends on<br>the member’s setup at home.</div>
+      </div>
+
+      <!-- 3 · guided capture (8.6 – 13.0) -->
+      <div id="s3" class="scene clip" data-start="8.6" data-duration="4.4" data-track-index="3">
+        <div id="s3-eyebrow" class="abs eyebrow">FitXpress, inside your app</div>
+        <div id="s3-head" class="abs head">Two guided photos,<br>front and side.</div>
+        <div id="shot" class="abs frame">
+          <img src="assets/capture-person-and-phone.webp" alt="" />
+          <div id="scan-window"><div id="scan-tint"></div><div id="scan-line"></div></div>
+        </div>
+        <div id="chips3" class="abs chips">
+          <div class="chip" id="c31"><span class="dot"></span>Capture pauses until pose and framing are met</div>
+          <div class="chip" id="c32"><span class="dot"></span>Voice prompts for members who scan alone</div>
+        </div>
+      </div>
+
+      <!-- 4 · results (13.0 – 17.2) -->
+      <div id="s4" class="scene clip" data-start="13.0" data-duration="4.2" data-track-index="4">
+        <div id="s4-eyebrow" class="abs eyebrow">Structured results</div>
+        <div id="s4-head" class="abs head">From the photos to<br>structured results.</div>
+        <div id="results" class="abs frame"><img src="assets/results-body-composition-phones.webp" alt="" /></div>
+        <div id="chips4" class="abs chips">
+          <div class="chip" id="c41"><span class="dot"></span>80+ body measurements</div>
+          <div class="chip" id="c42"><span class="dot"></span>Body composition estimates</div>
+          <div class="chip solid" id="c43"><span class="dot"></span>Under 45 seconds</div>
+        </div>
+      </div>
+
+      <!-- 5 · the member journey (17.2 – 21.4) -->
+      <div id="s5" class="scene clip" data-start="17.2" data-duration="4.2" data-track-index="5">
+        <div id="s5-eyebrow" class="abs eyebrow">Where fitness apps can use it</div>
+        <div id="steps" class="abs">
+          <div id="rail"></div><div id="rail-fill"></div>
+          <div class="step" id="p1"><div class="node"><i></i></div><b>Onboarding</b><span>A baseline scan at the start</span></div>
+          <div class="step" id="p2"><div class="node"><i></i></div><b>Scheduled check-ins</b><span>A second scan at the end of a training block</span></div>
+          <div class="step" id="p3"><div class="node"><i></i></div><b>Coach review</b><span>The change between two scans, without a visit</span></div>
+          <div class="step" id="p4"><div class="node"><i></i></div><b>Premium tier</b><span>3D progress views on the FitXpress Pro plan</span></div>
+        </div>
+      </div>
+
+      <!-- 6 · close (21.4 – 25) -->
+      <div id="s6" class="scene clip" data-start="21.4" data-duration="3.6" data-track-index="6">
+        <div id="s6-eyebrow" class="eyebrow">FitXpress for fitness apps</div>
+        <h2 id="s6-line" class="close">The app should do more of the work.</h2>
+        <div class="cta-row"><div id="cta" class="cta">Read where it fits<svg viewBox="0 0 24 24" fill="none" stroke="#050F40" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></div></div>
+        <div id="url" class="url">3dlook.ai/content-hub/ai-body-scanning-for-fitness</div>
+        <div id="foot" class="foot">FitXpress is not a medical device.</div>
+      </div>
+
+      <div id="logo" class="clip" data-start="0" data-duration="25" data-track-index="7"><img src="assets/3dlook-logo-white.svg" alt="3DLOOK" /></div>
+
+      <div id="ruler" class="clip" data-start="0" data-duration="25" data-track-index="8">
+        <div id="ruler-ticks"></div>
+        <div id="ruler-fill"></div>
+      </div>
+    </div>
+
+    <script>
+      const TOTAL = 25;
+      const S = { s1: [0, 3.4], s2: [3.4, 8.6], s3: [8.6, 13.0], s4: [13.0, 17.2], s5: [17.2, 21.4], s6: [21.4, 25] };
+      const tl = gsap.timeline({ paused: true });
+      const FROM = { opacity: 0, y: 40, filter: "blur(8px)" };
+      const IN = { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.7, ease: "power3.out" };
+      const out = (sels, end) => tl.to(sels, { opacity: 0, y: -24, duration: 0.42, ease: "power2.in" }, end - 0.5);
+      const chipIn = (sel, at) => tl.fromTo(sel, { opacity: 0, y: 26, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.55, ease: "power3.out" }, at);
+
+      // ground, logo, ruler
+      tl.fromTo("#glow", { x: -60, y: 0, scale: 1 }, { x: 60, y: 90, scale: 1.12, duration: TOTAL, ease: "sine.inOut" }, 0);
+      tl.fromTo("#grid", { y: 0 }, { y: -72, duration: TOTAL, ease: "none" }, 0);
+      tl.fromTo("#ruler-fill", { scaleX: 0 }, { scaleX: 1, duration: TOTAL, ease: "none" }, 0);
+
+      // 1 · hook, on screen from frame 0; a straight, strict line draws under "discipline."
+      const dp = document.querySelector("#disc-path"), dl = dp.getTotalLength();
+      tl.fromTo("#s1-hook", { scale: 1.0, transformOrigin: "0% 50%" }, { scale: 1.025, duration: 2.9, ease: "sine.inOut" }, 0);
+      tl.fromTo(dp, { attr: { "stroke-dasharray": dl, "stroke-dashoffset": dl } }, { attr: { "stroke-dashoffset": 0 }, duration: 0.8, ease: "power2.inOut" }, 0.5);
+      out(["#s1-eyebrow", "#s1-hook"], S.s1[1]);
+
+      // 2 · the checklist ticks itself off, one rule at a time
+      const s2 = S.s2[0];
+      tl.fromTo("#s2-eyebrow", FROM, { ...IN }, s2 + 0.1);
+      tl.fromTo("#list", FROM, { ...IN }, s2 + 0.2);
+      ["#i1", "#i2", "#i3", "#i4", "#i5"].forEach((id, k) => {
+        const at = s2 + 0.75 + k * 0.42;
+        tl.fromTo(id + " .box i", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "power2.out" }, at);
+        const p = document.querySelector(id + " .box path"), L = p.getTotalLength();
+        tl.fromTo(p, { attr: { "stroke-dasharray": L, "stroke-dashoffset": L } }, { attr: { "stroke-dashoffset": 0 }, duration: 0.25, ease: "power2.out" }, at + 0.08);
+      });
+      tl.fromTo("#s2-caption", FROM, { ...IN }, s2 + 3.0);
+      out(["#s2-eyebrow", "#list", "#s2-caption"], S.s2[1]);
+
+      // 3 · guided capture, scan sweep on the phone
+      const s3 = S.s3[0];
+      tl.fromTo("#s3-eyebrow", FROM, { ...IN }, s3 + 0.1);
+      tl.fromTo("#s3-head", FROM, { ...IN }, s3 + 0.2);
+      tl.fromTo("#shot", { opacity: 0, y: 50, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.8, ease: "power3.out" }, s3 + 0.35);
+      tl.fromTo("#scan-line", { y: 0, opacity: 0 }, { y: 466, opacity: 1, duration: 1.5, ease: "power1.inOut" }, s3 + 1.0);
+      tl.fromTo("#scan-tint", { height: 0 }, { height: 470, duration: 1.5, ease: "power1.inOut" }, s3 + 1.0);
+      tl.to(["#scan-line", "#scan-tint"], { opacity: 0, duration: 0.35, ease: "power2.out" }, s3 + 2.55);
+      chipIn("#c31", s3 + 1.3);
+      chipIn("#c32", s3 + 2.2);
+      out(["#s3-eyebrow", "#s3-head", "#shot", "#chips3"], S.s3[1]);
+
+      // 4 · results
+      const s4 = S.s4[0];
+      tl.fromTo("#s4-eyebrow", FROM, { ...IN }, s4 + 0.1);
+      tl.fromTo("#s4-head", FROM, { ...IN }, s4 + 0.2);
+      tl.fromTo("#results", { opacity: 0, y: 50, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.8, ease: "power3.out" }, s4 + 0.35);
+      tl.fromTo("#results img", { scale: 1.06 }, { scale: 1.0, duration: 3.6, ease: "sine.out" }, s4 + 0.35);
+      ["#c41", "#c42", "#c43"].forEach((c, i) => chipIn(c, s4 + 1.3 + i * 0.4));
+      out(["#s4-eyebrow", "#s4-head", "#results", "#chips4"], S.s4[1]);
+
+      // 5 · the member journey, one stop at a time
+      const s5 = S.s5[0];
+      tl.fromTo("#s5-eyebrow", FROM, { ...IN }, s5 + 0.1);
+      tl.fromTo("#rail", { opacity: 0 }, { opacity: 1, duration: 0.4 }, s5 + 0.2);
+      tl.fromTo("#rail-fill", { scaleY: 0 }, { scaleY: 1, duration: 2.0, ease: "power1.inOut" }, s5 + 0.3);
+      ["#p1", "#p2", "#p3", "#p4"].forEach((p, i) => tl.fromTo(p, { opacity: 0, x: -24, filter: "blur(6px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.55, ease: "power3.out" }, s5 + 0.3 + i * 0.58));
+      out(["#s5-eyebrow", "#steps"], S.s5[1]);
+
+      // 6 · close, held to the end
+      const s6 = S.s6[0];
+      tl.fromTo("#s6-eyebrow", FROM, { ...IN }, s6 + 0.1);
+      tl.fromTo("#s6-line", FROM, { ...IN, duration: 0.85 }, s6 + 0.25);
+      tl.fromTo("#cta", { opacity: 0, y: 24, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.6, ease: "power3.out" }, s6 + 0.8);
+      tl.fromTo("#url", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, s6 + 1.05);
+      tl.fromTo("#foot", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, s6 + 1.25);
+      tl.fromTo("#cta svg", { x: 0, y: 0 }, { x: 4, y: -4, duration: 0.5, ease: "sine.inOut", repeat: 2, yoyo: true }, s6 + 1.6);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

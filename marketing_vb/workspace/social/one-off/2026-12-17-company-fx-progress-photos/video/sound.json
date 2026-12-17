@@ -1,0 +1,43 @@
+{
+  "bed": {
+    "licence": "CC BY 4.0",
+    "title": "Happy Beats / Business Moves Vol. 10",
+    "author": "Sascha Ende",
+    "source_url": "https://ende.app/en",
+    "file": "happy-beats-business-moves-vol-10-by-ende-dot-app.mp3",
+    "start_s": 3.23,
+    "beat_fit": {
+      "start_s": 3.23,
+      "tempo_bpm": 109.96,
+      "mean_miss_ms": 88,
+      "window_intensity": 0.83,
+      "miss_ms": {
+        "land@0.21": 113,
+        "whoosh@3.587": 2,
+        "tick@3.95": 169,
+        "pop@4.154": 35,
+        "pop@4.574": 14,
+        "pop@4.994": 4,
+        "pop@5.414": 87,
+        "pop@5.834": 224,
+        "whoosh@8.787": 1,
+        "pop@9.904": 26,
+        "pop@10.804": 165,
+        "whoosh@13.187": 35,
+        "pop@14.304": 61,
+        "pop@14.704": 73,
+        "pop@15.104": 219,
+        "whoosh@17.337": 168,
+        "hit@22.2": 216
+      }
+    }
+  },
+  "mix": {
+    "peak_dbfs": -1.01,
+    "true_peak_dbtp": -1.0,
+    "lufs_i": -14.3,
+    "limiter_max_db": 3.1
+  },
+  "cues": 17,
+  "file": "2026-12-17-company-fx-progress-photos-feed-sound.mp4"
+}

@@ -1,0 +1,40 @@
+{
+  "bed": {
+    "licence": "CC BY 4.0",
+    "title": "Happy Beats / Business Moves Vol. 11",
+    "author": "Sascha Ende",
+    "source_url": "https://ende.app/en",
+    "file": "happy-beats-business-moves-vol-11-by-ende-dot-app.mp3",
+    "start_s": 23.2,
+    "beat_fit": {
+      "start_s": 23.2,
+      "tempo_bpm": 114.84,
+      "mean_miss_ms": 116,
+      "window_intensity": 0.95,
+      "miss_ms": {
+        "land@0.21": 236,
+        "whoosh@3.587": 67,
+        "tick@3.95": 238,
+        "pop@4.404": 216,
+        "pop@5.204": 29,
+        "whoosh@8.387": 4,
+        "pop@9.504": 57,
+        "pop@10.754": 250,
+        "whoosh@12.987": 141,
+        "pop@14.354": 170,
+        "whoosh@17.337": 5,
+        "pop@17.554": 212,
+        "pop@18.454": 55,
+        "hit@21.8": 243
+      }
+    }
+  },
+  "mix": {
+    "peak_dbfs": -1.01,
+    "true_peak_dbtp": -1.0,
+    "lufs_i": -14.2,
+    "limiter_max_db": 3.1
+  },
+  "cues": 14,
+  "file": "2026-12-17-company-ai-wrist-feed-sound.mp4"
+}

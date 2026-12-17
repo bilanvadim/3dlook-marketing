@@ -1,0 +1,282 @@
+<!doctype html>
+<!--
+  One-off video for Nika's AI Wrist Measurement post on the 3DLOOK company page (linkedin-company, 2026-12-17).
+  1080×1350 (4:5, LinkedIn feed), 25 s, silent. Built by ../build.sh into
+  ~/.cache/mvb-social-video/oneoff-2026-12-17-company-ai-wrist/feed/ and rendered with hyperframes@0.9.1.
+
+  Every line on screen comes from post/post.md. The only number is CLM-PERF-002 «Processing in under 10 seconds»
+  (APPROVED for social, D-065); no accuracy figures (D-046). Product imagery is the live /wrist-measurement/ page's own
+  set (brand-assets/product-imagery/wrist/). Colour: Wrist violet (DESIGN.md §2: --wm-deep / --wm / --wm-l), house
+  stat-reel layout and motion otherwise.
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1350" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Satoshi"; font-weight: 400; src: local("Satoshi Regular"), local("Satoshi-Regular"); }
+      @font-face { font-family: "Satoshi"; font-weight: 500; src: local("Satoshi Medium"), local("Satoshi-Medium"); }
+      @font-face { font-family: "Satoshi"; font-weight: 700; src: local("Satoshi Bold"), local("Satoshi-Bold"); }
+      @font-face { font-family: "Satoshi"; font-weight: 900; src: local("Satoshi Black"), local("Satoshi-Black"); }
+
+      :root {
+        --deep: #1B0942;
+        --wm: #7A3CF0;
+        --wm-l: #B89BEE;
+        --wm-100: #E9DFFC;
+        --white: #FFFFFF;
+        --pad-x: 88px;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1350px; overflow: hidden; background: var(--deep); }
+      #root { width: 100%; height: 100%; position: relative; font-family: "Satoshi", sans-serif; color: var(--white); }
+
+      /* ground */
+      #ground { position: absolute; inset: 0; background: var(--deep); overflow: hidden; }
+      #glow {
+        position: absolute; left: 50%; top: 32%; width: 1500px; height: 1500px;
+        margin-left: -750px; margin-top: -750px; border-radius: 50%;
+        background: radial-gradient(circle at center, rgba(122,60,240,0.50) 0%, rgba(84,36,180,0.42) 28%, rgba(46,16,110,0.34) 48%, rgba(27,9,66,0) 70%);
+      }
+      #grid {
+        position: absolute; inset: 0;
+        background-image:
+          repeating-linear-gradient(0deg, rgba(184,155,238,0.07) 0 1px, transparent 1px 72px),
+          repeating-linear-gradient(90deg, rgba(184,155,238,0.07) 0 1px, transparent 1px 72px);
+        -webkit-mask-image: radial-gradient(ellipse at 50% 40%, #000 0%, rgba(0,0,0,0.6) 45%, transparent 80%);
+                mask-image: radial-gradient(ellipse at 50% 40%, #000 0%, rgba(0,0,0,0.6) 45%, transparent 80%);
+      }
+
+      /* furniture */
+      #logo { position: absolute; left: var(--pad-x); top: 96px; width: 300px; height: 44px; }
+      #logo img { width: 300px; height: 44px; display: block; }
+      #ruler { position: absolute; left: var(--pad-x); right: var(--pad-x); bottom: 96px; height: 22px; }
+      #ruler-ticks {
+        position: absolute; inset: 0;
+        background-image:
+          linear-gradient(rgba(184,155,238,0.35), rgba(184,155,238,0.35)),
+          repeating-linear-gradient(90deg, rgba(184,155,238,0.35) 0 2px, transparent 2px 36px);
+        background-size: 100% 2px, 100% 10px; background-position: 0 100%, 0 100%; background-repeat: no-repeat;
+      }
+      #ruler-fill { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: var(--wm); transform-origin: left center; }
+
+      /* scenes */
+      .scene { position: absolute; inset: 0; }
+      .abs { position: absolute; }
+      .eyebrow { font-size: 30px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--wm-l); }
+      .frame { border-radius: 32px; overflow: hidden; background: #fff; box-shadow: 0 34px 90px rgba(8,2,30,0.55); }
+      .frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+      .caption { font-size: 48px; font-weight: 500; line-height: 1.2; color: var(--wm-100); max-width: 904px; }
+
+      /* 1 · hook */
+      #s1 { display: flex; flex-direction: column; justify-content: center; padding: 216px var(--pad-x) 210px; }
+      #s1 .eyebrow { margin-bottom: 36px; }
+      .hook { font-size: 112px; font-weight: 700; line-height: 1.04; letter-spacing: -0.025em; max-width: 904px; }
+      .string-word { position: relative; display: inline-block; color: var(--wm-l); }
+      #string-line { position: absolute; left: -6px; right: -6px; bottom: -26px; height: 34px; overflow: visible; }
+
+      /* 2 · what the guides say */
+      #s2-eyebrow { left: var(--pad-x); top: 236px; }
+      #hand-card { left: var(--pad-x); top: 300px; width: 460px; height: 720px; border-radius: 32px; overflow: hidden;
+        background: linear-gradient(180deg, #F7F3FF 0%, #E6DBFB 100%); box-shadow: 0 34px 90px rgba(8,2,30,0.5); }
+      #hand { position: absolute; left: 8px; top: 0; height: 900px; width: auto; }
+      .mline { position: absolute; height: 4px; border-radius: 4px; background: var(--wm); transform-origin: left center; box-shadow: 0 0 0 2px rgba(255,255,255,0.35); }
+      .mdot { position: absolute; width: 18px; height: 18px; border-radius: 50%; background: var(--wm); border: 4px solid #fff; }
+      .mlabel { position: absolute; left: 584px; font-size: 36px; font-weight: 700; line-height: 1; white-space: nowrap; }
+      .mlabel span { color: var(--wm-l); }
+      #s2-caption { left: var(--pad-x); top: 1080px; }
+
+      /* 3 · the product: capture */
+      #s3-eyebrow, #s4-eyebrow, #s5-eyebrow { left: var(--pad-x); top: 236px; }
+      #s3-head { left: var(--pad-x); top: 282px; font-size: 76px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.05; }
+      #shot3 { left: 250px; top: 392px; width: 580px; height: 540px; }
+      #shot3 img { position: absolute; inset: 0; }
+      #shot3 .b { opacity: 0; }
+      #chips { left: var(--pad-x); right: var(--pad-x); top: 966px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+      .chip { display: inline-flex; align-items: center; gap: 14px; padding: 16px 28px; border-radius: 9999px; font-size: 31px; font-weight: 700; line-height: 1; background: rgba(233,223,252,0.08); border: 1.5px solid rgba(184,155,238,0.40); }
+      .chip .dot { width: 14px; height: 14px; border-radius: 9999px; background: var(--wm); box-shadow: 0 0 0 5px rgba(122,60,240,0.30); }
+      .chip.solid { background: var(--white); color: var(--deep); border-color: var(--white); }
+
+      /* 4 · size chart → recommendation */
+      #s4-head { left: var(--pad-x); top: 282px; max-width: 904px; font-size: 64px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.06; }
+      #laptop { left: var(--pad-x); top: 470px; width: 600px; height: 500px; }
+      #laptop img { object-position: 62% 38%; }
+      #phone4 { left: 600px; top: 540px; width: 392px; height: 500px; }
+      #phone4 img { object-position: 50% 42%; }
+      #s4-caption { left: var(--pad-x); top: 1096px; font-size: 46px; }
+
+      /* 5 · where brands can use it */
+      #tiles { left: var(--pad-x); top: 300px; width: 904px; display: grid; grid-template-columns: 444px 444px; gap: 16px; }
+      .tile { position: relative; width: 444px; height: 340px; border-radius: 26px; overflow: hidden; box-shadow: 0 24px 60px rgba(8,2,30,0.5); }
+      .tile img { width: 100%; height: 100%; object-fit: cover; display: block; }
+      .tile::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(27,9,66,0) 52%, rgba(27,9,66,0.86) 100%); }
+      .tile b { position: absolute; left: 26px; bottom: 22px; z-index: 1; font-size: 36px; font-weight: 700; line-height: 1; }
+      #t1 img { object-position: 50% 62%; }
+      #t2 img { object-position: 50% 70%; }
+      #t3 img { object-position: 50% 52%; }
+      #t4 img { object-position: 50% 52%; }
+      #s5-caption { left: var(--pad-x); top: 1046px; font-size: 44px; }
+
+      /* 6 · close */
+      #s6 { display: flex; flex-direction: column; justify-content: center; padding: 216px var(--pad-x) 230px; }
+      #s6 .eyebrow { margin-bottom: 34px; }
+      .close { font-size: 80px; font-weight: 700; line-height: 1.06; letter-spacing: -0.025em; max-width: 904px; }
+      .cta-row { margin-top: 58px; display: flex; }
+      .cta { display: inline-flex; align-items: center; gap: 16px; padding: 26px 44px; border-radius: 9999px; background: var(--white); color: var(--deep); font-size: 36px; font-weight: 700; line-height: 1; }
+      .cta svg { width: 28px; height: 28px; display: block; }
+      .url { margin-top: 30px; font-size: 30px; font-weight: 500; color: var(--wm-l); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="25" data-width="1080" data-height="1350">
+
+      <div id="ground" class="clip" data-start="0" data-duration="25" data-track-index="0">
+        <div id="glow"></div>
+        <div id="grid"></div>
+      </div>
+
+      <!-- 1 · hook (0 – 3.4) -->
+      <div id="s1" class="scene clip" data-start="0" data-duration="3.4" data-track-index="1">
+        <div id="s1-eyebrow" class="eyebrow">Bracelets and watches online</div>
+        <h1 id="s1-hook" class="hook">Wrist sizing still starts with a <span class="string-word">string.<svg id="string-line" viewBox="0 0 360 34" preserveAspectRatio="none"><path id="string-path" d="M2 18 C 40 2, 70 32, 110 16 S 180 4, 220 20 S 300 30, 358 12" fill="none" stroke="#7A3CF0" stroke-width="6" stroke-linecap="round"/></svg></span></h1>
+      </div>
+
+      <!-- 2 · what the guides say (3.4 – 8.2) -->
+      <div id="s2" class="scene clip" data-start="3.4" data-duration="4.8" data-track-index="2">
+        <div id="s2-eyebrow" class="abs eyebrow">What the sizing guides say</div>
+        <div id="hand-card" class="abs"><img id="hand" src="assets/hand-render-full.png" alt="" /></div>
+        <div id="la" class="mline" style="left:262px; top:833px; width:300px;"></div>
+        <div id="da" class="mdot" style="left:254px; top:826px;"></div>
+        <div id="ta" class="mlabel" style="top:817px;">Just above <span>the wrist bone?</span></div>
+        <div id="lb" class="mline" style="left:262px; top:909px; width:300px;"></div>
+        <div id="db" class="mdot" style="left:254px; top:902px;"></div>
+        <div id="tb" class="mlabel" style="top:893px;">Just below <span>it?</span></div>
+        <div id="s2-caption" class="abs caption">A wrong size can mean a return,<br>or resizing and another shipment.</div>
+      </div>
+
+      <!-- 3 · the product: two guided photos (8.2 – 12.8) -->
+      <div id="s3" class="scene clip" data-start="8.2" data-duration="4.6" data-track-index="3">
+        <div id="s3-eyebrow" class="abs eyebrow">AI Wrist Measurement</div>
+        <div id="s3-head" class="abs">Two guided phone photos.</div>
+        <div id="shot3" class="abs frame">
+          <img class="a" src="assets/how-1-capture.webp" alt="" style="object-position: 50% 44%;" />
+          <img class="b" src="assets/how-2-measure.webp" alt="" style="object-position: 50% 40%;" />
+        </div>
+        <div id="chips" class="abs">
+          <div class="chip" id="c1"><span class="dot"></span>A standard card for scale</div>
+          <div class="chip solid" id="c2"><span class="dot"></span>Processed in under 10 seconds</div>
+        </div>
+      </div>
+
+      <!-- 4 · the brand's size chart → a size before checkout (12.8 – 17.2) -->
+      <div id="s4" class="scene clip" data-start="12.8" data-duration="4.4" data-track-index="4">
+        <div id="s4-eyebrow" class="abs eyebrow">Your size chart</div>
+        <div id="s4-head" class="abs">Matched to the brand’s own size chart.</div>
+        <div id="laptop" class="abs frame"><img src="assets/how-3-match-laptop.webp" alt="" /></div>
+        <div id="phone4" class="abs frame"><img src="assets/how-4-recommend.webp" alt="" /></div>
+        <div id="s4-caption" class="abs caption">A size recommendation before checkout.</div>
+      </div>
+
+      <!-- 5 · where brands can use it (17.2 – 21.0) -->
+      <div id="s5" class="scene clip" data-start="17.2" data-duration="3.8" data-track-index="5">
+        <div id="s5-eyebrow" class="abs eyebrow">Where brands can use it</div>
+        <div id="tiles" class="abs">
+          <div class="tile" id="t1"><img src="assets/use-case-jewelry.webp" alt="" /><b>Fine jewelry</b></div>
+          <div class="tile" id="t2"><img src="assets/use-case-watches.webp" alt="" /><b>Watches</b></div>
+          <div class="tile" id="t3"><img src="assets/use-case-wearables.webp" alt="" /><b>Wearables</b></div>
+          <div class="tile" id="t4"><img src="assets/use-case-health.webp" alt="" /><b>Connected health</b></div>
+        </div>
+        <div id="s5-caption" class="abs caption">Inside the brand’s own buying journey.</div>
+      </div>
+
+      <!-- 6 · close (21.0 – 25) -->
+      <div id="s6" class="scene clip" data-start="21.0" data-duration="4.0" data-track-index="6">
+        <div id="s6-eyebrow" class="eyebrow">AI Wrist Measurement by 3DLOOK</div>
+        <h2 id="s6-line" class="close">The wrist measurement deserves the same care as the purchase.</h2>
+        <div class="cta-row"><div id="cta" class="cta">Read how it works<svg viewBox="0 0 24 24" fill="none" stroke="#1B0942" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></div></div>
+        <div id="url" class="url">3dlook.ai/content-hub/ai-wrist-measurement-expansion</div>
+      </div>
+
+      <div id="logo" class="clip" data-start="0" data-duration="25" data-track-index="7"><img src="assets/3dlook-logo-white.svg" alt="3DLOOK" /></div>
+
+      <div id="ruler" class="clip" data-start="0" data-duration="25" data-track-index="8">
+        <div id="ruler-ticks"></div>
+        <div id="ruler-fill"></div>
+      </div>
+    </div>
+
+    <script>
+      const TOTAL = 25;
+      const S = { s1: [0, 3.4], s2: [3.4, 8.2], s3: [8.2, 12.8], s4: [12.8, 17.2], s5: [17.2, 21.0], s6: [21.0, 25] };
+      const tl = gsap.timeline({ paused: true });
+      const FROM = { opacity: 0, y: 40, filter: "blur(8px)" };
+      const IN = { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.7, ease: "power3.out" };
+      const out = (sels, end) => tl.to(sels, { opacity: 0, y: -24, duration: 0.42, ease: "power2.in" }, end - 0.5);
+
+      // ground, logo, ruler
+      tl.fromTo("#glow", { x: -60, y: 0, scale: 1 }, { x: 60, y: 90, scale: 1.12, duration: TOTAL, ease: "sine.inOut" }, 0);
+      tl.fromTo("#grid", { y: 0 }, { y: -72, duration: TOTAL, ease: "none" }, 0);
+      tl.fromTo("#ruler-fill", { scaleX: 0 }, { scaleX: 1, duration: TOTAL, ease: "none" }, 0);
+
+      // 1 · hook, on screen from frame 0 (LinkedIn previews take the first frame); a string draws under "string."
+      const sp = document.querySelector("#string-path"), sl = sp.getTotalLength();
+      tl.fromTo("#s1-hook", { scale: 1.0, transformOrigin: "0% 50%" }, { scale: 1.025, duration: 2.9, ease: "sine.inOut" }, 0);
+      tl.fromTo(sp, { attr: { "stroke-dasharray": sl, "stroke-dashoffset": sl } }, { attr: { "stroke-dashoffset": 0 }, duration: 0.9, ease: "power2.inOut" }, 0.5);
+      out(["#s1-eyebrow", "#s1-hook"], S.s1[1]);
+
+      // 2 · two guides, two places on the wrist
+      const s2 = S.s2[0];
+      tl.fromTo("#s2-eyebrow", FROM, { ...IN }, s2 + 0.1);
+      tl.fromTo("#hand-card", { opacity: 0, x: -40, filter: "blur(8px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.8, ease: "power3.out" }, s2 + 0.2);
+      tl.fromTo("#hand", { y: 10 }, { y: -10, duration: 4.4, ease: "sine.inOut" }, s2 + 0.2);
+      tl.fromTo("#da", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "power2.out" }, s2 + 0.9);
+      tl.fromTo("#la", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power2.out" }, s2 + 1.0);
+      tl.fromTo("#ta", { opacity: 0, x: -16 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, s2 + 1.35);
+      tl.fromTo("#db", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "power2.out" }, s2 + 1.7);
+      tl.fromTo("#lb", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power2.out" }, s2 + 1.8);
+      tl.fromTo("#tb", { opacity: 0, x: -16 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, s2 + 2.15);
+      tl.fromTo("#s2-caption", FROM, { ...IN }, s2 + 2.6);
+      out(["#s2-eyebrow", "#hand-card", "#la", "#da", "#ta", "#lb", "#db", "#tb", "#s2-caption"], S.s2[1]);
+
+      // 3 · capture → measured
+      const s3 = S.s3[0];
+      tl.fromTo("#s3-eyebrow", FROM, { ...IN }, s3 + 0.1);
+      tl.fromTo("#s3-head", FROM, { ...IN }, s3 + 0.2);
+      tl.fromTo("#shot3", { opacity: 0, y: 50, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.8, ease: "power3.out" }, s3 + 0.35);
+      tl.fromTo("#shot3 .a", { scale: 1.06 }, { scale: 1.0, duration: 2.2, ease: "sine.out" }, s3 + 0.35);
+      tl.fromTo("#shot3 .b", { opacity: 0, scale: 1.04 }, { opacity: 1, scale: 1.0, duration: 0.6, ease: "power2.out" }, s3 + 2.2);
+      tl.fromTo("#c1", { opacity: 0, y: 26, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.55, ease: "power3.out" }, s3 + 1.2);
+      tl.fromTo("#c2", { opacity: 0, y: 26, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.55, ease: "power3.out" }, s3 + 2.5);
+      out(["#s3-eyebrow", "#s3-head", "#shot3", "#chips"], S.s3[1]);
+
+      // 4 · the size chart, then the recommendation on the product page
+      const s4 = S.s4[0];
+      tl.fromTo("#s4-eyebrow", FROM, { ...IN }, s4 + 0.1);
+      tl.fromTo("#s4-head", FROM, { ...IN }, s4 + 0.2);
+      tl.fromTo("#laptop", { opacity: 0, x: -40, scale: 0.98 }, { opacity: 1, x: 0, scale: 1, duration: 0.8, ease: "power3.out" }, s4 + 0.45);
+      tl.fromTo("#phone4", { opacity: 0, y: 70 }, { opacity: 1, y: 0, duration: 0.8, ease: "power3.out" }, s4 + 1.5);
+      tl.fromTo("#s4-caption", FROM, { ...IN }, s4 + 2.0);
+      out(["#s4-eyebrow", "#s4-head", "#laptop", "#phone4", "#s4-caption"], S.s4[1]);
+
+      // 5 · four use cases
+      const s5 = S.s5[0];
+      tl.fromTo("#s5-eyebrow", FROM, { ...IN }, s5 + 0.1);
+      ["#t1", "#t2", "#t3", "#t4"].forEach((t, i) => tl.fromTo(t, { opacity: 0, y: 34, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.6, ease: "power3.out" }, s5 + 0.3 + i * 0.3));
+      tl.fromTo("#s5-caption", FROM, { ...IN }, s5 + 1.7);
+      out(["#s5-eyebrow", "#tiles", "#s5-caption"], S.s5[1]);
+
+      // 6 · close, held to the end
+      const s6 = S.s6[0];
+      tl.fromTo("#s6-eyebrow", FROM, { ...IN }, s6 + 0.1);
+      tl.fromTo("#s6-line", FROM, { ...IN, duration: 0.85 }, s6 + 0.25);
+      tl.fromTo("#cta", { opacity: 0, y: 24, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.6, ease: "power3.out" }, s6 + 0.8);
+      tl.fromTo("#url", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, s6 + 1.05);
+      tl.fromTo("#cta svg", { x: 0, y: 0 }, { x: 4, y: -4, duration: 0.5, ease: "sine.inOut", repeat: 2, yoyo: true }, s6 + 1.6);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
