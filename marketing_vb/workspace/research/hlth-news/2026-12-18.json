@@ -1,0 +1,95 @@
+{
+ "generated": "2026-12-18T05:40:12+00:00",
+ "items": [
+  {
+   "id": "65fdedf8-f0f8-47cb-b562-477b322a8dc1",
+   "title": "FDA Approves Grail's Galleri as First Multi-Cancer Blood Screening Test",
+   "date": "2026-12-17",
+   "tags": [
+    "Cancer Care",
+    "Life Sciences (Pharma & Biotech)",
+    "Government",
+    "Diagnostics",
+    "Health Tech, Solutions & Services",
+    "Policy and Regulation"
+   ],
+   "url": "https://hlth.com/insights/news/fda-approves-grail-s-galleri-as-first-multi-cancer-blood-screening-test"
+  },
+  {
+   "id": "71991455-d067-4491-b480-9ffbe5e48184",
+   "title": "Elevance Health Launches Deductible-Free Clear Choice Flex Employer Plan",
+   "date": "2026-12-17",
+   "tags": [
+    "Alternative Payment Models",
+    "Payer (Insurer)",
+    "Price Transparency",
+    "Employee Wellness / Benefits / Workplace Health"
+   ],
+   "url": "https://hlth.com/insights/news/elevance-health-launches-deductible-free-clear-choice-flex-employer-plan"
+  },
+  {
+   "id": "49267210-0538-4da9-850a-d9c5b46d3e5a",
+   "title": "SuperDial Raises $38.5M to Scale AI Platform for Revenue Cycle Teams",
+   "date": "2026-12-17",
+   "tags": [
+    "Investments and Partnerships",
+    "Operational Efficiency",
+    "Startup",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/superdial-raises-38-5m-to-scale-ai-platform-for-revenue-cycle-teams"
+  }
+ ],
+ "analyses": {
+  "65fdedf8-f0f8-47cb-b562-477b322a8dc1": {
+   "id": "65fdedf8-f0f8-47cb-b562-477b322a8dc1",
+   "score": 0,
+   "segment": "—",
+   "what": "FDA схвалило Galleri від Grail, перший аналіз крові для скринінгу багатьох видів раку, для дорослих від 50 років. Ціну для самостійної оплати знижено з $949 до $799.",
+   "why": "Онкодіагностика за аналізом крові, без зв'язку з вимірюванням тіла, BMI чи програмами схуднення.",
+   "play": "none",
+   "companies": [
+    "Grail",
+    "STAT"
+   ],
+   "caveat": "",
+   "_date": "2026-12-17"
+  },
+  "71991455-d067-4491-b480-9ffbe5e48184": {
+   "id": "71991455-d067-4491-b480-9ffbe5e48184",
+   "score": 1,
+   "segment": "FitXpress §4 Health Plans / Employer Wellness",
+   "what": "Elevance Health запускає Clear Choice Flex, план для роботодавців без deductible і copay, з цифровим Healthcare Wallet. Старт для окремих роботодавців Нью-Йорка у 2027, інші ринки у 2028.",
+   "why": "Elevance належить до сегмента health plans, але новина про дизайн оплати й прозорість цін: wellness-винагород, біометрії чи програм ваги в ній немає.",
+   "play": "none",
+   "companies": [
+    "Elevance Health",
+    "UnitedHealthcare",
+    "Surest",
+    "Sidecar Health"
+   ],
+   "caveat": "Elevance дуже великий enterprise, а новина не дає конкретного приводу для контакту.",
+   "_date": "2026-12-17"
+  },
+  "49267210-0538-4da9-850a-d9c5b46d3e5a": {
+   "id": "49267210-0538-4da9-850a-d9c5b46d3e5a",
+   "score": 0,
+   "segment": "—",
+   "what": "SuperDial залучив $38.5M Series B (equity під проводом N47 і venture debt від Customers Bank) на AI-агентів для revenue cycle: перевірка страхового покриття, prior authorization, статуси claims.",
+   "why": "Адміністративна автоматизація розрахунків зі страховиками, дані тіла в цьому процесі не використовуються.",
+   "play": "none",
+   "companies": [
+    "SuperDial",
+    "N47",
+    "Customers Bank",
+    "Omega Healthcare",
+    "Riverside Healthcare",
+    "Guardian"
+   ],
+   "caveat": "",
+   "_date": "2026-12-17"
+  }
+ },
+ "posts": []
+}
