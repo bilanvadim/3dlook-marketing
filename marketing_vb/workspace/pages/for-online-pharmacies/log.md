@@ -319,3 +319,23 @@ Built on top of d1a49be8 as a new commit (20f81f68 is not reverted, it is replac
 Asel's prototype (Slack F0CTFH8E24V) judged: round 8, 64/85, hard fail on the assumed inputs (`judge-round-8.json`). Vadim: keep
 it as an example, end with the pilot. Applied on top of her file, unscored: GPhC action plan 9012878 citation removed (it is about
 "real time photographs"), GP cost £171 → £128 (same basis as band 8a), results recalculated, two assumption notes cut to one.
+
+
+## 2026-12-18, short version
+
+Asel's 12-18 prototype (Slack F0CTZG7Q8BW, about 2,640 words, her judge run 66/85). Vadim: too much text, the hero needs a real
+product image. `page.html` is now the short version built on her file, about 1,700 words:
+- Hero: product capture image (`fitxpress/capture-person-and-phone.webp`, live URL fit-works-two.webp) in place of the order timeline.
+- H1 (Vadim 12-18, the round-12 judge's wording): "FitXpress for online pharmacies: weight-loss prescribing decisions backed by
+  live photos and a weight check". It must name both things a pharmacy can buy. "Fraud prevention" stays out of the H1.
+- Eyebrow "Weight checks for online pharmacies" (focus keyphrase in visible copy).
+- Comparison block: ITV sentence moved to the problem block (primary itv.com link), action-plan sentence and the GP £128 row
+  removed, one cost row left (pharmacist prescriber, £82), saving stated as about £4.10 per order next to $1.50-$2.00 per scan.
+- Product facts from Vadim 12-18: photos are stored by the pharmacy in both options, and with the full solution FitXpress deletes
+  its copy immediately or within 30 days after processing; the scan replaces the photo upload patients already do, it is not an
+  extra step.
+- Not applied: "FitXpress flags mismatches" (tech-spec gives the threshold to the pharmacy's system); any gloss on the 3.5% figure.
+- Judge rounds 9-13: 72, 70, 72, 72, 79 of 85, no hard fails (`judge-round-9.json` ... `judge-round-13.json`). Unscored after
+  round 13: the paragraph under the comparison table (judge's one_fix) and the two "replaces the photo upload" lines.
+- Renders at 375 / 768 / 1280 / 1440 with no horizontal scroll; screenshots refreshed. JSON-LD parses, FAQ text matches the schema.
+- NOT synced yet: `page.md` and `fact-sheet.md` still describe the 12-17 version (Asel asked to sync). Sent to Asel 12-18.

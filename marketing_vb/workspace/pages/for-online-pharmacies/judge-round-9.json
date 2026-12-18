@@ -1,0 +1,40 @@
+{
+  "scores": {
+    "Proof of belonging to the vertical": 11,
+    "Claims discipline": 10,
+    "Sales argument": 9,
+    "Uniqueness against the parent": 8,
+    "Conversion": 8,
+    "Copy in the buyer's language": 8,
+    "Human copy": 7,
+    "Search and AI visibility": 8,
+    "Place in the site and technical layer": 3
+  },
+  "total": 72,
+  "hard_fails": [],
+  "lowest": "Sales argument",
+  "one_fix": "In the Compare block, directly under the table, add: \"The cost rows cover prescriber time only and exclude the FitXpress plan, which starts at $1,000 a month for 500 API requests.\" Without it, the £4.69 and £3.01 figures read as the full cost per order with FitXpress, and the page's main money argument fails the first finance check.",
+  "points_lost": {
+    "Proof of belonging to the vertical": "-4. The GPhC guidance, the GPhC review, the inspection quote and the superintendent pharmacist are strong vertical facts. But no pharmacy system is named: step 3 says only \"the pharmacy's system\", although the fact sheet describes a patient medication record (PMR) or order management system. Only one of the eight logos is an online pharmacy, and there is no quote or anonymized result from a pharmacy workflow. GLP-1, the category driving this market, appears only in the FAQ.",
+    "Claims discipline": "-5. (1) The £ savings and the 50 hours rest entirely on assumed inputs with no source (4 vs 2 minutes, 30% vs 5% new photos), all favoring FitXpress. They are labelled, so not scored as a hard fail, but the fact sheet says the exception is still pending confirmation. (2) \"Cost per order\" under Standardized live capture leaves out the FitXpress fee without saying so. (3) The £128 rate is per hour of GMS activity and excludes direct care staff, while the £82 rate is per working hour; the page discloses neither the different bases nor the staff exclusion. (4) GLP-1 is never expanded. (5) The fact sheet says the GDPR role sentence is included verbatim, but the page has only the DPA line, so controller and processor roles are never stated. (6) The source labelled ITV News links to an STV syndication.",
+    "Sales argument": "-6. The H1 ends in an output list (\"standardized photos and a weight check\"), not the outcome the pharmacy pays for, and the lede also opens on outputs. The record block is a feature list where the kit asks for each output beside what it changes: \"Weight estimate\" and \"Calculated BMI\" carry no benefit, and the BMI line only says it is calculated. The problem block never states what the gap costs and closes on a disclaimer. The Compare block does two jobs in one table (capture quality and a cost model), omits the scan fee, and has no line on where the existing method still fits. The options table is followed by plan terms, not a conclusion on which option suits whom. Copy is about 1,630 words, slightly over budget but under the deduction line.",
+    "Uniqueness against the parent": "-2. Title and description are distinct and most of the copy is specific to the vertical. However, the parent page is not live, so the 60% rule is not evidenced, and the problem block and GLP-1 FAQ cover the same GPhC ground as the linked compliance guide. The boundary with /for-bmi-verification/ is also thin.",
+    "Conversion": "-2. There is one action, a soft exit, a short form and a clear price. But the Compare block ends on its strongest line (50 prescriber hours per 1,000 orders) with no button. The hero microcopy \"A phone walkthrough with a sample record\" is ambiguous between a call and a phone demo. Analytics events are unverified.",
+    "Copy in the buyer's language": "-2. The register is right and the pharmacy and prescriber are named as actors. Points go for the generic \"the pharmacy's system\" and \"back end\" where a pharmacy would name its PMR or order system, and for no pain in the buyer's own phrasing: the pains come from the regulator and the press.",
+    "Human copy": "-3. No banned tells found and the boundaries are clear, but the copy is flat and clipped: rows of bold label plus one short sentence repeat in the record, steps, patient, data and pilot blocks. \"Calculated BMI: Calculated from...\" reads as template filler. The eyebrow, breadcrumb and H1 repeat \"FitXpress for online pharmacies\" at the top. No opinion is taken, and neither a detector run on this version nor the machine-written self-check is reported, which caps the axis at 8.",
+    "Search and AI visibility": "-2. Four FAQs with matching schema and two question H2s work well. The focus keyphrase \"weight checks for online pharmacies\" never appears in the visible copy. The checkout FAQ largely repeats step 3 of How it works. The schema has not been run through a validator.",
+    "Place in the site and technical layer": "-2. Performance is not measured, 1440 px is not checked and no full keyboard tab-through was done. There is no link up to a parent, and only one true sibling vertical (telehealth) is linked where two are required."
+  },
+  "_meta": {
+    "round": 9,
+    "date": "2026-12-18",
+    "subject": "short version built on Asel's 2026-12-18 prototype: product capture image in the hero, about 1,630 words",
+    "judge": "fresh `claude -p` session (Opus, no tools, empty working directory)",
+    "after_scoring_unscored": "one_fix applied (cost rows exclude the FitXpress plan); BMI tile reworded",
+    "vs_previous": {
+      "round_7": 70,
+      "round_8_asel_12_17": 64,
+      "asel_12_18_own_run": 66
+    }
+  }
+}
