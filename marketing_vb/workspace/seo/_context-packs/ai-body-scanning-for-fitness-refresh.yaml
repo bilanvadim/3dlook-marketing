@@ -86,7 +86,7 @@ context_pack:
     - id: FIT-PLAN
       text: "3D Body Progress tracking and 3D Goal Visualization are features of the FitXpress Pro plan."
       source: "live /pricing/ read 2026-10-02 and 2026-10-06 via fact-sheet.md; landing 2026-11-13"
-      note: "Name the 3D features only with 'on the FitXpress Pro plan'. The live /pricing/ lists no 3D model on Starter. No plan prices or request counts in the article (landing owns them; pricing.md: public copy keeps sales-path figures out). 'No integration fee' is allowed (pricing.md, Vadim 2026-09-30) if needed."
+      note: "Name the 3D features only with 'on the FitXpress Pro plan'. Corrected 2026-12-18: the live /pricing/ includes a 3D body model in the Starter body scan; only 3D body progress tracking and 3D goal visualization are Pro and Personalized. No plan prices or request counts in the article (landing owns them; pricing.md: public copy keeps sales-path figures out). 'No integration fee' is allowed (pricing.md, Vadim 2026-09-30) if needed."
     - id: FIT-OUTPUTS-NOTE
       text: "The accuracy figures describe body measurements. Body composition estimates are derived from the measurements with height and, where provided, weight."
       source: "compliance.md §3; fact-sheet.md; terminology §2.13"
