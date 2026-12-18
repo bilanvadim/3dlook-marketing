@@ -60,3 +60,26 @@
   1793092031.104189. Nika's 11-03 post was a reply there, broadcast to the channel. Five fixes (form `11acb23a`,
   personal-identifiers line, 96-97% format, caption ends at "since 2016", merge white-label into How it works to cut
   length), her H1 kept, minor items listed.
+
+## 2026-12-18: round 3, Kristina's design (Vadim: «крістіна скинула дизайн лендоса. подивись детально чи все ок»)
+
+- Source: Kristina's DM to Vadim (ts 1797597420.382209), Figma `nSO7lnnQqCaTRokR841Ew1` section 5983:5650
+  (1440 5983:9974, 1920 6017:6371, iPad 6021:6670, iPhone 6030:6689). She reworked Slava's layout and made the
+  adaptives; next step is the developers. The text was compared with `nika-v3b-2026-11-03.txt` plus the 11-05 fixes.
+- Verdict: the visuals and adaptives are good; the page is not ready for the developers. Of the 5 round-2 fixes,
+  only `96-97%` was applied. Full list: `design-review-2026-12-18-kristina.md`.
+- Sent to Kristina on Vadim's «4 6 7 відправ Крістіні щоб вона внесла»: three DMs (ts 1797600205.914629,
+  1797600207.731479, 1797600209.513179) covering:
+  - the «The Scan Record» header (copied from connected fitness) and its replacement text;
+  - the FAQ answers (all 5 are placeholders; v3b answers given, Q1 with the canonical FDA sentence);
+  - the 3-phone mock (impossible fat maths, typos, hidden disclaimer) with new values.
+- Not sent yet, awaiting Vadim:
+  - the «No personal identifiers» line;
+  - «$1,000» without «From»;
+  - «45 sec»;
+  - the Encryption card;
+  - 3 iPhone bugs;
+  - the HIPAA COMPLIANT footer badge;
+  - the Pilot image;
+  - the format/wording items;
+  - the form notes (`fx_vertical` has no clinical trials option).
