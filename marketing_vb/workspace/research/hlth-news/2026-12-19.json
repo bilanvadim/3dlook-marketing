@@ -1,0 +1,109 @@
+{
+ "generated": "2026-12-19T05:40:24+00:00",
+ "items": [
+  {
+   "id": "0675f36a-d225-4018-b52c-8e3853ed26f4",
+   "title": "Apple Redesigns Health App With AI-Powered Insights, Longevity Tracking and Integrated Lab Testing",
+   "date": "2026-12-18",
+   "tags": [
+    "Longevity",
+    "Diagnostics",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/apple-redesigns-health-app-with-ai-powered-insights-longevity-tracking-and-integrated-lab-testing"
+  },
+  {
+   "id": "8d583ea8-a396-46cc-baeb-ba1167065ac0",
+   "title": "Tufts Medicine and GE HealthCare Announce 10-Year Alliance to Modernize Healthcare Technology",
+   "date": "2026-12-18",
+   "tags": [
+    "Investments and Partnerships",
+    "Operational Efficiency",
+    "Health System & Health Provider",
+    "Diagnostics",
+    "Health Tech, Solutions & Services"
+   ],
+   "url": "https://hlth.com/insights/news/tufts-medicine-and-ge-healthcare-announce-10-year-alliance-to-modernize-healthcare-technology"
+  },
+  {
+   "id": "ddf1bfef-cf4c-4e4b-b394-cd3b69705d51",
+   "title": "Ellipsis Health Secures $70M to Expand AI-Powered Care Management Platform",
+   "date": "2026-12-18",
+   "tags": [
+    "Investments and Partnerships",
+    "Startup",
+    "Artificial Intelligence / Machine Learning",
+    "Health Tech, Solutions & Services",
+    "Chronic Condition Management"
+   ],
+   "url": "https://hlth.com/insights/news/ellipsis-health-secures-70m-to-expand-ai-powered-care-management-platform"
+  }
+ ],
+ "analyses": {
+  "0675f36a-d225-4018-b52c-8e3853ed26f4": {
+   "id": "0675f36a-d225-4018-b52c-8e3853ed26f4",
+   "score": 2,
+   "segment": "FitXpress §8 Connected & Digital Fitness",
+   "what": "Apple оновила Health app (вкладка Longevity з Health Age, 12 фізичних тестів через камеру iPhone, лабораторна панель з Quest Diagnostics за $119) і розширила Fitness+ персональними силовими програмами. З 4 січня 2027 у Fitness+ з'являться силові тренування для людей на GLP-1 з акцентом на збереження м'язової маси.",
+   "why": "Сама Apple не є реалістичним акаунтом, але новина тисне на фітнес- і коучинг-застосунки: персональні плани, AI-поради та контент для GLP-1 тепер є у Fitness+. Їхній біль за ICP: складно диференціюватися, а користувачі йдуть без видимого прогресу. FitXpress додає в їхній застосунок регулярний body check-in із двох фото: склад тіла, заміри та 3D-модель у динаміці. У статті про Apple вимірювання складу тіла чи обхватів не згадано.",
+   "play": "hook_for_existing",
+   "companies": [
+    "Apple",
+    "Quest Diagnostics"
+   ],
+   "campaign": {
+    "title": "Apple Fitness+ заходить у GLP-1 і силові: що покаже прогрес у вашому застосунку",
+    "profile": "nick",
+    "market": "USA",
+    "targets": "Акаунти з чинної кампанії US connected fitness, які ще не відповіли (follow-up), плюс нові схожі компанії: застосунки для силових тренувань, онлайн-коучингу та фітнес-підписки з програмами для людей на GLP-1. Саму Apple не таргетити.",
+    "roles": "Founder / CEO, Chief Product Officer, Head of Growth, VP Engagement / Retention, Product Manager",
+    "angle": "З 4 січня Fitness+ пропонує силові тренування для людей на GLP-1 з фокусом на збереження м'язів. Тренувальний контент стає стандартом, тож питання до продукту: як учасник побачить, що змінюється саме тіло, а не лише вага? Відповідь: check-in із двох фото всередині вашого застосунку.",
+    "existing_campaign": "2026-11-19-us-connected-fitness",
+    "task": "USA: strength, coaching and fitness subscription apps — follow-up hook on Apple Fitness+ GLP-1 resistance training (from Jan 4, 2027), body composition check-ins inside the member app"
+   },
+   "caveat": "Профіль nick на паузі з 2026-12-16: спершу вирішити, чи відновлювати його, чи слати з hlib, який ділить цей ринок. Багато акаунтів сегмента вже контактовані, тому це насамперед follow-up. Apple аналізує відео на пристрої без запису, тож можливе заперечення щодо приватності фото. Не обіцяти, що скан зберігає м'язи чи покращує результат лікування.",
+   "_date": "2026-12-18"
+  },
+  "8d583ea8-a396-46cc-baeb-ba1167065ac0": {
+   "id": "8d583ea8-a396-46cc-baeb-ba1167065ac0",
+   "score": 0,
+   "segment": "—",
+   "what": "Tufts Medicine і GE HealthCare уклали 10-річний альянс щодо модернізації медичного обладнання (CT, MRI, ultrasound, X-ray) та цифрових рішень у лікарнях мережі.",
+   "why": "Закупівля та обслуговування лікарняного діагностичного обладнання, без зв'язку з вимірюванням тіла чи BMI.",
+   "play": "none",
+   "companies": [
+    "Tufts Medicine",
+    "GE HealthCare"
+   ],
+   "campaign": {},
+   "caveat": "",
+   "_date": "2026-12-18"
+  },
+  "ddf1bfef-cf4c-4e4b-b394-cd3b69705d51": {
+   "id": "ddf1bfef-cf4c-4e4b-b394-cd3b69705d51",
+   "score": 1,
+   "segment": "—",
+   "what": "Ellipsis Health залучила $70M Series B (співлідери CVS Health Ventures і Salesforce) на розвиток Sage, AI care manager, який спілкується з пацієнтами телефоном і текстовими повідомленнями.",
+   "why": "Це голосовий AI для care management у медичних організаціях: у статті немає ні weight-loss чи GLP-1 програм, ні даних про тіло, тож конкретного приводу для outreach немає.",
+   "play": "none",
+   "companies": [
+    "Ellipsis Health",
+    "CVS Health Ventures",
+    "Salesforce",
+    "Khosla Ventures",
+    "Greensands Equity",
+    "AME Cloud Ventures",
+    "E12",
+    "Mitsui",
+    "Nemours Children's Hospital",
+    "Kouper Health",
+    "PromptWell"
+   ],
+   "campaign": {},
+   "caveat": "",
+   "_date": "2026-12-18"
+  }
+ },
+ "posts": []
+}
