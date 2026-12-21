@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="size" content="1200x1200"><link rel="stylesheet" href="common.css"><style>
+/* 2026-12-21 v2 (Asselya): one file per image on the site, readable on desktop and phones.
+   Square 1200x1200, every text >= 48 px (about 14 px at a 343 px phone column, 28 px at the 700 px desktop column).
+   Cut from v1: eyebrow, "Other source labels" line, change-from-baseline and capture-conditions strips.
+   Kept: one scan (G26), three type groups (G13, G14), weight source label, whole units (G23).
+   Sample values add up: 25 kg fat + 57 kg lean = 82 kg, 25/82 = 30%; BMI 82/1.74^2 = 27. */
+html,body{width:1200px;height:1200px}.stage{width:1200px;height:1200px}
+.h{position:absolute;left:60px;right:60px;top:52px;font-size:60px;line-height:1.05;letter-spacing:-.025em}
+.card{position:absolute;left:40px;right:40px;top:190px;height:800px;padding:26px 34px}
+.top{display:flex;align-items:center;gap:16px;font-size:48px;font-weight:700;padding-bottom:20px;border-bottom:2px solid #E3E6EE}
+.top svg{width:46px;height:46px;color:#3A4163}
+.top span{display:flex;align-items:center;gap:12px}
+.top span+span{margin-left:auto}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:24px}
+.g{border-radius:24px;padding:16px 24px 8px;background:#F7F8FA;border:2px solid #E3E6EE;position:relative}
+.g+.g{margin-top:22px}
+.cn{display:flex;align-items:center;gap:14px;font-size:48px;font-weight:700;color:#3A4163;padding-bottom:4px}
+.cn b{width:56px;height:56px;border-radius:14px;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-size:40px;flex:none}
+.li{display:flex;align-items:baseline;padding:8px 0;border-top:2px solid #E3E6EE;font-size:48px;font-weight:500}
+.cn+.li{border-top:none}
+.li em{margin-left:auto;font-style:normal;font-weight:700}
+.tg{display:inline-block;font-size:48px;font-weight:700;color:#3A4163;padding:0 0 10px}
+.g3 .li{border-top:none;padding-bottom:0}
+.g3 .sep{border-top:2px solid #E3E6EE;margin-top:6px}
+.m3d{position:absolute;right:16px;top:12px;height:180px}
+.g1 .li{width:62%}
+.foot{position:absolute;left:60px;right:60px;top:1030px;font-size:48px;line-height:1.15;color:#3A4163;font-weight:500}
+</style></head><body><div class="stage neutral">
+<div class="h">One scan, each value labeled by type</div>
+<div class="ncard card">
+ <div class="top"><span><i data-i="clock"></i>Mar 9 · 7:40</span><span><i data-i="hash"></i>7f3a…c2</span></div>
+ <div class="cols">
+  <div>
+   <div class="g g1"><div class="cn"><b>1</b>Measured</div><div class="li">Waist<em>91 cm</em></div><div class="li">Hip<em>104 cm</em></div><img class="m3d" src="assets/3d-body-models.webp"></div>
+   <div class="g"><div class="cn"><b>2</b>Estimates</div><div class="li">Body fat<em>30%</em></div><div class="li">Fat mass<em>25 kg</em></div><div class="li">Lean mass<em>57 kg</em></div></div>
+  </div>
+  <div class="g g3"><div class="cn"><b>3</b>Entered or calculated</div>
+   <div class="li">Weight<em>82 kg</em></div><div class="tg">Synced scale</div>
+   <div class="sep"></div><div class="li">Height<em>174 cm</em></div><div class="tg">Self-reported</div>
+   <div class="sep"></div><div class="li">BMI<em>27</em></div><div class="tg">Calculated</div></div>
+ </div>
+</div>
+<div class="foot">Illustrative example. Composition values are estimates.</div>
+</div></body></html>

@@ -1,0 +1,41 @@
+# Pulled through the Ahrefs connector (Claude session for Asselya, 2026-12-18), not scripts/ahrefs-keywords.py.
+# Real Ahrefs figures, do not hand-edit. null volume/difficulty means Ahrefs has NO figure; it is not zero.
+{
+  "seed": "body scan weight loss",
+  "slug": "body-scanning-technology-for-weight-loss-refresh--seed-body-scan-weight-loss",
+  "country": "us",
+  "pulled": "2026-12-18",
+  "source": "ahrefs api v3 via Ahrefs MCP connector (keywords-explorer-overview, keywords-explorer-matching-terms, site-explorer-organic-keywords)",
+  "units_spent": 1157,
+  "seed_has_data": false,
+  "seed_note": "'body scanning technology for weight loss' returned no row (no Ahrefs figure). Kept as primary for URL and H1 continuity.",
+  "overview": [
+    {"keyword": "body measurements for weight loss", "volume": 350, "difficulty": 4, "traffic_potential": 500, "parent_topic": "body measurements for weight loss"},
+    {"keyword": "body composition testing", "volume": 350, "difficulty": 7, "traffic_potential": 1300, "parent_topic": "body composition"},
+    {"keyword": "body scan for weight loss", "volume": 50, "difficulty": 5, "traffic_potential": 7800, "parent_topic": "dexa scan"},
+    {"keyword": "body composition tracking", "volume": 40, "difficulty": null},
+    {"keyword": "ai body scanner for weight loss", "volume": 20, "difficulty": null},
+    {"keyword": "body scan app for weight loss", "volume": 20, "difficulty": null},
+    {"keyword": "weight loss progress tracking", "volume": 10, "difficulty": null},
+    {"keyword": "how to track weight loss progress", "volume": 10, "difficulty": null},
+    {"keyword": "body scanner app", "volume": 100, "difficulty": 10, "parent_topic": "body scanner"},
+    {"keyword": "3d body scanner", "volume": 600, "difficulty": 23, "parent_topic": "fit3d"},
+    {"keyword": "body fat scanner", "volume": 400, "difficulty": 30, "parent_topic": "dexa scan"},
+    {"keyword": "non scale victories", "volume": 400, "difficulty": 1},
+    {"keyword": "weight loss plateau", "volume": 5600, "difficulty": 40},
+    {"keyword": "3d body scan weight loss", "volume": 0},
+    {"keyword": "track weight loss without scale", "volume": 0},
+    {"keyword": "waist measurement weight loss", "volume": 0}
+  ],
+  "matching_terms_top": [
+    {"keyword": "how to take body measurements for weight loss", "volume": 200},
+    {"keyword": "how to take body measurements for weight loss female", "volume": 80},
+    {"keyword": "body scan for weight loss near me", "volume": 80},
+    {"keyword": "body measurements for weight loss chart", "volume": 50},
+    {"keyword": "what body measurements to track for weight loss", "volume": 40},
+    {"keyword": "weight loss body scan", "volume": 30},
+    {"keyword": "free body scan app for weight loss", "volume": 20},
+    {"keyword": "3d body scan for weight loss", "volume": 20}
+  ],
+  "url_rankings_us": "site-explorer-organic-keywords for the live URL (exact, US, 2026-12-17): 0 rows."
+}
