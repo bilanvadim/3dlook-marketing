@@ -1,0 +1,341 @@
+context_pack:
+  created: '2026-12-18'
+  product: fitxpress
+  track: seo
+  channel: blog
+  profile: company
+  slug: body-composition-testing-hub-refresh
+  target_agent: seo-planner
+  objective: 'Refresh / expand into hub IN PLACE (content plan v3.0, Hub 9 Main hub, P1). Live /content-hub/how-to-measure-body-composition/
+    ("How to Measure Body Composition", Jul 2025, updated 2026-07-15) becomes "Body Composition Testing: DEXA, BIA, 3D Scanning,
+    Tape and Calipers Compared": the methods hub every older body-composition page links up to. Includes GLP-1 and bariatric
+    sections (rows closed 18.11 and merged here). Educational TOFU; FitXpress API block in the first 30%.'
+  gate_override: Asselya's request 2026-12-18 overrides the pipeline STOP for Refresh rows (project workflow; precedents fitness
+    11-18, weight loss 12-17). Slug unchanged, no net-new URL.
+  baseline: 'Live page captured by summary only (WebFetch returns no verbatim text): byline Oleksii Kaplanskyi, published
+    2025-07-08, updated 2026-07-15; sections on DEXA, hydrostatic weighing, BIA, Bod Pod, then 3DLOOK API/SDK and third-party
+    market statistics (RPM, member retention). Rewrite fully; nothing is pasted.'
+  company_oneliner: 3DLOOK turns two smartphone photos into a 3D body model and 80+ body measurements in 45 seconds, via API
+    and SDK.
+  approved_claims:
+  - id: FXS-SPEED
+    text: Two photos (front + side); structured outputs in under 45 seconds.
+    source: proof-points.md, Speed table
+  - id: FXS-OUTPUTS
+    text: '80+ body measurements; body composition outputs: BMI, BMR, fat %, lean mass, fat mass, essential fat, beneficial
+      fat.'
+    source: proof-points.md, Output coverage (формулировка строки 'Body composition outputs' дословно)
+    note: Всегда «80+ body measurements», никогда «80+ body metrics»; BMI/BMR/composition — calculated metrics/estimates,
+      не measurements (terminology §2.13).
+  - id: FXS-DELIVERY
+    text: Delivered primarily via API/SDK integration directly into the customer's own product or interface; the FitXpress
+      Admin Panel is an optional, complementary interface for monitoring and exporting results, for teams that do not want
+      to build their own dashboard; it does not replace integration.
+    source: overview.md (API and SDK) + решение Вадима на чекпоинте 1 Telehealth Documentation, 2026-09-21
+    note: '«monitoring and exporting» — канон с 2026-09-23 (Вадим, Review 1 capture-quality FAQ, C11). Порядок ФИКСИРОВАН
+      Вадимом 2026-09-21: API/SDK — главная история доставки, Admin Panel называется прямо («FitXpress Admin Panel», не «vendor
+      console») и идёт вторым, как опция.'
+  - id: FXS-ACCURACY
+    text: 3DLOOK's measurement accuracy of approximately 96-97% across body metrics, with a typical absolute error of 1.5-2.0
+      cm per measurement, varying by body part
+    source: accuracy-formulations.md §1.1, verbatim из живой framework-статьи
+    note: 'SECONDARY: только если статья реально обсуждает точность. Никогда без условия (референс/популяция/протокол) и без
+      ссылки на framework-статью из того же абзаца. Два бенчмарка (этот и ISO 8559 0.40 cm) не совмещаются в одном абзаце.'
+  - id: FXS-REPEAT
+    text: For most evaluated measurements, repeated scans showed typical scan-to-scan differences of less than 1 cm
+    source: accuracy-formulations.md §1.2
+    note: 'SECONDARY: для longitudinal/repeat-scan тем. Пишется «< 1 cm» / «below 1 cm», locked convention.'
+  - id: FXS-POPULATION
+    text: FitXpress was not specifically trained on data representing people with physical disabilities, and its measurement
+      performance has not been established for this population. This matters when a disability affects the standard standing
+      pose or capture sequence. In those cases, the program needs a documented alternative measurement path.
+    source: accuracy-formulations.md §5 «Population limitation»; апрув Вадима 2026-09-11
+    note: Третье предложение — для workflow-статей (§5 сам так говорит); в остальных берутся первые два. Цифр не несёт.
+  - id: FXS-HIPAA
+    text: FitXpress can support HIPAA-governed deployments where 3DLOOK acts as a business associate under an executed BAA,
+      where applicable.
+    source: compliance.md §1, живой trust FAQ
+    note: 'Section-first: короткая заметка + ссылка на FAQ, ответы FAQ не пересказывать. «HIPAA compliant/certified» — hard
+      fail детектора.'
+  - id: FXS-GDPR
+    text: In most enterprise deployments, the customer acts as the data controller and 3DLOOK acts as the data processor under
+      GDPR.
+    source: compliance.md §2 — каноническое предложение, дословно
+    note: Не выбрасывать «the data»; хедж «In most enterprise deployments» не срезается.
+  - id: FXS-IDS
+    text: Scan records are associated with anonymized, randomly generated IDs; 3DLOOK cannot identify a specific individual
+      from stored scan records.
+    source: compliance.md §4
+  - id: FXS-LIFECYCLE
+    text: 'Submitted data: front/side photos + gender + height + optional weight. Generated data: body measurements, weight/BMI-related
+      outputs, body composition estimates, a 3D model, scan-to-scan comparison outputs. Technical data: capture-quality/pose-validation
+      flags, clothing classification, face-obfuscation confirmation, processing logs with timestamps and request metadata.'
+    source: compliance.md §3
+  - id: FXS-RETENTION
+    text: Measurements, body composition data and 3D models are retained on an ongoing basis unless the customer agreement
+      says otherwise; deletion is by scan identifier on the customer's request.
+    source: compliance.md §3/§4
+    note: '«Processed, not stored» — запрещено: выводы ХРАНЯТСЯ.'
+  - id: FXS-SCOPE
+    text: 'Supports: remote intake and body-measurement capture; body composition outputs and Body Progress comparisons; structured
+      data collection for research protocols; structured intake and supporting documentation for customer-managed eligibility
+      workflows; patient/member engagement. Does not independently determine: a diagnosis, treatment, medication recommendation,
+      fitness for duty, employment eligibility, insurance eligibility, clinical-trial eligibility, or any other high-impact
+      individual decision. Final decisions stay with the customer''s clinicians, underwriters or other designated decision-makers.'
+    source: compliance.md §7
+    note: Канонический boundary-блок («What FitXpress does not do», пункт 7 стандартной структуры about-me.md).
+  - id: FXS-MEDICAL
+    text: FitXpress is not a medical device.
+    source: compliance.md; решение Вадима 2026-09-11 (4-е состояние правила)
+    note: Формулируется прямо; «positioned as» про любой product/intended-use/регуляторный факт — hard fail.
+  - id: BCT-001
+    text: No body composition method is a direct measurement in living people. Cadaver dissection is the only direct method;
+      the rest are indirect, and methods that run a prediction equation on an indirect signal are doubly indirect. There is
+      no universally accepted gold standard in free-living individuals.
+    source: 'Kasper AM et al., Come Back Skinfolds, All Is Forgiven: A Narrative Review of the Efficacy of Common Body Composition
+      Methods in Applied Sports Practice, Nutrients 2021;13(4):1075, https://pmc.ncbi.nlm.nih.gov/articles/PMC8065383/ (checked
+      2026-12-18)'
+    note: 'No number. Paraphrase, do not quote at length. v3 (Vadim 12-21): Kasper''s ''no gold standard'' is an intro statement
+      about free-living people, not the review''s conclusion; article says ''notes that there is no gold-standard method for
+      measuring body composition in free-living people'' and links the review.'
+  - id: BCT-002
+    text: Body composition methods divide the body into compartments. The two-compartment model splits body mass into fat
+      mass and fat-free mass; densitometry (underwater weighing), air displacement plethysmography and hydrometry rest on
+      it. Three- and four-compartment models add body water and bone mineral.
+    source: Kuriyan R., Body composition techniques, Indian J Med Res 2018;148(5):648-658, https://pmc.ncbi.nlm.nih.gov/articles/PMC6366261/
+      (checked 2026-12-18)
+    note: ' v3: attributed and linked in the text (Kuriyan 2018).'
+  - id: BCT-003
+    text: 'DXA (dual-energy X-ray absorptiometry) gives fat mass, lean mass and bone mineral by body region. It uses a low
+      radiation dose and is not used for anyone who may be pregnant. A meal before the scan can shift the fat mass reading
+      (one study cited in the review: up to 2.6%), so protocols ask for an overnight fast. The scan area has a length limit
+      of about 195 cm. Access and cost limit routine use.'
+    source: Kasper et al. 2021 (PMC8065383), DXA section and Table 1 (checked 2026-12-18)
+    note: 'If the 2.6% figure is used, attribute it to studies cited in the review and keep the condition (a meal before the
+      scan). Optional; the plan may omit the number. v2 (2026-12-21): article attributes the meal effect and the ~195 cm length
+      to the Nutrients review and says the limit varies by scanner model (external review). v3: pregnancy softened to ''generally
+      not recommended'' (source wording).'
+  - id: BCT-004
+    text: BIA (bioelectrical impedance analysis) sends a small current through the body and estimates total body water, which
+      an equation converts to fat-free mass. Readings shift with hydration, temperature, recent food or exercise and electrode
+      placement. Equations are population-specific, and validity may be limited to healthy, young, normally hydrated adults.
+    source: 'Kasper et al. 2021 (PMC8065383), BIA section; International Society of Sports Nutrition position stand: diets
+      and body composition (Aragon AA et al., J Int Soc Sports Nutr 2017;14:16), Table 1: BIA total body water ''converted
+      to FFM via the assumption that 73% of the body''s FFM is water'', https://pmc.ncbi.nlm.nih.gov/articles/PMC5470183/
+      (checked 2026-12-21)'
+    note: The 73% assumption may be used with this source. No accuracy range for BIA.
+  - id: BCT-005
+    text: NICE guideline NG246 tells clinicians not to use bioimpedance as a substitute for BMI as a measure of general adiposity.
+    source: 'NICE NG246 Overweight and obesity management, section Identifying and assessing overweight, obesity and central
+      adiposity, https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity
+      (rec 1.9.9, verified against the live page 2026-12-21 via Asselya''s screenshot; earlier: search snippet 2026-12-18; nice.org.uk blocks the shell and WebFetch failed: re-check the wording on the VPS before
+      publish)'
+  - id: BCT-006
+    text: Air displacement plethysmography (the Bod Pod is the best-known device) estimates body volume from air displaced
+      in a sealed chamber and converts density to fat and fat-free mass. Readings are sensitive to clothing, body hair, air
+      movement, moisture, pressure and temperature. Underwater (hydrostatic) weighing assumes fixed tissue densities, residual
+      lung volume is a source of error, and the equipment is now uncommon.
+    source: Kasper et al. 2021 (PMC8065383), ADP and hydrodensitometry sections (checked 2026-12-18)
+    note: Bod Pod named once as the device people search for (bod pod vs dexa 300/mo); it is not a 3DLOOK competitor. No accuracy
+      figure.
+  - id: BCT-007
+    text: Skinfold calipers measure the thickness of a fold of skin and fat under it at set sites. The anthropometrist's experience
+      decides the quality of the data; a site misplaced by about 1 cm can change the result, and discrepancies appear even
+      between ISAK-accredited practitioners (the International Society for the Advancement of Kinanthropometry). The review
+      recommends reporting the sum of skinfolds and discourages converting it to a body fat percentage.
+    source: Kasper et al. 2021 (PMC8065383), skinfold section (checked 2026-12-18)
+    note: ' v3: the review recommends reporting the raw sum; ''same practitioner and sites'' is our practical note, not attributed
+      to the review.'
+  - id: BCT-008
+    text: NICE encourages adults with a BMI below 35 kg/m2 to measure their own waist-to-height ratio and to keep their waist
+      to less than half their height, using it with BMI as a practical estimate of central adiposity.
+    source: NICE NG246 Overweight and obesity management, Identifying and assessing overweight, obesity and central adiposity,
+      https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity (verified against the live page 2026-12-21 via Asselya's screenshot, recs 1.9.5, 1.9.8, 1.9.15; recommendations
+      checked via search 2026-12-21)
+    note: 'Stated as NICE''s population guidance, not a diagnostic threshold for a person. No 0.6 tier unless fetched. v3:
+      source switched to NICE NG246 (rec 1.9.5, 1.9.8, 1.9.15 per Vadim; ''Encourage adults with a BMI below 35 kg/m2 to measure
+      their own waist-to-height ratio'' and ''keep their waist to less than half their height'' confirmed in NG246 snippets
+      2026-12-21).'
+  - id: BCT-009
+    text: The US Navy circumference method (Hodgdon and Beckett, Naval Health Research Center, 1984) estimates body fat percentage
+      from height with neck and abdominal circumferences (Report 84-11, men), and adds hip circumference in the separate women's
+      equation (Report 84-29). Circumference equations
+      have been reported to overpredict body fat in lean people and underpredict it in people with more body fat.
+    source: Hodgdon JA, Beckett MB, Prediction of percent body fat for U.S. Navy men (Report 84-11) and women (Report 84-29)
+      from body circumferences and height, https://apps.dtic.mil/sti/tr/pdf/ADA143890.pdf (men), https://apps.dtic.mil/sti/tr/pdf/ADA146456.pdf (women, 214 female Navy personnel aged 18-44; abdomen, hip, neck, height; checked 2026-12-21) ; National Academies, Body Composition
+      and Physical Performance (1992), https://nap.nationalacademies.org/read/2031/chapter/14 (checked 2026-12-18)
+    note: 'Methods named only; no formula coefficients and no SEE figure in the article. The calculator tool (planned) owns
+      the formula. v3: DTIC link checked 2026-12-21 = Report 84-11, men only (602 male naval personnel, neck and abdomen circumferences
+      plus height); women''s equation is the separate Report 84-29. NAP link checked: Body Composition and Physical Performance
+      (1992), chapter ''Critique of the Military''s Approach to Body Composition Assessment and Evaluation'' (Lukaski): ''the
+      equations overpredict body fatness for the lean individuals and underpredict fatness for the obese.'''
+  - id: BCT-010
+    text: 3D optical scanning captures body shape and circumferences, either in a booth or from a smartphone camera, and estimates
+      body composition from those inputs with prediction equations or models. Research compares these estimates against DXA
+      or four-compartment models; results differ by system and processing method, and earlier studies of apps that use two
+      photographs reported mixed results.
+    source: Tinsley GM et al., Smartphone three-dimensional imaging for body composition assessment using non-rigid avatar
+      reconstruction, Front Med 2024;11:1485450, https://doi.org/10.3389/fmed.2024.1485450 (introduction and abstract, checked
+      2026-12-18)
+    note: 'Do not quote any error figure from this study: it evaluates a different app, and accuracy belongs to mobile-body-scanning-accuracy.
+      The ''mixed results'' line applies to the method family, honestly including ours. v3: two-photo ''mixed results'' clause
+      removed (Vadim: a paraphrase, and the study treats two photos as the previous generation); text keeps ''results differ
+      by system'' with the link on ''Research''.'
+  - id: BCT-011
+    text: In a DXA substudy of the STEP 1 trial (140 adults with overweight or obesity, semaglutide 2.4 mg once weekly vs
+      placebo, 68 weeks), body weight changed by -15.0% with semaglutide vs -3.6% with placebo. With semaglutide, total fat
+      mass fell 19.3% and total lean body mass fell 9.7% from baseline, while the lean share of total body mass rose by 3.0
+      percentage points.
+    source: 'Wilding JPH et al., Impact of Semaglutide on Body Composition in Adults With Overweight or Obesity: Exploratory
+      Analysis of the STEP 1 Study, J Endocr Soc 2021;5(Suppl 1):A16-A17, https://pmc.ncbi.nlm.nih.gov/articles/PMC8089287/
+      (checked 2026-12-18)'
+    note: Exploratory conference abstract; say so. Do not turn it into a lean-mass-loss share or a recommendation.
+  - id: BCT-012
+    text: FitXpress returns body composition as estimates derived from the scan, alongside 80+ body measurements; 3DLOOK publishes
+      no body fat accuracy figure. The published accuracy and repeatability figures cover body measurements, and the framework
+      article explains them.
+    source: 'proof-points.md (outputs); roadmap.md (body-composition validation vs a reference device: first report Dec 2026,
+      no fat % until the report); accuracy-formulations.md'
+    note: Never attach 96-97% or <1 cm to body fat. Link mobile-body-scanning-accuracy.
+  - id: BCT-013
+    text: FitXpress is not equivalent to DXA, BIA or a calibrated scale where a workflow, protocol or regulatory standard
+      requires those methods.
+    source: content-plan Hub 9 rows (guardrail «FitXpress не эквивалент DXA или BIA там, где протокол требует эти методы»);
+      FIT-EVIDENCE-LIMIT wording in ai-body-scanning-for-fitness final (2026-11-23)
+  - id: BCT-014
+    text: A phone scan's lean mass value is an estimate. It cannot show what share of the loss was muscle.
+    source: Live glp-1-muscle-loss-fitness-apps page; roadmap.md l.22 (no composition figures until the lab report); Vadim's
+      review 2026-12-21 edit 3
+  banned_claims:
+  - most accurate body scanning / best-in-class (без конкретного бенчмарка)
+  - любая цифра точности, сведённая к одному универсальному числу без условия decision/reference/protocol/population/tolerance
+  - medical device / diagnostic / clinical assessment / dosing / prescribing recommendation / eligibility decisioning
+  - replaces DXA (also written DEXA), BIA, calibrated scales, or clinician review
+  - automated eligibility, underwriting, or fraud-detection claims
+  - guaranteed compliance / «makes you compliant» / guaranteed outcomes
+  - любое число не из approved_claims
+  - named competitor comparisons (Prism Labs, Bodygram, Size Stream и др.)
+  - HIPAA compliant / HIPAA certified / SOC 2 certified / FDA-cleared
+  - '«no personal identifiers» / «no personal data» — retired 2026-09-18: фото и измерения могут быть персональными данными'
+  - «processed, not stored» — выводы хранятся on an ongoing basis
+  - «FitXpress tracks each patient over time» → «the program compares scans it selects» / «scan-to-scan comparison»
+  - «95%+ repeatability consistency» — внутренняя цифра, НЕ публикуется
+  - 'any accuracy figure (96-97%, 1.5-2.0 cm, <1 cm, ±3.5%) applied to body fat or body composition; 3DLOOK publishes none
+    (roadmap: first validation report Dec 2026, no fat % until it ships)'
+  - '''DEXA reference data'' / DXA-calibrated FitXpress outputs (roadmap: 2027, do not claim or imply)'
+  - error figures from Tinsley 2024 or any other vendor's app study presented as FitXpress performance
+  - accuracy ranges for BIA, calipers, ADP or DXA from memory; only the sourced qualitative limits (BCT-003..007)
+  - the live page's third-party market statistics (RPM market, member retention) and 'hard to scale for businesses' framing
+  - named competitors and scale/scanner brands in text (InBody, Fit3D, Styku, Prism, etc.); Bod Pod allowed once as the generic
+    device name (BCT-006)
+  - health-risk classification of a person from any method; WHtR given as NICE population guidance only
+  - GLP-1 dosing, efficacy or lean-mass-preservation advice; bariatric eligibility or clinical decisions
+  claims_NOT_to_use_here:
+  - 'FXS-HIPAA / FXS-GDPR / FXS-RETENTION / FXS-LIFECYCLE: educational page, privacy FAQ link at most'
+  - 'FXS-ACCURACY / FXS-REPEAT figures: link the framework only'
+  - customer names and counts
+  banned_words:
+  - comprehensive
+  - delve
+  - disrupt
+  - groundbreaking
+  - harness
+  - leverage
+  - realm
+  - revolutionary
+  - robust
+  - seamless
+  - tapestry
+  - unparalleled
+  - utilize
+  - validated
+  - independent
+  - third-party
+  - peer-reviewed
+  - gold standard (as our claim)
+  terminology: 'Механические запреты НЕ дублируются здесь (урок bans-card.py: 4 копии правил, исполняет одна). Писатель читает
+    brand-assets/style-guides/hard-bans-card.md (generated, один экран, не может разойтись с детектором). Судейские строки
+    — corrective negation, we/our, you, buyer/customer, ярлыки контент-плана в заголовках — остаются в terminology-guardrails.md
+    за редактором.'
+  tone_base:
+  - calm, specific, evidence-led B2B (about-me.md); the reframe move как утверждение, не риторический вопрос (поправка 2026-09-11)
+  - предложения в среднем < 16 слов (article_lint gate 10); декларативно, конкретика над абстракцией
+  - честность про лимиты в одном дыхании с возможностями; actor framing (telehealth program, care team, clinic), не «you»-спам
+  - 'sensitive verticals (telehealth, GLP-1, insurance, occ health, clinical trials): ранняя scope note курсивом'
+  tone_topic_adjustments: Educational, neutral, method-by-method. The reader may be a person choosing a test or a program/app
+    team choosing a method; name the actor when it is a program. 'you' allowed sparingly in practical tips (blog-style-guide).
+    DXA in our text; 'DXA (also written DEXA)' at first body use; DEXA in the H1 only beside DXA.
+  claims_discipline:
+  - 'NEVER: diagnose, make treatment/eligibility/clearance decisions, replace clinician/DXA/BIA/calibrated scale, guarantee
+    compliance, auto-detect fraud.'
+  - 'Describe as: a mobile body-scanning solution; a structured body-data capture layer; a remote intake and documentation
+    layer; a workflow-standardization tool; support for review, monitoring, documentation, and operational efficiency (about-me.md
+    verbatim). FitXpress is not a medical device.'
+  accuracy_framing: Accuracy questions go to https://3dlook.ai/content-hub/mobile-body-scanning-accuracy/ (link, quote nothing
+    about body fat).
+  live_slugs:
+  - mobile-body-scanning-patient-engagement
+  - the-potential-of-ai-in-telehealth
+  - ai-in-fitness-industry
+  - ai-body-data-health-hub
+  - clinical-trial-anthropometric-measurement-software-obesity-trials
+  - occupational-health-screening-software
+  - mobile-body-scanning-accuracy
+  - top-7-remote-body-composition-tools-glp-1-clinics
+  - online-pharmacy-bmi-verification-a-2026-compliance-guide
+  - glp-1-market
+  - bariatric-pre-qualification-mobile-3d-body-scanning
+  - remote-body-measurement-online-fitness-coaching
+  - ai-body-data-wellness-platforms
+  - fitxpress-data-privacy-security-regulatory-faq
+  - manual-vs-digital-intake-occupational-health-screening
+  - how-to-measure-body-composition
+  - ai-body-scanners-vs-dexa-scans
+  - bia-scan
+  - body-composition-scale
+  - lean-body-mass-vs-muscle-mass
+  - body-fat-percentage-men-women-ai-3d-scanning-goals
+  - body-scanning-technology-comparison
+  - how-to-take-your-body-measurements-at-home
+  content_strategy:
+    hub: Hub 9 - Body Composition & Measurement
+    cluster: Main hub
+    intent: Hub / TOFU
+    action_type: Refresh / expand into hub
+    priority: P1
+    existing_url: https://3dlook.ai/content-hub/how-to-measure-body-composition/
+    cannibalization_guardrail: Не путать с body-scanning-technology-comparison (там сравнение технологий сканирования для
+      бизнеса)
+    row_recommendation: 'Hub linked from all older body-comp pages (BIA, InBody, Fit3D, DEXA, body fat). SERP: .edu labs and
+      InBody; win with a methods comparison. Accuracy questions → link mobile-body-scanning-accuracy, do not repeat. Include
+      sections on body composition in GLP-1 programs and in bariatrics, linking the GLP-1 hub and the bariatric hub.'
+    hub_sheet_rule: 'FitXpress block ''If your app or program needs this measurement at scale: FitXpress API'' in the first
+      30%, linking /fitxpress/for-connected-and-digital-fitness/, CTA ''Book a demo''.'
+    demand: 'body composition test 2 700 / KD 22 (row); Ahrefs 2026-12-18: 2,700 / KD 13'
+    neighbours:
+      ai-body-scanners-vs-dexa-scans: owns scan vs DXA; one link, no repeat
+      bia-scan: owns BIA explainer; one link from the BIA section
+      body-composition-scale: owns smart scale; one link (FAQ)
+      body-scanning-technology-comparison: owns 2-photo vs video vs hardware for business; one link, no method table of scanner
+        types
+      body-fat-percentage-men-women-ai-3d-scanning-goals: owns body fat % levels; one link
+      lean-body-mass-vs-muscle-mass: one link where lean mass comes up
+      how-to-take-your-body-measurements-at-home: owns tape technique; one link from the tape section
+      mobile-body-scanning-accuracy: sole home of accuracy
+      glp-1-market: GLP-1 hub; link from the GLP-1 section
+      top-7-remote-body-composition-tools-glp-1-clinics: GLP-1 tools list; optional link
+      bariatric-pre-qualification-mobile-3d-body-scanning: bariatric hub; link from the bariatric section
+      planned tools: 'Body Fat Percentage / WHtR / LBM calculators not live: no links (open item)'
+    internal_link_targets:
+      up: https://3dlook.ai/content-hub/ai-body-data-health-hub/
+      sideways:
+      - https://3dlook.ai/content-hub/ai-body-scanners-vs-dexa-scans/
+      - https://3dlook.ai/content-hub/bia-scan/
+      - https://3dlook.ai/content-hub/glp-1-market/
+      - https://3dlook.ai/content-hub/bariatric-pre-qualification-mobile-3d-body-scanning/
+      down: https://3dlook.ai/fitxpress/for-connected-and-digital-fitness/
+      trust: https://3dlook.ai/content-hub/mobile-body-scanning-accuracy/
+    demo_button: https://3dlook.ai/fitxpress/for-connected-and-digital-fitness/#form
+  aeo_signals: unavailable (marketing.aeo.read not granted); fallback prompt 565780364091 "What are the best alternatives
+    to DEXA scans for tracking body composition remotely?" visibility 7% (2026-11-28 pull)
+  exclusions: null

@@ -1,0 +1,8 @@
+source: HubSpot AEO
+pulled: '2026-12-18'
+aeo_signals: unavailable
+reason: "HubSpot connector lacks marketing.aeo.read (same as 2026-12-17/18). scripts/hubspot-aeo.py not runnable in the cloud session."
+fallback: "Stored pull _aeo/2026-11-28-biometric-screening-what-it-measures-remote.yaml (window 2026-10-29..11-28)"
+relevant_prompts_from_fallback:
+  - {id: 565780364091, prompt: "What are the best alternatives to DEXA scans for tracking body composition remotely?", visibility: 7, phase: AWARENESS, icp: "Telehealth & Weight-Loss Segment"}
+note: "Clustering of assistant questions is a hypothesis until a live pull runs on the VPS (hubspot-aeo.py topic)."

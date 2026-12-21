@@ -1,0 +1,25 @@
+source: Ahrefs API v3 via the Ahrefs connector (keywords-explorer-overview), country US
+pulled: '2026-12-18'
+units_spent: 817
+seed: body composition test
+note: "null = no data, not zero. Pulled in the cloud session; scripts/ahrefs-keywords.py was not run."
+keywords:
+  - {keyword: body composition test, volume: 2700, kd: 13, tp: 1000, parent: body composition test, serp: [ai_overview, paid_top, question, image]}
+  - {keyword: body composition analysis, volume: 1700, kd: 22, tp: 800, parent: body composition, serp: [ai_overview, question, image]}
+  - {keyword: body composition testing, volume: 350, kd: 7, tp: 1300, parent: body composition, serp: [ai_overview, local_pack, question, news]}
+  - {keyword: how to measure body composition, volume: 350, kd: 36, tp: 3800, parent: how to measure body fat}
+  - {keyword: body composition test near me, volume: 450, kd: 0, tp: 700, parent: body composition scan near me, note: local intent, not targeted}
+  - {keyword: how to measure body fat, volume: 33000, kd: 33, tp: 69000, parent: body fat percentage, note: "owned by body-fat-percentage-men-women page and the planned calculator; GSC shows this URL at pos 1.3 / 267 impr. Natural mention only"}
+  - {keyword: best way to measure body fat, volume: 600, kd: 35, tp: 800, parent: best way to measure body fat}
+  - {keyword: most accurate body fat test, volume: 150, kd: 20, tp: 800, parent: best way to measure body fat}
+  - {keyword: dexa scan body composition, volume: 500, kd: 14, tp: 1700, parent: body composition scan}
+  - {keyword: hydrostatic weighing, volume: 2600, kd: 15, tp: 400, parent: hydrostatic weighing}
+  - {keyword: bod pod vs dexa, volume: 300, kd: 0, tp: 50}
+  - {keyword: inbody vs dexa, volume: 200, kd: 0, tp: 500, parent: dexa scan vs inbody, note: branded, owned by ai-body-scanners-vs-dexa-scans / inbody page}
+  - {keyword: body fat calipers, volume: 250, kd: 4, tp: 500, parent: skinfold calipers}
+  - {keyword: bia vs dexa, volume: 90, kd: 3, tp: 10}
+  - {keyword: dexa vs bia, volume: 80, kd: null}
+  - {keyword: body composition measurement methods, volume: 40, kd: null}
+  - {keyword: body fat measurement methods, volume: 40, kd: null}
+  - {keyword: skinfold calipers accuracy, volume: 20, kd: null}
+  - {keyword: tape measure body fat, volume: 10, kd: 23, tp: 350, parent: visceral fat calculator}

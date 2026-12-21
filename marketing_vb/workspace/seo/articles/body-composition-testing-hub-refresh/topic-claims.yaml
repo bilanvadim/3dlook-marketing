@@ -1,0 +1,48 @@
+- id: BCT-001
+  text: "No body composition method is a direct measurement in living people. Cadaver dissection is the only direct method; the rest are indirect, and methods that run a prediction equation on an indirect signal are doubly indirect. There is no universally accepted gold standard in free-living individuals."
+  source: "Kasper AM et al., Come Back Skinfolds, All Is Forgiven: A Narrative Review of the Efficacy of Common Body Composition Methods in Applied Sports Practice, Nutrients 2021;13(4):1075, https://pmc.ncbi.nlm.nih.gov/articles/PMC8065383/ (checked 2026-12-18)"
+  note: "No number. Paraphrase, do not quote at length."
+- id: BCT-002
+  text: "Body composition methods divide the body into compartments. The two-compartment model splits body mass into fat mass and fat-free mass; densitometry (underwater weighing), air displacement plethysmography and hydrometry rest on it. Three- and four-compartment models add body water and bone mineral."
+  source: "Kuriyan R., Body composition techniques, Indian J Med Res 2018;148(5):648-658, https://pmc.ncbi.nlm.nih.gov/articles/PMC6366261/ (checked 2026-12-18)"
+- id: BCT-003
+  text: "DXA (dual-energy X-ray absorptiometry) gives fat mass, lean mass and bone mineral by body region. It uses a low radiation dose and is not used for anyone who may be pregnant. A meal before the scan can shift the fat mass reading (one study cited in the review: up to 2.6%), so protocols ask for an overnight fast. The scan area has a length limit of about 195 cm. Access and cost limit routine use."
+  source: "Kasper et al. 2021 (PMC8065383), DXA section and Table 1 (checked 2026-12-18)"
+  note: "If the 2.6% figure is used, attribute it to studies cited in the review and keep the condition (a meal before the scan). Optional; the plan may omit the number."
+- id: BCT-004
+  text: "BIA (bioelectrical impedance analysis) sends a small current through the body and estimates total body water, which an equation converts to fat-free mass. Readings shift with hydration, temperature, recent food or exercise and electrode placement. Equations are population-specific, and validity may be limited to healthy, young, normally hydrated adults."
+  source: "Kasper et al. 2021 (PMC8065383), BIA section; review table at https://pmc.ncbi.nlm.nih.gov/articles/PMC5470183/table/Tab1 (assumption that 73% of fat-free mass is water; population-specific validity) (checked 2026-12-18)"
+  note: "The 73% assumption may be used with this source. No accuracy range for BIA."
+- id: BCT-005
+  text: "NICE guideline NG246 tells clinicians not to use bioimpedance as a substitute for BMI as a measure of general adiposity."
+  source: "NICE NG246 Overweight and obesity management, section Identifying and assessing overweight, obesity and central adiposity, https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity (search snippet 2026-12-18; nice.org.uk blocks the shell and WebFetch failed: re-check the wording on the VPS before publish)"
+- id: BCT-006
+  text: "Air displacement plethysmography (the Bod Pod is the best-known device) estimates body volume from air displaced in a sealed chamber and converts density to fat and fat-free mass. Readings are sensitive to clothing, body hair, air movement, moisture, pressure and temperature. Underwater (hydrostatic) weighing assumes fixed tissue densities, residual lung volume is a source of error, and the equipment is now uncommon."
+  source: "Kasper et al. 2021 (PMC8065383), ADP and hydrodensitometry sections (checked 2026-12-18)"
+  note: "Bod Pod named once as the device people search for (bod pod vs dexa 300/mo); it is not a 3DLOOK competitor. No accuracy figure."
+- id: BCT-007
+  text: "Skinfold calipers measure the thickness of a fold of skin and fat under it at set sites. The anthropometrist's experience decides the quality of the data; a site misplaced by about 1 cm can change the result, and discrepancies appear even between ISAK-accredited practitioners (the International Society for the Advancement of Kinanthropometry). The review recommends reporting the sum of skinfolds and discourages converting it to a body fat percentage."
+  source: "Kasper et al. 2021 (PMC8065383), skinfold section (checked 2026-12-18)"
+- id: BCT-008
+  text: "NICE encourages adults with a BMI below 35 kg/m2 to measure their own waist-to-height ratio and to keep their waist to less than half their height, using it with BMI as a practical estimate of central adiposity."
+  source: "NICE news, Keep the size of your waist to less than half of your height, NICE recommends (2022), https://www.nice.org.uk/news/articles/keep-the-size-of-your-waist-to-less-than-half-of-your-height-nice--recommends ; NG246 recommendations (checked via search 2026-12-18; re-check live on the VPS)"
+  note: "Stated as NICE's population guidance, not a diagnostic threshold for a person. No 0.6 tier unless fetched."
+- id: BCT-009
+  text: "The US Navy circumference method (Hodgdon and Beckett, Naval Health Research Center, 1984) estimates body fat percentage from height and neck and waist circumferences for men, with hip circumference added for women. Circumference equations have been reported to overpredict body fat in lean people and underpredict it in people with more body fat."
+  source: "Hodgdon JA, Beckett MB, Prediction of percent body fat for U.S. Navy men (Report 84-11) and women (Report 84-29) from body circumferences and height, https://apps.dtic.mil/sti/tr/pdf/ADA143890.pdf ; National Academies, Body Composition and Physical Performance (1992), https://nap.nationalacademies.org/read/2031/chapter/14 (checked 2026-12-18)"
+  note: "Methods named only; no formula coefficients and no SEE figure in the article. The calculator tool (planned) owns the formula."
+- id: BCT-010
+  text: "3D optical scanning captures body shape and circumferences, either in a booth or from a smartphone camera, and estimates body composition from those inputs with prediction equations or models. Research compares these estimates against DXA or four-compartment models; results differ by system and processing method, and earlier studies of apps that use two photographs reported mixed results."
+  source: "Tinsley GM et al., Smartphone three-dimensional imaging for body composition assessment using non-rigid avatar reconstruction, Front Med 2024;11:1485450, https://doi.org/10.3389/fmed.2024.1485450 (introduction and abstract, checked 2026-12-18)"
+  note: "Do not quote any error figure from this study: it evaluates a different app, and accuracy belongs to mobile-body-scanning-accuracy. The 'mixed results' line applies to the method family, honestly including ours."
+- id: BCT-011
+  text: "In a DXA substudy of the STEP 1 trial (140 adults with overweight or obesity, semaglutide 2.4 mg once weekly vs placebo, 68 weeks), body weight changed by -15.0% with semaglutide vs -3.6% with placebo. With semaglutide, total fat mass fell 19.3% and total lean body mass fell 9.7% from baseline, while the lean share of total body mass rose by 3.0 percentage points."
+  source: "Wilding JPH et al., Impact of Semaglutide on Body Composition in Adults With Overweight or Obesity: Exploratory Analysis of the STEP 1 Study, J Endocr Soc 2021;5(Suppl 1):A16-A17, https://pmc.ncbi.nlm.nih.gov/articles/PMC8089287/ (checked 2026-12-18)"
+  note: "Exploratory conference abstract; say so. Do not turn it into a lean-mass-loss share or a recommendation."
+- id: BCT-012
+  text: "FitXpress returns body composition as estimates derived from the scan, alongside 80+ body measurements; 3DLOOK publishes no body fat accuracy figure. The published accuracy and repeatability figures cover body measurements, and the framework article explains them."
+  source: "proof-points.md (outputs); roadmap.md (body-composition validation vs a reference device: first report Dec 2026, no fat % until the report); accuracy-formulations.md"
+  note: "Never attach 96-97% or <1 cm to body fat. Link mobile-body-scanning-accuracy."
+- id: BCT-013
+  text: "FitXpress is not equivalent to DXA, BIA or a calibrated scale where a workflow, protocol or regulatory standard requires those methods."
+  source: "content-plan Hub 9 rows (guardrail «FitXpress не эквивалент DXA или BIA там, где протокол требует эти методы»); FIT-EVIDENCE-LIMIT wording in ai-body-scanning-for-fitness final (2026-11-23)"
