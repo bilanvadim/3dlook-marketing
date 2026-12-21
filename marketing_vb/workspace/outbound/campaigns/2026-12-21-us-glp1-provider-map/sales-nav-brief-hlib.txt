@@ -1,0 +1,97 @@
+SALES NAVIGATOR: выгрузка для кампании «США, GLP-1 программы с карты провайдеров», волна 1 (твой аккаунт, FitXpress)
+
+Что нужно: люди из 58 компаний ниже, только по должностям из раздела 2. Не выгружать компанию целиком. Только люди из США.
+Потом заэнричить в Closely и прислать CSV в том же формате, что и твои списки лайков (имя, фамилия, должность, компания, LinkedIn URL, локация, headline, about, размер компании). Email не обязателен.
+
+1. КОМПАНИИ (58), фильтр Current company
+Рядом сайт, чтобы найти правильную страницу в LinkedIn. Многие названия из одного слова и совпадают с чужими компаниями: сверяй по сайту. Если страницы компании нет или она пустая, пропусти и напиши мне название.
+
+- Belle | https://www.joinbelle.com/
+- Mochi Health | https://joinmochi.com/
+- Fridays | https://www.joinfridays.com/
+- EOS | https://eoshealth.care/
+- FuturHealth | https://fh.co/
+- Zealthy | https://www.getzealthy.com/
+- Remedy | https://www.remedymeds.com/
+- Mevo Health | https://www.mevohealth.com/
+- MyStart | https://mystarthealth.com/
+- Pallas | https://pallashealth.co/
+- yourEra | https://www.yourera.com/
+- Ozari | https://www.ozarihealth.com/
+- Clume Health | https://clumehealth.com/
+- Fierce Health | https://fiercehealth.com/
+- Claya | https://claya.com/
+- HealthiCare | https://healthicare.com/
+- ElixaMD | https://elixamd.com/
+- Bon Health | https://bonhealth.io/
+- Corsica Health | https://www.joincorsica.com/
+- Harbor (Arbor Health) | https://startarbor.com/
+- Newself | https://www.newself.com/
+- Calibrate | https://www.joincalibrate.com/
+- Found | https://www.joinfound.com/
+- Ivim Health | https://www.ivimhealth.com/
+- Pomegranate Health | https://www.joinpomegranate.com/
+- Fitish (Fitish RX) | https://www.fitish.com/
+- Amble | https://joinamble.com/
+- Ondra | https://ondra.health/
+- Sunlight | https://www.sunlight.com/
+- Rixa | https://rixahealth.com/
+- Brello | https://brellohealth.com/
+- Alan | https://alanmeds.com/
+- Trimi | https://trytrimi.com/
+- TrimRx | https://trimrx.com/
+- Willow | https://startwillow.com/
+- Gala | https://galaglp1.com/
+- CoreAge Rx | https://coreagerx.com/
+- Polly | https://joinpolly.com/
+- ReadyRx | https://www.readyrx.com/
+- Novi | https://joinnovi.com/
+- Nolu | https://trynolu.com/
+- FormBlends | https://formblends.com/
+- Factor Health MD | https://factorhealthmd.com/
+- Nucore Health | https://nucorehealth.com/
+- BloomMD | https://bloommd.com/
+- beyondMD | https://beyondmd.com/
+- Cabana | https://trycabana.com/
+- Heros Health | https://heroshealth.com/
+- Henry Meds | https://www.henrymeds.com/
+- OrderlyMeds | https://www.orderlymeds.com/
+- Yucca | https://tryyucca.com/
+- Fifty410 | https://fifty410.com/
+- Coby | https://cobyhealth.com/
+- Good Life | https://goodlifemeds.com/
+- Ivy | https://ivyrx.com/
+- Sprout | https://joinsprouthealth.com/
+- Wellorithm | https://wellorithm.com/
+- Measured | https://www.measured.health/
+
+Заметки по компаниям:
+- EOS: это EOS Health (eoshealth.care), не фитнес-сеть EōS Fitness.
+- MyStart: MyStart Health, не браузерное расширение mystart.com.
+- Pallas: pallashealth.co, не Pallas Health из Денвера.
+- Ozari: Ozari Health.
+- Harbor (Arbor Health): бренд Arbor Health (юрлицо Harbor Health Inc.).
+- Alan: alanmeds.com, не французская страховая Alan.
+- Ondra: ondra.health, не британский Ondra.
+- Found: joinfound.com, не финтех found.com.
+- Trimi: отдельная компания от TrimRx.
+- Sunlight: sunlight.com, телемедицина по снижению веса.
+- Willow: startwillow.com, не производитель молокоотсосов Willow.
+- Calibrate: Ник уже писал части людей, выгружай всех, мы отфильтруем сами.
+- Clume Health: clumehealth.com.
+- Nolu: trynolu.com. Heros Health: heroshealth.com. Measured: measured.health, не adtech measured.com. Ivy: ivyrx.com. Sprout: joinsprouthealth.com. Good Life: goodlifemeds.com. Factor Health MD: не сервис доставки еды Factor.
+- Людей, которым уже писал Ник, не убирай: мы отметим их сами. Тех, кому уже писал ты, уберём тоже сами.
+
+2. ДОЛЖНОСТИ, фильтр Current job title (Boolean)
+
+"Founder" OR "Co-Founder" OR "Chief Executive Officer" OR "President" OR "Chief Medical Officer" OR "Medical Director" OR "Associate Medical Director" OR "Chief Clinical Officer" OR "Lead Physician" OR "Obesity Medicine Physician" OR "Lead Nurse Practitioner" OR "VP of Clinical Operations" OR "Director of Clinical Operations" OR "Head of Clinical Operations" OR "Clinical Operations Manager" OR "Director of Clinical Programs" OR "Clinical Program Manager" OR "Head of Clinical" OR "Head of Patient Care" OR "Director of Patient Care" OR "Head of Care Delivery" OR "Director of Care Delivery" OR "Head of Weight Management" OR "Director of Weight Management" OR "General Manager" OR "Head of Nutrition" OR "Director of Nutrition" OR "Lead Dietitian" OR "Head of Coaching" OR "Director of Health Coaching" OR "Coaching Manager" OR "Chief Operating Officer" OR "Chief Product Officer" OR "VP of Product" OR "Head of Product" OR "Director of Product" OR "Product Lead" OR "VP of Partnerships" OR "Head of Partnerships" OR "Director of Partnerships" OR "Head of Business Development" OR "Director of Business Development" OR "Head of Provider Network" OR "Chief Technology Officer" OR "Head of Engineering"
+
+Исключить:
+
+NOT ("Engineer" OR "Developer" OR "Designer" OR "Recruiter" OR "Accountant" OR "Support" OR "Intern" OR "Assistant" OR "Scrum Master" OR "QA")
+
+Если Boolean не сработает, запасной вариант через фильтры (твоя обычная выгрузка по seniority тоже подходит):
+- Seniority: Owner / Partner, CXO, Vice President, Director; для компаний до 50 человек ещё Senior и Manager.
+- Брать: основатели и CEO, медицинские директора и ведущие клиницисты, руководители клинических операций и программ, руководители питания и коучинга, продукт, партнёрства и BD.
+- Не брать: маркетинг, CRM, growth, продажи, HR, финансы, юристы, поддержка, рядовые врачи и фармацевты, разработчики, дизайнеры, инвесторы и советники.
+- Компании маленькие: по многим выйдет 1-3 человека, это нормально. Больше 8 человек на компанию не нужно.
