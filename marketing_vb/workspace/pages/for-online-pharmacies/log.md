@@ -339,3 +339,16 @@ product image. `page.html` is now the short version built on her file, about 1,7
   round 13: the paragraph under the comparison table (judge's one_fix) and the two "replaces the photo upload" lines.
 - Renders at 375 / 768 / 1280 / 1440 with no horizontal scroll; screenshots refreshed. JSON-LD parses, FAQ text matches the schema.
 - NOT synced yet: `page.md` and `fact-sheet.md` still describe the 12-17 version (Asel asked to sync). Sent to Asel 12-18.
+
+## 2026-12-21, sync and two copy fixes (Asel)
+
+- `page.md` synced to the short `page.html` (copy, H1, eyebrow, Yoast note, builder notes, JSON-LD). Word check against the HTML:
+  only labels differ.
+- Copy fixes in both files: pilot step 2 "Every order keeps its existing verification." → "Every order keeps the pharmacy's other
+  checks." (the scan replaces the upload, so the old line contradicted it); ITV sentence "three online pharmacies" → "three online
+  sellers" (the article says "three different companies").
+- Not changed: the formula stays out (Vadim's short version).
+- `fact-sheet.md` synced: hero image, H1, eyebrow, buttons, viewports, visible copy, ITV row, £82 row with the Table 8.2.1
+  arithmetic, the example arithmetic and the $1.50-$2.00 per scan row; GP £128, action plan 9012397, JAMA and the third-party
+  prescribing rows removed with the copy they backed.
+- Not re-judged after these edits.
