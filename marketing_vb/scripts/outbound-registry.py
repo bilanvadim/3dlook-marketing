@@ -61,14 +61,32 @@ PROFILES = ["katerina", "nick", "olena", "katya", "vadim", "hlib"]
 
 # A profile that sends into another profile's market. Vadim 2026-12-17: Hlib's own account
 # takes the US while Nick is paused («давай все на тебя если это штаты»). It shares Nick's
-# geography, and nobody Nick already messaged gets a second 3DLOOK cold message from Hlib;
-# a company Nick worked is not burned for Hlib (only customers are, 2026-11-17 rule).
+# geography. Neither the companies Nick worked nor the people he messaged are exclusions for
+# Hlib (Vadim 2026-12-21: «кому нік писав, тих не виключай», reversing the 12-17 person rule);
+# they stay in the list with a `history:` note, plus the reply category if they answered Nick.
 SHARED_MARKET = {"hlib": "nick"}
 
 
 def market_profile(profile: str | None) -> str | None:
     """The profile whose geography this sender uses (itself for the five market owners)."""
     return SHARED_MARKET.get(profile, profile) if profile else profile
+
+
+def owner_history(owner: str) -> dict[str, str]:
+    """People the market owner messaged: url -> `history: messaged from nick`, with the reply
+    category when responses-classified.csv has one. A note for the validator, never a flag."""
+    oreg = load_json(profile_registry_path(owner), blank_profile_registry(owner))
+    out = {unquote(u): f"history: messaged from {owner}" for u in oreg.get("excluded_people_urls", [])}
+    for c in oreg.get("campaigns", []):
+        f = repo_root() / "workspace" / "outbound" / "campaigns" / str(c.get("campaign_id")) / "responses-classified.csv"
+        if not f.exists():
+            continue
+        for row in read_csv(f):
+            u = unquote(person_url(row) or "")
+            if u in out:
+                out[u] = f"history: replied to {owner}, {row.get('category') or 'unclassified'}"
+    return out
+
 
 # Market wording that appears in campaign slugs -> sending profile.
 # From CLAUDE.md section 5 and runners/outbound-runner.md.
@@ -567,13 +585,10 @@ def cmd_check(args) -> int:
     # very profile" was the one case the check could not see. That is how the 15 companies
     # from 2026-07-31 stayed invisible to every later katerina run.
     mine_companies = {norm_company(c) for c in reg.get("excluded_companies", []) if c}
-    # A sender in another profile's market (SHARED_MARKET): people the market owner already
-    # messaged are excluded too; the owner's companies are history, not a burn.
+    # A sender in another profile's market (SHARED_MARKET): the market owner's people and
+    # companies are history, not a burn. The people get a visible note (see owner_history).
     owner = market_profile(profile)
-    sibling_people: set[str] = set()
-    if owner != profile:
-        oreg = load_json(profile_registry_path(owner), blank_profile_registry(owner))
-        sibling_people = {unquote(u) for u in oreg.get("excluded_people_urls", [])}
+    sibling_people: dict[str, str] = owner_history(owner) if owner != profile else {}
     # --campaign: widening a campaign that is already recorded. Its own record would
     # otherwise exclude its own people and its own companies, so everyone at Options was
     # "company already worked from nick" the moment the 2026-10-01 list was widened. Only
@@ -614,16 +629,13 @@ def cmd_check(args) -> int:
               if x.strip()}
     hits = {"person_already_contacted": 0, "company_same_profile": 0,
             "company_other_profile": 0, "existing_customer": 0, "company_waived": 0,
-            "clear": 0, "no_url": 0}
+            "clear": 0, "no_url": 0, "messaged_by_market_owner": 0}
     for row in rows:
         url = person_url(row)
         comp = norm_company(pick(row, "company_name", "company", "organization"))
         flag, why = "", ""
         if url and unquote(url) in mine:
             flag, why = "EXCLUDE", f"already contacted from {profile}"
-            hits["person_already_contacted"] += 1
-        elif url and unquote(url) in sibling_people:
-            flag, why = "EXCLUDE", f"already contacted from {owner}"
             hits["person_already_contacted"] += 1
         elif comp and gc.get(comp, {}).get("status") == "existing_customer_excluded":
             flag, why = "EXCLUDE", "existing customer"
@@ -648,6 +660,9 @@ def cmd_check(args) -> int:
                 hits["no_url"] += 1
             else:
                 hits["clear"] += 1
+        if not flag and url and unquote(url) in sibling_people:
+            why = "; ".join(x for x in (why, sibling_people[unquote(url)]) if x)
+            hits["messaged_by_market_owner"] += 1
         r = dict(row)
         r["exclusion_flag"] = flag
         r["exclusion_reason"] = why

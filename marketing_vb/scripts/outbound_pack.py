@@ -843,6 +843,8 @@ def cmd_compact(args) -> int:
         ex = checked.get(pid, {})
         if (ex.get("exclusion_flag") or "").strip():
             flags.append("registry:" + clip(ex.get("exclusion_reason", "excluded"), 40))
+        elif "history: " in (ex.get("exclusion_reason") or ""):
+            flags.append("history:" + clip(ex["exclusion_reason"].split("history: ", 1)[1], 40))
         for f in flags:
             flagged[f.split(":")[0]] += 1
         title = p.get("title", "")
@@ -2465,6 +2467,12 @@ GREETING_STRICT_FROM = "2026-12-17"
 
 
 PHRASE_GATES = [
+    # 2026-12-21: a QC table's «(source: live GLP-1 page …; not in the card)» was pasted into a
+    # real Message 2 together with the replacement text, and every gate stayed green.
+    ("internal note in the copy", re.compile(
+        r"(?i)\((?:source|from the|see the|note)\b[^)\n]*\)|[«»]|\bnot in the card\b|\b(?:must|should)-fix\b"
+        r"|\b(?:proof-points|hypothesis|card-messages|icp-detail)\b|\b[\w-]+(?-i:\.md)\b"),
+     "a working note, not copy: delete it"),
     ("sender claims authorship", re.compile(
         r"(?i)\bI(?:'ve| have)? (?:wrote|written|built|created|drafted|described|outlined|summed up|laid out|set out|pulled together)\b"
         r"|\bI(?:'ve| have)? put\b[^.?!]{0,60}(?:page|https?://|www\.|\bat\b)"

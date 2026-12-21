@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-21",
   "companies": {
     "safariland": {
       "covered_by_profile": null,
@@ -1184,7 +1184,10 @@
       "campaign_id": "2026-09-29-us-cardiometabolic",
       "product": "fitxpress",
       "date": "2026-09-29",
-      "status": "active"
+      "status": "active",
+      "also_covered_by": [
+        "hlib"
+      ]
     },
     "level2": {
       "display_name": "Level2",
@@ -2666,7 +2669,10 @@
       "campaign_id": "2026-10-22-us-mens-health-weight",
       "product": "fitxpress",
       "date": "2026-10-22",
-      "status": "active"
+      "status": "active",
+      "also_covered_by": [
+        "hlib"
+      ]
     },
     "gameday-mens-health": {
       "display_name": "Gameday Men's Health",
@@ -5083,6 +5089,238 @@
       "campaign_id": "2026-12-17-latam-glp1-post-likers",
       "product": "fitxpress",
       "date": "2026-12-17",
+      "status": "active"
+    },
+    "buoy-healthcare": {
+      "display_name": "Buoy Healthcare Group",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "cleveland-clinic": {
+      "display_name": "Cleveland Clinic",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "conciergemd": {
+      "display_name": "ConciergeMD",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "direct-meds": {
+      "display_name": "Direct Meds LLC",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "evolution-nutrition": {
+      "display_name": "Evolution Nutrition",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "fast-pace-health": {
+      "display_name": "Fast Pace Health",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "goodrx": {
+      "display_name": "GoodRx",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "health-psychology-partners": {
+      "display_name": "Health Psychology Partners",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "klinic": {
+      "display_name": "Klinic",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "lifemd": {
+      "display_name": "LifeMD",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "longevity-center-amelia-island": {
+      "display_name": "Longevity Center Amelia Island",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "mercy-health": {
+      "display_name": "Mercy Health",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "mercy-medical-center-baltimore-md": {
+      "display_name": "Mercy Medical Center, Baltimore, MD",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "network-health": {
+      "display_name": "The Network Health",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "neumed-franchise": {
+      "display_name": "NeuMed Franchise",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "orderly-wellness": {
+      "display_name": "Orderly Wellness Corporation",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "profusions-health-wellness-virtual-clinic": {
+      "display_name": "Profusions Health & Wellness | Virtual Clinic",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "ro": {
+      "display_name": "Ro",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "sesame": {
+      "display_name": "Sesame",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "shed": {
+      "display_name": "Shed",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "teladoc-health": {
+      "display_name": "Teladoc Health",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "trillium-meds": {
+      "display_name": "Trillium Meds",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "unlayered-health-and-wellness": {
+      "display_name": "Unlayered Health and Wellness",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "verily-health": {
+      "display_name": "Verily Health",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "wasef-health": {
+      "display_name": "Wasef Health",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "wellmd": {
+      "display_name": "WELLMD®",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "wizlo-health": {
+      "display_name": "Wizlo Health",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "doktorabc": {
+      "display_name": "DoktorABC",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-21-uk-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "genwell-uk": {
+      "display_name": "Genwell UK",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-21-uk-glp1-post-likers",
+      "product": "fitxpress",
+      "date": "2026-12-21",
       "status": "active"
     }
   }

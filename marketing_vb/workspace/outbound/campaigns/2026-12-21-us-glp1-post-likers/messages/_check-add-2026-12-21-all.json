@@ -1,0 +1,9 @@
+{
+ "campaign": "2026-12-21-us-glp1-post-likers",
+ "checked": 2,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "add-2026-12-21-all",
+ "generated": "2026-12-21T17:14:37",
+ "hard": [],
+ "soft": []
+}

@@ -1305,11 +1305,11 @@ grep_check "registry: --waive-companies lifts another profile's coverage" "compa
   python3 $S/outbound-registry.py check --profile olena --waive-companies "Circle Health" \
   --input "$RC_OUT/ch.csv" --output $RC_OUT/h.csv
 
-# hlib shares nick's market (2026-12-17): nick's five Options people stay excluded for hlib,
-# while nick's company is history, not a burn (the never-recorded person is cleared).
-grep_check "registry: hlib excludes people nick messaged" "person_already_contacted +5" \
+# hlib shares nick's market: neither nick's companies nor (since 2026-12-21, Vadim «кому нік
+# писав, тих не виключай») the people he messaged are exclusions; the people keep a history note.
+grep_check "registry: people nick messaged are a note for hlib" "messaged_by_market_owner +5" \
   python3 $S/outbound-registry.py check --profile hlib --input "$RC_OUT/in.csv" --output $RC_OUT/i.csv
-grep_check "registry: nick's company is not a burn for hlib" "clear +1" \
+grep_check "registry: nothing of nick's is excluded for hlib" "clear +6" \
   python3 $S/outbound-registry.py check --profile hlib --input "$RC_OUT/in.csv" --output $RC_OUT/j.csv
 
 echo "== signal flow (companies-from-list, prefilter, packs, facts cache) =="

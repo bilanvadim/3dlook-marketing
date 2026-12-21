@@ -42,7 +42,7 @@ What the company gets, one topic per person in its own terms: body composition b
 - **Boundary line: exactly one per pair, in Message 2, verbatim:** "FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team."
 - **Page link** https://3dlook.ai/fitxpress/for-glp-1-programs/ as plain text, with a sentence around it that differs each time, before the call offer.
 - **The pilot design, whole or not at all, at most two short sentences:** a selected patient cohort scanning at intake and at the scheduled check-ins; a comparable cohort that keeps the usual check-in flow, over an observation period agreed before the start; two or three of scan completion at each check-in, data completeness for care-team review, care-team review time per record, patient use of progress views, continued program participation; the agreed measures reviewed together and the next deployment scope set from them. The pilot measures the effect: no claim that scanning raises participation or results. Never call it a trial, never imply it is free.
-- **Extra numbers this page allows:** "3DLOOK has worked with 100+ clients since 2016, including weight management programs."; "One weight-management platform ran 34,000 scans in 2025." with no country, region or language attached.
+- **Extra numbers this page allows:** "3DLOOK has worked with 100+ clients since 2016, including weight management programs."; "One weight-management platform ran 34,000 scans in 2025." with no country, region or language attached, and never to a company whose weight program serves patients in Sweden, Norway, Denmark, the Netherlands, Spain, Germany or the UK (Vadim 2026-12-14; UK added 2026-12-21).
 
 ## Out of cold copy for this page
 

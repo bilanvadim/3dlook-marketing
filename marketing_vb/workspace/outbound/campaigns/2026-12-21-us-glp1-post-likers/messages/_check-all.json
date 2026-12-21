@@ -1,0 +1,15 @@
+{
+ "campaign": "2026-12-21-us-glp1-post-likers",
+ "checked": 28,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "all",
+ "generated": "2026-12-21T17:14:37",
+ "hard": [],
+ "soft": [
+  [
+   "near-duplicate sentence",
+   "Direct Meds LLC: megan-higgins-pa / andre-c-a07a6b20b",
+   "«the clinical rollout details are at fitxpress sup…»"
+  ]
+ ]
+}

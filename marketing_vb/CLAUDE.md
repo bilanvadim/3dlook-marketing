@@ -124,7 +124,7 @@
 | `olena` | Olena Kudryavtseva (BD) | Europe / EU |
 | `katya` | Kateryna Boichuk (BD) | South America (з 2026-10-05) + Mexico (з 2026-10-19); Israel завершено |
 | `vadim` | Vadim Bilan (Marketing) | Australia |
-| `hlib` | Hlib Hlazovyi (lead gen) | USA, з 2026-12-17, поки `nick` на паузі; ділить ринок і реєстр людей Ніка (`SHARED_MARKET` в `outbound-registry.py`), календаря немає, M2 з м'яким ask |
+| `hlib` | Hlib Hlazovyi (lead gen) | USA, з 2026-12-17, поки `nick` на паузі; ділить ринок Ніка (`SHARED_MARKET` в `outbound-registry.py`); люди й компанії, яким писав Нік, НЕ виключаються, лише позначка `history:` (Вадим 2026-12-21), календаря немає, M2 з м'яким ask |
 
 Гіпотеза й список компаній кампанії мають відповідати ринку профілю (гео-дисципліна). Деталі — `runners/outbound-runner.md`. Виняток — `geo: any` у frontmatter гіпотези, лише за рішенням Вадима для конкретної кампанії (перший раз 2026-12-07, CES-запрошення від Катерини; `.claude/commands/outbound.md`).
 
