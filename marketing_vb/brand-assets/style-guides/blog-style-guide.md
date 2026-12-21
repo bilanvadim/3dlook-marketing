@@ -124,7 +124,7 @@ These are the recurring formulations across the corpus that constitute "our voic
 
 **Numbers:** Yes, heavily. Every concrete claim should trace to a named external source (NAIC, CDC, Swiss Re, Munich Re, LIMRA, Gen Re, McKinsey, KFF, BoF, ThredUp, Statista). When citing 3DLOOK's own numbers, use the documented set: `96–97% accuracy`, `error margin 1.5–2.0 cm`, `95%+ repeatability`, `<1 cm variance across repeated scans`, `80+ measurements`, `~45 seconds`.
 
-**Citations:** Always inline ("According to Swiss Re...", "Munich Re reported in 2025 that...", "CDC researchers found that..."). **No footnotes. No external hyperlinks to source sites.** The source name is the citation.
+**Citations:** Always inline ("According to Swiss Re...", "Munich Re reported in 2025 that...", "CDC researchers found that..."). **No footnotes, no bare URLs.** Link each named source on its name or on the phrase that carries the meaning (terminology-guardrails §2), and cite only high-quality neutral sources (§3). Changed 2026-12-21: the earlier rule "No external hyperlinks to source sites" is superseded by terminology-guardrails §2–3.
 
 **Bold for key terms:** Yes, used for:
 - Section-opening claims that summarize an argument (`**The strongest use case for AI is as a support tool for underwriters — not a replacement for or elimination of human judgment.**`)
