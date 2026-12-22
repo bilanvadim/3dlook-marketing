@@ -1189,7 +1189,7 @@ PRE_INSURER = re.compile(r"insur|assur|\blife\b|mutual|nationwide|trustage", re.
 PRE_SOLO_TITLE = re.compile(r"\b(consultant|advisor|adviser|coach|writer|mentor|freelance|expert in)\b", re.I)
 
 
-def prefilter_rule(c: dict, r: dict) -> str:
+def prefilter_rule(c: dict, r: dict, researched: bool = False) -> str:
     flags = c.get("flags", "")
     title = f"{c.get('title', '')} {c.get('headline', '')}"
     ind = r.get("industry", "")
@@ -1212,7 +1212,11 @@ def prefilter_rule(c: dict, r: dict) -> str:
         return "academic"
     # Insurers file themselves under "Financial Services" on LinkedIn (Nationwide, Pacific Life,
     # 2026-12-22), and insurance is a FitXpress segment: those stay with the validator.
-    if PRE_OFF_INDUSTRY.search(ind) and not PRE_INSURER.search(f"{c.get('group', '')} {r.get('company_name', '')}"):
+    # Standard flow: the company was researched and shortlisted, so LinkedIn's industry label
+    # on a person says nothing about fit (Vitality's health arm under "Financial Services",
+    # GLP-1 telehealth founders under "Personal Care Product", 2026-12-22). Signal lists only.
+    if (not researched and PRE_OFF_INDUSTRY.search(ind)
+            and not PRE_INSURER.search(f"{c.get('group', '')} {r.get('company_name', '')}")):
         return f"industry outside FitXpress ICP ({clip(ind, 40)})"
     if PRE_SOLO_TITLE.search(c.get("title", "")) and 0 <= staff <= 1:
         return "solo consultant, coach or writer"
@@ -1227,9 +1231,10 @@ def cmd_prefilter(args) -> int:
         return 2
     rows = read_csv(src)
     raw = raw_index(cdir)
+    researched = hypothesis_of(cdir)[1].get("flow") != "signal"
     fails, keep, why = [], [], Counter()
     for c in rows:
-        rule = prefilter_rule(c, raw.get(c["person_id"], {}))
+        rule = prefilter_rule(c, raw.get(c["person_id"], {}), researched)
         if rule:
             fails.append(f"{c['person_id']} | FAIL | - | - | | prefilter: {rule} "
                          f"({clip(c.get('title', ''), 60)}, {c.get('group', '')})")

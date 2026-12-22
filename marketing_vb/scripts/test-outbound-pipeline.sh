@@ -1363,6 +1363,14 @@ grep_check "signal: prefilter cuts the investor and the bank" "6 people → 3 FA
   $OP prefilter --campaign $G
 check "signal: compact-all keeps everyone" 0 test "$(tail -n +2 $CAMP/$G/people-compact-all.csv | wc -l)" = 6
 grep_check "signal: prefilter is idempotent" "0 new in" $OP prefilter --campaign $G
+check "standard flow: a researched company's industry label is not a prefilter FAIL" 0 python3 -c "
+import sys; sys.path.insert(0, '$S')
+import outbound_pack as op
+c = {'title': 'Head of Health Data Science', 'group': 'Vitality', 'flags': ''}
+r = {'industry': 'Financial Services', 'company_name': 'Vitality'}
+assert op.prefilter_rule(c, r, researched=True) == ''
+assert 'industry outside' in op.prefilter_rule(c, r)
+"
 cat > "$CAMP/$G/decisions.md" <<'EOF'
 ## Rulings
 - program owners at clinics → PASS program

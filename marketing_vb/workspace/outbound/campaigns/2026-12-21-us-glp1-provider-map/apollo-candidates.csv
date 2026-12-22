@@ -1,80 +1,80 @@
 apollo_id,first_name,last_name_obfuscated,title,apollo_org,domain,company_name,last_refreshed_at,status
 61997507023f3e0001a3e117,Patrick,Ta***r,Chief Medical Officer,Belle,joinbelle.com,Belle,2026-11-12T11:03:14.000+00:00,candidate
-6700875d83eb9d00011a418c,Chase,Ja***e,CEO,Belle,joinbelle.com,Belle,2026-12-16T03:33:42.000+00:00,candidate
-653ef71d653f4d0001abca47,Carol,Sa***o,Obesity Medicine Physician,Mochi Health,joinmochi.com,Mochi Health,2026-11-11T19:48:34.000+00:00,candidate
-5f8575515ba2e10001da3a4e,Karin,Dy***l,Obesity Medicine Physician,Mochi Health,joinmochi.com,Mochi Health,2026-12-01T21:57:11.000+00:00,candidate
-641050b23062070001593e0c,Daniel,Gi***s,Head of Clinical Operations,Mochi Health,joinmochi.com,Mochi Health,2026-12-10T08:54:51.404+00:00,candidate
+6700875d83eb9d00011a418c,Chase,Ja***e,CEO,Belle,joinbelle.com,Belle,2026-12-16T03:33:42.000+00:00,in-sales-nav
+653ef71d653f4d0001abca47,Carol,Sa***o,Obesity Medicine Physician,Mochi Health,joinmochi.com,Mochi Health,2026-11-11T19:48:34.000+00:00,skipped-title
+5f8575515ba2e10001da3a4e,Karin,Dy***l,Obesity Medicine Physician,Mochi Health,joinmochi.com,Mochi Health,2026-12-01T21:57:11.000+00:00,skipped-title
+641050b23062070001593e0c,Daniel,Gi***s,Head of Clinical Operations,Mochi Health,joinmochi.com,Mochi Health,2026-12-19T05:44:24.000+00:00,in-sales-nav
 54a217077468693a7e2ae80b,Morgan,Lo***d,Clinical Operations Manager,Mochi Health,joinmochi.com,Mochi Health,2026-12-09T03:36:19.000+00:00,candidate
-66fb8563556cca0001f60852,Zabin,Ba***r,Head of Product,Mochi Health,joinmochi.com,Mochi Health,2026-12-03T03:44:40.000+00:00,candidate
-5570927873696426060c4000,Josh,Di***n,"Head of Engineering, Frontend",Mochi Health,joinmochi.com,Mochi Health,2026-12-08T00:02:44.533+00:00,candidate
-646e072a5fd1fc000179b1e7,Madeline,Or***k,Lead Registered Dietitian,Mochi Health,joinmochi.com,Mochi Health,2026-11-03T19:31:32.000+00:00,candidate
-60db6996a155db0001b622e6,James,Ba***s,VP People,Mochi Health,joinmochi.com,Mochi Health,2026-12-16T05:15:53.000+00:00,candidate
+66fb8563556cca0001f60852,Zabin,Ba***r,Head of Product,Mochi Health,joinmochi.com,Mochi Health,2026-12-03T03:44:40.000+00:00,in-sales-nav
+5570927873696426060c4000,Josh,Di***n,"Head of Engineering, Frontend",Mochi Health,joinmochi.com,Mochi Health,2026-12-08T00:02:44.533+00:00,in-sales-nav
+646e072a5fd1fc000179b1e7,Madeline,Or***k,Lead Registered Dietitian,Mochi Health,joinmochi.com,Mochi Health,2026-11-03T19:31:32.000+00:00,skipped-title
+60db6996a155db0001b622e6,James,Ba***s,VP People,Mochi Health,joinmochi.com,Mochi Health,2026-12-16T05:15:53.000+00:00,skipped-title
 6385f4faf5cc8f00016e5426,Shanmugesh,Ra***a,Strategy and Clinical Product Management,Mochi Health,joinmochi.com,Mochi Health,2026-12-01T20:21:14.000+00:00,candidate
-67c29ba2b0547500014e250c,Sina,Ar***m,Founder & CEO of Fridays Health,Fridays Health,joinfridays.com,Fridays,2026-12-01T16:17:18.023+00:00,candidate
-6abe2c71461229000165eed6,Weiss,Su***i,Co-Founder,Fridays Health,joinfridays.com,Fridays,2026-11-11T17:12:58.000+00:00,candidate
-5e7efe49376d7e0001d8b1d3,Lauren,Du***n,Director of Product,Fridays Health,joinfridays.com,Fridays,2026-11-19T03:11:37.000+00:00,candidate
-6aaf9e2d6bee3e0001d11ff1,John,El***s,Founder / Owner,EOS Health,eoshealth.care,EOS,2026-12-14T07:24:26.326+00:00,candidate
-610061d129f8d40001f079dc,Sabrina,Bu***i,Chief Operating Officer,FuturHealth,fh.co,FuturHealth,2026-12-17T14:43:07.026+00:00,candidate
-59f08b4a7dda4dc4838553ad,Jon,Ha***e,Chief Executive Officer,FuturHealth,fh.co,FuturHealth,2026-12-10T23:53:58.569+00:00,candidate
+67c29ba2b0547500014e250c,Sina,Ar***m,Founder & CEO of Fridays Health,Fridays Health,joinfridays.com,Fridays,2026-12-01T16:17:18.023+00:00,in-sales-nav
+6abe2c71461229000165eed6,Weiss,Su***i,Co-Founder,Fridays Health,joinfridays.com,Fridays,2026-11-11T17:12:58.000+00:00,in-sales-nav
+5e7efe49376d7e0001d8b1d3,Lauren,Du***n,Director of Product,Fridays Health,joinfridays.com,Fridays,2026-11-19T03:11:37.000+00:00,in-sales-nav
+6aaf9e2d6bee3e0001d11ff1,John,El***s,Founder / Owner,EOS Health,eoshealth.care,EOS,2026-12-14T07:24:26.326+00:00,in-sales-nav
+610061d129f8d40001f079dc,Sabrina,Bu***i,Chief Operating Officer,FuturHealth,fh.co,FuturHealth,2026-12-19T20:38:17.998+00:00,candidate
+59f08b4a7dda4dc4838553ad,Jon,Ha***e,Chief Executive Officer,FuturHealth,fh.co,FuturHealth,2026-12-10T23:53:58.569+00:00,in-sales-nav
 54a73a1574686975f812fe20,Charles,Fl***r,Head of Product,FuturHealth,fh.co,FuturHealth,2026-12-15T16:54:07.119+00:00,candidate
-6ad3ad66e75d2d0001b6332d,Jed,En***d,VP of Finance,FuturHealth,fh.co,FuturHealth,2026-11-30T15:04:24.216+00:00,candidate
+6ad3ad66e75d2d0001b6332d,Jed,En***d,VP of Finance,FuturHealth,fh.co,FuturHealth,2026-11-30T15:04:24.216+00:00,skipped-title
 68679090302815000120bdae,Aaron,Ca***o,Vice President of Analytics,FuturHealth,fh.co,FuturHealth,2026-12-05T20:03:27.000+00:00,candidate
-67f9340515a6150001be8528,Christian,Ji***z,"SVP, Engineering",FuturHealth,fh.co,FuturHealth,2026-12-17T21:11:08.246+00:00,candidate
-54a7a85474686965d9aaae49,Elias,Gh***n,Senior VP of Growth Marketing,FuturHealth,fh.co,FuturHealth,2026-12-18T03:11:24.943+00:00,candidate
-618034337618170001b9083b,Kyle,Ro***n,Founder & CEO,Zealthy,getzealthy.com,Zealthy,2026-12-11T05:46:17.642+00:00,candidate
+67f9340515a6150001be8528,Christian,Ji***z,"SVP, Engineering",FuturHealth,fh.co,FuturHealth,2026-12-20T05:04:34.000+00:00,in-sales-nav
+54a7a85474686965d9aaae49,Elias,Gh***n,Senior VP of Growth Marketing,FuturHealth,fh.co,FuturHealth,2026-12-22T12:24:53.570+00:00,skipped-title
+618034337618170001b9083b,Kyle,Ro***n,Founder & CEO,Zealthy,getzealthy.com,Zealthy,2026-12-20T16:49:06.000+00:00,candidate
 5fc0ad15fdee8b0001fe94e6,Zuddy,He***h,Founder of Zealthy,Zealthy,getzealthy.com,Zealthy,2026-11-12T07:54:57.000+00:00,candidate
 66f535113df8be0001c032b3,Haris,Me***n,Founder & CEO,Remedy,remedymeds.com,Remedy,2026-12-16T04:01:25.864+00:00,candidate
 5e8ed8fd05823d00016f5560,Yasemin,Al***u,Chief Medical Officer,Remedy,remedymeds.com,Remedy,2026-12-16T03:40:30.000+00:00,candidate
 60f70bb4f95d8e000100eee6,Yousef,Ja***i,Chief Technology Officer,Remedy,remedymeds.com,Remedy,2026-12-15T03:15:51.000+00:00,candidate
 60ce380bdfa1a5000157b1e0,Tamera,Ba***s,Medical Director,Remedy,remedymeds.com,Remedy,2026-12-13T10:24:18.110+00:00,candidate
-60db3a0b60578c0001b816f3,Hamza,Ra***n,"CEO, Keeps",Remedy,remedymeds.com,Remedy,2026-12-15T15:51:22.476+00:00,candidate
+60db3a0b60578c0001b816f3,Hamza,Ra***n,"CEO, Keeps",Remedy,remedymeds.com,Remedy,2026-12-15T15:51:22.476+00:00,skipped-title
 63304850a419f3000154484c,Aaron,Ho***g,Director of Product Management,Remedy,remedymeds.com,Remedy,2026-11-13T06:48:36.000+00:00,candidate
 5f97ca8ef8748b000178fa77,Zach,Da***l,VP of Engineering,Remedy,remedymeds.com,Remedy,2026-12-17T03:44:50.000+00:00,candidate
-62c45cd4f6254b000160440d,Mahmoud,So***n,VP of Finance,Remedy,remedymeds.com,Remedy,2026-12-18T09:53:44.003+00:00,candidate
-6026c9d4dae1390001651775,Timothy,Kim,VP of Growth,Remedy,remedymeds.com,Remedy,2026-12-13T20:16:10.000+00:00,candidate
-60fb0cf6e268ef00015e3f35,Becky,He***k,Vice President Human Resources,Remedy,remedymeds.com,Remedy,2026-12-04T05:50:45.000+00:00,candidate
-5b18b084a6da98cc24f8142a,Hasan,Sy***d,VP of Corp Dev,Remedy,remedymeds.com,Remedy,2026-12-17T06:16:30.259+00:00,candidate
+62c45cd4f6254b000160440d,Mahmoud,So***n,VP of Finance,Remedy,remedymeds.com,Remedy,2026-12-18T09:53:44.003+00:00,skipped-title
+6026c9d4dae1390001651775,Timothy,Kim,VP of Growth,Remedy,remedymeds.com,Remedy,2026-12-13T20:16:10.000+00:00,skipped-title
+60fb0cf6e268ef00015e3f35,Becky,He***k,Vice President Human Resources,Remedy,remedymeds.com,Remedy,2026-12-04T05:50:45.000+00:00,skipped-title
+5b18b084a6da98cc24f8142a,Hasan,Sy***d,VP of Corp Dev,Remedy,remedymeds.com,Remedy,2026-12-17T06:16:30.259+00:00,skipped-title
 6106cc8602748e0001982553,Kofi,Fr***g,"VP of CX & Retention, Remedy",Remedy,remedymeds.com,Remedy,2026-12-19T14:37:07.032+00:00,candidate
 640d1e1b9b68780001555fc9,Erin,Tu***n,"Senior Director, PMO (Tech & Product Operations)",Remedy,remedymeds.com,Remedy,2026-12-12T07:56:36.000+00:00,candidate
 60bef80d32c2d400016de2c0,Mohamed,Ha***n,Pharma & Clinical Operations,Remedy,remedymeds.com,Remedy,2026-11-20T21:40:23.452+00:00,candidate
-5f4c22ce109fb90001fc049a,Sheraz,Kh***n,Growth Product,Remedy,remedymeds.com,Remedy,2026-12-18T20:19:46.646+00:00,candidate
+5f4c22ce109fb90001fc049a,Sheraz,Kh***n,Growth Product,Remedy,remedymeds.com,Remedy,2026-12-18T20:19:46.646+00:00,skipped-title
 5b3c30eda6da98a0fb124b24,Kathleen,Ca***o,Product Manager,Remedy,remedymeds.com,Remedy,2026-12-17T00:16:31.000+00:00,candidate
-6ad71fa60cd9c300013d6afb,Heyjune,He***e,"Product Manager, Nurx",Remedy,remedymeds.com,Remedy,2026-12-18T17:47:25.902+00:00,candidate
+6ad71fa60cd9c300013d6afb,Heyjune,He***e,"Product Manager, Nurx",Remedy,remedymeds.com,Remedy,2026-12-18T17:47:25.902+00:00,skipped-title
 56b9a66ff3e5bb622a00a5d5,Adam,Pa***n,Founder,Pallas Health,pallashealth.co,Pallas,2026-12-06T03:48:05.000+00:00,candidate
-54a29e947468693fda81b330,Gibb,Cl***k,CEO,yourEra,yourera.com,yourEra,2026-11-20T21:45:00.184+00:00,candidate
-5d417c79f651258b38ab558d,Tom,La***n,Founder,yourEra,yourera.com,yourEra,2026-12-14T03:28:29.000+00:00,candidate
-66fcdac348b83f000106f3e0,Joshua,Ta***m,Chief Executive Officer,Claya,claya.com,Claya,2026-12-05T21:30:08.000+00:00,candidate
-66f747e6d68d7200016f39a8,Shaun,St***d,CEO,HealthiCare,healthicare.com,HealthiCare,2026-12-14T04:46:11.068+00:00,candidate
+54a29e947468693fda81b330,Gibb,Cl***k,CEO,yourEra,yourera.com,yourEra,2026-11-20T21:45:00.184+00:00,in-sales-nav
+5d417c79f651258b38ab558d,Tom,La***n,Founder,yourEra,yourera.com,yourEra,2026-12-14T03:28:29.000+00:00,in-sales-nav
+66fcdac348b83f000106f3e0,Joshua,Ta***m,Chief Executive Officer,Claya,claya.com,Claya,2026-12-05T21:30:08.000+00:00,in-sales-nav
+66f747e6d68d7200016f39a8,Shaun,St***d,CEO,HealthiCare,healthicare.com,HealthiCare,2026-12-14T04:46:11.068+00:00,in-sales-nav
 54a4155974686938ac06682b,Al,As***r,"SVP, Product & Engineering",Found,joinfound.com,Found,2026-12-21T07:36:18.833+00:00,candidate
 5e760e1b2f14bd0001692d0c,Linda,Li,Senior Director Clinical Operations,Found,joinfound.com,Found,2026-12-04T21:41:34.442+00:00,candidate
-66f19ea1eb4bd1000125ed57,Luca,Ra***i,Chief Executive Officer,Found,joinfound.com,Found,2026-12-17T19:51:32.334+00:00,candidate
+66f19ea1eb4bd1000125ed57,Luca,Ra***i,Chief Executive Officer,Found,joinfound.com,Found,2026-12-20T16:36:08.000+00:00,in-sales-nav
 6427d186fa43400001975602,Shetu,Kh***n,Founder,Found,joinfound.com,Found,2026-11-25T21:49:53.000+00:00,candidate
 63d2a3edd4a0540001bd69ca,Mampi,Roy,Founder,Found,joinfound.com,Found,2026-11-28T05:23:06.000+00:00,candidate
 648812a39d9d9c000162569f,Masud,Ra***a,Founder,Found,joinfound.com,Found,2026-12-10T12:30:24.249+00:00,candidate
 5b5a9ac0f6e0852b889be156,Rachel,Wa***l,Director of Health & Life Coaching,Found,joinfound.com,Found,2026-12-13T12:31:38.482+00:00,candidate
-602a457e01560e0001daadbd,Alice,Sy***s,"Senior Director of Product, Growth",Found,joinfound.com,Found,2026-12-07T03:22:32.000+00:00,candidate
 65d4ded897c7030001cc6969,Shayna,Tl***y,Provider and Coaching Operations Manager,Found,joinfound.com,Found,2026-12-03T06:39:28.000+00:00,candidate
 557050aa7369642a83950600,Elaina,Sp***n,Lead Product Manager,Found,joinfound.com,Found,2026-12-01T08:05:57.000+00:00,candidate
-60a66a73c1d8b500010bd685,Hector,Bo***s,Vice President of Engineering,Found,joinfound.com,Found,2026-12-16T09:32:25.998+00:00,candidate
-66f17895b42ec0000158bca2,Sam,Ma***o,"VP, Strategy & BizOps",Found,joinfound.com,Found,2026-12-20T12:24:41.564+00:00,candidate
-66fd278d0668340001c5dfd1,Stefanie,Wo***n,"Vice President, B2B Strategy & Operations",Found,joinfound.com,Found,2026-12-18T04:42:51.608+00:00,candidate
-673a4d6d266f8a0001f73be9,Emily,Bi***y,Obesity Medicine Physician,Ivim Health,ivimhealth.com,Ivim Health,2026-12-05T04:56:41.000+00:00,candidate
-6319dbe212d91c0001f070f1,Lana,St***l,Lead Nurse Practitioner,Ivim Health,ivimhealth.com,Ivim Health,2026-12-13T09:13:00.000+00:00,candidate
-65167afa9218a00001dd074b,Amanda,Mi***s,Lead Nurse Practitioner,Ivim Health,ivimhealth.com,Ivim Health,2026-12-07T21:28:39.902+00:00,candidate
-54a4dff074686936766bfb69,Arielle,Ge***i,Lead Nurse Practitioner,Ivim Health,ivimhealth.com,Ivim Health,2026-12-09T04:28:29.000+00:00,candidate
-610cb274a8841f00013dec11,Alyssa,Gm***c,Lead Nurse Practitioner,Ivim Health,ivimhealth.com,Ivim Health,2026-12-14T06:38:46.000+00:00,candidate
-642971b6d77ab50001c52a3a,Stephanie,Ca***s,Lead Nurse Practitioner,Ivim Health,ivimhealth.com,Ivim Health,2026-11-22T19:15:14.000+00:00,candidate
-54a2800574686935be378d27,Zandra,Go***n,Lead Nurse Practitioner,Ivim Health,ivimhealth.com,Ivim Health,2026-12-04T06:58:08.000+00:00,candidate
-630c936cd28ce600010c5e73,Amanda,Ph***s,Lead Nurse Practitioner,Ivim Health,ivimhealth.com,Ivim Health,2026-11-11T12:37:15.000+00:00,candidate
-64e64464df199600017ae62b,Pamela,Ma***s,Lead Nurse Practitioner,Ivim Health,ivimhealth.com,Ivim Health,2026-11-08T05:31:33.000+00:00,candidate
+60a66a73c1d8b500010bd685,Hector,Bo***s,Vice President of Engineering,Found,joinfound.com,Found,2026-12-20T17:22:10.583+00:00,candidate
+66f17895b42ec0000158bca2,Sam,Ma***o,"VP, Strategy & BizOps",Found,joinfound.com,Found,2026-12-21T11:18:10.457+00:00,in-sales-nav
+66fd278d0668340001c5dfd1,Stefanie,Wo***n,"Vice President, B2B Strategy & Operations",Found,joinfound.com,Found,2026-12-18T04:42:51.608+00:00,in-sales-nav
+602a457e01560e0001daadbd,Alice,Sy***s,Product Leader,Found,joinfound.com,Found,2026-12-19T10:59:56.935+00:00,in-sales-nav
+673a4d6d266f8a0001f73be9,Emily,Bi***y,Obesity Medicine Physician,Ivim Health,ivimhealth.com,Ivim Health,2026-12-05T04:56:41.000+00:00,skipped-title
+6319dbe212d91c0001f070f1,Lana,St***l,Lead Nurse Practitioner,Ivim Health,ivimhealth.com,Ivim Health,2026-12-13T09:13:00.000+00:00,skipped-title
+65167afa9218a00001dd074b,Amanda,Mi***s,Lead Nurse Practitioner,Ivim Health,ivimhealth.com,Ivim Health,2026-12-07T21:28:39.902+00:00,skipped-title
+54a4dff074686936766bfb69,Arielle,Ge***i,Lead Nurse Practitioner,Ivim Health,ivimhealth.com,Ivim Health,2026-12-09T04:28:29.000+00:00,skipped-title
+610cb274a8841f00013dec11,Alyssa,Gm***c,Lead Nurse Practitioner,Ivim Health,ivimhealth.com,Ivim Health,2026-12-14T06:38:46.000+00:00,skipped-title
+54a2800574686935be378d27,Zandra,Go***n,Lead Nurse Practitioner,Ivim Health,ivimhealth.com,Ivim Health,2026-12-04T06:58:08.000+00:00,skipped-title
+642971b6d77ab50001c52a3a,Stephanie,Ca***s,Lead Nurse Practitioner,Ivim Health,ivimhealth.com,Ivim Health,2026-11-22T19:15:14.000+00:00,skipped-title
+630c936cd28ce600010c5e73,Amanda,Ph***s,Lead Nurse Practitioner,Ivim Health,ivimhealth.com,Ivim Health,2026-11-11T12:37:15.000+00:00,skipped-title
+64e64464df199600017ae62b,Pamela,Ma***s,Lead Nurse Practitioner,Ivim Health,ivimhealth.com,Ivim Health,2026-11-08T05:31:33.000+00:00,skipped-title
 6847485df270810001199811,Jessica,Du***n,Chief Medical Officer,Ivim Health,ivimhealth.com,Ivim Health,2026-11-27T10:26:37.000+00:00,candidate
-605a07574796370001e5042d,Joe,Da***n,Chief Technology Officer,Ivim Health,ivimhealth.com,Ivim Health,2026-12-04T03:22:20.000+00:00,candidate
-601103edd709710001c558e6,Kelly,Ka***r,Co-Founder & VP of Brand,Ivim Health,ivimhealth.com,Ivim Health,2026-12-17T04:44:59.000+00:00,candidate
-66bd29a7bd1ed90001085990,Molly,We***n,Vice President of Communications,Ivim Health,ivimhealth.com,Ivim Health,2026-12-13T16:25:07.069+00:00,candidate
-615380193308500001abf40a,Myriam,Gi***n,Vice President of Marketing,Ivim Health,ivimhealth.com,Ivim Health,2026-11-16T19:58:39.000+00:00,candidate
-675634075178dd0001e0fe33,Carly,Ru***y,"Vice President, Human Resources",Ivim Health,ivimhealth.com,Ivim Health,2026-12-16T00:11:04.796+00:00,candidate
-56badb0cf3e5bb620e02f237,Dustin,Ro***s,VP of Brand and Design,Ivim Health,ivimhealth.com,Ivim Health,2026-12-12T06:32:16.000+00:00,candidate
-54a4d9367468693b8c8a3568,Jesse,Ov***y,General Counsel & VP of Compliance,Ivim Health,ivimhealth.com,Ivim Health,2026-12-15T08:23:06.666+00:00,candidate
+605a07574796370001e5042d,Joe,Da***n,Chief Technology Officer,Ivim Health,ivimhealth.com,Ivim Health,2026-12-04T03:22:20.000+00:00,in-sales-nav
+601103edd709710001c558e6,Kelly,Ka***r,Co-Founder & VP of Brand,Ivim Health,ivimhealth.com,Ivim Health,2026-12-17T04:44:59.000+00:00,skipped-title
+66bd29a7bd1ed90001085990,Molly,We***n,Vice President of Communications,Ivim Health,ivimhealth.com,Ivim Health,2026-12-13T16:25:07.069+00:00,skipped-title
+615380193308500001abf40a,Myriam,Gi***n,Vice President of Marketing,Ivim Health,ivimhealth.com,Ivim Health,2026-11-16T19:58:39.000+00:00,skipped-title
+675634075178dd0001e0fe33,Carly,Ru***y,"Vice President, Human Resources",Ivim Health,ivimhealth.com,Ivim Health,2026-12-16T00:11:04.796+00:00,skipped-title
+56badb0cf3e5bb620e02f237,Dustin,Ro***s,VP of Brand and Design,Ivim Health,ivimhealth.com,Ivim Health,2026-12-12T06:32:16.000+00:00,skipped-title
+54a4d9367468693b8c8a3568,Jesse,Ov***y,General Counsel & VP of Compliance,Ivim Health,ivimhealth.com,Ivim Health,2026-12-15T08:23:06.666+00:00,skipped-title
 6720a6ef4cef2e0001f0c0c7,Nick,El***s,Product Manager,Ivim Health,ivimhealth.com,Ivim Health,2026-12-02T16:25:01.000+00:00,candidate
 54a3196f7468692e71be3854,Anthony,Sa***y,Product Manager,Ivim Health,ivimhealth.com,Ivim Health,2026-11-17T07:46:41.000+00:00,candidate
 64cb8faa7d1d460001d720f5,Kavita,Pa***l,Vice President,Join Pomegranate,joinpomegranate.com,Pomegranate Health,2026-12-13T13:08:54.952+00:00,candidate
@@ -85,3 +85,33 @@ apollo_id,first_name,last_name_obfuscated,title,apollo_org,domain,company_name,l
 60c2694b7d40f10001bcd9a2,Katie,Pr***l,Head of Product,Alan Health,alanmeds.com,Alan,2026-12-05T07:09:23.000+00:00,candidate
 5ff7e2684a64d100018ee845,Carrie,Zh***g,Product Manager,Alan Health,alanmeds.com,Alan,2026-12-03T03:08:55.000+00:00,candidate
 6537d808bf01bf000170eee6,Javi,D'***n,Co-Founder,Gala Health,galaglp1.com,Gala,2026-12-15T03:59:09.000+00:00,candidate
+665974748864f10001e3a88c,Garrett,La***g,Chief Technology Officer,ReadyRx,readyrx.com,ReadyRx,2026-12-09T03:45:30.000+00:00,in-sales-nav
+6b0e1c76eb482d0001addfd1,Daniel,Ru***k,Co-Founder,ReadyRx,readyrx.com,ReadyRx,2026-11-19T20:00:31.000+00:00,candidate
+6622f68d32270800077302fd,Steven,Rak,Head of Growth and Strategic Partnerships,ReadyRx,readyrx.com,ReadyRx,2026-12-10T19:50:03.000+00:00,in-sales-nav
+69ba4f648c95a50001551d5f,Steve,Ad***k,Chief Operating Officer,NUCORE - Health & Education,nucorehealth.com,Nucore Health,2026-11-30T17:41:41.055+00:00,candidate
+648777af6918a80001a4eb8b,Zak,Ha***s,Co-Founder,BloomMD,bloommd.com,BloomMD,2026-12-10T09:37:50.000+00:00,in-sales-nav
+6954ce358c1aed0001796953,Melissa,Mi***s,Clinical Operations and Training Manager,BloomMD,bloommd.com,BloomMD,2026-11-17T20:17:50.000+00:00,candidate
+57e09509a6da981bed8b92f9,Jason,Ka***k,Clinical Operations Manager- Pharmacy,Henry Meds,henrymeds.com,Henry Meds,2026-11-10T17:57:32.000+00:00,candidate
+66f6880c33222400013c3e86,Nathaniel,Ar***r,Founder,Henry Meds,henrymeds.com,Henry Meds,2026-12-18T14:50:28.128+00:00,in-sales-nav
+68d9a51774eff00001c3ff9e,Adaline,Mu***r,Deputy CEO,Henry Meds,henrymeds.com,Henry Meds,2026-12-15T15:17:30.192+00:00,candidate
+557093e07369646488401800,Jude,Hu***o,V.P. Brand & Strategy,Henry Meds,henrymeds.com,Henry Meds,2026-11-30T03:11:59.000+00:00,skipped-title
+66585307c01ef000010cd1cf,Lindsay,Na***i,VP of Product Design,OrderlyMeds,orderlymeds.com,OrderlyMeds,2026-11-17T18:32:53.000+00:00,skipped-title
+66faaab95d80c5000154c49a,Jack,Ma***o,Chief Product Officer,OrderlyMeds,orderlymeds.com,OrderlyMeds,2026-12-15T06:00:13.080+00:00,in-sales-nav
+54a71bf57468696de7e21c16,Nasia,Ha***e,Director of Partnerships,OrderlyMeds,orderlymeds.com,OrderlyMeds,2026-12-05T08:05:47.000+00:00,in-sales-nav
+60cbc59c617eb90001a2f225,Michael,Wi***n,CTO,OrderlyMeds,orderlymeds.com,OrderlyMeds,2026-12-13T10:59:49.812+00:00,candidate
+6009d2894e8cd60001680ca1,Erik,Re***k,Founder,OrderlyMeds,orderlymeds.com,OrderlyMeds,2026-12-03T03:27:05.626+00:00,in-sales-nav
+66f717ec1f14500001368a2e,Andy,Pe***z,Director of Product Innovation,OrderlyMeds,orderlymeds.com,OrderlyMeds,2026-11-16T17:01:43.296+00:00,candidate
+54a53a03746869367647fc86,Annie,Da***n,President,OrderlyMeds,orderlymeds.com,OrderlyMeds,2026-12-19T08:57:07.120+00:00,in-sales-nav
+54a824747468696b7ff03862,David,Sp***r,"President, Retail",OrderlyMeds,orderlymeds.com,OrderlyMeds,2026-12-05T20:08:22.000+00:00,in-sales-nav
+60b0ad2a23931f0001d115cb,Mike,Wo***s,Vice President of Sales,OrderlyMeds,orderlymeds.com,OrderlyMeds,2026-12-01T15:20:53.000+00:00,skipped-title
+682ea63162f23200015ed0e2,Jason,Mi***l,VP of Engineering,OrderlyMeds,orderlymeds.com,OrderlyMeds,2026-12-14T04:00:45.842+00:00,in-sales-nav
+54a7142774686965d9623313,Zach,Do***k,Vice President Operations,OrderlyMeds,orderlymeds.com,OrderlyMeds,2026-12-14T17:32:46.000+00:00,in-sales-nav
+611b5cfdd52c6800011b9cdf,Jordan,Pa***h,VP of DTC Growth,OrderlyMeds,orderlymeds.com,OrderlyMeds,2026-12-19T11:36:54.183+00:00,skipped-title
+54abbaa8746869332db79309,Endre,Cs***y,"Director, Digital Product Design and Development",OrderlyMeds,orderlymeds.com,OrderlyMeds,2026-12-02T08:32:13.000+00:00,skipped-title
+61210c8a3e4698000168421f,Austin,Wh***e,Product Manager,OrderlyMeds,orderlymeds.com,OrderlyMeds,2026-12-20T05:25:52.000+00:00,candidate
+66fda5377a4c220001eb5142,Drew,We***n,Product Manager,OrderlyMeds,orderlymeds.com,OrderlyMeds,2026-12-16T03:41:28.000+00:00,candidate
+61127992f81aeb0001932f94,Aaron,Le,Co-founder & CEO,Yucca Health,tryyucca.com,Yucca,2026-11-29T03:32:44.000+00:00,in-sales-nav
+6ad30650488e6800016c230f,Arsenio,Aa***n,Chief Executive Officer,Fifty 410,fifty410.com,Fifty410,2026-11-17T15:35:29.000+00:00,candidate
+6739777b7f855b0001348c66,Kaitlyn,Bo***g,Registered Nurse | Director of Clinical Operations,Fifty 410,fifty410.com,Fifty410,2026-12-06T12:18:15.000+00:00,candidate
+66f4613da3992000019ca456,Renee,Cl***n,Senior Vice President of Marketing & Advertising,Good Life Meds,goodlifemeds.com,Good Life,2026-12-06T07:02:36.000+00:00,skipped-title
+61a8a8ffd638aa00015152c9,Phong,Tr***g,Founder & CEO,Ivy Rx,ivyrx.com,Ivy,2026-11-28T03:21:24.000+00:00,candidate

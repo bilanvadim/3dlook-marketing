@@ -281,3 +281,11 @@ Read new and re-opened companies separately. D gives about 6 accepted invites, t
 3. **The July pharmacy send ("UK Pharma SN new 16/07", 342 invites) is missing from the registry,** so some "new" pharmacies in B may have been invited then. Default: export and register it before step 4; until then nobody from B is imported.
 4. **Sub-segment D delivers publicly commissioned services, and 3DLOOK has no approved data-assurance wording.** Default: D stays in, copy says nothing about it, questions go to legal@3dlook.me.
 5. **CheqUp and WeightWatchers UK already offer a phone body scan.** Default: hold both; the page makes no replacement pitch.
+
+## Vadim's decisions 2026-12-22 (validation checkpoint)
+
+Vadim: «апрув всього».
+
+1. The list is approved with the QC changes: 58 people. Donna Murrell (Reed Wellbeing), Nana Odom (Cleveland Clinic London) and Joe Fairbrother (Bupa UK) are added; Graham Joslin (Bupa UK) moves to WEAK.
+2. Company-level registry burn is waived for Numan, Cleveland Clinic London and Second Nature under rule 2 (re-open). People already messaged from `katerina` stay excluded.
+3. Hlib is asked for a second pull: the companies with nobody in the first pull and people below C-level at the small companies.

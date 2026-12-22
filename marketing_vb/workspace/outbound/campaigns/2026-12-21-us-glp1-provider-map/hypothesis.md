@@ -297,3 +297,17 @@ People per company: 1.35 in the November UK cold pulls (16 of 52 companies gave 
 3. **Three waves** (this folder = wave 1, 91 rows; `-2` and `-3` after 14 days each)? **Default: yes.** One send of 190-515 people would tie up Hlib's account for weeks with nothing read in between.
 4. **`cap_per_group: 8` instead of the default 50,** with 3 / 5 / 8 by company size and 3 at marketplaces? **Default: 8**, as Vadim set for Hlib's 12-17 list.
 5. **Employer & Health Plan (9 companies, 354 people already messaged by Nick) and Retail (CVS, Walgreens, GoodRx): pool and out?** **Default: yes.** Prescription-first shops without follow-up also go to pool `us-rx-first` for a later BMI-at-intake campaign, which would need a US rules pack.
+
+## Vadim's decisions 2026-12-22 (validation checkpoint)
+
+Vadim: «апрув всього».
+
+1. The list is approved with the QC changes: 43 people. Nanu Gill (Belle) and Thomas O. (FuturHealth) are added as the route-in below C-level. Nathaniel Armer (Henry Meds) is not added.
+2. Apollo top-up is approved up to 85 credits for the companies with nobody in Hlib's pull and the companies with a founder or C-level only.
+
+## Vadim's decisions 2026-12-22 (Apollo top-up checkpoint)
+
+Vadim: «давай і з weak візьмемо, чому ні?»
+
+1. The 23 new PASS from the Apollo top-up are approved. Kyle Robertson (Zealthy) is held until his regulatory history is checked.
+2. Four WEAK people over the per-company persona limit are added: Patrick Taylor (Belle), Jessica Duncan (Ivim Health), Shayna Tlusty (Found), Andy Perez (OrderlyMeds). All companies stay under cap_per_group 8.
