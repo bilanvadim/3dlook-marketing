@@ -1,0 +1,55 @@
+{
+ "campaign": "2026-12-22-uk-ces-2027-app-fx",
+ "checked": 23,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "all",
+ "generated": "2026-12-22T12:17:27",
+ "hard": [],
+ "soft": [
+  [
+   "card wording as copy",
+   "campaign ×23",
+   "«digital health area venetian expo…»: akwasiasaberephd, amberunderwood, amitkchugh, ben-goettling-95b581159"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×15",
+   "«area venetian expo january 6…»: akwasiasaberephd, amberunderwood, ben-goettling-95b581159, brian-childress-7a77884a"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×15",
+   "«booth 55630 digital health area…»: akwasiasaberephd, amberunderwood, amitkchugh, ben-goettling-95b581159"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×10",
+   "«a 15 minute call on…»: amberunderwood, giladato, jennifer-burkmier-86683248, jorge-cueto-v-74856b7"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×8",
+   "«both be at ces 2027…»: akwasiasaberephd, brian-childress-7a77884a, marvin-steakley, natalie-mckinney-352590161"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×8",
+   "«minute call on any date…»: amberunderwood, giladato, jennifer-burkmier-86683248, jorge-cueto-v-74856b7"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×5",
+   "«a smart scales weight estimate…»: jennifer-burkmier-86683248, kentaro-ogata-2185a71, marvin-steakley, rickschnierer"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×4",
+   "«january 6 to 9 for…»: akwasiasaberephd, amberunderwood, marzabdulrahman, productgeek"
+  ],
+  [
+   "card wording as copy",
+   "campaign ×3",
+   "«9 for 15 minutes and…»: akwasiasaberephd, amberunderwood, marzabdulrahman"
+  ]
+ ]
+}

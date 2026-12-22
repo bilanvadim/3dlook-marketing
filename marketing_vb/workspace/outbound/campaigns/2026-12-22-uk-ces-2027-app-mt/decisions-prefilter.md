@@ -1,0 +1,2 @@
+# Prefilter FAILs (outbound_pack.py prefilter; apply-decisions merges them, a validator row wins)
+

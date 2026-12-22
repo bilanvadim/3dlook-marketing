@@ -1,0 +1,9 @@
+{
+ "campaign": "2026-12-22-uk-ces-2027-app-mt",
+ "checked": 2,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "all",
+ "generated": "2026-12-22T12:16:38",
+ "hard": [],
+ "soft": []
+}
