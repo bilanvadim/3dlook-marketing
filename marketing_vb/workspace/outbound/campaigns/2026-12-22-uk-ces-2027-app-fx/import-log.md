@@ -2,7 +2,7 @@
 
 Built 2026-12-22 by `outbound_pack.py build-import` from people-validated.csv (send == SEND) and `messages/`. 23 people, 0 skipped.
 
-Sequence: connection request with no note → Message 1 right after acceptance → Message 2 five days later.
+Sequence: connection request with no note → Message 1 right after acceptance → Message 2 two days later (Vadim 2026-12-22, CES timing; the default is five).
 
 | File | People | When |
 |---|---:|---|
