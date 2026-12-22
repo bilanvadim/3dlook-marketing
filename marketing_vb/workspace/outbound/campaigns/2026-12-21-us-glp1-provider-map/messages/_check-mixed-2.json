@@ -1,0 +1,110 @@
+{
+ "campaign": "2026-12-21-us-glp1-provider-map",
+ "checked": 36,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": "mixed-2",
+ "generated": "2026-12-22T18:13:20",
+ "hard": [],
+ "soft": [
+  [
+   "near-duplicate sentence",
+   "Belle: chase-jardine-14962431 / matt-brice-4a0b8a5",
+   "«a short overview of the whole glp-1 workflow sits…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Belle: chase-jardine-14962431 / patrick-taylor-md",
+   "«a short overview of the whole glp-1 workflow sits…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "ReadyRx: justinrshane / danielbrudyak",
+   "«product leads can see the weight program version…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "ReadyRx: garrettlang / danielbrudyak",
+   "«some integration context for your engineers is at…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Fridays: surkhabi / lauren-dutton-08b378111",
+   "«what a clinician reviews after each scan is descr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Fridays: lauren-dutton-08b378111 / sina-arham-15a48b232",
+   "«product detail for a member dashboard can be foun…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Brello: caulen / alexpadillabuzz",
+   "«member progress in a program app is covered at fi…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Yucca: aaronkle / bethany-kelleher-b30035204",
+   "«setup for a telehealth weight program is explaine…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Remedy: harismemon / tamerabarnes",
+   "«your team can get the whole picture at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Remedy: harismemon / aaronhongpharmd",
+   "«your team can get the whole picture at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Remedy: harismemon / kathleen-callisto-714186127",
+   "«your team can get the whole picture at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Remedy: yasemin-altuglu-6b31t / kathleen-callisto-714186127",
+   "«clinical review of each record is explained in mo…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Remedy: tamerabarnes / kathleen-callisto-714186127",
+   "«remote program use from the medical side is set o…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Remedy: aaronhongpharmd / kathleen-callisto-714186127",
+   "«follow-up on a regular cycle is described at fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Alan: katie-prucnal-81589a98 / jia-yi-zhang",
+   "«product teams can see how the glp-1 version of th…»"
+  ],
+  [
+   "sentence opening repeated",
+   "Belle ×4",
+   "«fitxpress supports remote progress tracking…»: chase-jardine-14962431, matt-brice-4a0b8a5, nanug, patrick-taylor-md"
+  ],
+  [
+   "sentence opening repeated",
+   "ReadyRx ×3",
+   "«fitxpress supports remote progress tracking…»: danielbrudyak, garrettlang, justinrshane"
+  ],
+  [
+   "sentence opening repeated",
+   "Fridays ×3",
+   "«fitxpress supports remote progress tracking…»: lauren-dutton-08b378111, sina-arham-15a48b232, surkhabi"
+  ],
+  [
+   "sentence opening repeated",
+   "Remedy ×5",
+   "«fitxpress supports remote progress tracking…»: aaronhongpharmd, harismemon, kathleen-callisto-714186127, tamerabarnes"
+  ],
+  [
+   "sentence opening repeated",
+   "Alan ×3",
+   "«fitxpress supports remote progress tracking…»: andrew-mcleod, jia-yi-zhang, katie-prucnal-81589a98"
+  ]
+ ]
+}

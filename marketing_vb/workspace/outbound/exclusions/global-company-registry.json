@@ -763,7 +763,10 @@
       "campaign_id": "2026-08-07-us-digital-fitness",
       "product": "fitxpress",
       "date": "2026-08-07",
-      "status": "active"
+      "status": "active",
+      "also_covered_by": [
+        "hlib"
+      ]
     },
     "echelon": {
       "display_name": "Echelon",
@@ -787,7 +790,10 @@
       "campaign_id": "2026-08-07-us-digital-fitness",
       "product": "fitxpress",
       "date": "2026-08-07",
-      "status": "active"
+      "status": "active",
+      "also_covered_by": [
+        "hlib"
+      ]
     },
     "future": {
       "display_name": "Future",
@@ -5495,6 +5501,182 @@
       "campaign_id": "2026-12-22-uk-ces-2027-app-mt",
       "product": "mobile_tailor",
       "date": "2026-12-22",
+      "status": "active"
+    },
+    "alan": {
+      "display_name": "Alan",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-provider-map",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "amble": {
+      "display_name": "Amble",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-provider-map",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "belle": {
+      "display_name": "Belle",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-provider-map",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "bloommd": {
+      "display_name": "BloomMD",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-provider-map",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "brello": {
+      "display_name": "Brello",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-provider-map",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "claya": {
+      "display_name": "Claya",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-provider-map",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "eos": {
+      "display_name": "EOS",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-provider-map",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "fifty410": {
+      "display_name": "Fifty410",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-provider-map",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "fridays": {
+      "display_name": "Fridays",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-provider-map",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "futurhealth": {
+      "display_name": "FuturHealth",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-provider-map",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "gala": {
+      "display_name": "Gala",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-provider-map",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "healthicare": {
+      "display_name": "HealthiCare",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-provider-map",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "henry-meds": {
+      "display_name": "Henry Meds",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-provider-map",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "ivim-health": {
+      "display_name": "Ivim Health",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-provider-map",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "mevo-health": {
+      "display_name": "Mevo Health",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-provider-map",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "mochi-health": {
+      "display_name": "Mochi Health",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-provider-map",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "orderlymeds": {
+      "display_name": "OrderlyMeds",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-provider-map",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "pallas": {
+      "display_name": "Pallas",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-provider-map",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "readyrx": {
+      "display_name": "ReadyRx",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-provider-map",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "remedy": {
+      "display_name": "Remedy",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-provider-map",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "yourera": {
+      "display_name": "yourEra",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-provider-map",
+      "product": "fitxpress",
+      "date": "2026-12-21",
+      "status": "active"
+    },
+    "yucca": {
+      "display_name": "Yucca",
+      "covered_by_profile": "hlib",
+      "campaign_id": "2026-12-21-us-glp1-provider-map",
+      "product": "fitxpress",
+      "date": "2026-12-21",
       "status": "active"
     }
   }

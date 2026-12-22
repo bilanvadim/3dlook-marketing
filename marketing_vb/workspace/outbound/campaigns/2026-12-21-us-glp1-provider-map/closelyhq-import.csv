@@ -1,0 +1,1312 @@
+first_name,last_name,linkedin_url,company,title,email,connection_note,message_1,message_2
+John,Ellis,https://linkedin.com/in/jellis3,EOS,Founder / Owner,,,"Hi John,
+
+Your years at Beachbody and now EOS Health put visible progress close to the center of the job. A number in a portal shows weight and leaves the shape of the change out.
+
+FitXpress gives patients a two-photo scan in your web flow, with 80+ body measurements and fat and lean mass estimates. Each dated scan can be shown to the patient and reviewed by a physician.
+
+How does an EOS Health patient see change beyond the scale right now?
+
+Hlib","Hi John,
+
+The Pro plan adds 3D Body Progress and 3D Goal Visualization, which give an at-home program something visual to return to. No scanning hardware is needed.
+
+At-home programs and their progress views are explained at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Is a short call to see the views worthwhile?
+
+Hlib"
+Luca,Ranaldi,https://linkedin.com/in/lucaranaldi,Found,Chief Executive Officer,,,"Hi Luca,
+
+Found serves members directly and also sells to employers and health plans. Across both, members and care teams gain when progress is kept as dated views they can return to.
+
+Inside your app, FitXpress takes two photos and gives the care team a dated record with 80+ body measurements, while members see their progress under the Found brand. 3DLOOK has worked with 100+ clients.
+
+What kind of progress reporting do employers and health plans ask Found for?
+
+Hlib","Hi Luca,
+
+The low-commitment route is a pilot. One group of members scans at intake and check-ins, a like group stays as is, over an agreed window. Scan completion and data completeness are reviewed jointly to set next scope. A pointer to the program owner also works.
+
+A good starting point for a program owner is https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Open to a short call?
+
+Hlib"
+Jon,Hambidge,https://linkedin.com/in/jon-hambidge-b04337,FuturHealth,Chief Executive Officer,,,"Hi Jon,
+
+You describe FuturHealth as turning GLP-1 weight loss into the first step of a longer wellness journey. That longer story is hard to show on a scale, which reports total loss and nothing about its makeup.
+
+FitXpress puts a two-photo scan in your app at intake and check-ins. Members see dated 3D progress, and your care team reviews 80+ body measurements with fat and lean mass estimates.
+
+What do members see at FuturHealth once the number on the scale slows down?
+
+Hlib","Hi Jon,
+
+3DLOOK has worked with 100+ clients since 2016, including weight management programs. The scan uses the member's phone, with no hardware to ship.
+
+Our GLP-1 program page sits at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would a short call with you or your product lead be useful?
+
+Hlib"
+Chase,Jardine,https://linkedin.com/in/chase-jardine-14962431,Belle,CEO,,,"Hi Chase,
+
+Belle puts phone and text support around patients between doses. Remote weight care in general runs largely on reported weight, which does not show where the body changed.
+
+FitXpress gives patients a guided two-photo scan in your web flow. Waist, hip and thigh measurements arrive with fat and lean mass estimates, and patients see their progress by date.
+
+What do Belle patients get to look at when the scale stalls?
+
+Hlib","Hi Chase,
+
+A dated body view under Belle's brand gives your support team something concrete to talk through. 3DLOOK has worked with 100+ clients since 2016, including weight management programs.
+
+A short overview of the whole GLP-1 workflow sits at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Is this worth a short call with you or whoever runs the patient experience?
+
+Hlib"
+Jack,Macko,https://linkedin.com/in/jack-macko-2681362,OrderlyMeds,Chief Product Officer,,,"Hi Jack,
+
+As Chief Product Officer at OrderlyMeds, you shape what a patient does after the first prescription. Progress judged by weight alone does not show how much of a loss was fat and how much lean mass.
+
+FitXpress adds a guided two-photo scan to your own app, at intake and at later points you choose. Patients see dated progress, and each scan returns 80+ body measurements with body composition estimates.
+
+How does OrderlyMeds follow patients after that first prescription?
+
+Hlib","Hi Jack,
+
+A dated progress view gives patients a reason to look at more than one number, inside the Orderly Meds app and under your brand.
+
+How weight programs use the scan is shown at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Open to a brief call about the patient product?
+
+Hlib"
+Chris,Lee,https://linkedin.com/in/cslee48,Calibrate,"Director of Product Management, Data and Growth",,,"Hi Chris,
+
+Data and growth at Calibrate is a seat where the shape of a check-in record matters. Photos and free-text notes are hard to query or compare from one month to the next.
+
+FitXpress returns one structured, timestamped record per two-photo scan through an API, which Calibrate can link to the member record. It holds 80+ body measurements with body composition estimates.
+
+Which body data beyond weight do you wish you could query across check-ins?
+
+Hlib","Hi Chris,
+
+The data side can be checked in a pilot where one cohort scans at intake and check-ins and a matched one keeps the current flow, with the window agreed first. You compare scan completion and data completeness together and set scope from there.
+
+The record and its use are described at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Is a short call on the data model worthwhile?
+
+Hlib"
+Justin,Shane,https://linkedin.com/in/justinrshane,ReadyRx,Chief Product Officer,,,"Hi Justin,
+
+As a repeat founder now running product at ReadyRx, you have probably weighed build against buy many times. Body progress is one of those calls: a typed weight is free and shows very little.
+
+FitXpress is a guided two-photo scan in your web flow that returns 80+ body measurements and body composition estimates, one dated record per scan through the API.
+
+How does ReadyRx follow progress for weight members after the first prescription?
+
+Hlib","Hi Justin,
+
+On the build side, FitXpress ships pose guidance, measurement and the 3D model behind web and mobile SDKs.
+
+Product leads can see the weight program version at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would a short call to look at the SDK flow help your roadmap?
+
+Hlib"
+Rob,Rebak,https://linkedin.com/in/rob-rebak-4740223,Calibrate,Board Director and Chief Executive Officer,,,"Hi Rob,
+
+Calibrate moved to serving employers and health plans, where a value-based model has to show what changed. Review across many members is simpler when each check-in is filed in the same dated form.
+
+FitXpress gives the care team a dated record from a two-photo scan in the member app, with 80+ body measurements and fat and lean mass estimates. 112,100 scans ran in 2025 across all 3DLOOK customers.
+
+Would circumferences such as waist and hip be useful in Calibrate's own program record?
+
+Hlib","Hi Rob,
+
+A contained pilot would scan a chosen set of members at intake and check-ins and hold a similar set on the usual flow, over a period agreed before the start. Scan completion and review time per record are assessed together to set the next scope. If product or clinical owns this, a pointer helps.
+
+There is a one-page view of the program at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would you take a short call?
+
+Hlib"
+Erik,Resnick,https://linkedin.com/in/erikresnick,OrderlyMeds,Founder,,,"Hi Erik,
+
+You founded OrderlyMeds after years in digital and commercial strategy. In online weight care, a scale figure is often all that comes back once medication has shipped, and it says nothing about body shape.
+
+Two photos in your app give FitXpress enough to return 80+ body measurements and fat and lean mass estimates. Each result is dated, and the patient can see change over time.
+
+What does your team learn about a patient's progress after the first order?
+
+Hlib","Hi Erik,
+
+3DLOOK has worked with 100+ clients since 2016, including weight management programs. Capture runs on the patient's phone with no hardware.
+
+More for founders of GLP-1 programs is at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would a short call be worth it?
+
+Hlib"
+Shaun,Steingold,https://linkedin.com/in/shaunsteingold,HealthiCare,CEO,,,"Hi Shaun,
+
+HealthiCare grew out of Healthi, where members already log food in an app. The body side of that story usually stays at scale weight, which cannot separate fat from lean mass.
+
+FitXpress adds a guided two-photo scan inside the app at intake and clinician check-ins. It returns 80+ body measurements and body composition estimates, giving the education and support side something to show by date.
+
+How much of a member's progress can the clinicians on the program see beyond weight today?
+
+Hlib","Hi Shaun,
+
+For an accountability model, a dated waist and hip record gives members a second thing to come back for besides the food log. There were 112,100 scans in 2025 across all 3DLOOK customers.
+
+I would start with the GLP-1 program overview at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Could we set up a short call about where it would sit in Healthi?
+
+Hlib"
+Jason,Mitchell,https://linkedin.com/in/jasonmmitchell2,OrderlyMeds,VP of Engineering,,,"Hi Jason,
+
+With engineering leadership at a healthcare data company behind you, you now run engineering at OrderlyMeds. Unmeasured progress photos add storage and no fields to work with.
+
+FitXpress provides SDKs for web and mobile with guided two-photo capture. Each scan comes back through the API as 80+ body measurements and body composition estimates, keyed to a randomly generated identifier.
+
+How is patient progress after the first prescription stored on your side?
+
+Hlib","Hi Jason,
+
+Integration keeps the patient mapping in your systems, and the scan needs nothing beyond the patient's own phone.
+
+Product scope for GLP-1 companies is at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Is a short engineering call useful to you?
+
+Hlib"
+Matt,Brice,https://linkedin.com/in/matt-brice-4a0b8a5,Belle,President,,,"Hi Matt,
+
+You describe your Belle work as the systems that get things to the right door on time. Body data is one input that rarely arrives on its own in remote care, where a typed weight stands in for the rest.
+
+A guided two-photo FitXpress scan runs in your flow and returns 80+ body measurements and body composition estimates. Each scan lands through the API as a timestamped record, with no hardware to ship.
+
+How does progress information reach Belle's patient success team today?
+
+Hlib","Hi Matt,
+
+On the operations side, the capture happens on the patient's own phone and the program sets when it is asked for. Results then arrive in one consistent format for your team to read.
+
+Operations detail on integration and workflow is collected at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would a short call on the operational fit make sense?
+
+Hlib"
+Suzanne,Davis,https://linkedin.com/in/suzanne-davis-a0591a41,Calibrate,Vice President Clinical Operations,,,"Hi Suzanne,
+
+Clinical operations at Calibrate sits where clinician prescribing and 1:1 coaching meet. A remote check-in is easier to review when the body data arrives in the same structure every time.
+
+FitXpress adds a guided two-photo scan to the member app at intake and each scheduled check-in. The care team gets one timestamped record per scan with 80+ body measurements and fat and lean mass estimates beside weight.
+
+What does a clinician at Calibrate have in front of them when a remote check-in opens?
+
+Hlib","Hi Suzanne,
+
+A pilot can stay small. A selected cohort scans at intake and scheduled check-ins while a comparable cohort keeps the usual flow, over a period agreed upfront. Teams review scan completion and care-team review time together, then set the next scope.
+
+The program details are at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Open to a short call on it?
+
+Hlib"
+Thomas,O.,https://linkedin.com/in/torear,FuturHealth,"Vice President, Business Operations & Insights",,,"Hi Thomas,
+
+You built the customer experience organization at FuturHealth and now run business operations and insights. Across remote weight care, follow-up data tends to hold weight and little else about the body.
+
+With FitXpress in the app, a patient takes two photos and the scan returns 80+ body measurements and fat and lean mass estimates. Each result arrives as one structured, timestamped record you can report on.
+
+Who decides what FuturHealth collects from members at a check-in?
+
+Hlib","Hi Thomas,
+
+For an insights role, the useful part is a repeatable field set across check-ins, with review by the care team. If patient follow-up sits with someone else, I would be glad of a name.
+
+You can see the program use case at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would a short call make sense?
+
+Hlib"
+Garrett,"Lang, PhD",https://linkedin.com/in/garrettlang,ReadyRx,Chief Technology Officer,,,"Hi Garrett,
+
+You have led engineering teams and also co-founded a boxing and fitness gym. At a gym a scale reading is a thin progress signal, and in web-based care generally a typed weight is often the only body figure collected.
+
+FitXpress takes two photos through a web SDK and returns structured data, including 80+ body measurements and fat and lean mass estimates, through an API.
+
+How would a structured scan record need to reach your ReadyRx systems to be useful?
+
+Hlib","Hi Garrett,
+
+Each scan sits under a randomly generated identifier. Results come back through the API, and you link them to the patient record on your side.
+
+Some integration context for your engineers is at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Open to a short technical call on the data flow?
+
+Hlib"
+Linda (Yawei),L.,https://linkedin.com/in/yawei-linda-li,Found,Senior Director Clinical Operations,,,"Hi Linda,
+
+You led enterprise business operations at Found before moving to clinical operations. Between visits, a weight entry tells a clinician how much changed and leaves out how much was fat and how much lean mass.
+
+FitXpress adds a guided two-photo scan to the program app at each scheduled check-in. Clinicians get one dated record with 80+ body measurements and body composition estimates, linked into your patient files through the API.
+
+How do clinicians at Found currently review body change between visits?
+
+Hlib","Hi Linda,
+
+For operations, the appeal is a single format at every check-in, with pose and framing guidance during capture. No scanning hardware goes out to members.
+
+The GLP-1 workflow is laid out at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Open to a brief call about where it would fit your check-in flow?
+
+Hlib"
+Annie,Dawson,https://linkedin.com/in/anniedawson,OrderlyMeds,President,,,"Hi Annie,
+
+You scaled OrderlyMeds from the growth side before becoming President. After signup, a patient on a weight program often has one number to watch, and it can't show how their shape is changing.
+
+With two photos in your app, FitXpress gives the patient dated 3D progress they can see, along with 80+ body measurements behind it.
+
+Who on your team owns what patients experience after the first prescription?
+
+Hlib","Hi Annie,
+
+Progress views under your own brand give the app something personal to show as weeks pass. If a product lead is the right person, I'd welcome the handoff.
+
+You can preview the use case at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Open to a quick call?
+
+Hlib"
+Joshua,Tatum,https://linkedin.com/in/joshua510,Claya,Chief Executive Officer,,,"Hi Joshua,
+
+You built Claya with an app and progress tracking already in place. In most programs, tracking still means weight, which cannot show whether a change came from fat or lean mass.
+
+FitXpress adds a guided two-photo scan to that tracking. Members get 80+ body measurements and body composition estimates by date, and your care team reads the same record when they message.
+
+What would you want Claya's progress screen to show that it does not show today?
+
+Hlib","Hi Joshua,
+
+Buying the capture layer keeps your engineers on the parts of Claya only you can build. 3DLOOK has worked with 100+ clients since 2016, including weight management programs.
+
+To see the scan working inside a weight program, visit https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would you be up for a short call to size the fit?
+
+Hlib"
+Nasia,Haque,https://linkedin.com/in/nasia-haque,OrderlyMeds,Director of Partnerships,,,"Hi Nasia,
+
+You describe yourself as a conduit between teams, and partnerships at OrderlyMeds is a good seat for that. In remote weight care, weight is easy to collect and body change is much harder to see.
+
+FitXpress is a two-photo scan that goes into a company's own app. It returns 80+ body measurements and body composition estimates, giving patients and clinicians a dated record.
+
+Who at OrderlyMeds looks after how patients are followed once they start?
+
+Hlib","Hi Nasia,
+
+As a partner tool it stays under the Orderly Meds brand, with patients capturing on their phones. An introduction to whoever owns patient follow-up would be just as welcome as your own view.
+
+A page you could forward internally is at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Could we have a short intro call?
+
+Hlib"
+Joe,Danielson,https://linkedin.com/in/joe-danielson-8a895a51,Ivim Health,Chief Technology Officer,,,"Hi Joe,
+
+You describe your work at Ivim as shaping clinical and patient centered systems. Body progress is hard to model in any remote system when it arrives as typed numbers and loose photos.
+
+FitXpress embeds a guided two-photo scan through web or mobile SDKs. Each scan returns 80+ body measurements with body composition estimates as one record through the API, ready to link to a patient.
+
+How would new body data enter your clinical systems today?
+
+Hlib","Hi Joe,
+
+Scans are keyed to randomly generated identifiers, and the link to a patient stays on your side. Production data is not used for model training without your documented authorization.
+
+For your reference, the use case is at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Is a short integration call worth your time?
+
+Hlib"
+Anthony,Kantor,https://linkedin.com/in/anthonykantor,Ivim Health,Chief Executive Officer,,,"Hi Anthony,
+
+In women's hormone care, Ivim's HormoneIQ repeats a symptom score before each refill. Weight alone does not separate fat from lean mass.
+
+From two photos taken in your app, FitXpress returns 80+ body measurements and body composition estimates. Each result is dated and can sit in the patient record next to the data you already collect.
+
+Could a similar repeat rhythm suit body measurements in Ivim's weight care?
+
+Hlib","Hi Anthony,
+
+Coming from product, you may like that the scan arrives as SDKs and an API, under the Ivim brand, with no scanning hardware. 3DLOOK has worked with 100+ clients.
+
+A page on GLP-1 program use is at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Worth a brief call to look at it?
+
+Hlib"
+Tom,"Lavin, M.D.",https://linkedin.com/in/tomlavinmd,yourEra,Founder,,,"Hi Tom,
+
+After three decades of weight-loss surgery, your view of progress surely goes past a total. A scale cannot separate fat from lean mass, and remote GLP-1 care often has little else to read.
+
+FitXpress gives yourEra patients a two-photo scan at home that returns 80+ body measurements and body composition estimates, dated for clinician review.
+
+As you build out monitoring at yourEra, which body measures do you most want to follow?
+
+Hlib","Hi Tom,
+
+Comparing circumferences over months calls for steady capture. For most evaluated measurements, repeated scans showed typical scan-to-scan differences of less than 1 cm.
+
+Surgeons and physicians can view the clinician workflow at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would a short call to review a sample record be of interest?
+
+Hlib"
+Nanu,Gill,https://linkedin.com/in/nanug,Belle,Chief of Staff,,,"Hi Nanu,
+
+You have spent years in strategy and analytics. In remote care generally, a weight series is easy to chart and says little about body composition.
+
+FitXpress adds a guided two-photo scan to the patient flow and returns structured data: 80+ body measurements with fat and lean mass estimates, one record per scan through the API.
+
+What would your reporting at Belle gain from body data beside weight?
+
+Hlib","Hi Nanu,
+
+For analytics work, the useful part is that each result comes as structured fields with a timestamp. There were 112,100 scans in 2025 across all 3DLOOK customers.
+
+How weight programs put the records to use is shown at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would you be open to a short call, or could you point me to whoever owns patient progress at Belle?
+
+Hlib"
+Alice,Sykes,https://linkedin.com/in/alice-sykes-6b24782a,Found,"Senior Director of Product, Growth",,,"Hi Alice,
+
+Growth product at Found touches what members see each time they come back to the app. A scheduled check-in can feel like data entry when nothing visual comes back from it.
+
+FitXpress turns two photos into dated 3D progress and 80+ body measurements inside your own app. The care team sees the same record on their side.
+
+What does a member get back on screen after completing a check-in at Found?
+
+Hlib","Hi Alice,
+
+A pilot can measure what members do with progress views. Some members scan at intake and check-ins while a comparable set keeps the usual flow, for a period agreed at the outset. Patient use of progress views and continued program participation are read together, and the next rollout scope follows.
+
+Background for a product review sits at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Is this worth a short call to you?
+
+Hlib"
+Weiss,"Surkhabi, MD",https://linkedin.com/in/surkhabi,Fridays,Co-Founder,,,"Hi Weiss,
+
+Two patients can lose the same weight very differently, a familiar point in obesity medicine. Between monthly visits, a scale still shows only the total, without the split between fat and lean mass.
+
+FitXpress adds a two-photo scan members take before each monthly clinician visit. It returns fat and lean mass estimates and 80+ body measurements in a dated record for the clinicians on the program.
+
+What would change in a Fridays monthly visit if that record were on screen?
+
+Hlib","Hi Weiss,
+
+A clinician comparing one month with the next needs a consistent capture. For most evaluated measurements, repeated scans showed typical scan-to-scan differences of less than 1 cm.
+
+What a clinician reviews after each scan is described at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Could I show you a sample scan record on a short call?
+
+Hlib"
+Ann-Sophie,S.,https://linkedin.com/in/annschueppert,Calibrate,VP of Product (Head of Product),,,"Hi Ann-Sophie,
+
+Your path at Calibrate ran through Care Team Experience to leading product. Progress is hard to show a member when each check-in leaves a number and little to compare it with.
+
+FitXpress is a two-photo scan inside your own app. Members see dated progress under the Calibrate brand, with 80+ body measurements such as waist and hip behind each entry.
+
+Where does body progress sit on the member app roadmap today?
+
+Hlib","Hi Ann-Sophie,
+
+One way to test it is to have part of your members scan at intake and check-ins while another similar group stays on today's flow, for a period fixed in advance. Scan completion and use of progress views get reviewed together, and that sets the next deployment scope.
+
+For your product notes, the workflow is shown at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would a short call to compare notes be useful?
+
+Hlib"
+Gibb,Clark,https://linkedin.com/in/gibb-clark,yourEra,Chief Executive Officer,,,"Hi Gibb,
+
+At ZOLL Itamar you worked on direct-to-consumer digital health commerce, and yourEra is building for remote care too. For weight, what gets captured at home is usually a single number.
+
+FitXpress adds a guided two-photo scan with 80+ body measurements and fat and lean mass estimates. yourEra patients would see dated progress under your brand, and clinicians the same record.
+
+What would you like yourEra monitoring to show a patient after three months?
+
+Hlib","Hi Gibb,
+
+A national platform can add the scan with no hardware to ship, using each patient's own phone. 3DLOOK has worked with 100+ clients since 2016, including weight management programs.
+
+For the national program angle, there is an overview at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would you be open to a short call while the monitoring piece is still being shaped?
+
+Hlib"
+Josh,Dickson,https://linkedin.com/in/joshdickson40,Mochi Health,Head of Engineering,,,"Hi Josh,
+
+You led frontend at Mochi Health before taking on all of engineering, and the Mochi app now offers a Spanish-language experience. A plain progress photo in any app stores an image and no measurements that code can use.
+
+FitXpress has web and mobile SDKs for guided two-photo capture. The API returns 80+ body measurements and body composition estimates as structured data for each scan.
+
+Has your team looked at adding body measurement capture to the app?
+
+Hlib","Hi Josh,
+
+For a frontend that already ships to members, the capture guidance comes with the SDK, and results arrive as fields you can render in your own design.
+
+What it does in a GLP-1 program is described at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Could we do a short call on the SDK?
+
+Hlib"
+Corbin,Ricker,https://linkedin.com/in/corbinricker,Ivim Health,Chief Operating Officer,,,"Hi Corbin,
+
+Your background is in process work, and you oversee how Ivim delivers its program. A follow-up step that collects weight alone leaves providers without a view of body measurements between visits.
+
+FitXpress could add a two-photo scan to the Ivim app at points Ivim chooses, returning 80+ body measurements and fat and lean mass estimates as a dated record for providers.
+
+Who at Ivim shapes how patients are followed between provider visits?
+
+Hlib","Hi Corbin,
+
+The process change is small on the patient side, since it takes their own phone and follows capture guidance. Providers receive the record without any new equipment. If someone else owns patient follow-up, a name would help.
+
+The program page explains the steps at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would you be up for a brief call?
+
+Hlib"
+Myra,A.,https://linkedin.com/in/myra-ahmad-md,Mochi Health,Chief Executive Officer,,,"Hi Myra,
+
+Your clinical research background and Mochi Health's care teams both point past a single variable. Weight alone does not show the split between fat and lean mass.
+
+FitXpress brings body composition estimates and 80+ body measurements from two photos into the Mochi app, between visits and without hardware. 112,100 scans ran in 2025 across all 3DLOOK customers.
+
+Is body composition something you want Mochi members and providers to follow over time?
+
+Hlib","Hi Myra,
+
+Members get a dated view of their own progress under your brand, and the care team gets structured records to review at follow-ups.
+
+An overview of the GLP-1 use is at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would you have room for a short call?
+
+Hlib"
+Caulen,Foster,https://linkedin.com/in/caulen,Brello,Chief Executive Officer | Managing Partner,,,"Hi Caulen,
+
+Brello members already track progress in the app and connect with a provider there. That tracker is a natural home for body measurements, since scale weight on its own does not show where the body is changing.
+
+FitXpress puts a guided two-photo scan inside the Brello App, returning 80+ body measurements with fat and lean mass estimates. Members see dated progress under your brand, and providers can review the same record.
+
+When a member's weight holds steady, what does the app show them?
+
+Hlib","Hi Caulen,
+
+For a membership brand like Brello, waist and hip change over time gives members a reason to look beyond the scale. There were 112,100 scans in 2025 across all 3DLOOK customers.
+
+Member progress in a program app is covered at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Could we find time for a short call about the app roadmap?
+
+Hlib"
+Zabin,Bashar,https://linkedin.com/in/zabinbashar,Mochi Health,Head of Product,,,"Hi Zabin,
+
+You have led product on the clinical side as well as at Mochi Health. A single weight figure sent from home says little about how the body is changing.
+
+FitXpress adds a two-photo scan in your app with 80+ body measurements and a Smart Scales weight estimate. Your care team can compare that estimate with the entered weight against thresholds Mochi sets.
+
+What does the Mochi app show a member about body progress today?
+
+Hlib","Hi Zabin,
+
+The same scan feeds a progress view for members, with dated body composition estimates, and you choose where it sits in the check-in flow.
+
+The use case page for product teams is https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Open to a short product call?
+
+Hlib"
+Lauren,Dutton,https://linkedin.com/in/lauren-dutton-08b378111,Fridays,Director of Product,,,"Hi Lauren,
+
+Fridays already gives members a dashboard and progress tracking. In remote weight care generally, weight can hold flat while waist and hips are still changing.
+
+FitXpress adds a guided two-photo scan through web and mobile SDKs and feeds the dashboard dated body measurements and body composition estimates. Members can follow their own change beside weight.
+
+As product director, what would you want to add to the Fridays member dashboard next?
+
+Hlib","Hi Lauren,
+
+From a product view, pose and framing guidance is built into capture. Your team keeps control of the dashboard design and the brand members see.
+
+Product detail for a member dashboard can be found at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would a short product call be worth your time?
+
+Hlib"
+Taylor,"Kantor, MD",https://linkedin.com/in/taylor-kantor-md,Ivim Health,Chief Executive Officer,,,"Hi Taylor,
+
+As a physician co-founder who moved from Chief Medical Officer to innovation at Ivim, you may look at follow-up from both sides. Scale weight cannot show how much of a loss was fat and how much lean mass.
+
+FitXpress is a guided two-photo scan the patient takes at home at each scheduled check-in. It gives fat and lean mass estimates with 80+ body measurements in one dated record for the care team.
+
+What body data would you most want beside weight at an Ivim check-in?
+
+Hlib","Hi Taylor,
+
+Dated 3D progress can also give patients a view of change that a number misses. Clinic assessments stay wherever your protocol requires them.
+
+The clinical workflow is outlined at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would you be open to a short call?
+
+Hlib"
+Zak,Haws,https://linkedin.com/in/zakhaws,BloomMD,Co-Founder,,,"Hi Zak,
+
+A small team like BloomMD has to get a lot out of each patient contact. Between refills, a typed weight and a short message are often all a practitioner has to read.
+
+FitXpress adds a two-photo scan to your web flow that returns 80+ body measurements and fat and lean mass estimates. No scanning hardware is involved, and patients can see their own dated progress.
+
+What follow-up did you build for BloomMD patients once they are on their first prescription?
+
+Hlib","Hi Zak,
+
+The patient takes the photos at home, and the result arrives as a ready record. 3DLOOK has worked with 100+ clients since 2016, including weight management programs.
+
+Weight-loss programs can check the details at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Worth a short call to check whether it is a fit?
+
+Hlib"
+Stephanie,"Slade, PhD",https://linkedin.com/in/stephanie-b-slade,Calibrate,"Vice President, Member Care",,,"Hi Stephanie,
+
+Member Care is where Calibrate members show up between visits. Progress is easier to talk through remotely when a member and care staff can open the same dated view.
+
+With FitXpress, a member takes two photos in the app at each scheduled check-in. Your team can open a dated record with 80+ body measurements and lean and fat mass estimates, and the member can see the same progress over time.
+
+What do your care staff at Calibrate use to show a member change between check-ins?
+
+Hlib","Hi Stephanie,
+
+For member care, the pilot question is practical. Selected members scan at intake and check-ins, a comparable group stays on the usual flow, over an agreed period. Data completeness and continued program participation are reviewed together to set the next scope.
+
+Member care teams can see the setup at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Could we find time for a brief call?
+
+Hlib"
+Zishe,Abraham,https://linkedin.com/in/zisheabraham,Mevo Health,Founder & CEO,,,"Hi Zishe,
+
+You put it simply, helping people lose weight, and the Mevo Health dashboard already shows progress next to refills. Weight alone leaves out whether a change was fat or lean mass.
+
+FitXpress adds a two-photo scan to that dashboard, returning body measurements and composition estimates by date. Providers on the program can review each dated record.
+
+What does progress mean on a Mevo Health dashboard today?
+
+Hlib","Hi Zishe,
+
+A focused team can add the scan through a web SDK without buying hardware. 3DLOOK has worked with 100+ clients since 2016, including weight management programs.
+
+Telehealth weight care with the scan is outlined at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Is a short call on adding it to the dashboard useful?
+
+Hlib"
+Christian,Jimenez,https://linkedin.com/in/devcjimenez,FuturHealth,"SVP, Engineering",,,"Hi Christian,
+
+As SVP Engineering at FuturHealth, you would be the one to weigh a new capture step. Progress photos without a standard pose give a system nothing structured to store or compare.
+
+FitXpress offers web and mobile SDKs with guided two-photo capture. The API returns 80+ body measurements and body composition estimates as one timestamped record per scan.
+
+Would body measurement data fit the patient record you maintain today?
+
+Hlib","Hi Christian,
+
+On data flow, each scan runs under a randomly generated identifier, and FuturHealth links it to the patient on its side. Capture needs only the patient's phone, with no scanning hardware to support.
+
+The product context for your engineers is at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Could we set up a short technical call?
+
+Hlib"
+Aaron,Le,https://linkedin.com/in/aaronkle,Yucca,Co-founder & CEO,,,"Hi Aaron,
+
+You ran tech and ops at Yucca before taking the CEO seat. In telehealth, the body data a patient flow collects after sign-up is often a typed weight and not much more.
+
+FitXpress adds a guided two-photo scan to a web or app flow and returns 80+ body measurements with fat and lean mass estimates through an API, one record per scan.
+
+What happens at Yucca after a patient gets the first prescription?
+
+Hlib","Hi Aaron,
+
+An operator can set when the scan is requested and receive structured results without adding any hardware. There were 112,100 scans in 2025 across all 3DLOOK customers.
+
+Setup for a telehealth weight program is explained at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Open to a short call on whether it fits your flow?
+
+Hlib"
+Daniel,Gildenhuys,https://linkedin.com/in/daniel-gildenhuys,Mochi Health,Head of Operations,,,"Hi Daniel,
+
+You write about streamlining provider workflows, and you ran clinical operations at Mochi Health first. In remote care generally, piecing progress together from messages and snapshots is slow manual work.
+
+FitXpress returns one timestamped record per two-photo scan through the API, with 80+ body measurements such as waist and hip. Mochi links it to the patient file for care-team review.
+
+Where do providers look today to see how a member's body has changed?
+
+Hlib","Hi Daniel,
+
+Pose and framing guidance during capture helps members submit scans in a consistent way from home, and no one has to ship or set up equipment.
+
+You can read about the workflow at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Is a quick call on operations worthwhile?
+
+Hlib"
+Sina,Arham,https://linkedin.com/in/sina-arham-15a48b232,Fridays,Founder and CEO,,,"Hi Sina,
+
+Running Fridays means many members reaching their monthly clinician visit at different points. Weight is the easy thing to compare across them, and it says little about what each body did.
+
+FitXpress brings a guided two-photo scan into your member dashboard. Coaches and clinicians get 80+ body measurements with composition estimates per scan, and members see progress under the Fridays brand.
+
+As founder, what would you want coaches and clinicians to know about a Fridays member beyond weight?
+
+Hlib","Hi Sina,
+
+A founder decision here is mostly about owning body progress inside your product without building the capture science. There were 112,100 scans in 2025 across all 3DLOOK customers.
+
+The wider program picture is laid out for operators at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Open to a short call with you and your product lead?
+
+Hlib"
+Bethany,Kelleher,https://linkedin.com/in/bethany-kelleher-b30035204,Yucca,"Customer Experience Manager, Head of Patient Care",,,"Hi Bethany,
+
+You coached strength, mobility and running before leading patient care at Yucca. In remote care generally, a single weight figure hides what changed in fat and lean mass.
+
+FitXpress is a two-photo scan from the patient's phone that returns 80+ body measurements and body composition estimates, with dated progress your team and the patient can both see.
+
+How does Yucca stay in touch with patients after their first prescription?
+
+Hlib","Hi Bethany,
+
+For a support team, a waist or hip change on a dated record gives a remote conversation something concrete to start from.
+
+Patient support teams can see how programs use it at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Could we have a short call, or could you connect me with the person who owns this?
+
+Hlib"
+Miranda,LaGatta,https://linkedin.com/in/miranda-lagatta-449843265,Ivim Health,Vice President of Patient Operations,,,"Hi Miranda,
+
+You write about building patient-centered operations that scale, and Ivim Health adjusts plans as patients progress. A typed weight at follow-up says little about where on the body change is happening.
+
+FitXpress adds a guided two-photo scan to your app at intake and scheduled check-ins. Providers get a dated record with 80+ body measurements, waist and thigh among them, and the patient sees progress too.
+
+How does patient progress reach your providers between visits at Ivim?
+
+Hlib","Hi Miranda,
+
+From the operations side, patients capture at home on their own phones with on-screen pose guidance. Records arrive through the API in one format, ready for care-team review.
+
+How a GLP-1 program uses it is shown at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Open to a short call on your follow-up process?
+
+Hlib"
+Patrick,Taylor,https://linkedin.com/in/patrick-taylor-md,Belle,Chief Medical Officer,,,"Hi Patrick,
+
+As Chief Medical Officer at Belle, you set what clinicians need to know about a patient they are treating remotely. Scale weight alone does not separate fat from lean mass.
+
+FitXpress is a guided two-photo scan the patient takes at home, returning fat and lean mass estimates and 80+ body measurements. Belle clinicians review a dated record beside weight, at whatever intervals you choose.
+
+Which body signal would you most like to have in front of you between doses?
+
+Hlib","Hi Patrick,
+
+Clinical review depends on consistency. For most evaluated measurements, repeated scans showed typical scan-to-scan differences of less than 1 cm.
+
+Clinicians can follow the review flow step by step at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Could I take you through a sample record on a short call?
+
+Hlib"
+Morgan,Loveland,https://linkedin.com/in/morganloveland,Mochi Health,Clinical Operations Manager,,,"Hi Morgan,
+
+Your route ran through telehealth operations to clinical operations at Mochi Health. Across telehealth, chart review goes slower when progress arrives without measurements attached.
+
+With FitXpress, members take a guided two-photo scan before a scheduled check-in. Providers open one dated record with 80+ body measurements and fat and lean mass estimates.
+
+What reaches a Mochi provider when a member checks in remotely?
+
+Hlib","Hi Morgan,
+
+A consistent record format can help a care team read change quickly across many members. If check-in design is decided elsewhere at Mochi, please send me their way.
+
+Details for weight programs are at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would a brief call on your check-in flow help?
+
+Hlib"
+Sabrina,Burgi,https://linkedin.com/in/sabrina-burgi,FuturHealth,Chief Operating Officer,,,"Hi Sabrina,
+
+Your years leading coaching and customer experience led to the COO seat at FuturHealth, and both roles depend on a good check-in. Anywhere weight care runs remotely, a weight entry alone gives a narrow view of the body.
+
+FitXpress gives each check-in a dated record from two phone photos, holding 80+ body measurements and body composition estimates and linked into the patient file through the API.
+
+How does your team follow body change between check-ins now?
+
+Hlib","Hi Sabrina,
+
+Operationally, one format for every member makes records easier to review side by side over time. Coaches and clinicians can read the same entry.
+
+More detail for operations on GLP-1 programs is at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Open to a brief call about your follow-up workflow?
+
+Hlib"
+Charles,Fletcher,https://linkedin.com/in/cfletcher,FuturHealth,Head of Product,,,"Hi Charles,
+
+FuturHealth members already point a camera at their meals inside FuturHealth+. A weight figure in any program leaves open how much of a change is fat and how much lean mass.
+
+FitXpress adds a guided two-photo scan in the same app at intake and scheduled check-ins. It returns 80+ body measurements and body composition estimates as one dated record.
+
+Has a body scan step come up in your product planning?
+
+Hlib","Hi Charles,
+
+Anyone coming from payments product has weighed what one more step in a flow has to earn. Here the member gets dated progress views, and the care team gets structured data to review.
+
+The use case is described at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Worth a short call to see the capture flow?
+
+Hlib"
+Haris,Memon,https://linkedin.com/in/harismemon,Remedy,Founder & CEO,,,"Hi Haris,
+
+Remedy's 28-day check-ins give a remote program a regular rhythm. The body data gathered in that rhythm is often just weight, which cannot show fat and lean mass separately.
+
+At each of those points, a FitXpress two-photo scan gives 80+ body measurements and body composition estimates, filed as a dated record in your own patient files.
+
+How important is body change beyond weight to what Remedy offers next?
+
+Hlib","Hi Haris,
+
+The same capture flow can serve any program you run, with one kind of progress record. 3DLOOK has worked with 100+ clients since 2016, including weight management programs.
+
+Your team can get the whole picture at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would you take a short call, or point me to whoever owns the member product?
+
+Hlib"
+Yasemin,Altuglu,https://linkedin.com/in/yasemin-altuglu-6b31t,Remedy,Chief Medical Officer,,,"Hi Yasemin,
+
+Your time directing clinical operations at Teladoc Health is useful background for clinical review at Remedy. Across remote care, an entered weight is one self-reported value with no view of composition.
+
+FitXpress is a two-photo scan producing a timestamped record with 80+ body measurements and fat and lean mass estimates, reviewed by your care team beside weight.
+
+What do you want clinicians to have in hand at each 28-day check-in?
+
+Hlib","Hi Yasemin,
+
+Guided pose and framing keep capture consistent from one check-in to the next. For most evaluated measurements, repeated scans showed typical scan-to-scan differences of less than 1 cm.
+
+Clinical review of each record is explained in more depth at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+May I walk you through a record on a short call?
+
+Hlib"
+Tamera,Barnes,https://linkedin.com/in/tamerabarnes,Remedy,Medical Director,,,"Hi Tamera,
+
+Telehealth program management at Virginia Commonwealth University and a regional medical director role at Teladoc Health put remote follow-up close. In remote care generally, weight sent from home is often the main body signal a clinician gets.
+
+In Remedy's case, FitXpress could add a two-photo scan at each check-in, giving clinicians dated waist, hip and calf measurements along with body composition estimates.
+
+Which body changes matter most to Remedy clinicians when they review a remote patient?
+
+Hlib","Hi Tamera,
+
+For a medical director, the value is a consistent record format across every clinician who reviews it. There were 112,100 scans in 2025 across all 3DLOOK customers.
+
+Remote program use from the medical side is set out at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Is a short call to see the clinician side something you would consider?
+
+Hlib"
+Aaron,Hong,https://linkedin.com/in/aaronhongpharmd,Remedy,Director of Product Management,,,"Hi Aaron,
+
+A PharmD in the product seat at Remedy Meds sees the 28-day check-in from both sides. The clinical question is what changed in the body, and a self-entered weight answers only part of it.
+
+FitXpress adds a two-photo scan to that 28-day step, returning 80+ body measurements and fat and lean mass estimates as one record your clinicians can review by date.
+
+What does your check-in form ask members about their body today?
+
+Hlib","Hi Aaron,
+
+From a product angle, the scan can share the 28-day rhythm you already have, which avoids a new habit to teach. Patients see dated progress in the same flow they check in through.
+
+Follow-up on a regular cycle is described at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would you try a short call on how it slots into the check-in?
+
+Hlib"
+Kathleen,Callisto,https://linkedin.com/in/kathleen-callisto-714186127,Remedy,Product Manager,,,"Hi Kathleen,
+
+You went from pharmacist at Nurx to product at Remedy Meds. In online care, patient questions tend to arrive with very little body data attached, and a weight field is the usual answer.
+
+FitXpress adds a guided two-photo step in the program's flow that returns body measurements and composition estimates by date, ready for care-team review.
+
+Which step in the Remedy check-in would be the natural place for a scan?
+
+Hlib","Hi Kathleen,
+
+The patient side matters too. With 80+ body measurements on a dated record, change at the waist or thigh can show in a month when weight barely moves.
+
+Screens and program details are gathered at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would a short call help, or is there a product lead I should include?
+
+Hlib"
+Adam,Pagon,https://linkedin.com/in/adampagon,Pallas,Founder,,,"Hi Adam,
+
+Pallas patients check in for refills and log weight and doses in the app. That refill moment captures one body number, though waist and thigh may be telling a different story.
+
+FitXpress adds two guided photos to the refill check-in. It returns 80+ body measurements with fat and lean mass estimates, logged by date for patient and provider.
+
+Would your patients want to see more than a weight line when they refill?
+
+Hlib","Hi Adam,
+
+Your patients already use the camera for food logging, and the scan asks the same habit of them at refill time. There were 112,100 scans in 2025 across all 3DLOOK customers.
+
+The check-in use for refill programs is covered at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Are you open to a short call to try it against your refill flow?
+
+Hlib"
+Al,Ashkar,https://linkedin.com/in/alashkar,Found,"SVP, Product & Engineering",,,"Hi Al,
+
+With product and engineering both under you at Found, one build question covers both. A check-in that collects only weight gives the app little body progress to show a member.
+
+FitXpress is a two-photo scan you embed through web or mobile SDKs. Each scan returns 80+ body measurements and fat and lean mass estimates as a structured record through the API.
+
+Is body progress between check-ins something your team has considered building into the Found app?
+
+Hlib","Hi Al,
+
+On the engineering side, capture guidance ships with the scan, and each record sits on a randomly generated identifier that you connect to the member. Each scan takes under 45 seconds from the photos to structured results.
+
+Scope and use case are written up at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Worth a short technical and product call?
+
+Hlib"
+Rachel,Wahl,https://linkedin.com/in/rachel-wahl,Found,Director of Health & Life Coaching,,,"Hi Rachel,
+
+Coaching at Found, after your own years as a health coach, puts you close to what gets said between visits. When the scale stalls, weight alone gives a coach little else to talk about.
+
+At scheduled check-ins, a member takes two photos in the app with FitXpress. Coaches can open dated results with waist and hip among 80+ body measurements, and members see their own progress too.
+
+What do your coaches reach for when a member's weight holds flat?
+
+Hlib","Hi Rachel,
+
+Dated progress views give a coaching conversation something concrete beside the number on the scale. Fat and lean mass estimates sit in the same record. If another team decides on app features, I would value a pointer.
+
+Your coaches' side of it is sketched at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would a quick call with you or that person make sense?
+
+Hlib"
+Shayna,Tlusty,https://linkedin.com/in/shayna-tlusty,Found,Provider and Coaching Operations Manager,,,"Hi Shayna,
+
+You have run both provider and health coach operations at Found. Typed weights and loose photos, common in remote weight care, give providers and coaches no shared reference for body change.
+
+With FitXpress, a member does a guided two-photo scan before a scheduled check-in. Providers and coaches review the same timestamped record, with 80+ body measurements and body composition estimates.
+
+Do providers and coaches work from one progress view today?
+
+Hlib","Hi Shayna,
+
+For an operations lead, the practical part is that capture runs on the member's own phone, with guidance on pose and framing. If product owns app changes, please point me there.
+
+How it works for GLP-1 programs is explained at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Could we talk briefly about your check-in operations?
+
+Hlib"
+Jessica,Duncan,https://linkedin.com/in/jessica-duncan-md,Ivim Health,Chief Medical Officer,,,"Hi Jessica,
+
+Your path at Ivim ran from obesity medicine physician to Chief Medical Officer. Between visits, remote weight programs often record a weight value as the only body figure.
+
+FitXpress adds circumferences such as waist and hip, among 80+ body measurements, from two photos at a scheduled check-in. Fat and lean mass estimates arrive in the same timestamped record for your clinicians.
+
+Are serial waist measurements something your clinicians get remotely today?
+
+Hlib","Hi Jessica,
+
+A structured record at intake and at each later check-in can make follow-up data more complete for clinical review. If remote data collection belongs to another colleague, I'd appreciate the pointer.
+
+Here is an overview for GLP-1 clinicians at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Can we arrange a short call on the clinical use?
+
+Hlib"
+Joey,Stiver,https://linkedin.com/in/joey-stiver-7a11b2406,Amble,Founder & CEO of Amble,,,"Hi Joey,
+
+Amble's survey of members on weight change shows you care about outcome data.
+
+Body composition is hard to follow from home in any remote program. FitXpress adds a guided two-photo scan in your own flow at intake and at points you choose, giving fat and lean mass estimates and 80+ body measurements in one timestamped record per scan.
+
+What would you want the next look at Amble member outcomes to include beyond weight?
+
+Hlib","Hi Joey,
+
+For Amble, a standardized record taken at points you choose gives the care team something comparable to read next to the portal questions. There were 112,100 scans in 2025 across all 3DLOOK customers.
+
+The telehealth setup for weight programs is described at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would you take a short call on how this could feed your outcome reporting?
+
+Hlib"
+Alex,Padilla,https://linkedin.com/in/alexpadillabuzz,Brello,Vice President,,,"Hi Alex,
+
+Your headline pairs growth with patient care, and at Brello both meet in the app. Progress photos with no standard pose and a typed weight leave little to compare from month to month.
+
+FitXpress guides two photos into a standard pose and turns them into body measurements and composition estimates. Each result is a dated record the Brello App can show to the member.
+
+Who at Brello shapes what members see in progress tracking?
+
+Hlib","Hi Alex,
+
+On the AI side, this is a finished capture and measurement layer available by API and SDK. It returns 80+ body measurements per scan, with nothing to train in house before a first test.
+
+For a plain overview of the in-program use, visit https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would a short call be useful, or is there a better person for me to reach?
+
+Hlib"
+Andrew,McLeod,https://linkedin.com/in/andrew-mcleod,Alan,Founder and CEO,,,"Hi Andrew,
+
+Your own Alan Health pages describe BMI as a screening tool that does not measure body composition directly. Weight at a remote check-in has the same limit.
+
+FitXpress is a guided two-photo scan members take in your program at intake and at scheduled check-ins. Your providers get fat and lean mass estimates and 80+ body measurements in a dated record.
+
+How much of a member's body change can your providers see between check-ins today?
+
+Hlib","Hi Andrew,
+
+Progress a member can see by date, under Alan Health's own brand, needs no scanning hardware. 3DLOOK has worked with 100+ clients since 2016, including weight management programs.
+
+The program view and the workflow are both described at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Open to a short call to see whether this belongs in Alan Health?
+
+Hlib"
+Katie,Prucnal,https://linkedin.com/in/katie-prucnal-81589a98,Alan,Head of Product,,,"Hi Katie,
+
+Alan Health has members track progress and check in with a provider, and I kept thinking about what that progress view holds. A weight line shows how much changed and leaves open how much was fat and how much lean mass.
+
+FitXpress adds a guided two-photo scan to your own product at intake and each check-in. It returns 80+ body measurements with fat and lean mass estimates, giving the provider a dated record to read beside weight.
+
+As head of product, what would you most want a member to see between check-ins at Alan Health?
+
+Hlib","Hi Katie,
+
+For the product side, the scan comes through web and mobile SDKs and needs no scanning hardware. Each result can reach your patient files as one timestamped record through the API.
+
+Product teams can see how the GLP-1 version of the flow works at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would a short call on where the capture step could sit in your flow be useful?
+
+Hlib"
+Carrie,Zhang,https://linkedin.com/in/jia-yi-zhang,Alan,Product Manager,,,"Hi Carrie,
+
+Product work at Alan Health sits close to the moment a member checks in with a provider. In remote programs, that moment usually rests on a typed weight and little else.
+
+With FitXpress, the member takes two guided photos at that step, with pose and framing guidance on screen. Alan Health gets body composition estimates and waist, hip and thigh measurements in one dated record.
+
+As a product manager, where in the Alan Health check-in flow would a body measurement step fit best?
+
+Hlib","Hi Carrie,
+
+The capture calls for no scanning hardware, only a front and a side photo on the member's phone. That matters where an extra step in a check-in has to stay short.
+
+You can read how the capture step works for weight programs at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Could we walk through the flow on a short call?
+
+Hlib"
+Javi,D'Erausquin,https://linkedin.com/in/javi-derausquin,Gala,Co-Founder,,,"Hi Javi,
+
+Gala Health pairs live coach sessions with weekly progress tracking in the app. Across remote weight care, weight on its own cannot show where on the body a change happened.
+
+FitXpress adds a two-photo scan to the Gala app, with body measurements and fat and lean mass estimates that coaches and independent providers can review by date.
+
+What do your coaches open a session with when the weekly number barely moves?
+
+Hlib","Hi Javi,
+
+Dated scans give the live sessions a shared picture to talk over, with no scanning hardware. 3DLOOK has worked with 100+ clients since 2016, including weight management programs.
+
+Coaching and weight programs using the scan are described at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would a short call to try the flow interest you?
+
+Hlib"
+Daniel,Rudyak,https://linkedin.com/in/danielbrudyak,ReadyRx,Co-Founder,,,"Hi Daniel,
+
+ReadyRx offers weight care with ongoing monitoring, and I wondered what that monitoring can see. Remote programs often depend on a weight the patient enters, with nothing on body composition.
+
+With FitXpress, a patient takes two photos at home, and body measurements and composition estimates arrive in a dated record your program can review.
+
+From a co-founder's seat, what happens at ReadyRx between a patient's first prescription and the next one?
+
+Hlib","Hi Daniel,
+
+Dated progress inside your own product is something patients can return to, and it needs no hardware. 3DLOOK has worked with 100+ clients since 2016, including weight management programs.
+
+A short summary of the GLP-1 use can be read at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Could a short call be worthwhile for you or your product lead?
+
+Hlib"
+Melissa,Miles,https://linkedin.com/in/melissa-miles-810642268,BloomMD,Clinical Operations and Training Manager,,,"Hi Melissa,
+
+BloomMD patients can text a practitioner and use the portal between refills, and clinical operations is where that traffic lands. A message can say how someone feels but rarely how their body has changed.
+
+With FitXpress, a patient takes two guided photos in your web flow and the practitioner gets waist and hip measurements with body composition estimates, dated and ready to compare with the earlier scan.
+
+Once a first prescription is filled, how does your clinical operations team follow a BloomMD patient?
+
+Hlib","Hi Melissa,
+
+Training matters with any new step. Pose and framing guidance appears on screen during capture, which gives your team a short routine to explain to patients.
+
+Remote follow-up between refills is walked through at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Open to a short call about how it would fit your refill routine, or a pointer to the person who decides?
+
+Hlib"
+Jason,Kaisrlik,https://linkedin.com/in/jk3386,Henry Meds,Clinical Operations Manager- Pharmacy,,,"Hi Jason,
+
+You moved from clinical support at Cerebral to pharmacy clinical operations at Henry Meds. In telehealth, follow-up after the first visit often relies on what a patient reports.
+
+FitXpress is a guided two-photo scan on the patient's phone that returns 80+ body measurements and body composition estimates as one dated record.
+
+How are weight patients followed at Henry Meds once the first visit is done?
+
+Hlib","Hi Jason,
+
+For an operations team, structured records are easier to route than free text or casual photos. Each scan arrives through the API with a timestamp, ready for care-team review.
+
+Care teams can trace the follow-up workflow from start to finish at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would a short call make sense, or is there someone who owns patient follow-up I should meet?
+
+Hlib"
+Andy,Perez,https://linkedin.com/in/perezandy,OrderlyMeds,Director of Product Innovation,,,"Hi Andy,
+
+Product innovation at OrderlyMeds, with customer analytics in your past, is where new data gets judged on usefulness. A typed weight is one point with little context on body change.
+
+FitXpress turns two photos into 80+ body measurements and lean and fat mass estimates inside your app. Each scan is a structured record you can analyze and show back to the patient.
+
+What would you want to know about patients after their first prescription that you can't see today?
+
+Hlib","Hi Andy,
+
+Because records share one format, your analytics work can compare a patient's scans by date. The care team can review the same data.
+
+The scan in practice is laid out at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Worth a quick call to explore an experiment?
+
+Hlib"
+Arsenio,Aaron,https://linkedin.com/in/arsenio-a-a22064aa,Fifty410,Chief Executive Officer,,,"Hi Arsenio,
+
+Fifty410 has its own iOS app alongside the online visit and portal. In remote weight care, the body information collected after the first prescription is often only what the patient types.
+
+FitXpress adds a guided two-photo scan to an app or web flow, returning 80+ body measurements and body composition estimates, one timestamped record per scan.
+
+How do you stay informed about patients after that first prescription?
+
+Hlib","Hi Arsenio,
+
+The scan is available as an SDK and API, which gives you room to decide whether it sits in your app or the portal. There were 112,100 scans in 2025 across all 3DLOOK customers.
+
+An overview written for GLP-1 programs is available at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Open to a short call about which surface would suit it?
+
+Hlib"
+Kaitlyn,Boling,https://linkedin.com/in/kaitlyn-boling-80923a290,Fifty410,Registered Nurse | Director of Clinical Operations,,,"Hi Kaitlyn,
+
+A cardiac nursing background and now clinical operations at Fifty410 is a useful mix. In remote weight care, a typed weight is often the only body reading a nurse receives.
+
+FitXpress is a two-photo scan the patient takes from home, giving waist and hip measurements with fat and lean mass estimates in a dated record that clinicians on the program can review.
+
+After the first prescription, how do Fifty410 patients get followed today?
+
+Hlib","Hi Kaitlyn,
+
+Nurses reviewing remote patients benefit from records that look the same every time. Each scan returns 80+ body measurements in one structured format.
+
+Nursing follow-up from home is one of the uses described at https://3dlook.ai/fitxpress/for-glp-1-programs/
+
+FitXpress supports remote progress tracking and clinician review; treatment decisions remain with the care team. We support HIPAA-governed deployments under a BAA, encrypt data in transit and at rest, and delete photos after processing or within 30 days.
+
+Would a short call help, or should I speak with whoever owns the portal workflow?
+
+Hlib"

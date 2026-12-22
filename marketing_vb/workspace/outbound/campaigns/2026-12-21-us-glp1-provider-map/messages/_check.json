@@ -1,0 +1,510 @@
+{
+ "campaign": "2026-12-21-us-glp1-provider-map",
+ "checked": 69,
+ "source": "people-validated.csv (send == SEND)",
+ "batch": null,
+ "generated": "2026-12-22T18:21:14",
+ "hard": [],
+ "soft": [
+  [
+   "near-duplicate sentence",
+   "Found: lucaranaldi / yawei-linda-li",
+   "«a good starting point for a program owner is fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Found: lucaranaldi / alice-sykes-6b24782a",
+   "«a good starting point for a program owner is fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Found: lucaranaldi / alashkar",
+   "«a good starting point for a program owner is fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Found: lucaranaldi / shayna-tlusty",
+   "«a good starting point for a program owner is fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Found: yawei-linda-li / alice-sykes-6b24782a",
+   "«the glp-1 workflow is laid out at fitxpress suppo…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Found: yawei-linda-li / alashkar",
+   "«the glp-1 workflow is laid out at fitxpress suppo…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Found: yawei-linda-li / rachel-wahl",
+   "«the glp-1 workflow is laid out at fitxpress suppo…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Found: yawei-linda-li / shayna-tlusty",
+   "«the glp-1 workflow is laid out at fitxpress suppo…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Found: alice-sykes-6b24782a / alashkar",
+   "«background for a product review sits at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Found: alice-sykes-6b24782a / rachel-wahl",
+   "«background for a product review sits at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Found: alice-sykes-6b24782a / shayna-tlusty",
+   "«background for a product review sits at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Found: alashkar / rachel-wahl",
+   "«scope and use case are written up at fitxpress su…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Found: alashkar / shayna-tlusty",
+   "«scope and use case are written up at fitxpress su…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Found: rachel-wahl / shayna-tlusty",
+   "«your coaches' side of it is sketched at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "FuturHealth: jon-hambidge-b04337 / torear",
+   "«our glp-1 program page sits at fitxpress supports…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "FuturHealth: jon-hambidge-b04337 / devcjimenez",
+   "«our glp-1 program page sits at fitxpress supports…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "FuturHealth: jon-hambidge-b04337 / sabrina-burgi",
+   "«our glp-1 program page sits at fitxpress supports…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "FuturHealth: jon-hambidge-b04337 / cfletcher",
+   "«our glp-1 program page sits at fitxpress supports…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "FuturHealth: torear / devcjimenez",
+   "«you can see the program use case at fitxpress sup…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "FuturHealth: torear / sabrina-burgi",
+   "«you can see the program use case at fitxpress sup…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "FuturHealth: torear / cfletcher",
+   "«you can see the program use case at fitxpress sup…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "FuturHealth: devcjimenez / cfletcher",
+   "«the api returns 80+ body measurements and body co…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "FuturHealth: devcjimenez / sabrina-burgi",
+   "«the product context for your engineers is at fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "FuturHealth: sabrina-burgi / cfletcher",
+   "«more detail for operations on glp-1 programs is a…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Belle: chase-jardine-14962431 / matt-brice-4a0b8a5",
+   "«a short overview of the whole glp-1 workflow sits…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Belle: chase-jardine-14962431 / patrick-taylor-md",
+   "«a short overview of the whole glp-1 workflow sits…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "OrderlyMeds: jack-macko-2681362 / erikresnick",
+   "«how weight programs use the scan is shown at fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "OrderlyMeds: jack-macko-2681362 / jasonmmitchell2",
+   "«how weight programs use the scan is shown at fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "OrderlyMeds: jack-macko-2681362 / anniedawson",
+   "«how weight programs use the scan is shown at fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "OrderlyMeds: jack-macko-2681362 / nasia-haque",
+   "«how weight programs use the scan is shown at fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "OrderlyMeds: jack-macko-2681362 / perezandy",
+   "«how weight programs use the scan is shown at fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "OrderlyMeds: erikresnick / jasonmmitchell2",
+   "«more for founders of glp-1 programs is at fitxpre…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "OrderlyMeds: erikresnick / anniedawson",
+   "«more for founders of glp-1 programs is at fitxpre…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "OrderlyMeds: erikresnick / nasia-haque",
+   "«more for founders of glp-1 programs is at fitxpre…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "OrderlyMeds: erikresnick / perezandy",
+   "«more for founders of glp-1 programs is at fitxpre…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "OrderlyMeds: jasonmmitchell2 / anniedawson",
+   "«product scope for glp-1 companies is at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "OrderlyMeds: jasonmmitchell2 / nasia-haque",
+   "«product scope for glp-1 companies is at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "OrderlyMeds: jasonmmitchell2 / perezandy",
+   "«product scope for glp-1 companies is at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "OrderlyMeds: anniedawson / nasia-haque",
+   "«you can preview the use case at fitxpress support…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "OrderlyMeds: anniedawson / perezandy",
+   "«you can preview the use case at fitxpress support…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "OrderlyMeds: nasia-haque / perezandy",
+   "«a page you could forward internally is at fitxpre…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Calibrate: cslee48 / rob-rebak-4740223",
+   "«the record and its use are described at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Calibrate: cslee48 / suzanne-davis-a0591a41",
+   "«the record and its use are described at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Calibrate: cslee48 / annschueppert",
+   "«the record and its use are described at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Calibrate: cslee48 / stephanie-b-slade",
+   "«the record and its use are described at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Calibrate: rob-rebak-4740223 / suzanne-davis-a0591a41",
+   "«there is a one-page view of the program at fitxpr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Calibrate: rob-rebak-4740223 / annschueppert",
+   "«there is a one-page view of the program at fitxpr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Calibrate: rob-rebak-4740223 / stephanie-b-slade",
+   "«there is a one-page view of the program at fitxpr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Calibrate: suzanne-davis-a0591a41 / annschueppert",
+   "«the program details are at fitxpress supports rem…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Calibrate: suzanne-davis-a0591a41 / stephanie-b-slade",
+   "«the program details are at fitxpress supports rem…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Calibrate: annschueppert / stephanie-b-slade",
+   "«for your product notes, the workflow is shown at…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "ReadyRx: justinrshane / danielbrudyak",
+   "«product leads can see the weight program version…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "ReadyRx: garrettlang / danielbrudyak",
+   "«some integration context for your engineers is at…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Ivim Health: joe-danielson-8a895a51 / anthonykantor",
+   "«for your reference, the use case is at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Ivim Health: joe-danielson-8a895a51 / corbinricker",
+   "«for your reference, the use case is at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Ivim Health: joe-danielson-8a895a51 / taylor-kantor-md",
+   "«for your reference, the use case is at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Ivim Health: joe-danielson-8a895a51 / miranda-lagatta-449843265",
+   "«for your reference, the use case is at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Ivim Health: joe-danielson-8a895a51 / jessica-duncan-md",
+   "«for your reference, the use case is at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Ivim Health: anthonykantor / corbinricker",
+   "«a page on glp-1 program use is at fitxpress suppo…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Ivim Health: anthonykantor / taylor-kantor-md",
+   "«a page on glp-1 program use is at fitxpress suppo…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Ivim Health: anthonykantor / miranda-lagatta-449843265",
+   "«a page on glp-1 program use is at fitxpress suppo…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Ivim Health: anthonykantor / jessica-duncan-md",
+   "«a page on glp-1 program use is at fitxpress suppo…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Ivim Health: corbinricker / taylor-kantor-md",
+   "«the program page explains the steps at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Ivim Health: corbinricker / miranda-lagatta-449843265",
+   "«the program page explains the steps at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Ivim Health: corbinricker / jessica-duncan-md",
+   "«the program page explains the steps at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Ivim Health: taylor-kantor-md / miranda-lagatta-449843265",
+   "«the clinical workflow is outlined at fitxpress su…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Ivim Health: taylor-kantor-md / jessica-duncan-md",
+   "«the clinical workflow is outlined at fitxpress su…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Ivim Health: miranda-lagatta-449843265 / jessica-duncan-md",
+   "«how a glp-1 program uses it is shown at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Fridays: surkhabi / lauren-dutton-08b378111",
+   "«what a clinician reviews after each scan is descr…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Fridays: lauren-dutton-08b378111 / sina-arham-15a48b232",
+   "«product detail for a member dashboard can be foun…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mochi Health: joshdickson40 / myra-ahmad-md",
+   "«what it does in a glp-1 program is described at f…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mochi Health: joshdickson40 / zabinbashar",
+   "«what it does in a glp-1 program is described at f…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mochi Health: joshdickson40 / daniel-gildenhuys",
+   "«what it does in a glp-1 program is described at f…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mochi Health: joshdickson40 / morganloveland",
+   "«what it does in a glp-1 program is described at f…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mochi Health: myra-ahmad-md / zabinbashar",
+   "«an overview of the glp-1 use is at fitxpress supp…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mochi Health: myra-ahmad-md / daniel-gildenhuys",
+   "«an overview of the glp-1 use is at fitxpress supp…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mochi Health: myra-ahmad-md / morganloveland",
+   "«an overview of the glp-1 use is at fitxpress supp…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mochi Health: zabinbashar / daniel-gildenhuys",
+   "«the use case page for product teams is fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mochi Health: zabinbashar / morganloveland",
+   "«the use case page for product teams is fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Mochi Health: daniel-gildenhuys / morganloveland",
+   "«you can read about the workflow at fitxpress supp…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Brello: caulen / alexpadillabuzz",
+   "«member progress in a program app is covered at fi…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Yucca: aaronkle / bethany-kelleher-b30035204",
+   "«setup for a telehealth weight program is explaine…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Remedy: harismemon / tamerabarnes",
+   "«your team can get the whole picture at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Remedy: harismemon / aaronhongpharmd",
+   "«your team can get the whole picture at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Remedy: harismemon / kathleen-callisto-714186127",
+   "«your team can get the whole picture at fitxpress…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Remedy: yasemin-altuglu-6b31t / kathleen-callisto-714186127",
+   "«clinical review of each record is explained in mo…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Remedy: tamerabarnes / kathleen-callisto-714186127",
+   "«remote program use from the medical side is set o…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Remedy: aaronhongpharmd / kathleen-callisto-714186127",
+   "«follow-up on a regular cycle is described at fitx…»"
+  ],
+  [
+   "near-duplicate sentence",
+   "Alan: katie-prucnal-81589a98 / jia-yi-zhang",
+   "«product teams can see how the glp-1 version of th…»"
+  ],
+  [
+   "sentence opening repeated",
+   "Found ×6",
+   "«fitxpress supports remote progress tracking…»: alashkar, alice-sykes-6b24782a, lucaranaldi, rachel-wahl"
+  ],
+  [
+   "sentence opening repeated",
+   "FuturHealth ×5",
+   "«fitxpress supports remote progress tracking…»: cfletcher, devcjimenez, jon-hambidge-b04337, sabrina-burgi"
+  ],
+  [
+   "sentence opening repeated",
+   "Belle ×4",
+   "«fitxpress supports remote progress tracking…»: chase-jardine-14962431, matt-brice-4a0b8a5, nanug, patrick-taylor-md"
+  ],
+  [
+   "sentence opening repeated",
+   "OrderlyMeds ×6",
+   "«fitxpress supports remote progress tracking…»: anniedawson, erikresnick, jack-macko-2681362, jasonmmitchell2"
+  ],
+  [
+   "sentence opening repeated",
+   "Calibrate ×5",
+   "«fitxpress supports remote progress tracking…»: annschueppert, cslee48, rob-rebak-4740223, stephanie-b-slade"
+  ],
+  [
+   "sentence opening repeated",
+   "ReadyRx ×3",
+   "«fitxpress supports remote progress tracking…»: danielbrudyak, garrettlang, justinrshane"
+  ],
+  [
+   "sentence opening repeated",
+   "Ivim Health ×6",
+   "«fitxpress supports remote progress tracking…»: anthonykantor, corbinricker, jessica-duncan-md, joe-danielson-8a895a51"
+  ],
+  [
+   "sentence opening repeated",
+   "Fridays ×3",
+   "«fitxpress supports remote progress tracking…»: lauren-dutton-08b378111, sina-arham-15a48b232, surkhabi"
+  ],
+  [
+   "sentence opening repeated",
+   "Mochi Health ×5",
+   "«fitxpress supports remote progress tracking…»: daniel-gildenhuys, joshdickson40, morganloveland, myra-ahmad-md"
+  ],
+  [
+   "sentence opening repeated",
+   "Remedy ×5",
+   "«fitxpress supports remote progress tracking…»: aaronhongpharmd, harismemon, kathleen-callisto-714186127, tamerabarnes"
+  ],
+  [
+   "sentence opening repeated",
+   "Alan ×3",
+   "«fitxpress supports remote progress tracking…»: andrew-mcleod, jia-yi-zhang, katie-prucnal-81589a98"
+  ]
+ ]
+}

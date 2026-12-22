@@ -311,3 +311,7 @@ Vadim: «давай і з weak візьмемо, чому ні?»
 
 1. The 23 new PASS from the Apollo top-up are approved. Kyle Robertson (Zealthy) is held until his regulatory history is checked.
 2. Four WEAK people over the per-company persona limit are added: Patrick Taylor (Belle), Jessica Duncan (Ivim Health), Shayna Tlusty (Found), Andy Perez (OrderlyMeds). All companies stay under cap_per_group 8.
+
+## Vadim's decisions 2026-12-22 (messages checkpoint)
+
+Vadim: «апрув текстів і відправляй глібу». 69 people, 138 messages; gate 0 hard, QC 14/20 with one fix round. Steve Adamczyk (Nucore Health) held after the facts check: not confirmed at nucorehealth.com.
