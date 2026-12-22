@@ -172,7 +172,7 @@ Navigation hub plus the cross-cluster assets. Do NOT create another generic AI b
 
 > **Boundary (2026-08-24).** `online-pharmacy-bmi-verification-a-2026-compliance-guide` carries the telehealth BMI verification section, so that page, not this hub, owns remote BMI verification and the eligibility-support workflow. Telehealth pieces link to it rather than re-explaining the workflow.
 
-**Repo notes:** the standalone telehealth-BMI draft `workspace/seo/articles/telehealth-bmi-verification-2026/` is frozen as SUPERSEDED. Telehealth Documentation (**live 12-16**, post 45831): `workspace/seo/articles/2026-09-21-ai-body-scanning-telehealth-documentation/`, text of record `published-live-2026-12-22.md`; still open on the live page: the «FitXpress» → homepage link in "Where FitXpress fits", and Admin Panel availability to confirm with product (sheet note). Accuracy-ROI refresh (the Scale row, live 11-06): `workspace/seo/articles/accuracy-roi-telehealth-refresh/`.
+**Repo notes:** the standalone telehealth-BMI draft `workspace/seo/articles/telehealth-bmi-verification-2026/` is frozen as SUPERSEDED. Telehealth Documentation (**live 12-16**, post 45831): `workspace/seo/articles/2026-09-21-ai-body-scanning-telehealth-documentation/`, text of record `published-live-2026-12-22.md`; the «FitXpress» → homepage link was removed 12-22; still open: Admin Panel availability to confirm with product (sheet note). Accuracy-ROI refresh (the Scale row, live 11-06): `workspace/seo/articles/accuracy-roi-telehealth-refresh/`.
 
 <!-- BEGIN rows:hub=2 -->
 | Cluster | Article | Intent | Action | Pri | Pages | Recommendation | Cannibalization guardrail | Demand / KD |
@@ -255,7 +255,7 @@ Navigation hub plus the cross-cluster assets. Do NOT create another generic AI b
 
 **Hub refreshed and republished 2026-09-15** ("Bariatric Pre-Qualification and Patient Progress Tracking: Body Data for Obesity Care Teams"). It covers pre-qualification, remote intake and pre-authorization documentation, so v3.0 closed those supporting rows. Open supporting angles: the GLP-1 bridge, post-op progress, patient records (surgical pathway only, linking to the GLP-1 record for the record structure) and hybrid care. No broad bariatric intake or pre-qualification duplicates; do not duplicate generic GLP-1 / telehealth pages.
 
-**Repo notes:** working dir `workspace/seo/articles/bariatric-hub-refresh/`; `published-live-2026-07-27.md` there is the *previous* live version; text of record `published-live-2026-12-22.md`. The landing `/fitxpress/for-bariatric-programs/` is live, but the hub does not link to it yet (see "Relink debt" in `landing-map.md`).
+**Repo notes:** working dir `workspace/seo/articles/bariatric-hub-refresh/`; `published-live-2026-07-27.md` there is the *previous* live version; text of record `published-live-2026-12-22.md`. The landing `/fitxpress/for-bariatric-programs/` is live, and the hub links to it since 2026-12-22.
 
 <!-- BEGIN rows:hub=6 -->
 | Cluster | Article | Intent | Action | Pri | Pages | Recommendation | Cannibalization guardrail | Demand / KD |

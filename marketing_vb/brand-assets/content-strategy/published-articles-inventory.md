@@ -542,6 +542,6 @@ Main Health Hub (ai-body-data-health-hub) — Jul 24, 2026
 
 - **Health vs apparel:** 53 vs 72 posts; most apparel posts date from 2018-2024
 - **Every hub now runs on a 2026 article.** GLP-1 (Aug 28, 2026) was the last pre-2025 hub and has been refreshed in place, following Fitness (Jul 31, 2026) and Telehealth (Aug 7, 2026) into the 2026 hub format
-- **All P0 hubs and the three trust assets are live.** The next efficiency move is internal linking: see "Relink debt" in `landing-map.md`
+- **All P0 hubs and the three trust assets are live.** Articles link to their live landings since Dec 22, 2026 ("Relink debt" in `landing-map.md` is empty)
 - **Body composition cluster** has a hub since Dec 22, 2026; the upward links from the older pages are an open P2 row
 - **Comparison articles** (DEXA, InBody, Fit3D, BIA) are growing — possible cannibalization risk between them

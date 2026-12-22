@@ -4,7 +4,7 @@ title: "How AI Body Scanning Supports More Consistent Telehealth Documentation"
 status: published
 published_url: https://3dlook.ai/content-hub/telehealth-documentation-ai-body-scanning/
 article_published_time: 2026-12-16T09:01:00+00:00
-article_modified_time: 2026-12-22T15:56:06+00:00
+article_modified_time: 2026-12-22T17:35:04+00:00
 captured_from_live: 2026-12-22
 capture_method: "scripts/capture-live.py — curl of the live page, body converted to markdown; images, eBook CTA and author bio dropped"
 source_of_truth: live page
@@ -74,7 +74,7 @@ Documentation of a telehealth physical exam still rests on what the provider obs
 
 ## Where FitXpress fits: capture, records, and the Admin Panel
 
-[FitXpress](https://3dlook.ai/) delivers results through two capabilities that work together, and either one leaves a timestamped record the program can retrieve months after capture. API/SDK integration is the primary route, while the Admin Panel serves teams that do not want to build their own dashboard.
+FitXpress delivers results through two capabilities that work together, and either one leaves a timestamped record the program can retrieve months after capture. API/SDK integration is the primary route, while the Admin Panel serves teams that do not want to build their own dashboard.
 
 ### API/SDK integration
 

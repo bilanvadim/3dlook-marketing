@@ -33,14 +33,14 @@
 6. **Planned-landing debt.** When "Link now" is a stand-in, the publisher adds this line to Open items: `Relink when /fitxpress/for-{vertical}/ goes live: <anchor> → <current link>`. When a landing flips to `live`, the page-builder handoff lists the published articles of that hub that still point to the stand-in (SEO plan §1.5).
 7. **Biometric screening boundary (Hub 5).** FitXpress covers the body-measurement part of a biometric screening: waist circumference is measured from two photos, BMI is calculated from height and weight (Smart Scales, in beta, cross-checks a self-reported weight), and body composition comes as estimates. Blood pressure, cholesterol, glucose and other blood tests are out of scope, and any article or landing says so plainly. It makes no ADA, GINA, EEOC or HIPAA wellness-program compliance claim: incentive design is the employer's call, made with counsel. The page does not interpret results or assign health risk.
 
-## Relink debt (live crawl, 2026-12-22)
+## Relink debt
 
-Published articles that still point to a stand-in although their landing is live. Reciprocal list for rule 6.
+**None open on 2026-12-22.** The live crawl that day found eight articles that did not link to their live landing. All were fixed in WordPress the same day and checked by curl against the copies saved before the edit.
 
-| Landing | Articles to relink | They link now |
-|---|---|---|
-| `/fitxpress/for-glp-1-programs/` | `glp-1-market` (hub), `top-7-remote-body-composition-tools-glp-1-clinics`, `visual-progress-tracking-glp1-adherence-retention`, `weight-loss-industry-overview`, `top-10-weight-loss-clinic-marketing-tips` | `/structured-body-data-for-telehealth-digital-health-programs/` |
-| `/fitxpress/for-glp-1-programs/` | `glp-1-compliance-challenge`, `beyond-bmi-business` | no landing link in the body |
-| `/fitxpress/for-bariatric-programs/` | `bariatric-pre-qualification-mobile-3d-body-scanning` (hub) | `/for-bmi-verification/` |
+| Landing | Articles that link to it now |
+|---|---|
+| `/fitxpress/for-glp-1-programs/` | `glp-1-market`, `top-7-remote-body-composition-tools-glp-1-clinics`, `visual-progress-tracking-glp1-adherence-retention`, `weight-loss-industry-overview`, `top-10-weight-loss-clinic-marketing-tips`, `glp-1-compliance-challenge`, `beyond-bmi-business`, `glp-1-patient-progress-record-body-data` |
+| `/fitxpress/for-bariatric-programs/` | `bariatric-pre-qualification-mobile-3d-body-scanning` |
+| `/for-insurance-underwriting/` | `mobile-body-scanning-insurance-underwriting` |
 
-Already relinked: `glp-1-patient-progress-record-body-data` → GLP-1 landing, `mobile-body-scanning-insurance-underwriting` → insurance landing. No article links to the bariatric landing yet.
+When the next landing goes live, list the articles to relink here (rule 6).

@@ -4,7 +4,7 @@ title: "Bariatric Pre-Qualification and Patient Progress Tracking: Body Data for
 status: published
 published_url: https://3dlook.ai/content-hub/bariatric-pre-qualification-mobile-3d-body-scanning/
 article_published_time: 2026-09-15T09:10:02+00:00
-article_modified_time: 2026-11-13T08:22:01+00:00
+article_modified_time: 2026-12-22T17:34:41+00:00
 captured_from_live: 2026-12-22
 capture_method: "scripts/capture-live.py — curl of the live page, body converted to markdown; images, eBook CTA and author bio dropped"
 source_of_truth: live page
@@ -16,11 +16,11 @@ See how obesity care teams can use remote body data for bariatric pre-qualificat
 
 [By Asselya Sekerova](https://3dlook.ai/author/asselya-sekerova/)
 
-Updated: November 13, 2026
+Updated: December 22, 2026
 
 Published: September 15, 2026
 
-Bariatric programs need body metrics at two distinct points: before clinical review begins and during follow-up after treatment. When the first usable record appears only at the consultation, staff may need additional outreach before they can complete pre-qualification or prepare a prior-authorization packet. Mobile 3D body scanning changes that sequence by making dated, consistently formatted body data available earlier.
+Bariatric programs need body metrics at two distinct points: before clinical review begins and during follow-up after treatment. When the first usable record appears only at the consultation, staff may need additional outreach before they can complete pre-qualification or prepare a prior-authorization packet. Mobile 3D body scanning changes that sequence by making dated, consistently formatted body data available earlier. After treatment, the same scan supports [bariatric patient tracking](https://3dlook.ai/fitxpress/for-bariatric-programs/) between follow-up visits.
 
 The record serves two purposes: early intake review and a baseline for later comparison. Clinical eligibility and treatment decisions remain with the care team, while each payer decides whether submitted documentation meets its requirements.
 
