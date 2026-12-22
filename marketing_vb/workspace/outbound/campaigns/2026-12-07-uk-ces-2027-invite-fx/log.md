@@ -13,3 +13,5 @@
 - 2026-12-07 Resmed added to `companies.csv` (Medium); Paris Carey added from `app-attendees.csv` as `sales-nav-raw/ces-app-2026-12-07.csv`. `extract-people`: 57 people, 20 of 23 companies (AISION, HUMANICS, Snailcle have nobody; Nuvilab's 2 dropped as Exclude).
 
 - 2026-12-07 (coordinator, import): Luke (MORPHEUS) had a blank last_name in people-raw/people-validated; set to 김하돈 from his LinkedIn URL slug (luke-김하돈) and the Account facts round, so check-import passes.
+
+- 2026-12-22 CES app handoff 1 of 2: Closely drill (campaign 152204) gave 31 of 49 people whose invite is still pending (none replied, none booked a booth meeting). List with `messages/app-text.md` filled per person went to Asel as tab «App requests 22.12» of the CES outreach sheet (private repo README has the details); she sends from Katerina's CES app account. Next handoff Jan 4.
