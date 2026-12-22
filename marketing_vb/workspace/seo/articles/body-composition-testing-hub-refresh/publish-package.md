@@ -1,7 +1,10 @@
 ---
 slug: body-composition-testing-hub-refresh
 product: fitxpress
-status: ready_for_review
+status: published
+published_url: https://3dlook.ai/content-hub/how-to-measure-body-composition/
+published_date: 2026-12-22
+wp_post_id: 42177
 created: 2026-12-21
 generated_by: scripts/article_package.py (mechanics) + seo-publisher meta.md (judgment)
 source_final: "final.md (2801 prose words, lint FAIL)"

@@ -1,7 +1,10 @@
 ---
 slug: accuracy-roi-telehealth-refresh
 product: fitxpress
-status: ready_for_review
+status: published
+published_url: https://3dlook.ai/content-hub/accuracy-drives-roi-digital-health/
+published_date: 2026-11-06
+wp_post_id: 42879
 created: 2026-11-02
 generated_by: scripts/article_package.py (mechanics) + seo-publisher meta.md (judgment)
 source_final: "final.md (2340 prose words, lint PASS)"

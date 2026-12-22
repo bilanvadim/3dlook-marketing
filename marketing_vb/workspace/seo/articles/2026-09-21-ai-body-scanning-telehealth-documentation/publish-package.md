@@ -1,7 +1,10 @@
 ---
 slug: 2026-09-21-ai-body-scanning-telehealth-documentation
 product: fitxpress
-status: ready_for_review
+status: published
+published_url: https://3dlook.ai/content-hub/telehealth-documentation-ai-body-scanning/
+published_date: 2026-12-16
+wp_post_id: 45831
 created: 2026-11-23
 generated_by: scripts/article_package.py (mechanics) + seo-publisher meta.md (judgment)
 source_final: "final.md (2181 prose words, lint PASS)"

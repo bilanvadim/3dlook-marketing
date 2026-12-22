@@ -1,7 +1,10 @@
 ---
 slug: body-scanning-technology-for-weight-loss-refresh
 product: fitxpress
-status: ready_for_review
+status: published
+published_url: https://3dlook.ai/content-hub/body-scanning-technology-for-weight-loss/
+published_date: 2026-12-22
+wp_post_id: 39237
 created: 2026-12-21
 generated_by: scripts/article_package.py (mechanics) + seo-publisher meta.md (judgment)
 source_final: "final.md (2065 prose words, lint PASS)"

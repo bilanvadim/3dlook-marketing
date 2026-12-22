@@ -1,7 +1,10 @@
 ---
 slug: 2026-09-21-glp-1-patient-progress-record-body-data
 product: fitxpress
-status: ready_for_review
+status: published
+published_url: https://3dlook.ai/content-hub/glp-1-patient-progress-record-body-data/
+published_date: 2026-12-16
+wp_post_id: 45822
 created: 2026-11-24
 generated_by: scripts/article_package.py (mechanics) + seo-publisher meta.md (judgment)
 source_final: "final.md (2230 prose words, lint FAIL)"

@@ -1,6 +1,6 @@
 # 3dlook.ai — site inventory and architecture rules
 
-The Site Blueprint this skill treats as an input. It is a **snapshot taken 2026-08-23** from
+The Site Blueprint this skill treats as an input. The page list was **re-checked on 2026-12-22** (the findings below keep their own dates, mostly 2026-08-23) against
 `https://3dlook.ai/page-sitemap.xml` plus a live read of two use-case pages. Re-pull the sitemap
 before trusting it for a placement decision:
 
@@ -9,13 +9,13 @@ curl -s -A "Mozilla/5.0" https://3dlook.ai/page-sitemap.xml | grep -oE '<loc>[^<
 ```
 
 Blog articles are **not** in this file. They live in
-`brand-assets/content-strategy/published-articles-inventory.md` (156 articles, mapped to hubs) and
+`brand-assets/content-strategy/published-articles-inventory.md` (167 articles on 2026-12-22, mapped to hubs) and
 are governed by `content-plan.md`. Marketing pages and articles are two different inventories; do
 not mix them when checking cannibalisation — check both.
 
 ---
 
-## Current pages — 30, grouped by job
+## Current pages: 35 in the sitemap on 2026-12-22, grouped by job
 
 ### Product and use-case pages
 
@@ -28,8 +28,12 @@ not mix them when checking cannibalisation — check both.
 | `/mobile-tailor/for-made-to-measure/` | MT | Use-case page | child of MT |
 | `/mobile-tailor/for-on-demand-manufacturing/` | MT | Use-case page | child of MT |
 | `/mobile-tailor/for-uniforms/` | MT | Use-case page | child of MT |
-| `/fitxpress/for-connected-and-digital-fitness/` | FX | Use-case page | already on the target pattern; final copy approved 2026-10-07 (`workspace/pages/for-connected-and-digital-fitness/page-final-2026-10-07.html`), in design; breadcrumb fix |
-| `/for-bmi-verification/` | FX | Feature page (BMI verification) | at root; moves to `/fitxpress/bmi-verification/` (301) when rebuilt. URL per `landing-map.md` (2026-09-29, a feature page, so no `for-`); **role (Vadim, 2026-11-09):** explains the feature, routes to the use-case landings that sell, and holds keywords ("bmi verification", pos ~6; since 2026-08 also the brand query "fitxpress", while `/fitxpress/` 301s to `/`). It is not a selling landing. Rebuild from Asselya's mockup v3, review `workspace/pages/bmi-verification/review-2026-11-09-asselya-ru.md` |
+| `/fitxpress/for-connected-and-digital-fitness/` | FX | Use-case page | already on the target pattern; final copy approved 2026-10-07 (`workspace/pages/for-connected-and-digital-fitness/page-final-2026-10-07.html`), redesign **live** (seen 2026-12-22: H1 "A mobile gym body scanner alternative for fitness apps", FAQPage schema) |
+| `/fitxpress/for-glp-1-programs/` | FX | Use-case page | **live** (WP 45733, at this URL since 2026-12-11; `/glp-1-programs/` 301s here), FAQPage schema, form `#form` |
+| `/fitxpress/for-bariatric-programs/` | FX | Use-case page | **live** (WP 45766, December 2026), FAQPage schema, form `#form` |
+| `/wrist-measurement/` | Wrist | Product page | **live**, FAQPage schema |
+| `/meet-us/` | both | CES 2027 event page | **live**, `noindex` but listed in the sitemap |
+| `/for-bmi-verification/` | FX | Feature page (BMI verification) | at root; moves to `/fitxpress/bmi-verification/` (301) when rebuilt. URL per `landing-map.md` (2026-09-29, a feature page, so no `for-`); **role (Vadim, 2026-11-09):** explains the feature, routes to the use-case landings that sell, and holds keywords ("bmi verification", pos ~6; since 2026-08 also the brand query "fitxpress", while `/fitxpress/` 301s to `/`). It is not a selling landing. Rebuild from Asselya's mockup v3, review `workspace/pages/bmi-verification/review-2026-11-09-asselya-ru.md`. **The rebuild is not live on 2026-12-22:** the page still serves the old version (modified 2026-02-04, ~500 words, no FAQ) |
 | `/for-online-pharmacies/` | FX | Use-case page (online pharmacies, UK-led) | **planned, Vadim 2026-11-09.** Reverses the 2026-10-22 note that the BMI page supersedes a pharmacy page: the BMI page now explains and routes, so pharmacies need their own selling landing. At the root until `/fitxpress/` ships, then `/fitxpress/for-online-pharmacies/` (301), as with insurance. Work in `workspace/pages/for-online-pharmacies/` |
 | `/structured-body-data-for-telehealth-digital-health-programs/` | FX | Use-case page | at root; moves under `/fitxpress/for-…/` (301) only when rebuilt; best-built page on the site — finding 6 |
 | `/for-insurance-underwriting/` | FX | Use-case page | **live 2026-10-21, temporarily at the root.** It is the first new FX vertical page since the hierarchy decision. It stays at the root until `/fitxpress/` ships, because a child of a missing parent would carry a breadcrumb to a 404 (Asselya, 2026-10-21). Then it moves to `/fitxpress/for-insurance-underwriting/` with a 301 (Vadim, 2026-10-21). Shared form `FX \| LP \| Demo` (`11acb23a`), anchor `#form`; `Service` + `FAQPage` (4 questions) schema; indexed the same day. Copy: `workspace/pages/for-insurance-underwriting/page-final-2026-10-02.md`, live snapshot `published-live-2026-10-21.md` |

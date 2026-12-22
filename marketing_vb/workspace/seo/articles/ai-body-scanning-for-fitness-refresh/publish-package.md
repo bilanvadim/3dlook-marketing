@@ -1,7 +1,10 @@
 ---
 slug: ai-body-scanning-for-fitness-refresh
 product: fitxpress
-status: ready_for_review
+status: published
+published_url: https://3dlook.ai/content-hub/ai-body-scanning-for-fitness/
+published_date: 2026-12-10
+wp_post_id: 38353
 created: 2026-11-23
 generated_by: scripts/article_package.py (mechanics) + seo-publisher meta.md (judgment)
 source_final: "final.md (2074 prose words, lint PASS)"
