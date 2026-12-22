@@ -1,0 +1,176 @@
+Лендинг,Роль ключа,Ключ,Попит US 29.09,Попит US 22.12,Складність US 29.09,Складність US 22.12,Попит UK 22.12,Складність UK 22.12,Позиція сайту 22.11–19.12,Покази 22.11–19.12
+/fitxpress/,Головний,ai body scanner,200,150,2,1,40,н/д,21.4,336
+/fitxpress/,Другорядний,fitxpress,20,20,0,3,10,н/д,6.2,81
+/fitxpress/,Другорядний,ai body scan,80,60,0,1,20,н/д,8.3,90
+/fitxpress/,Другорядний,body scanner ai,10,10,н/д,н/д,0,н/д,4.9,58
+/fitxpress/,Другорядний,ai body scanner app,40,30,н/д,0,10,н/д,6.9,94
+/fitxpress/,Другорядний,mobile body scanner,20,20,17,10,0,н/д,15.9,28
+/fitxpress/,Питання для FAQ і ШІ-пошуку,body scanning software,0,0,н/д,н/д,0,н/д,—,0
+/fitxpress/,Питання для FAQ і ШІ-пошуку,body scanning API / body measurement API / SDK,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/,Питання для FAQ і ШІ-пошуку,mobile body scanning software for health apps,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/,Питання для FAQ і ШІ-пошуку,Which body scanning tools support high-volume scan workflows for enterprise customers?,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/,Питання для FAQ і ШІ-пошуку,Which body scanning tools offer trials or demos?,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/,Не для цієї сторінки,3d body scanner,700,600,26,13,150,13,22.3,288
+/fitxpress/,Не для цієї сторінки,3d body scan,800,800,39,7,150,6,26.7,111
+/fitxpress/,Не для цієї сторінки,body scanner,1000,1000,0,68,450,12,30.6,243
+/fitxpress/,Не для цієї сторінки,body scanning technology,100,100,33,12,40,н/д,23.9,176
+/fitxpress/,Не для цієї сторінки,ai body measurement,150,150,0,31,0,н/д,16,91
+/fitxpress/,Не для цієї сторінки,body composition scanner,200,200,30,24,50,0,—,0
+/fitxpress/bmi-verification/,Головний,bmi verification,100,100,н/д,н/д,0,н/д,8.2,20
+/fitxpress/bmi-verification/,Другорядний,weight verification,10,10,0,2,0,н/д,—,0
+/fitxpress/bmi-verification/,Другорядний,remote bmi verification,н/д,н/д,13,13,н/д,н/д,—,0
+/fitxpress/bmi-verification/,Другорядний,verified BMI,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/bmi-verification/,Другорядний,weight discrepancy alerts,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/bmi-verification/,Питання для FAQ і ШІ-пошуку,telehealth bmi verification,н/д,н/д,1,1,н/д,н/д,—,0
+/fitxpress/bmi-verification/,Питання для FAQ і ШІ-пошуку,How do telehealth platforms accurately verify BMI without in-person visits?,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/bmi-verification/,Питання для FAQ і ШІ-пошуку,What mobile body scanning software works for remote BMI verification?,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/bmi-verification/,Питання для FAQ і ШІ-пошуку,BMI verification for GLP-1 prescribing,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/bmi-verification/,Питання для FAQ і ШІ-пошуку,self-reported weight vs verified BMI,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/bmi-verification/,Не для цієї сторінки,online pharmacy bmi verification,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/bmi-verification/,Не для цієї сторінки,bmi for mounjaro,60,50,38,5,1000,6,—,0
+/fitxpress/bmi-verification/,Не для цієї сторінки,what bmi for mounjaro,10,10,н/д,н/д,700,24,—,0
+/fitxpress/bmi-verification/,Не для цієї сторінки,bmi for wegovy,300,300,39,30,400,0,—,0
+/fitxpress/bmi-verification/,Не для цієї сторінки,bmi for weight loss injections,30,30,н/д,н/д,350,н/д,—,0
+/fitxpress/bmi-verification/,Не для цієї сторінки,bmi check,1800,1600,83,78,5600,70,—,0
+/fitxpress/bmi-verification/,Не для цієї сторінки,mounjaro online,3500,2500,34,22,2000,37,—,0
+/fitxpress/bmi-verification/,Не для цієї сторінки,patient identity verification,150,200,2,2,0,н/д,—,0
+/fitxpress/for-connected-and-digital-fitness/,Головний,gym body scanner,30,40,2,0,10,н/д,—,0
+/fitxpress/for-connected-and-digital-fitness/,Другорядний,body scan gym,60,50,1,5,10,н/д,—,0
+/fitxpress/for-connected-and-digital-fitness/,Другорядний,gym body scan,50,60,4,2,10,н/д,—,0
+/fitxpress/for-connected-and-digital-fitness/,Другорядний,body scan machine gym,40,40,11,7,10,н/д,—,0
+/fitxpress/for-connected-and-digital-fitness/,Другорядний,body composition app,50,50,2,12,20,н/д,—,0
+/fitxpress/for-connected-and-digital-fitness/,Другорядний,digital fitness platform,60,100,3,3,0,н/д,100,1
+/fitxpress/for-connected-and-digital-fitness/,Другорядний,online coaching app,150,150,28,38,80,38,—,0
+/fitxpress/for-connected-and-digital-fitness/,Питання для FAQ і ШІ-пошуку,what is a body scan at the gym,90,80,0,0,10,н/д,—,0
+/fitxpress/for-connected-and-digital-fitness/,Питання для FAQ і ШІ-пошуку,What's the best alternative to hardware 3D body scanners for fitness studios?,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-connected-and-digital-fitness/,Питання для FAQ і ШІ-пошуку,What's the best body composition tracking software for a fitness app that wants smartphone-based scans?,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-connected-and-digital-fitness/,Питання для FAQ і ШІ-пошуку,Which body scanning APIs are easiest to integrate into a fitness or wellness app?,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-connected-and-digital-fitness/,Питання для FAQ і ШІ-пошуку,What body scanning SDKs work for fitness apps with remote users?,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-connected-and-digital-fitness/,Не для цієї сторінки,ai fitness,600,500,0,2,100,15,15.1,133
+/fitxpress/for-connected-and-digital-fitness/,Не для цієї сторінки,connected fitness,300,300,0,1,40,0,9.7,98
+/fitxpress/for-connected-and-digital-fitness/,Не для цієї сторінки,body composition test,2700,2700,6,13,400,2,—,0
+/fitxpress/for-connected-and-digital-fitness/,Не для цієї сторінки,body composition analysis,1600,1700,30,22,400,0,36.2,35
+/fitxpress/for-connected-and-digital-fitness/,Не для цієї сторінки,online fitness coaching software,100,100,71,56,60,н/д,—,0
+/fitxpress/for-connected-and-digital-fitness/,Не для цієї сторінки,gym member retention,100,150,3,4,30,н/д,—,0
+/fitxpress/for-connected-and-digital-fitness/,Не для цієї сторінки,body measurement tracker,400,400,1,2,80,0,—,0
+/fitxpress/for-connected-and-digital-fitness/,Не для цієї сторінки,fitness app development,700,600,0,2,200,1,—,0
+/fitxpress/for-telehealth/,Головний,remote patient monitoring for weight loss,100,100,1,0,0,н/д,—,0
+/fitxpress/for-telehealth/,Другорядний,remote weight monitoring,100,100,1,0,10,н/д,—,0
+/fitxpress/for-telehealth/,Другорядний,remote patient monitoring weight,40,30,н/д,н/д,0,н/д,—,0
+/fitxpress/for-telehealth/,Другорядний,telehealth api,100,90,1,0,0,н/д,—,0
+/fitxpress/for-telehealth/,Другорядний,digital patient intake,100,150,4,4,20,н/д,—,0
+/fitxpress/for-telehealth/,Другорядний,white label telehealth,350,400,30,1,0,н/д,—,0
+/fitxpress/for-telehealth/,Питання для FAQ і ШІ-пошуку,best mobile body scanning solution for telehealth,н/д,10,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-telehealth/,Питання для FAQ і ШІ-пошуку,What is the best mobile body scanning solution for telehealth?,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-telehealth/,Питання для FAQ і ШІ-пошуку,Which mobile body scanning solution best improves patient engagement metrics?,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-telehealth/,Питання для FAQ і ШІ-пошуку,What body measurement tools minimize exposure of personal data during remote scans?,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-telehealth/,Питання для FAQ і ШІ-пошуку,remote body measurement for telehealth,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-telehealth/,Не для цієї сторінки,ai in telehealth,100,90,53,16,10,50,21.3,197
+/fitxpress/for-telehealth/,Не для цієї сторінки,ai telehealth,100,100,51,11,0,45,26.1,247
+/fitxpress/for-telehealth/,Не для цієї сторінки,patient engagement software,1300,1100,2,2,200,1,—,0
+/fitxpress/for-telehealth/,Не для цієї сторінки,remote patient monitoring,6800,6900,51,48,250,39,—,0
+/fitxpress/for-telehealth/,Не для цієї сторінки,remote patient monitoring software,1100,1000,12,7,100,0,—,0
+/fitxpress/for-telehealth/,Не для цієї сторінки,telehealth weight loss,450,450,39,32,0,н/д,—,0
+/fitxpress/for-telehealth/,Не для цієї сторінки,virtual weight loss clinic,350,350,39,15,30,н/д,—,0
+/fitxpress/for-telehealth/,Не для цієї сторінки,telehealth bmi verification,н/д,н/д,1,1,н/д,н/д,—,0
+/fitxpress/for-glp-1-programs/,Головний,body composition tracking for GLP-1 programs,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-glp-1-programs/,Другорядний,weight loss clinic software,10,40,н/д,н/д,20,н/д,—,0
+/fitxpress/for-glp-1-programs/,Другорядний,medical weight loss software,10,40,н/д,н/д,10,н/д,—,0
+/fitxpress/for-glp-1-programs/,Другорядний,GLP-1 progress tracking,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-glp-1-programs/,Другорядний,lean mass tracking on GLP-1,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-glp-1-programs/,Питання для FAQ і ШІ-пошуку,How can a GLP-1 weight-loss clinic track patient body composition remotely? Include tools.,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-glp-1-programs/,Питання для FAQ і ШІ-пошуку,glp-1 weight-loss clinic remote body composition tracking tools,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-glp-1-programs/,Питання для FAQ і ШІ-пошуку,what software supports glp workflows?,н/д,30,н/д,н/д,0,н/д,11,8
+/fitxpress/for-glp-1-programs/,Не для цієї сторінки,ozempic muscle loss,1100,1400,53,30,150,46,—,0
+/fitxpress/for-glp-1-programs/,Не для цієї сторінки,does ozempic cause muscle loss,1800,1400,52,30,200,н/д,—,0
+/fitxpress/for-glp-1-programs/,Не для цієї сторінки,glp 1 muscle loss,400,350,11,55,40,н/д,—,0
+/fitxpress/for-glp-1-programs/,Не для цієї сторінки,tirzepatide muscle loss,500,450,37,16,150,н/д,—,0
+/fitxpress/for-glp-1-programs/,Не для цієї сторінки,mounjaro muscle loss,300,250,26,5,450,11,—,0
+/fitxpress/for-glp-1-programs/,Не для цієї сторінки,glp-1 market,150,150,43,54,10,н/д,30.5,61
+/fitxpress/for-glp-1-programs/,Не для цієї сторінки,glp-1 tracker app free,300,250,н/д,н/д,30,н/д,—,0
+/fitxpress/for-glp-1-programs/,Не для цієї сторінки,glp-1 clinic,250,250,2,н/д,0,н/д,—,0
+/fitxpress/for-glp-1-programs/,Не для цієї сторінки,medical weight loss clinic,1700,2200,5,46,200,38,—,0
+/fitxpress/for-insurance-underwriting/,Головний,accelerated underwriting,100,90,0,2,10,н/д,94,1
+/fitxpress/for-insurance-underwriting/,Другорядний,accelerated underwriting life insurance,90,90,1,2,20,н/д,—,0
+/fitxpress/for-insurance-underwriting/,Другорядний,life insurance accelerated underwriting,90,70,0,0,0,н/д,—,0
+/fitxpress/for-insurance-underwriting/,Другорядний,life insurance underwriting software,150,150,11,6,70,н/д,—,0
+/fitxpress/for-insurance-underwriting/,Другорядний,insurance underwriting software,450,600,11,2,30,7,—,0
+/fitxpress/for-insurance-underwriting/,Другорядний,digital underwriting,30,30,1,1,60,н/д,—,0
+/fitxpress/for-insurance-underwriting/,Другорядний,paramedical exam,350,350,3,12,0,н/д,—,0
+/fitxpress/for-insurance-underwriting/,Питання для FAQ і ШІ-пошуку,what is accelerated underwriting,60,50,н/д,н/д,0,н/д,—,0
+/fitxpress/for-insurance-underwriting/,Питання для FAQ і ШІ-пошуку,remote height and weight verification for life insurance,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-insurance-underwriting/,Питання для FAQ і ШІ-пошуку,build and BMI evidence for underwriting,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-insurance-underwriting/,Не для цієї сторінки,life insurance underwriting,800,800,0,7,60,9,—,0
+/fitxpress/for-insurance-underwriting/,Не для цієї сторінки,life insurance underwriting process,350,600,4,7,50,н/д,—,0
+/fitxpress/for-insurance-underwriting/,Не для цієї сторінки,life insurance build chart,100,100,0,0,0,н/д,—,0
+/fitxpress/for-insurance-underwriting/,Не для цієї сторінки,life insurance height and weight chart,70,70,0,0,0,н/д,—,0
+/fitxpress/for-insurance-underwriting/,Не для цієї сторінки,bmi life insurance,200,200,0,1,150,н/д,—,0
+/fitxpress/for-insurance-underwriting/,Не для цієї сторінки,life insurance fraud,600,800,7,10,90,13,—,0
+/fitxpress/for-insurance-underwriting/,Не для цієї сторінки,underwriting automation,350,350,12,3,90,н/д,—,0
+/fitxpress/for-insurance-underwriting/,Не для цієї сторінки,automated underwriting life insurance,100,100,н/д,н/д,0,н/д,—,0
+/fitxpress/for-insurance-underwriting/,Не для цієї сторінки,no medical exam life insurance,3000,3100,13,22,250,2,—,0
+/fitxpress/for-wellness-programs/,Головний,at home biometric screening,80,80,н/д,н/д,0,н/д,14,1
+/fitxpress/for-wellness-programs/,Другорядний,biometric screening companies,90,90,3,2,0,н/д,8,1
+/fitxpress/for-wellness-programs/,Другорядний,onsite biometric screening,150,100,4,5,0,н/д,—,0
+/fitxpress/for-wellness-programs/,Другорядний,company biometric screening,100,80,3,2,0,н/д,8,1
+/fitxpress/for-wellness-programs/,Другорядний,wellness rewards program,200,200,1,1,0,н/д,—,0
+/fitxpress/for-wellness-programs/,Другорядний,corporate wellness platform,500,350,15,11,80,н/д,—,0
+/fitxpress/for-wellness-programs/,Другорядний,employee wellness app,200,200,1,28,70,н/д,—,0
+/fitxpress/for-wellness-programs/,Питання для FAQ і ШІ-пошуку,remote biometric screening,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-wellness-programs/,Питання для FAQ і ШІ-пошуку,Best mobile body scanning software for fitness and wellness platforms?,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-wellness-programs/,Питання для FAQ і ШІ-пошуку,Which body scanning tools are suitable for health and wellness apps that need HIPAA or GDPR controls?,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-wellness-programs/,Питання для FAQ і ШІ-пошуку,full body scan for employees wellness program,н/д,30,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-wellness-programs/,Не для цієї сторінки,biometric screening,8600,8800,3,2,150,7,20.2,143
+/fitxpress/for-wellness-programs/,Не для цієї сторінки,what is a biometric screening,2500,2500,3,5,40,н/д,31.8,70
+/fitxpress/for-wellness-programs/,Не для цієї сторінки,corporate wellness programs,2600,2000,0,42,500,2,—,0
+/fitxpress/for-wellness-programs/,Не для цієї сторінки,wellness incentives,700,700,0,2,150,0,—,0
+/fitxpress/for-wellness-programs/,Не для цієї сторінки,nutrition coaching software,100,100,0,0,150,30,—,0
+/fitxpress/for-wellness-programs/,Не для цієї сторінки,wellness app,1000,900,2,46,100,16,—,0
+/fitxpress/for-bariatric-programs/,Головний,bariatric pre-authorization documentation,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-bariatric-programs/,Другорядний,bariatric software,30,30,н/д,н/д,0,н/д,—,0
+/fitxpress/for-bariatric-programs/,Другорядний,bariatric clinic software body measurement records,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-bariatric-programs/,Другорядний,bariatric program,150,150,30,3,10,н/д,—,0
+/fitxpress/for-bariatric-programs/,Другорядний,bariatric surgery insurance requirements,10,10,н/д,н/д,0,н/д,—,0
+/fitxpress/for-bariatric-programs/,Питання для FAQ і ШІ-пошуку,How can a weight-loss surgery program reduce manual measurement work during pre-auth?,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-bariatric-programs/,Питання для FAQ і ШІ-пошуку,Which tools can support remote body data collection before bariatric surgery consultations?,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-bariatric-programs/,Питання для FAQ і ШІ-пошуку,What software helps bariatric clinics collect auditable body measurement records for payer documentation?,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-bariatric-programs/,Не для цієї сторінки,bariatric surgery requirements,1100,1100,59,9,10,2,—,0
+/fitxpress/for-bariatric-programs/,Не для цієї сторінки,bmi for bariatric surgery,450,200,53,20,60,55,—,0
+/fitxpress/for-bariatric-programs/,Не для цієї сторінки,weight loss surgery requirements,600,350,0,43,10,0,—,0
+/fitxpress/for-bariatric-programs/,Не для цієї сторінки,gastric sleeve requirements,400,400,0,0,40,46,—,0
+/fitxpress/for-bariatric-programs/,Не для цієї сторінки,bariatric pre-qualification,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-bariatric-programs/,Не для цієї сторінки,bariatric app,200,200,11,11,10,н/д,—,0
+/fitxpress/for-clinical-trials/,Головний,remote anthropometric measurement for clinical trials,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-clinical-trials/,Другорядний,decentralized clinical trial platform,100,100,10,11,90,н/д,—,0
+/fitxpress/for-clinical-trials/,Другорядний,decentralized clinical trials platform,100,100,8,11,0,н/д,—,0
+/fitxpress/for-clinical-trials/,Другорядний,dct platform,70,80,2,2,0,н/д,—,0
+/fitxpress/for-clinical-trials/,Другорядний,decentralized clinical trials technology,70,70,н/д,н/д,10,н/д,—,0
+/fitxpress/for-clinical-trials/,Другорядний,decentralized clinical trials software,70,60,12,5,0,н/д,—,0
+/fitxpress/for-clinical-trials/,Другорядний,remote patient monitoring clinical trials,90,90,14,5,30,н/д,—,0
+/fitxpress/for-clinical-trials/,Другорядний,clinical trial technology,200,150,1,1,50,н/д,—,0
+/fitxpress/for-clinical-trials/,Питання для FAQ і ШІ-пошуку,body measurements in obesity trials between site visits,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-clinical-trials/,Питання для FAQ і ШІ-пошуку,anthropometric measurement software,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-clinical-trials/,Не для цієї сторінки,anthropometric measurements,2100,2100,6,3,200,9,—,0
+/fitxpress/for-clinical-trials/,Не для цієї сторінки,decentralized clinical trials,500,400,12,10,90,4,—,0
+/fitxpress/for-clinical-trials/,Не для цієї сторінки,hybrid clinical trials,200,150,1,2,80,н/д,—,0
+/fitxpress/for-clinical-trials/,Не для цієї сторінки,benefits of decentralized clinical trials,200,150,6,9,200,н/д,—,0
+/fitxpress/for-clinical-trials/,Не для цієї сторінки,obesity clinical trials,150,150,11,6,20,н/д,—,0
+/fitxpress/for-clinical-trials/,Не для цієї сторінки,ecoa,5700,5800,52,39,300,2,—,0
+/fitxpress/for-clinical-trials/,Не для цієї сторінки,waist circumference measurement,450,500,47,39,60,42,—,0
+/fitxpress/for-occupational-health/,Головний,occupational health software,350,350,3,4,200,4,—,0
+/fitxpress/for-occupational-health/,Другорядний,occupational health management software,150,250,1,1,150,н/д,—,0
+/fitxpress/for-occupational-health/,Другорядний,occupational medicine software,150,150,0,2,30,н/д,—,0
+/fitxpress/for-occupational-health/,Другорядний,employee health screening software,40,60,н/д,3,20,н/д,20.9,81
+/fitxpress/for-occupational-health/,Другорядний,employee health screening,250,200,1,5,400,2,—,0
+/fitxpress/for-occupational-health/,Другорядний,pre placement health assessment,30,30,н/д,н/д,50,н/д,—,0
+/fitxpress/for-occupational-health/,Питання для FAQ і ШІ-пошуку,pre employment medical software,0,10,н/д,н/д,н/д,н/д,12.3,6
+/fitxpress/for-occupational-health/,Питання для FAQ і ШІ-пошуку,what are the best tools for occupational health screening without wearables,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-occupational-health/,Питання для FAQ і ШІ-пошуку,what technology is used for pre-employment health screening in 2026,н/д,н/д,н/д,н/д,н/д,н/д,—,0
+/fitxpress/for-occupational-health/,Питання для FAQ і ШІ-пошуку,can occupational health screening be done remotely?,н/д,н/д,н/д,н/д,н/д,н/д,1,1
+/fitxpress/for-occupational-health/,Не для цієї сторінки,occupational health screening,250,300,6,0,200,2,32,6
+/fitxpress/for-occupational-health/,Не для цієї сторінки,pre employment health screening,150,150,5,4,70,0,—,0
+/fitxpress/for-occupational-health/,Не для цієї сторінки,return to work assessment,80,90,0,0,200,н/д,—,0
+/fitxpress/for-occupational-health/,Не для цієї сторінки,workers compensation return to work,150,150,0,4,0,н/д,—,0
+/fitxpress/for-occupational-health/,Не для цієї сторінки,fitness for duty evaluation,350,350,0,0,0,н/д,—,0
+/fitxpress/for-occupational-health/,Не для цієї сторінки,occupational health assessment,300,300,1,0,3800,5,—,0
+/fitxpress/for-occupational-health/,Не для цієї сторінки,dot physical,34000,39000,0,16,60,11,—,0
