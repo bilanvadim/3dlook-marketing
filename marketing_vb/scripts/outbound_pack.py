@@ -2673,7 +2673,10 @@ def run_check(cdir: Path, batch: str | None = None, quiet_ok: bool = False) -> i
     hyp_text = hypothesis_of(cdir)[0]
     demands_specific = bool(re.search(r"message 1 gate|product specific", hyp_text, re.I)) \
         or str(fm.get("message_gate", "")).lower() in ("specific", "number", "true", "yes")
-    bans_call_length = bool(re.search(r"no call length|no minutes", hyp_text, re.I))
+    # A line that overrides the shared rule quotes it («Override `rules/common.md` «No call length
+    # or minutes»: … 15 minutes»), 2026-12-22 CES app campaigns: it lifts the ban, not sets it.
+    bans_call_length = any(re.search(r"no call length|no minutes", l, re.I)
+                           and not re.search(r"\boverride\b", l, re.I) for l in hyp_text.splitlines())
     rule_grams = card_rule_grams(hyp_text)
     copied: dict[str, set[str]] = defaultdict(set)
 
