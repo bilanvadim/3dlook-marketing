@@ -121,7 +121,8 @@ def cmd_status(_):
     her_new, her_edit, our_new, our_edit = [], [], [], []
     for f in sorted(hers - set(PUSH_NEVER)):
         if f not in ours:
-            her_new.append(f)
+            if f.startswith(PUSH_NEW_ROOTS):      # her own files elsewhere never travel
+                her_new.append(f)
         elif not same(HERS / f, OURS / f):
             (her_edit if f in changed else our_edit).append(f)
     for f in sorted(ours - hers):
