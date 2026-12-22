@@ -1185,6 +1185,7 @@ PRE_OFF_INDUSTRY = re.compile(r"defense and space|motor vehicle|civil engineerin
                               r"banking|financial services|personal care product|real estate|"
                               r"oil and gas|construction|legal services|"
                               r"international affairs", re.I)
+PRE_INSURER = re.compile(r"insur|assur|\blife\b|mutual|nationwide|trustage", re.I)
 PRE_SOLO_TITLE = re.compile(r"\b(consultant|advisor|adviser|coach|writer|mentor|freelance|expert in)\b", re.I)
 
 
@@ -1209,7 +1210,9 @@ def prefilter_rule(c: dict, r: dict) -> str:
         return "investor"
     if PRE_ACADEMIC_TITLE.search(c.get("title", "")) and re.search(r"higher education|research", ind, re.I):
         return "academic"
-    if PRE_OFF_INDUSTRY.search(ind):
+    # Insurers file themselves under "Financial Services" on LinkedIn (Nationwide, Pacific Life,
+    # 2026-12-22), and insurance is a FitXpress segment: those stay with the validator.
+    if PRE_OFF_INDUSTRY.search(ind) and not PRE_INSURER.search(f"{c.get('group', '')} {r.get('company_name', '')}"):
         return f"industry outside FitXpress ICP ({clip(ind, 40)})"
     if PRE_SOLO_TITLE.search(c.get("title", "")) and 0 <= staff <= 1:
         return "solo consultant, coach or writer"
