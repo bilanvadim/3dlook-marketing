@@ -1,0 +1,169 @@
+context_pack:
+  created: '2026-12-23'
+  product: fitxpress
+  track: seo
+  workspace: progress-photos-vs-structured-body-data
+  objective: 'Net-new comparison, Hub 2 Telehealth, P1: documentation quality and manipulation risk of progress photos vs structured body data in virtual weight-loss programs.'
+  built_by: coordinator (Claude session for Asselya Sekerova). Stable claims copied from _stable-fitxpress.yaml (rendered 2026-11-04; pack-template.py is not in 3dlook-content, so --check was not run). FIT-* and FXS-PHOTOS copied from body-scanning-technology-for-weight-loss-refresh.yaml.
+  company_oneliner: 3DLOOK turns two smartphone photos into a 3D body model and 80+ body measurements in 45 seconds, via API and SDK.
+  approved_claims:
+  - id: FXS-SPEED
+    text: Two photos (front + side); structured outputs in under 45 seconds.
+    source: proof-points.md, Speed table
+  - id: FXS-OUTPUTS
+    text: '80+ body measurements; body composition outputs: BMI, BMR, fat %, lean mass, fat mass, essential fat, beneficial fat.'
+    source: proof-points.md, Output coverage (формулировка строки 'Body composition outputs' дословно)
+    note: Всегда «80+ body measurements», никогда «80+ body metrics»; BMI/BMR/composition — calculated metrics/estimates, не measurements (terminology §2.13).
+  - id: FXS-DELIVERY
+    text: Delivered primarily via API/SDK integration directly into the customer's own product or interface; the FitXpress Admin Panel is an optional, complementary interface for monitoring and exporting results, for teams that do not want to build their own dashboard; it does not replace integration.
+    source: overview.md (API and SDK) + решение Вадима на чекпоинте 1 Telehealth Documentation, 2026-09-21
+    note: '«monitoring and exporting» — канон с 2026-09-23 (Вадим, Review 1 capture-quality FAQ, C11). Порядок ФИКСИРОВАН Вадимом 2026-09-21: API/SDK — главная история доставки, Admin Panel называется прямо («FitXpress Admin Panel», не «vendor console») и идёт вторым, как опция.'
+  - id: FXS-ACCURACY
+    text: 3DLOOK's measurement accuracy of approximately 96-97% across body metrics, with a typical absolute error of 1.5-2.0 cm per measurement, varying by body part
+    source: accuracy-formulations.md §1.1, verbatim из живой framework-статьи
+    note: 'SECONDARY: только если статья реально обсуждает точность. Никогда без условия (референс/популяция/протокол) и без ссылки на framework-статью из того же абзаца. Два бенчмарка (этот и ISO 8559 0.40 cm) не совмещаются в одном абзаце.'
+  - id: FXS-REPEAT
+    text: For most evaluated measurements, repeated scans showed typical scan-to-scan differences of less than 1 cm
+    source: accuracy-formulations.md §1.2
+    note: 'SECONDARY: для longitudinal/repeat-scan тем. Пишется «< 1 cm» / «below 1 cm», locked convention.'
+  - id: FXS-POPULATION
+    text: FitXpress was not specifically trained on data representing people with physical disabilities, and its measurement performance has not been established for this population. This matters when a disability affects the standard standing pose or capture sequence. In those cases, the program needs a documented alternative measurement path.
+    source: accuracy-formulations.md §5 «Population limitation»; апрув Вадима 2026-09-11
+    note: Третье предложение — для workflow-статей (§5 сам так говорит); в остальных берутся первые два. Цифр не несёт.
+  - id: FXS-HIPAA
+    text: FitXpress can support HIPAA-governed deployments where 3DLOOK acts as a business associate under an executed BAA, where applicable.
+    source: compliance.md §1, живой trust FAQ
+    note: 'Section-first: короткая заметка + ссылка на FAQ, ответы FAQ не пересказывать. «HIPAA compliant/certified» — hard fail детектора.'
+  - id: FXS-GDPR
+    text: In most enterprise deployments, the customer acts as the data controller and 3DLOOK acts as the data processor under GDPR.
+    source: compliance.md §2 — каноническое предложение, дословно
+    note: Не выбрасывать «the data»; хедж «In most enterprise deployments» не срезается.
+  - id: FXS-IDS
+    text: Scan records are associated with anonymized, randomly generated IDs; 3DLOOK cannot identify a specific individual from stored scan records.
+    source: compliance.md §4
+  - id: FXS-LIFECYCLE
+    text: 'Submitted data: front/side photos + gender + height + optional weight. Generated data: body measurements, weight/BMI-related outputs, body composition estimates, a 3D model, scan-to-scan comparison outputs. Technical data: capture-quality/pose-validation flags, clothing classification, face-obfuscation confirmation, processing logs with timestamps and request metadata.'
+    source: compliance.md §3
+  - id: FXS-RETENTION
+    text: Measurements, body composition data and 3D models are retained on an ongoing basis unless the customer agreement says otherwise; deletion is by scan identifier on the customer's request.
+    source: compliance.md §3/§4
+    note: '«Processed, not stored» — запрещено: выводы ХРАНЯТСЯ.'
+  - id: FXS-SCOPE
+    text: 'Supports: remote intake and body-measurement capture; body composition outputs and Body Progress comparisons; structured data collection for research protocols; structured intake and supporting documentation for customer-managed eligibility workflows; patient/member engagement. Does not independently determine: a diagnosis, treatment, medication recommendation, fitness for duty, employment eligibility, insurance eligibility, clinical-trial eligibility, or any other high-impact individual decision. Final decisions stay with the customer''s clinicians, underwriters or other designated decision-makers.'
+    source: compliance.md §7
+    note: Канонический boundary-блок («What FitXpress does not do», пункт 7 стандартной структуры about-me.md).
+  - id: FXS-MEDICAL
+    text: FitXpress is not a medical device.
+    source: compliance.md; решение Вадима 2026-09-11 (4-е состояние правила)
+    note: Формулируется прямо; «positioned as» про любой product/intended-use/регуляторный факт — hard fail.
+  - id: FIT-RTPV
+    text: Real-Time Pose Validation pauses capture until pose and framing requirements are met; voice prompts guide a member scanning alone.
+    source: tech-spec.md RTPV; roadmap.md Live
+    note: 'Voice guidance: web ready, iOS/Android in testing (roadmap.md). If voice prompts are mentioned, say web flows or leave them out.'
+  - id: FIT-CAPTURE
+    text: 'The scan runs on the member''s own phone, with no hardware and no club visit. For repeat scans, keep conditions consistent: form-fitting clothing, the same place, the phone on a stable surface.'
+    source: tech-spec.md; fact-sheet.md
+  - id: FIT-EVIDENCE-LIMIT
+    text: These figures come from internal validation of body measurements; detailed methodology is available under a non-disclosure agreement. 3DLOOK's accuracy claims have not been peer-reviewed or externally validated through a third-party clinical study.
+    source: accuracy-formulations.md §1.8, §1.9
+    note: For equivalence use 'FitXpress is not equivalent to DXA, BIA, or a calibrated scale when the workflow, protocol, or regulatory standard requires those methods.' (§2.1 option 2).
+  - id: FIT-BODY-PROGRESS
+    text: Body Progress compares two scans chosen by the platform; 3DLOOK does not track individuals.
+    source: compliance.md §4
+  - id: FXS-PHOTOS
+    text: Photos are deleted immediately after processing, or within 30 days under a customer-specific policy. Any retained photo is automatically blurred, and faces are obfuscated at capture.
+    source: compliance.md, trust FAQ Q 'How long do you keep photos?' (read 2026-12-18)
+    note: When a customer collects photos through its own app with the SDK, the customer decides whether its own copies stay (compliance.md §3).
+  - id: PPS-LIVE
+    text: Users cannot upload existing photos in the standard guided FitXpress capture flow; front and side photos are taken live.
+    source: Live capture-quality FAQ (published-live-2026-12-22.md), 'Can users upload existing photos'; live pharmacy BMI guide
+    note: Say 'standard guided capture flow'. Do not extend to an API-only integration.
+  - id: PPS-LHV
+    text: In the iOS and Android SDKs, anti-fraud live human validation helps indicate that a live person took the photos in that session. It does not confirm the patient's identity.
+    source: roadmap.md (Live 2026-12-03); for-online-pharmacies/open-items.md item 8
+    note: Never 'liveness'. Web SDK not confirmed. 'Prompted action' left out on 2026-12-23 until product confirms it.
+  - id: PPS-LIMIT
+    text: 'No single check establishes identity or excludes every manipulation attempt. A mismatch does not mean fraud: differences can reflect reporting error, capture conditions, or model error.'
+    source: workspace/pages/bmi-verification/asselya-v8-2026-11-23.txt
+  - id: PPS-HEIGHT
+    text: Height is entered by the patient; FitXpress does not verify height.
+    source: tech-spec.md, Answers from Vadim 2026-12-03; roadmap.md (height verification 2027)
+  - id: PPS-ROBINSON
+    text: '315 GPs and trainee GPs viewed 15 standardized photographs of white British men aged 18 to 30; on average a BMI of 30.0 would be estimated as 27.58. Authors: healthcare professionals should not rely on visual judgements.'
+    source: Robinson E, Parretti H, Aveyard P. Br J Gen Pract 2014;64(628):e703. https://pmc.ncbi.nlm.nih.gov/articles/PMC4220236/ (read by web fetch 2026-12-23)
+    note: Always name who was photographed. 248 trainees, 67 qualified.
+  - id: PPS-PRANTL
+    text: 'Proposal for photographic standards in aesthetic medicine: camera, photographer-to-patient distance, angle, background, picture size and lighting stay constant; changing the distance distorts the 2D image; same undergarments, patient upright.'
+    source: Prantl L, Brandl D, Ceballos P. Plast Reconstr Surg Glob Open 2017;5(8):e1389. https://pmc.ncbi.nlm.nih.gov/articles/PMC5585426/ (read by web fetch 2026-12-23)
+    note: A proposal for aesthetic medicine, not a telehealth standard.
+  - id: PPS-NIGHTINGALE
+    text: 'Experiment 2, 659 people completed it online: on average 62% of photos correctly classified as original or manipulated; chance 50%.'
+    source: Nightingale SJ, Wade KA, Watson DG. Cogn Res Princ Implic 2017;2:30. https://pmc.ncbi.nlm.nih.gov/articles/PMC5514174/ (read by web fetch 2026-12-23)
+    note: 'Write "completed": the paper also excludes 32 people for missing response times and gives no analyzed total. Real-world scenes, lay participants, before generative AI tools. Experiment 1 (707 people): 66%. State the limits next to the figure.'
+  - id: FIT-OUTPUTS-NOTE
+    text: The accuracy figures describe body measurements. Body composition estimates are derived from the measurements with height and, where provided, weight.
+    source: compliance.md §3; terminology §2.13
+  - id: FIT-PLAN
+    text: 3D Body Progress tracking and 3D Goal Visualization are features of the FitXpress Pro plan.
+    source: 'live /pricing/, read by web fetch 2026-12-23: the 3D body model is on both plans, Body Progress tracking is on Pro only'
+    note: Name the plan when Body Progress is named. No prices.
+  banned_claims:
+  - most accurate body scanning / best-in-class (без конкретного бенчмарка)
+  - любая цифра точности, сведённая к одному универсальному числу без условия decision/reference/protocol/population/tolerance
+  - medical device / diagnostic / clinical assessment / dosing / prescribing recommendation / eligibility decisioning
+  - replaces DXA (also written DEXA), BIA, calibrated scales, or clinician review
+  - automated eligibility, underwriting, or fraud-detection claims
+  - guaranteed compliance / «makes you compliant» / guaranteed outcomes
+  - любое число не из approved_claims
+  - named competitor comparisons (Prism Labs, Bodygram, Size Stream и др.)
+  - HIPAA compliant / HIPAA certified / SOC 2 certified / FDA-cleared
+  - '«no personal identifiers» / «no personal data» — retired 2026-09-18: фото и измерения могут быть персональными данными'
+  - «processed, not stored» — выводы хранятся on an ongoing basis
+  - «FitXpress tracks each patient over time» → «the program compares scans it selects» / «scan-to-scan comparison»
+  - «95%+ repeatability consistency» — внутренняя цифра, НЕ публикуется
+  banned_words:
+  - comprehensive
+  - delve
+  - disrupt
+  - groundbreaking
+  - harness
+  - leverage
+  - realm
+  - revolutionary
+  - robust
+  - seamless
+  - tapestry
+  - unparalleled
+  claims_NOT_to_use_here:
+  - 'ITV report on AI-edited photos and GPhC rules: pharmacy eligibility, owned by the pharmacy BMI guide'
+  - 'Smart Scales figures and thresholds: owned by the BMI verification pages'
+  - clothing flags or retake prompts (roadmap.md, not confirmed)
+  - client names
+  - '''detects manipulated photos'' or any fraud-detection claim'
+  content_strategy:
+    rows:
+    - hub: Hub 2, AI in Telehealth
+      cluster: Comparison
+      title: Progress Photos vs Structured Body Data in Virtual Weight-Loss Programs
+      sheet_date: December
+      intent: GEO / SEO comparison
+      action_type: Create net-new
+      priority: P1
+      recommendation: Net-new comparison. Make it about documentation quality and manipulation risk, not generic photo-bashing.
+      cannibalization_guardrail: Keep telehealth focused on remote-care workflows, privacy, documentation, and patient experience. Separate from GLP-1 eligibility and online pharmacy BMI verification.
+    internal_link_targets:
+      up:
+      - https://3dlook.ai/content-hub/the-potential-of-ai-in-telehealth/
+      sideways:
+      - https://3dlook.ai/content-hub/online-pharmacy-bmi-verification-a-2026-compliance-guide/
+      - https://3dlook.ai/content-hub/3dlook-turns-two-photos-structured-body-data/
+      - https://3dlook.ai/content-hub/mobile-body-scanning-patient-engagement/
+      - https://3dlook.ai/content-hub/telehealth-documentation-ai-body-scanning/
+      down:
+      - https://3dlook.ai/structured-body-data-for-telehealth-digital-health-programs/
+      trust:
+      - https://3dlook.ai/content-hub/mobile-body-scanning-accuracy/
+      - https://3dlook.ai/content-hub/fitxpress-data-privacy-security-regulatory-faq/
+  keywords_raw: workspace/seo/_keywords/2026-12-23-progress-photos-vs-structured-body-data.yaml
+  aeo_signals: unavailable
+  aeo_note: HubSpot connector lacks marketing.aeo.read (2026-12-23).

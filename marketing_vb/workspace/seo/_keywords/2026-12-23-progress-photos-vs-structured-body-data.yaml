@@ -1,0 +1,79 @@
+source: Ahrefs connector (keywords-explorer-overview, matching-terms, serp-overview)
+pulled: '2026-12-23'
+country: us
+units_spent: 1488
+note: 'null = no data, not zero. No Ahrefs row for: progress photos vs measurements,
+  structured body data, remote weight loss monitoring.'
+keywords:
+- keyword: progress photos
+  volume: 150
+  kd: 0
+  tp: 5800
+  parent: r/transformation
+- keyword: how to take progress photos
+  volume: 150
+  kd: 0
+  tp: 80
+  parent: how to take before and after photos
+- keyword: weight loss progress photos
+  volume: 30
+  kd: 1
+  tp: 2700
+  parent: reddit transformation
+- keyword: progress photos weight loss
+  volume: 20
+  kd: 1
+  tp: 2800
+  parent: progress pics
+- keyword: weight loss progress pictures
+  volume: 80
+  kd: 0
+  tp: 2600
+  parent: reddit transformation
+- keyword: before and after weight loss photos
+  volume: 90
+  kd: 0
+  tp: 2600
+  parent: reddit transformation
+- keyword: progress photo app
+  volume: 40
+  kd: 0
+  tp: 10
+  parent: progress photo app
+- keyword: virtual weight loss program
+  volume: 100
+  kd: 21
+  tp: 1300
+  parent: virtual doctor weight loss meds
+- keyword: telehealth weight loss
+  volume: 450
+  kd: 32
+  tp: 4600
+  parent: online weight loss doctor
+- keyword: remote patient monitoring for weight loss
+  volume: 100
+  kd: 0
+  tp: 30
+  parent: remote patient monitoring for weight loss
+- keyword: weight loss progress tracking
+  volume: 10
+  kd: null
+  tp: null
+  parent: null
+- keyword: body measurement tracking app
+  volume: 10
+  kd: null
+  tp: null
+  parent: null
+uk:
+- keyword: progress photos
+  volume: 60
+  kd: 0
+- keyword: how to take progress photos
+  volume: 70
+  kd: 1
+- keyword: weight loss progress photos
+  volume: 10
+  kd: null
+serp_weight_loss_progress_photos: 'Reddit r/progresspics #1, Hers how-to #2, YouTube,
+  MacroFactor help, Pinterest. Consumer how-to and transformation intent.'
