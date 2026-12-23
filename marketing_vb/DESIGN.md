@@ -229,6 +229,9 @@ Source for the rules above: Emil Kowalski's `emil-design-eng`, `choreograph` and
 
 - **Product imagery library:** `brand-assets/product-imagery/` (34 images from the latest pages of the live site: 3D renders, capture UI on phones, dashboard on a laptop, API code card, Wrist and Mobile Tailor sets). Use these before generating anything; never generate fake product UI. `INDEX.md` says what each one shows and where it may be used.
 
+### Content Hub covers (Vadim, 2026-12-23)
+Covers in the Content Hub **can and should differ from each other**. The blue palette in §2 does not limit a cover's background: teal, brown, beige, violet, black, white and full-bleed photos are all in use on the live hub. Before making a cover, look at the live covers, above all the latest 10-12, and choose a different background, layout and main subject. Avoid repeating the December 2026 set (navy or pale lavender background, text on the left, grey 3D mannequin). Constant: the black or white 3DLOOK logo, Satoshi, readable text, and no fake product UI.
+
 ### Logo (brand guideline, slides 6-9)
 Files and full rules: `brand-assets/logos/README.md`. In short: the **horizontal lockup** (symbol + wordmark) is the primary logo; the symbol alone is for tight spaces. **Always black or white**, never blue, gradient, outlined, shadowed, 3D, stretched, rotated, mirrored or cropped. Minimum size: lockup **90 px wide**, symbol **20 px high**. Keep clearspace around it. On imagery, darken or lighten the image until the logo reads.
 
