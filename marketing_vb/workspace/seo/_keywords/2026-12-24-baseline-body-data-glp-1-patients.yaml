@@ -1,0 +1,24 @@
+source: Ahrefs connector, figures copied from plan.md (Asselya, 2026-12-24)
+pulled: '2026-12-24'
+country: us
+units_spent: 242
+note: null = no data, not zero.
+keywords:
+- keyword: baseline body data for GLP-1 patients
+  volume: null
+  kd: null
+- keyword: waist circumference measurement
+  volume: 500
+  kd: 39
+- keyword: how to measure waist circumference
+  volume: 1200
+  kd: 34
+- keyword: baseline weight
+  volume: 40
+  kd: null
+- keyword: weight loss intake form
+  volume: 10
+  kd: null
+- keyword: weight loss clinic intake form
+  volume: 0
+  kd: null
