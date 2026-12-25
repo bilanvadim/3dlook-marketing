@@ -1,0 +1,2 @@
+person_id,linkedin_url,full_name,first_name,last_name,title,company_name,response_date,response_text,which_message_replied_to,closely_contact_id,closely_conversation_id,closely_campaign_id,closely_campaign_name,sending_account,thread_file
+pafournier,https://www.linkedin.com/in/pafournier/,Pierre-Alexandre Fournier,Pierre-Alexandre,Fournier,,,2026-12-25T17:16:56+02:00,"Hi Katerina, thanks for reaching out! Will you have a booth at CES?",1,90769734,,153264,,,messages/pafournier.md
