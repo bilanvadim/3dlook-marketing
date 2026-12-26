@@ -1,9 +1,9 @@
-# Responses Summary — 2026-12-07-uk-ces-2027-invite-fx (as of 2026-12-19)
+# Responses Summary — 2026-12-07-uk-ces-2027-invite-fx (as of 2026-12-25)
 
 ## Counts
 
-- Total responses: 7 (3 leads: Curtis Wong x4, Emre Yücel x2, Tex Yang x1)
-- Interested: 4 (57%) ← **передать сейлзам**
+- Total responses: 8 (4 leads: Curtis Wong x4, Emre Yücel x2, Tex Yang x1, Lei Zhao x1)
+- Interested: 5 (62%) ← **передать сейлзам**
 - Maybe-later: 0
 - Referrals: 0
 - Decline: 0
@@ -12,12 +12,13 @@
 - OOO: 0
 - Other/unclear: 1
 
-Note: this rewrite classifies **one row per raw response row**, not per person. Curtis Wong
-has 4 rows spanning one thread (Dec 10 → Dec 15) as his conversation moved from a technical
-question to scheduling a CES meeting; Emre Yücel has 2 rows (a greeting, then the actual
-meeting request). Three of Curtis's four draft replies carry a `[CHECK: …]` note flagging that
-a later message in the same thread likely already superseded them — read the newest row for
-each person before sending anything.
+Note: this classifies **one row per raw response row**, not per person. Curtis Wong has 4 rows
+spanning one thread (Dec 10 → Dec 15) as his conversation moved from a technical question to
+scheduling a CES meeting; Emre Yücel has 2 rows (a greeting, then the actual meeting request).
+Three of Curtis's four draft replies carry a `[CHECK: …]` note flagging that a later message in
+the same thread likely already superseded them, read the newest row for each person before
+sending anything. Lei Zhao is new in this update (2026-12-24 response, not present in the prior
+version of this file).
 
 ## Interested — for sales handoff
 
@@ -42,6 +43,17 @@ each person before sending anything.
 - Extracted intent: wants to meet Katerina in person at CES 2027; raised no other topic.
 - Suggested next step: Katerina confirms the booth / offers a call as backup (draft in the CSV).
 - Full thread: `messages/eemreyucel.md` + both responses in the CSV
+
+### Lei Zhao — Co-Founder and CEO — ViiRaa
+- Replied to: Message 1
+- Their message: «I probably can stop by.» (2026-12-24 21:59) — hedged, no question or
+  objection, no day/time named yet.
+- Extracted intent: open to visiting the 3DLOOK booth at CES, not yet committed to a specific
+  slot.
+- Suggested next step: Katerina confirms the booth location and dates and asks for a preferred
+  day/time (draft in the CSV); confidence is medium given the «probably» hedge, worth a light
+  human read before sending.
+- Full thread: `messages/leizhaostone.md` + response in the CSV
 
 ## Questions — Vadim needs to reply personally
 
@@ -82,7 +94,7 @@ separate reply needed for this row.
 
 ## Negative responses — pattern check
 
-None in this batch (0 of 7). Nothing to flag on messaging for this campaign from this set.
+None in this batch (0 of 8). Nothing to flag on messaging for this campaign from this set.
 
 ## Recommendations
 
@@ -90,9 +102,11 @@ None in this batch (0 of 7). Nothing to flag on messaging for this campaign from
   in the CSV are reference/fallback only, each marked `[CHECK: …]`, do not send more than one
   reply into this thread.
 - Send Emre Yücel's reply confirming the CES meetup.
+- Send Lei Zhao's reply confirming the booth details and asking for a preferred day/time; flag
+  as medium confidence given the «probably» hedge.
 - Vadim (or whoever answers on Katerina's behalf) to confirm the two question replies (Curtis's
   technical question, if not already answered elsewhere, and Tex Yang) before they go out,
   since both touch claims (tech origin, outputs) worth a human check.
-- Both interested leads are CES 2027 exhibitors meeting in person rather than over a call;
-  worth flagging to Katerina directly ahead of the show (Jan 6-9, booth 55630, Digital Health
-  area, Venetian Expo) so these two meetings land on her CES schedule.
+- Three of the four interested leads are CES 2027 exhibitors meeting in person rather than over
+  a call; worth flagging to Katerina directly ahead of the show (Jan 6-9, booth 55630, Digital
+  Health area, Venetian Expo) so these meetings land on her CES schedule.
