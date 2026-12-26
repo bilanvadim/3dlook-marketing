@@ -35,7 +35,7 @@ replies and no ready answer to any of them.
 | FitXpress overview (2-pager PDF, Drive) | https://drive.google.com/file/d/1klMAX33al59T7H0oiTSDPq6wJ3ODvWd5/view | `FitXpress_Overview_2026.pdf`, refresh of the Feb 2025 2-pager, approved by Vadim 2026-10-30. Link on its own line, nothing glued to it |
 | Ebook «The Next Big Leap in Health, 2027 Edition» (market data: GLP-1, telehealth, apps, fitness clubs) | https://3dlook.ai/ebook-the-next-big-leap-in-health/ | live since 2026-12-13; FitXpress campaigns only (not Mobile Tailor, not wrist); plain link, no UTM |
 | Privacy, security and regulatory FAQ | https://3dlook.ai/content-hub/fitxpress-data-privacy-security-regulatory-faq/ | live |
-| Sender calendars | `brand-assets/product-info/outbound-message2-template.md` (table by profile) | `vadim` has none: offer two time slots instead |
+| Sender calendars | `brand-assets/product-info/outbound-message2-template.md` (table by profile) | `vadim` has none: offer two time slots instead. `hlib` has none and does not run calls: see «Calls for `hlib`» below |
 
 ## Answers to the questions leads actually ask
 
@@ -71,11 +71,18 @@ replies and no ready answer to any of them.
 
 | category | `suggested_reply_draft` | `followup_draft` |
 |---|---|---|
-| interested | thank them; the sender's calendar link (or two slots for `vadim`); one line on what the call covers (15-20 minutes on their use case) | — |
+| interested | thank them; the sender's calendar link (or two slots for `vadim`; for `hlib` the colleague hand-off below); one line on what the call covers (15-20 minutes on their use case) | — |
 | question | the matching answer above in 1-3 sentences, then a soft next step (overview or call) | — |
 | referral | thank them; say you will reach out to the person they named; ask whether they are comfortable making an intro | **Message 1 to the named person** (sent automatically right after they accept the invite): who suggested them, why their role, one product specific, a soft ask, ≤ 600 characters. Plus **`followup_draft_2`, Message 2** five days later if no reply: ≤ 550 characters, one light new detail or a soft question, the sender's calendar link (two slots for `vadim`), never a repeat of Message 1, no "circling back / following up / just checking in". Use `{First name}` when the lead named a team, not a person |
 | maybe-later | thank them; in FitXpress campaigns offer the ebook in one line with its link («no call needed, it has the 2027 market data for your segment»); say you will check back in a few months; no pitch (Vadim, 2026-12-13) | **90-day check-in**: refers to what they said then, one new reason to talk (if there is none, just ask whether timing changed), a soft ask, the overview link if it exists |
 | decline · negative · out-of-office · other/unclear | empty: the sheet marks it «не відповідаємо» unless Vadim decides otherwise | — |
+
+**Calls for `hlib`** (Vadim, 2026-12-26: «гліб сам не проводить демо а передає сейлам»): Hlib is
+lead gen and hands every call to sales. A draft signed Hlib never offers the call in the first
+person ("I can walk you through", "I'll show you") and never carries a calendar link. It asks
+whether a call would work and says a colleague will run it: "Would a 20-minute call work? I'll
+bring in a colleague from our team who can walk you through {what the call covers}." This
+applies to `suggested_reply_draft`, `followup_draft` and `followup_draft_2`.
 
 **Left the company** (5 of 72 repliers): if they name a successor, the category is `referral`
 and `referral_to` holds the successor. Otherwise `other/unclear`.
