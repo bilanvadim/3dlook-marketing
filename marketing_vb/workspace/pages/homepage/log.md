@@ -214,3 +214,19 @@ Kristina on v5.5: «цікаво воно його робить, але все �
   The point about the «Clinical trials» tag → /fitxpress/for-clinical-trials/ was dropped on Vadim's request.
 - Open for Vadim: the insurance move to /fitxpress/for-insurance-underwriting/ (planned 10-21, not in the Doc); the
   old content on /fitxpress/ (58% / 40% stats with made-up sources, the 89%/76% weight claim, H1 without FitXpress).
+
+## 2026-12-28 · staging check of the new homepage
+
+- Vadim gave the devs' staging (address and basic auth not stored in the repo). WP page 44327, template
+  page-home-2026. Compared with Kristina's file of 12-23 (Slack F0D0JPQR8PJ) and the dev Doc 18g5q0gQ….
+  Full review in Ukrainian: `review-2026-12-28-staging.md`.
+- OK: title, description, OG as in the Doc; one H1; copy in the HTML; 3D loads; no console errors; 390 px without
+  overflow; Asel's form 4e9cb4bc; 9 tags and the footer as in the Doc; /fitxpress/ on staging already per Doc §4.
+- Must fix: copy is from an older version (hero chip, «Book a Demo», the wrist trust box, «AI» in Wrist, wrist card
+  6.0 in instead of 152.0 mm, Finger «Beta», the «Other measurements?» text), «AI» in 3 FAQ answers and the FAQ
+  markup, «Let's talk» → /contact-us/ instead of #demo, FitXpress in the menu → /#fitxpress instead of /fitxpress/,
+  the CES bar link 404 on prod.
+- Added on Vadim's request: Industries menu + the two new landings, the «Clinical trials» tag → the landing, the
+  hidden YourFit popup on every staging page, and item 11: 10 use-case tags on the FitXpress screen (GLP-1,
+  Bariatric, Employee wellness added). Item 11 sent to Vadim's Slack self-DM (ts 1798476380.210289), split into
+  devs, Kristina and Asel. Items 1-10 not sent to Slack.
