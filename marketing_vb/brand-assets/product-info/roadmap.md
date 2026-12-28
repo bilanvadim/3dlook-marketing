@@ -34,7 +34,7 @@ this file in the same commit as the copy that uses it.
 | Mobile Tailor | Data-deletion settings | Planned Q4 2026 | Don't claim |
 | Wrist | Wrist measurement as a separate product | Final stage of development; anchor client live since Sep 2026 | Approved homepage wording (SDK, under 10 s; 2026-10-22) stands. No accuracy figures publicly |
 | Wrist | Public wrist API + SDK with docs; web demo for Sales | Planned Q4 2026 | No "public docs" or "self-serve" until release |
-| Fingers (ring sizing) | Data collection (100 people) → POC | Research, Q4 2026 – Q1 2027 | Not a product. No public claims; outbound to ring buyers only per approved hypothesis |
+| Fingers | Finger Measurement; data collection (100 people) → POC | **Beta** on the new homepage (text approved with Whitney; Vadim 2026-12-28) | Publicly use only what the new homepage says: a finger measurement in millimeters from one photo of the hand, with a standard card in the photo for scale, mapped to the customer's ring sizes. Always say beta. No accuracy figures, no "ring sizing" as a product name, no other capabilities. Outbound to ring buyers only per approved hypothesis |
 | Head | Data audit, demand check, accuracy test → product or feature decision | Research | Not a product. No public claims |
 | Company | SOC 2 | Readiness for an audit is a goal | Unchanged: "working toward a SOC 2 Attestation Report; not certified" (`compliance.md`) |
 
