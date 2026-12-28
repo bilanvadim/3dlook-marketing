@@ -16,6 +16,8 @@ Rules
 - push never overwrites a file she changed since the last "Sync with 3dlook-marketing"
   commit in her repo. Those files are listed and skipped: pull them first.
 - push never deletes anything in her repo.
+- Outbound never goes to her: its files are in PUSH_NEVER, and the lines that point to
+  them are dropped from the files in DROP_LINES (Vadim 2026-12-28).
 """
 import argparse
 import filecmp
@@ -40,7 +42,18 @@ PUSH_NEW_ROOTS = (
     "workspace/pages/",
     "workspace/_quality/seo/",
 )
-PUSH_NEVER = ("SOURCE.md", "README.md", "QUICKSTART.md", ".gitignore")
+PUSH_NEVER = (
+    "SOURCE.md", "README.md", "QUICKSTART.md", ".gitignore",
+    # outbound: she does not work on it
+    "brand-assets/product-info/outbound-message1-template.md",
+    "brand-assets/product-info/outbound-message2-template.md",
+    "brand-assets/product-info/outbound-reply-kit.md",
+    ".claude/plugins/mvb-core/0.2.0/commands/outbound.md",
+    # log of our system, mostly outbound and infra
+    "docs/changelog.md",
+)
+# Lines that start like this are left out of her copy of the file.
+DROP_LINES = {"brand-assets/product-info/INDEX.md": "| `outbound-"}
 
 
 def git(repo, *args, check=True):
@@ -88,6 +101,21 @@ def same(a, b):
     return a.is_file() and b.is_file() and filecmp.cmp(a, b, shallow=False)
 
 
+def for_hers(f):
+    """Our file as it should look in her repo."""
+    data = (OURS / f).read_bytes()
+    if f in DROP_LINES:
+        drop = DROP_LINES[f].encode()
+        data = b"".join(x for x in data.splitlines(keepends=True) if not x.startswith(drop))
+    return data
+
+
+def in_sync(f):
+    if f not in DROP_LINES:
+        return same(OURS / f, HERS / f)
+    return (HERS / f).is_file() and (HERS / f).read_bytes() == for_hers(f)
+
+
 def slug_patterns(slug):
     return [
         f"workspace/seo/articles/{slug}/*",
@@ -123,7 +151,7 @@ def cmd_status(_):
         if f not in ours:
             if f.startswith(PUSH_NEW_ROOTS):      # her own files elsewhere never travel
                 her_new.append(f)
-        elif not same(HERS / f, OURS / f):
+        elif not in_sync(f):
             (her_edit if f in changed else our_edit).append(f)
     for f in sorted(ours - hers):
         if f.startswith(PUSH_NEW_ROOTS):
@@ -208,7 +236,7 @@ def cmd_push(a):
         if f in PUSH_NEVER:
             continue
         if f in hers:
-            if same(OURS / f, HERS / f):
+            if in_sync(f):
                 continue
         elif not f.startswith(PUSH_NEW_ROOTS):
             continue
@@ -234,6 +262,8 @@ def cmd_push(a):
     for f in todo:
         (HERS / f).parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(OURS / f, HERS / f)
+        if f in DROP_LINES:
+            (HERS / f).write_bytes(for_hers(f))
     our_sha = git(OURS_ROOT, "rev-parse", "--short", "HEAD").strip()
     our_date = git(OURS_ROOT, "log", "-1", "--format=%cs").strip()
     src = HERS / "SOURCE.md"
