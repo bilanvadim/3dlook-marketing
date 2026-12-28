@@ -18,9 +18,9 @@
 | Hub 2 Telehealth | `/fitxpress/for-telehealth/` | planned (live today at `/structured-body-data-for-telehealth-digital-health-programs/`) | `/structured-body-data-for-telehealth-digital-health-programs/` | same page | remote patient monitoring for weight loss · body scanning API for telehealth platforms · remote body measurement for telehealth |
 | Hub 3 GLP-1 | `/fitxpress/for-glp-1-programs/` | **live** (WP 45733, moved to this URL 2026-12-11 with a 301 from `/glp-1-programs/`; H1 "FitXpress for GLP-1 programs: body composition tracking between clinic visits"). Snapshot: `workspace/pages/for-glp-1-programs/published-live-2026-12-10.md` | `/fitxpress/for-glp-1-programs/` | same page + `#form` | body composition tracking for GLP-1 programs · remote progress tracking for GLP-1 clinics |
 | Hub 4 Insurance underwriting | `/fitxpress/for-insurance-underwriting/` | **live, temporarily at the root.** Published 2026-10-21 at `/for-insurance-underwriting/`: while `/fitxpress/` does not exist, a child page under it would carry a breadcrumb to a 404 (Asselya). Vadim, 2026-10-21: it moves to `/fitxpress/for-insurance-underwriting/` with a 301 when `/fitxpress/` itself ships. Until the move, an article links the root URL and records in Open items: `Relink when the insurance landing moves to /fitxpress/for-insurance-underwriting/`. Snapshot: `workspace/pages/for-insurance-underwriting/published-live-2026-10-21.md` | `/for-insurance-underwriting/` until the move, then `/fitxpress/for-insurance-underwriting/` | the "Link now" URL + `#form` (the page has no `#demo` anchor; its buttons scroll to `#form`) | accelerated underwriting · build and BMI evidence for underwriting |
-| Hub 5 Wellness | `/fitxpress/for-wellness-programs/` | planned; angle = remote biometric screening (Vadim, 2026-09-29) | `/fitxpress/for-connected-and-digital-fitness/` | same page | remote biometric screening · at-home biometric screening · body measurements for employee wellness programs |
+| Hub 5 Wellness | `/fitxpress/for-wellness-programs/` | **live** (WP 45893, published 2026-12-28; angle = at-home biometric screening, body measurements only). Snapshot: `workspace/pages/for-wellness-programs/published-live-2026-12-28.md` | `/fitxpress/for-wellness-programs/` | same page + `#form` | remote biometric screening · at-home biometric screening · body measurements for employee wellness programs |
 | Hub 6 Bariatrics | `/fitxpress/for-bariatric-programs/` | **live** (WP 45766, checked 2026-12-11 and 2026-12-22; post-op follow-up first, pre-qualification secondary). Snapshot: `workspace/pages/for-bariatric-programs/published-live-2026-12-11.md` | `/fitxpress/for-bariatric-programs/` | same page + `#form` | bariatric patient tracking · bariatric tracking software · body data between bariatric follow-up visits · bariatric pre-authorization documentation |
-| Hub 7 Clinical trials | `/fitxpress/for-clinical-trials/` | planned (drafts reviewed 2026-10-28 in `workspace/pages/for-clinical-trials/`; Vadim 2026-10-28: hero for DCT platforms, the page is a measurement module between site visits, not cross-site standardization) | `/` | none, link only | remote anthropometric measurement for clinical trials · body measurement for DCT platforms |
+| Hub 7 Clinical trials | `/fitxpress/for-clinical-trials/` | **live** (WP 45889, published 2026-12-28; hero for DCT platforms, the page is a measurement module between site visits, not cross-site standardization). Snapshot: `workspace/pages/for-clinical-trials/published-live-2026-12-28.md` | `/fitxpress/for-clinical-trials/` | same page + `#form` | remote anthropometric measurement for clinical trials · body measurement for DCT platforms |
 | Hub 8 Occupational health | `/fitxpress/for-occupational-health/` | planned | `/` | none, link only | occupational health screening software · occupational health software |
 
 ## Rules
@@ -35,7 +35,18 @@
 
 ## Relink debt
 
-**None open on 2026-12-22.** The live crawl that day found eight articles that did not link to their live landing. All were fixed in WordPress the same day and checked by curl against the copies saved before the edit.
+**Open since 2026-12-28** (wellness and clinical trials went live that day; checked by curl, in-body links only):
+
+| Article | Link now | Relink to |
+|---|---|---|
+| `what-is-a-biometric-screening` | «body measurements for employee wellness programs» → `/fitxpress/for-connected-and-digital-fitness/`; «talk to 3DLOOK about the body-measurement step» → same page `#form` | `/fitxpress/for-wellness-programs/` and its `#form` |
+| `mobile-body-scanning-software-wellness-apps` | «body measurements for employee wellness programs» → `/fitxpress/for-connected-and-digital-fitness/`; «book a FitXpress demo» → same page `#form` | `/fitxpress/for-wellness-programs/` and its `#form` |
+| `wellness-rewards-verification-employers-insurers-using-ai-3d-body-scanning` (Hub 5 hub) | «3D body-scanning solutions» → `https://3dlook.ai`; «Request a demo» → `/contact-us/` | down link to `/fitxpress/for-wellness-programs/`; demo → its `#form` |
+| `clinical-trial-anthropometric-measurement-software-obesity-trials` (Hub 7 hub) | «FitXpress» → `https://3dlook.ai/` | `/fitxpress/for-clinical-trials/` |
+
+Left as is: `ai-body-data-wellness-platforms` links «FitXpress for connected and digital fitness» to that landing by name. Neither new landing is in the header menu yet.
+
+**Closed 2026-12-22.** The live crawl that day found eight articles that did not link to their live landing. All were fixed in WordPress the same day and checked by curl against the copies saved before the edit.
 
 | Landing | Articles that link to it now |
 |---|---|

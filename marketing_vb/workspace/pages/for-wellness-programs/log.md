@@ -50,3 +50,15 @@
 - 2026-11-05, sent on Vadim's «відправ і коміт та пуш»: Russian reply (ts 1793872585.773159) in the original thread
   1793092164.544279 (Nika's 11-03 post was a broadcast reply there). Five fixes (form `11acb23a`, gallery / standing to
   confirm or cut, three "so", canonical data lines, Smart Scales wording), requests kept for the new /pricing/.
+
+## 2026-12-28: live check (same request as clinical trials)
+
+- Live at https://3dlook.ai/fitxpress/for-wellness-programs/ since 14:10 UTC (WP 45893, parent 36425, theme template
+  page-remote-screening.php; /for-wellness-programs/ 301s here). Captured `published-live-2026-12-28.md`; review
+  `review-2026-12-28-live.md`.
+- OK: indexable, canonical, sitemap, title = keyword map, form 11acb23a, `fx_vertical` wellness, prices = /pricing/,
+  accuracy in canon format.
+- Still open: the Encryption card, «Weight-source verification is available through Smart Scales» (the 11-05 fix),
+  «45 sec» without «Under».
+- Sent to Vadim's Slack self-DM with the clinical trials list (ts 1798469621.756249 + .773649).
+- Relink debt added to landing-map: 3 articles (biometric screening, wellness apps, the wellness hub).

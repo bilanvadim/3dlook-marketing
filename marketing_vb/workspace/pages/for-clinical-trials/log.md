@@ -83,3 +83,16 @@
   - the Pilot image;
   - the format/wording items;
   - the form notes (`fx_vertical` has no clinical trials option).
+
+## 2026-12-28: live check (Vadim: «тут разраби. подивись все детально», the devs' Telegram: the page is on prod)
+
+- Live at https://3dlook.ai/fitxpress/for-clinical-trials/ since 14:01 UTC (WP 45889, parent 36425, theme template
+  page-obesity.php). Captured `published-live-2026-12-28.md`; review `review-2026-12-28-live.md`.
+- OK: indexable, canonical, sitemap, title = keyword map, form 11acb23a, `fx_vertical` clinical_trials in HubSpot and
+  GTM v240, the 12-18 Scan Record header and the v3b FAQ answers are in.
+- Still open: the «No personal identifiers» line, the Encryption card, the 3-phone image (unchanged since 12-18; new
+  values proposed: 35% / 29.5% / 27%), «45 sec» without «Under», «$1,000» without «From», «1.5 to 2.0 cm»,
+  «the deciding property», the logo caption tail.
+- Sent to Vadim's Slack self-DM on «також бажано виправити та обовʼязково напиши детально і теж мені в слак»
+  (ts 1798469621.756249, Slack split it, second part .773649). Not forwarded to the devs by us.
+- Relink debt added to landing-map: the hub article's «FitXpress» link goes to the homepage.

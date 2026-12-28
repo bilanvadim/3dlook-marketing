@@ -201,3 +201,16 @@ Kristina on v5.5: «цікаво воно його робить, але все �
 - **Measured** (local server, Chrome; slow 4G = 150 ms, 1.6 Mbps, CPU ×4): page 2.2 MB desktop / 1.5 MB phone (v5.5: 4.2 MB both); slow-4G phone: largest paint 1.4 s (the picture; v5.5 left the hero empty for 22 s while the model loaded), the 3D in at ~9 s; layout shift 0 in 4 of 4 runs (v5.5: 0.10 in 2 of 4, the font swap). Software rendering here: ~5.8 fps (v5.5: 2.8).
 - **Checked:** Playwright 1440×900 stops s 0→4, drag 110/225/450 px (¾, profile, back) and the return, hover, the load sequence (desktop; phone on slow 4G), 1280×720, 390×844 stops s 0→4 every 0.5, `?nogl=1`, single file opened from disk; no console errors. Not seen here: a real GPU (smoothness, the fly-in at 60 fps).
 - **Single file:** `3dlook-homepage-v5.6.html`, 4.2 MB (both models inlined), sent to Vadim's self-DM without a comment (F0CTA2AFVC0). Not committed.
+
+## 2026-12-28 · release day: the old homepage moves to /fitxpress/
+
+- Dev Telegram (pasted by Vadim): Kristina «оновлюємо головну»; Mykola Sebistiian asked whether the old homepage
+  template becomes the full FitXpress page with the redirect removed. Yes: §4 of the dev Doc 18g5q0gQ… (decision 12-23).
+- Live at 14:38 UTC: `/` still the old page (WP 41572, template page-home-2025); `/fitxpress/` = WP 36425, the parent
+  of the /fitxpress/for-*/ landings, 301 → / by the Redirection plugin. GTM v240 already maps /fitxpress/ →
+  fitxpress_parent. The theme footer «FitXpress» link goes to https://3dlook.ai/ on every page.
+- Reply for Mykola sent to Vadim's Slack self-DM (ts 1798469406.093079), 5 points: use page 36425 (do not re-slug
+  41572), remove the 301, title/description/canonical from the Doc, footer link → /fitxpress/, content as is.
+  The point about the «Clinical trials» tag → /fitxpress/for-clinical-trials/ was dropped on Vadim's request.
+- Open for Vadim: the insurance move to /fitxpress/for-insurance-underwriting/ (planned 10-21, not in the Doc); the
+  old content on /fitxpress/ (58% / 40% stats with made-up sources, the 89%/76% weight claim, H1 without FitXpress).
