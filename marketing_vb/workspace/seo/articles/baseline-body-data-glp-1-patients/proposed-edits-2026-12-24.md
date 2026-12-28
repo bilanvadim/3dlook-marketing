@@ -1,7 +1,7 @@
 # Proposed edits, 2026-12-24
 
-baseline-body-data-glp-1-patients. Status: proposed, Asselya decides. final.md keeps the text of Version 2 in the Google Doc.
-final-with-proposed-edits.md has all six applied. Structure, title, meta, links, and CTAs stay the same.
+baseline-body-data-glp-1-patients. Status: all six accepted by Asselya on 2026-12-28 and applied in final.md and in the Google Doc (Version 2).
+Structure, title, meta, links, and CTAs stay the same.
 
 ## 1. Short answer, bullet "Source"
 

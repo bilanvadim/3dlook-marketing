@@ -41,7 +41,7 @@ Each source was opened by web fetch on 2026-12-24.
 6. **AEO:** unavailable, the HubSpot connector lacks marketing.aeo.read.
 7. **After publishing:** link here from the GLP-1 record article ("standardizing that first capture is its own piece of work"), the GLP-1 hub, and the tools article.
 8. **Links.** Checked from our server on 2026-12-24: no broken links. The two Statistics Canada pages refuse automated requests (403) and need one click in a browser. The #form anchor is on the live landing, and Asselya tested the form.
-9. **Review, 2026-12-24.** Six text edits are proposed in proposed-edits-2026-12-24.md; Asselya decides. final.md keeps her text, and final-with-proposed-edits.md has all six applied. Until edit 1 or another wording is in, the detector fails one sentence and the package shows STOP. All four external sources were checked against PubMed and Europe PMC records: the figures match.
+9. **Review, 2026-12-24.** Six text edits were proposed in proposed-edits-2026-12-24.md. Asselya accepted all six on 2026-12-28; they are in final.md and in the Google Doc (Version 2). Both Statistics Canada links open in a browser (checked by Asselya). All four external sources were checked against PubMed and Europe PMC records: the figures match. Still open for Product: is "pauses capture until" correct for Real-Time Pose Validation? The live weight-loss article has that wording.
 
 ## Image and alt-text suggestions
 

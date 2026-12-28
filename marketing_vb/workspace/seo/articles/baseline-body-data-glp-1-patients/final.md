@@ -2,7 +2,7 @@
 slug: baseline-body-data-glp-1-patients
 workspace: baseline-body-data-glp-1-patients
 product: fitxpress
-status: edited-v2, six edits proposed, decision with Asselya
+status: approved-by-author 2026-12-28, six edits accepted
 title: How Weight-Loss Clinics Can Standardize Baseline Body Data for GLP-1 Patients
 primary_keyword: baseline body data for GLP-1 patients
 intent: BOFU
@@ -14,9 +14,9 @@ gate_m1_note: gate 8 fails on GLP-1 in the H1, the known title case; expanded at
 
 # How Weight-Loss Clinics Can Standardize Baseline Body Data for GLP-1 Patients
 
-## Why baseline body data for GLP-1 patients varies
-
 *(Cover) images/baseline-body-data-glp-1-patients-cover.webp, og image images/baseline-body-data-glp-1-patients-cover-og.webp. Alt: "Phone, tape measure, and scale beside a baseline record card for GLP-1 patient intake"*
+
+## Why baseline body data for GLP-1 patients varies
 
 Two patients join the same weight-loss clinic in the same week. One is weighed at the front desk in shoes and a jacket. The other types a remembered weight into an online form. Both numbers are saved as "starting weight", and every later result will be measured against them.
 
@@ -32,7 +32,7 @@ A clinic can standardize baseline body data by fixing five decisions before the 
 
 - **Timing.** The baseline is captured in a set window before the first dose.
 - **Method.** Each data point has one approved method, used again at follow-up.
-- **Source.** Measured, self-reported, calculated, and estimated values carry different labels.
+- **Source.** Measured and self-reported values carry different labels. Calculated and estimated values are marked too.
 - **Conditions.** Clothing, equipment, and position are written down for clinic and home captures.
 - **Acceptance.** A named person confirms that the baseline is usable or requests a repeat.
 
@@ -94,9 +94,9 @@ The protocol can fit on one page:
 
 1. **Prepare.** Close-fitting clothing and no shoes.
 2. **Set up.** Enough clear floor space, even indoor light, and a phone on a stable surface.
-3. **Enter details.** Height and gender for the scan, with the height checked against the chart first.
-4. **Capture.** Front and side photos, following the on-screen guidance.
-5. **Record weight.** A same-day scale reading where one is available, with its source noted. Without a scale, staff follow the clinic's approved alternative and label the value as self-reported or estimated.
+3. **Record weight.** A same-day scale reading where one is available, with its source noted. Without a scale, staff follow the clinic's approved alternative and label the value as self-reported or estimated.
+4. **Enter details.** Height and gender for the scan, with the height checked against the chart first. A scale weight is entered too where one is available, because body composition estimates use it. Later scans keep the same weight source.
+5. **Capture.** Front and side photos, following the on-screen guidance.
 6. **Record.** The date, the location, and the version of the instructions used.
 
 The version number matters when the instructions change. Baselines taken under version one and check-ins taken under version two may not be directly comparable, and the record should show it.
@@ -110,7 +110,7 @@ An incomplete baseline often goes unnoticed until the first follow-up, when it i
 - Every required field is filled, and each value has a source label.
 - The capture date falls inside the window.
 - The entered height matches the chart.
-- Where a scan is used, it was processed successfully and met the clinic's capture requirements for pose, framing, and clothing.
+- Where a scan is used, its processing status shows success, and the patient or a staff member has confirmed that the clothing instructions were followed.
 - The weight is plausible beside the intake form, and any large mismatch has been discussed with the patient.
 
 A mismatch is a reason to measure again. It does not show that the patient reported something wrongly on purpose. Clinics that need a second source for a self-reported weight can add [weight and BMI verification](https://3dlook.ai/for-bmi-verification/) as its own step.
@@ -121,7 +121,7 @@ Staff also need to know how much of a later change can be read. That depends on 
 
 ## Where FitXpress fits in the baseline
 
-FitXpress standardizes the capture step itself. Every patient who scans follows the same guided flow, and Real-Time Pose Validation pauses capture until pose and framing requirements are met. Clothing stays on the staff checklist, because loose or layered clothing can hide the outline of the body. A scan takes under 45 seconds from the photos to structured results. <!-- claim: FIT-RTPV --> <!-- claim: FXS-SPEED -->
+FitXpress standardizes the capture step itself. Every patient who scans follows the same guided flow, and Real-Time Pose Validation gives pose and framing guidance during capture. Clothing stays on the staff checklist, because loose or layered clothing can hide the outline of the body. A scan takes under 45 seconds from the photos to structured results. <!-- claim: FIT-RTPV --> <!-- claim: FXS-SPEED -->
 
 The scan needs front and side photos, height, and gender. Weight and age are optional. Without an entered weight, FitXpress estimates it, and age is used to calculate basal metabolic rate (BMR). <!-- claim: BBD-INPUTS -->
 
@@ -142,7 +142,7 @@ FitXpress adds structured body data alongside the clinic's own assessment. Stren
 - It is not equivalent to DXA, BIA, or a calibrated scale when the workflow, protocol, or regulatory standard requires those methods.
 - It does not show how much of a weight change was muscle. Its lean mass value is an estimate. <!-- claim: FXS-SCOPE -->
 
-The evaluated population covered ages 16 to 78, heights of 150 to 220 cm, and weights of 38 to 210 kg. Performance outside those ranges has not been characterized. FitXpress was also not specifically trained on data representing people with physical disabilities, and its measurement performance has not been established for this population. In these cases, the clinic needs a documented alternative measurement path. <!-- claim: BBD-RANGES --> <!-- claim: FXS-POPULATION -->
+The evaluated population covered ages 16 to 78, heights of 150 to 220 cm, and weights of 38 to 210 kg. Performance outside those ranges has not been characterized. FitXpress was also not specifically trained on data representing people with physical disabilities, and its measurement performance has not been established for this population. This matters when a disability affects the standard standing pose or capture sequence. In those cases, and outside the evaluated ranges, the clinic needs a documented alternative measurement path. <!-- claim: BBD-RANGES --> <!-- claim: FXS-POPULATION -->
 
 ## Roll out the protocol across sites
 
@@ -153,7 +153,7 @@ A protocol works when every site applies it the same way. One site and one patie
 - **Set consent and access.** Patients are told what is captured, who can see it, and what the alternative is.
 - **Track four numbers.** Count the share of patients with an accepted baseline before the first dose and the share that needed a repeat. Add the average staff time per accepted baseline and the most common missing field.
 
-Body photos and measurements can be personal health data. FitXpress can support deployments governed by the Health Insurance Portability and Accountability Act (HIPAA) where 3DLOOK acts as a business associate under an executed business associate agreement (BAA), where applicable. 3DLOOK deletes scan photos immediately after processing, or within 30 days under a customer-specific policy. A clinic that keeps its own copies sets its own retention rule. The [FitXpress data, privacy, and security FAQ](https://3dlook.ai/content-hub/fitxpress-data-privacy-security-regulatory-faq/) covers storage and deletion. <!-- claim: FXS-HIPAA --> <!-- claim: FXS-PHOTOS -->
+Body photos and measurements can be personal data. FitXpress can support deployments governed by the Health Insurance Portability and Accountability Act (HIPAA) where 3DLOOK acts as a business associate under an executed business associate agreement (BAA), where applicable. 3DLOOK deletes scan photos immediately after processing, or within 30 days under a customer-specific policy. A clinic that keeps its own copies sets its own retention rule. The [FitXpress data, privacy, and security FAQ](https://3dlook.ai/content-hub/fitxpress-data-privacy-security-regulatory-faq/) covers storage and deletion. <!-- claim: FXS-HIPAA --> <!-- claim: FXS-PHOTOS -->
 
 The wider case for structured tracking in medication-supported programs is set out in the [GLP-1 market overview](https://3dlook.ai/content-hub/glp-1-market/).
 
