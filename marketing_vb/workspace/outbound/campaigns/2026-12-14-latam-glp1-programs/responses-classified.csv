@@ -1,0 +1,2 @@
+person_id,linkedin_url,full_name,company,response_date,category,confidence,summary,extracted_action,suggested_reply_draft,referral_to,followup_draft,followup_draft_2
+"juan-manuel-rosa","https://www.linkedin.com/in/juan-manuel-rosa/","Juan Manuel Rosa","Hospital Alemán","2026-12-28T17:18:02+02:00","decline","high","Polite direct decline: «At this time, we are not interested in pursuing this solution.» No door-open language, no reason given, no future-interest signal.","exclude future campaigns","","","",""
