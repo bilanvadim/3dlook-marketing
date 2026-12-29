@@ -230,3 +230,54 @@ Kristina on v5.5: «цікаво воно його робить, але все �
   hidden YourFit popup on every staging page, and item 11: 10 use-case tags on the FitXpress screen (GLP-1,
   Bariatric, Employee wellness added). Item 11 sent to Vadim's Slack self-DM (ts 1798476380.210289), split into
   devs, Kristina and Asel. Items 1-10 not sent to Slack.
+
+## 2026-12-29 · prod check after the release
+
+- Release live: `/` = WP page 45909 (template page-home-2026, modified 09:31 UTC), `/fitxpress/` = WP page 36425
+  (page-home-2025, 09:39 UTC), old homepage 41572 gone. Vadim: «реліз вийшов на сайт, все детально протестуй».
+- Full review in Ukrainian: `review-2026-12-29-prod.md` (curl, Playwright 1440/1366/390, no-WebGL and no-JS modes,
+  crawl of all 209 sitemap URLs, local Lighthouse, GSC URL Inspection).
+- OK: head tags and canonical per the Doc, copy = Kristina's file, all staging fixes in, 43 links 200, JSON-LD,
+  GTM v240 (`home_demo`, `#demo`), form 4e9cb4bc renders and validates, `demo_click` fires, no overflow or JS errors,
+  static fallback without WebGL, `/fitxpress/` carries the prod Security block.
+- Open: test submission and Request indexing (Asel); 23 «FitXpress» links on 17 pages still go to `/`; llms.txt
+  line 13; OG image of the homepage is the old FitXpress one; cookie banner covers «Book a demo» on the first
+  visit; `/sitemap/` shows «Home 2026»; Finger screen empty without 3D; smaller items in the review.
+- Not done: a real form submission (needs Vadim's OK), Safari / real GPU, PageSpeed Insights (API quota).
+- Gotcha: nginx rate-limits the whole site per IP, static files included. Six parallel curls gave 503 on 179 of 209
+  URLs; crawl at one request per ~1.2 s. A model file also got 503 while the crawl and Lighthouse ran together
+  (the page fell back to the static figure). Five quick page-to-page navigations in one browser: no 503.
+- Later on 12-29 (Vadim: «надішли тестову і скинь мені в слак задачі розробникам»): one TEST submission through the
+  homepage form from the VPS browser at 10:08 UTC was rejected by HubSpot (401 `RECAPTCHA_VALIDATION_ERROR`, no
+  contact created). The form shows nothing to the visitor in that case. reCAPTCHA not bypassed: a person has to
+  submit from a normal browser. Six developer tasks posted to Vadim's Slack self-DM (ts 1798538996.845309).
+- 12-29, later (Vadim: drop the aria-label item; «щоб сторінки юз-кейсів мали правильні адреси з FitXpress»): the
+  Slack message was edited in place. New item 1 = move the three root use-case pages under `/fitxpress/` with 301s
+  (insurance 45319, telehealth 44817 → `/fitxpress/for-telehealth/`, BMI 42254 → `/fitxpress/bmi-verification/`) and
+  update the menu, homepage tags and theme templates. Found on the way: GTM has `/fitxpress/for-bmi-verification/`
+  where the tracking spec says `/fitxpress/bmi-verification/`; breadcrumb schema on the GLP-1 and fitness landings
+  has no FitXpress level. Details in the review, section «Переїзд юз-кейсів під /fitxpress/».
+- 12-29, 11:34–11:55 UTC (Vadim: «прогери все внесли, перевір»): all six dev items verified live (curl fresh +
+  cached, Playwright 1440/390, no-WebGL, full crawl of 209 pages, all 200). The three use-case pages moved under
+  `/fitxpress/` at ~10:41 UTC with single-hop 301s. New after the changes: `fx_vertical` is empty on
+  `/fitxpress/bmi-verification/` (GTM v240 has no row for that path), the «Wrist sizing» item is gone from the
+  Industries menu, the reCAPTCHA badge is hidden by CSS with a text notice added. `landing-map.md` rows and relink
+  debt updated (uncommitted). Section «Повторна перевірка» in the review.
+- 12-29, ~12:00 UTC (Vadim: «напиши Аселі перелік всього що вона має зробити»): Russian DM to Asel, D0A1Q2E02P3 ts
+  1798545484.786199, six items (GTM row for `/fitxpress/bmi-verification/` = urgent, test submission + the silent
+  reCAPTCHA failure, Request indexing ×5, llms.txt, relinks, schema notes) + three thread replies with the relink
+  lists (21 articles with old landing addresses, 16 with «FitXpress» → homepage). The homepage OG image is already
+  the new company picture (`uploads/2026/12/3dlook-home-preview.jpg`), so that item is closed.
+- 12-29, ~13:00 UTC (Vadim: «Асель відповіла, перевір»): Asel replied in the thread at 12:31 and 12:37 UTC. Verified:
+  GTM live = v241, differs from v240 by one lookup row + the version number; `fx_vertical` = `bmi_verification` on
+  `/fitxpress/bmi-verification/` in the browser. Both her test contacts exist in HubSpot (12:15 FitXpress, 12:33
+  Other via VPN; Lead, «Request from main page», owner Olena within ~3 min), both notifications are in the leads
+  channel. GSC via API matches her report; `/fitxpress/` = «Duplicate, Google chose different canonical» because it
+  was crawled at 11:08 UTC while the indexed homepage was still the old one (homepage recrawled 12:19 UTC). Both
+  addresses she asked about are in `page-sitemap.xml`. Section «Відповідь Асель і перевірка» in the review.
+- 12-29, 13:16 UTC (Vadim: «так»): reply to Asel sent in the same thread, ts 1798550195.122019 (RU): three items
+  confirmed, answers on GA4 / sitemap / the `/fitxpress/` duplicate, requests to delete the two test contacts and fix
+  the lead-notification template, question on what the owner-routing workflow branches on. The form error message:
+  «по задаче и тексту напишу отдельно», Vadim has not decided yet.
+- 12-29, 13:20 UTC (Vadim: «ліди всі на Лену, а вона вже розподіляє»): the owner-routing question was removed from the
+  reply to Asel (message ts 1798550195.122019 edited in place, she had not answered yet). Not an issue.
