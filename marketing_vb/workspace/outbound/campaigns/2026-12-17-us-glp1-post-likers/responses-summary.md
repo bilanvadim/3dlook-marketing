@@ -1,8 +1,8 @@
-# Responses Summary — 2026-12-17-us-glp1-post-likers (as of 2026-12-28)
+# Responses Summary — 2026-12-17-us-glp1-post-likers (as of 2026-12-29)
 
 ## Counts
-- Total responses: 4
-- Interested: 1 (25%) ← **передать сейлзам**
+- Total responses: 5
+- Interested: 2 (40%) ← **передать сейлзам**
 - Maybe-later: 0
 - Referrals: 0
 - Decline: 0
@@ -19,6 +19,14 @@
 - Extracted intent: wants a 20-minute call once the holidays are over, no fixed date yet
 - Suggested next step: Hlib confirms timing, hands the call to a colleague on sales (Hlib does not run demos per Vadim, 2026-12-26)
 - Full thread: `messages/joonasisoininen.md` + response in CSV
+- Draft ready in `responses-classified.csv` (`suggested_reply_draft`), no CHECK flags
+
+### Orlando Garcia — Client Success & Business Growth Manager — eMed
+- Replied to: Message 1
+- Their message: «Looks interesting. How about next week?»
+- Extracted intent: wants a call next week to discuss how eMed's partner/employer programs could track body changes between check-ins; no specific day/time given, no colleague named for the hand-off yet
+- Suggested next step: Hlib confirms a day next week, hands the call to a colleague on sales (same hlib-calendar rule as Joonas)
+- Full thread: `messages/orlando-garcia-57b862152.md` + response in CSV
 - Draft ready in `responses-classified.csv` (`suggested_reply_draft`), no CHECK flags
 
 ## Questions — Vadim needs to reply personally (or confirm the draft)
@@ -50,6 +58,6 @@ None in this batch. Nothing to flag.
 
 ## Recommendations
 
-- Joonas (interested) is ready to route to sales once Hlib confirms a post-holiday call window.
-- Both question-repliers are clinically/scientifically minded (CEO of a weight-management practice building fitness partnerships, and a PhD running outcomes research at Virta Health) — both want DXA/BIA validation data or papers. This is now 2 of 4 responses on this campaign asking the same unanswered question; if GLP-1 post-liker campaigns keep surfacing this, worth asking Vadim whether an NDA-gated technical packet (methodology summary) is worth assembling once, rather than redrafting the same NDA line reply by reply.
+- Joonas and Orlando (both interested) are ready to route to sales once Hlib confirms a call window with each (post-holidays for Joonas, next week for Orlando). Neither draft names a specific colleague yet — Hlib or Vadim should pick who takes the hand-off before sending.
+- Both question-repliers are clinically/scientifically minded (CEO of a weight-management practice building fitness partnerships, and a PhD running outcomes research at Virta Health) — both want DXA/BIA validation data or papers. This is now 2 of 5 responses on this campaign asking the same unanswered question; if GLP-1 post-liker campaigns keep surfacing this, worth asking Vadim whether an NDA-gated technical packet (methodology summary) is worth assembling once, rather than redrafting the same NDA line reply by reply.
 - Kim Hunter's one-word reply needs a human decision before Hlib sends anything; recommend a short clarifying DM rather than treating it as a dead end.
