@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-30",
   "companies": {
     "safariland": {
       "covered_by_profile": null,
@@ -817,7 +817,10 @@
       "campaign_id": "2026-11-19-us-connected-fitness",
       "product": "fitxpress",
       "date": "2026-11-19",
-      "status": "active"
+      "status": "active",
+      "also_covered_by": [
+        "katerina"
+      ]
     },
     "ladder": {
       "display_name": "Ladder",
@@ -857,7 +860,10 @@
       "campaign_id": "2026-11-19-us-connected-fitness",
       "product": "fitxpress",
       "date": "2026-11-19",
-      "status": "active"
+      "status": "active",
+      "also_covered_by": [
+        "katerina"
+      ]
     },
     "trainwell": {
       "display_name": "Trainwell",
@@ -4002,7 +4008,10 @@
       "campaign_id": "2026-11-19-us-connected-fitness",
       "product": "fitxpress",
       "date": "2026-11-19",
-      "status": "active"
+      "status": "active",
+      "also_covered_by": [
+        "katerina"
+      ]
     },
     "rp-strength": {
       "display_name": "RP Strength",
@@ -5677,6 +5686,198 @@
       "campaign_id": "2026-12-21-us-glp1-provider-map",
       "product": "fitxpress",
       "date": "2026-12-21",
+      "status": "active"
+    },
+    "adventhealth": {
+      "display_name": "AdventHealth",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-fx",
+      "product": "fitxpress",
+      "date": "2026-12-29",
+      "status": "active"
+    },
+    "amgen": {
+      "display_name": "Amgen",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-fx",
+      "product": "fitxpress",
+      "date": "2026-12-29",
+      "status": "active"
+    },
+    "apollo-cardiology": {
+      "display_name": "Apollo Cardiology",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-fx",
+      "product": "fitxpress",
+      "date": "2026-12-29",
+      "status": "active"
+    },
+    "b-well-connected-health": {
+      "display_name": "b.well Connected Health",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-fx",
+      "product": "fitxpress",
+      "date": "2026-12-29",
+      "status": "active"
+    },
+    "bayer": {
+      "display_name": "Bayer",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-fx",
+      "product": "fitxpress",
+      "date": "2026-12-29",
+      "status": "active"
+    },
+    "bioaro": {
+      "display_name": "BioAro",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-fx",
+      "product": "fitxpress",
+      "date": "2026-12-29",
+      "status": "active"
+    },
+    "bluesemi": {
+      "display_name": "BlueSemi",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-fx",
+      "product": "fitxpress",
+      "date": "2026-12-29",
+      "status": "active"
+    },
+    "click-therapeutics": {
+      "display_name": "Click Therapeutics",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-fx",
+      "product": "fitxpress",
+      "date": "2026-12-29",
+      "status": "active"
+    },
+    "dexcom": {
+      "display_name": "Dexcom",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-fx",
+      "product": "fitxpress",
+      "date": "2026-12-29",
+      "status": "active"
+    },
+    "dtra": {
+      "display_name": "DTRA",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-fx",
+      "product": "fitxpress",
+      "date": "2026-12-29",
+      "status": "active"
+    },
+    "elo-health": {
+      "display_name": "Elo Health",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-fx",
+      "product": "fitxpress",
+      "date": "2026-12-29",
+      "status": "active"
+    },
+    "epic": {
+      "display_name": "Epic",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-fx",
+      "product": "fitxpress",
+      "date": "2026-12-29",
+      "status": "active"
+    },
+    "haleon": {
+      "display_name": "Haleon",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-fx",
+      "product": "fitxpress",
+      "date": "2026-12-29",
+      "status": "active"
+    },
+    "humetrix": {
+      "display_name": "Humetrix",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-fx",
+      "product": "fitxpress",
+      "date": "2026-12-29",
+      "status": "active"
+    },
+    "labcorp": {
+      "display_name": "Labcorp",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-fx",
+      "product": "fitxpress",
+      "date": "2026-12-29",
+      "status": "active"
+    },
+    "mobilityz-health": {
+      "display_name": "MobilityZ Health",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-fx",
+      "product": "fitxpress",
+      "date": "2026-12-29",
+      "status": "active"
+    },
+    "oneroom-health": {
+      "display_name": "OneRoom Health",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-fx",
+      "product": "fitxpress",
+      "date": "2026-12-29",
+      "status": "active"
+    },
+    "revieve": {
+      "display_name": "Revieve",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-fx",
+      "product": "fitxpress",
+      "date": "2026-12-29",
+      "status": "active"
+    },
+    "usaa": {
+      "display_name": "USAA",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-fx",
+      "product": "fitxpress",
+      "date": "2026-12-29",
+      "status": "active"
+    },
+    "flipkart": {
+      "display_name": "Flipkart",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-mt",
+      "product": "mobile_tailor",
+      "date": "2026-12-29",
+      "status": "active"
+    },
+    "global-e": {
+      "display_name": "Global-e",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-mt",
+      "product": "mobile_tailor",
+      "date": "2026-12-29",
+      "status": "active"
+    },
+    "irisphera": {
+      "display_name": "Irisphera",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-mt",
+      "product": "mobile_tailor",
+      "date": "2026-12-29",
+      "status": "active"
+    },
+    "le-bon-march": {
+      "display_name": "Le Bon Marché",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-mt",
+      "product": "mobile_tailor",
+      "date": "2026-12-29",
+      "status": "active"
+    },
+    "teslasuit": {
+      "display_name": "Teslasuit",
+      "covered_by_profile": "katerina",
+      "campaign_id": "2026-12-29-uk-ces-2027-app-mt",
+      "product": "mobile_tailor",
+      "date": "2026-12-29",
       "status": "active"
     }
   }
